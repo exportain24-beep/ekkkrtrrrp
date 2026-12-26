@@ -5,6 +5,7 @@
 | 2026-11-15 | keiner (Inhaber-Umstellung auf 6 Shorts/Tag ab 16. Nov läuft, nicht mischen) | – | – | 13.–14. Nov YT Ø 694 / FB Ø 649 (22 Videos) | – | – |
 | 2026-11-16 | keiner (Tag 1 der 6/Tag-Reihe, 5 Uploads; erst 48 h messen) | – | YT Ø + FB Ø je Upload-Tag | 16. Nov YT Ø 137 / FB Ø 188 (jung) | Bewertung 18. Nov | – |
 | 2026-12-27 | Grafik (Inhaber-Auftrag 27. Dez 2026): Bauchbinde statt roter Schrift auf dem Foto, Farbbalken in Pressefotos abgeschnitten | eilblick/render.py | Ø Wiedergabedauer in % + YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts vor dem 27. Dez | Bewertung ab 29. Dez | läuft |
+| 2026-12-27 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik + 6/Tag laufen ab heute) | – | YT Ø + FB Ø je Upload-Tag | 26. Dez YT 286 (1 Video, 5 h) / FB – | Bewertung 29. Dez | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.

@@ -127,3 +127,14 @@
 - vidIQ-Watch joutIhbYI-4 (Commerzbank): „COMMERZBANK FÄLLT?“ Sek. 0, Deutsch korrekt; Stock-Sprecherin + 3 Fassadenfotos, kein Gesicht.
 - Kein Hebel geändert: 6/Tag-Reihe läuft erst seit heute (48-h-Vergleich am 18. Nov); Kandidaten „Bildvielfalt“ und „Hook-Karten-Kürzung prüfen“ in experiments.md.
 - 2026-11-17 05:45 Berlin · Growth-Brief A · Credits ≈4.808 · Abos 29 · Views 62.983
+
+## 2026-12-26 (Lauf 27. Dez 00:20 Berlin · vidIQ: 5 Calls, 30 Credits, Rest ≈ 6.070) – kein Hebel (Inhaber-Grafik-Umbau ist der Hebel des 27. Dez)
+- Upload-Pause 18. Nov – 25. Dez (0 Shorts). 26. Dez: 1 Upload (fokus-prime 18:30 UTC).
+- YT 26. Dez: Ø 286 (1 Video, ~5 h, 95 VPH) – Selenskyj warnt: Großangriff vor Silvester (cEoqis1QevA). FB 26. Dez: Ø – (performance.md 17:49 UTC vor Upload; vidIQ-FB nicht verbunden).
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 26. Dez: YT Ø 286 / FB –. Lebenszeit (40 Videos): 4er YT 241 / FB 31 vs. FOKUS YT 1.118 / FB 2.930.
+- Bestes = schlechtestes (einziges): Selenskyj 286 YT / 3 Likes / 1 Komm.
+- YT-Analytics 12.–24. Dez: 936 Views (Ø 72/Tag), engaged 32 %, 0 Abos, 0 Shares; 19.–24. Dez Ø 94 (Spitze 22. Dez 150).
+- Traffic 19.–26. Dez: Suche 547 (97 %) · Shorts-Feed 8 · Abo 4 · andere YT 4 · Kanal 1 · extern 1.
+- Top 7 Tage: SpaceX 303 (59 %) · Berthold 57 · Krim-Brücke 29. Lebenszeit-Rekord Krim-Brücke 14.082 YT / 83.089 FB.
+- vidIQ-Watch cEoqis1QevA: „GROSSANGRIFF DROHT!“ Sek. 0 auf zerstörtem Wohnblock, Stimme sofort, Deutsch + Bauchbinde korrekt, nichts abgeschnitten; Schwäche: langsame Schwenks über Standfotos.
+- Kein Hebel geändert: Inhaber hat für 27. Dez Renderer/Grafik + 6/Tag umgestellt (render.py, experiments.md) – zweite Änderung würde Messung vermischen.
