@@ -15,7 +15,7 @@ channel:
 # Each run starts ~80 min before the slot, builds the Short, and uploads it
 # as *scheduled* so it goes live exactly on time (GitHub cron delays don't matter).
 slots:
-  # OWNER ORDER 15 Nov 2026: German news only 6 Shorts per day – do NOT add slots back.
+  # OWNER ORDER 27 Dec 2026: 6 Shorts per day now, 12 per day from 3 Jan 2027 (slots with active_from below).
   # Kept = the 6 slots that worked on BOTH YouTube and Facebook in the audit (11.–14. Nov, YT Ø / FB Ø):
   # 06:15 fokus-frueh 591/256 · 12:00 mittag 191/1.034 (best FB) · 14:30 nachmittag 541/508 · 16:30 abend 665/294 ·
   # 18:30 fokus-politik 471/278 · 19:30 fokus-prime 730/288 (best YT).
@@ -67,6 +67,55 @@ slots:
     label: "Fokus Prime Time"
     focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die größte politische oder weltpolitische Entwicklung des Abends mit Folgen für Deutschland."
     notify_subscribers: true    # best YT slot (audit 15 Nov)
+
+  # ---- OWNER ORDER 27 Dec 2026: double to 12 Shorts per day from 3 Jan 2027 (Berlin date).
+  #      active_from = first Berlin date on which the slot exists; before that every code path ignores it.
+  - id: morgen
+    format: single   # single-story format beat the 4-story edition in the 15 Nov audit
+    active_from: "2027-01-03"
+    time: "07:00"
+    badge: "MORGEN-BRIEFING"
+    label: "am Morgen"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Wichtigste Nachrichten der Nacht und des Morgens: internationale Eilmeldungen der Nacht und die größte politische Schlagzeile in Deutschland."
+    pillars: [POLITIK, WELT, WIRTSCHAFT, TECHNOLOGIE]
+    notify_subscribers: true
+  - id: fokus-geld
+    active_from: "2027-01-03"
+    format: single
+    time: "08:30"
+    label: "Fokus Geld"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Der eine Wirtschafts- oder Geld-Aufreger des Tages mit direkter Wirkung auf den Geldbeutel der Menschen in Deutschland, Österreich oder der Schweiz (Preise, Heizkosten, Steuern, Löhne, Rente, Mieten, Inflation, Jobs)."
+    notify_subscribers: false
+  - id: vormittag
+    active_from: "2027-01-03"
+    format: single   # growth sprint 8 Nov 2026: single story wins in the Shorts feed
+    time: "10:00"
+    label: "am Vormittag"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die eine Nachricht, die seit dem Morgen am stärksten hochkocht – bevorzugt neue Entwicklungen großer laufender Geschichten."
+    pillars: [POLITIK, WIRTSCHAFT, WELT, TECHNOLOGIE]
+    notify_subscribers: false
+  - id: fokus-pause
+    active_from: "2027-01-03"
+    format: single
+    time: "13:15"
+    label: "Fokus Mittagspause"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die Nachricht, über die in der Mittagspause gesprochen wird – Alltag, Verbraucher, Verkehr, Gesundheit, Sicherheit."
+    notify_subscribers: false
+  - id: nacht
+    active_from: "2027-01-03"
+    format: single   # 13 Nov: FOKUS instead of recap (recaps got 6–7 views)
+    time: "20:45"
+    label: "am späten Abend"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: die meistdiskutierte Nachricht des Abends."
+    pillars: [WELT, POLITIK, WIRTSCHAFT, TECHNOLOGIE]
+    notify_subscribers: false   # YouTube sends max ~3 notifications/day → slot 4 stays silent
+  - id: fokus-top
+    active_from: "2027-01-03"
+    format: single
+    time: "22:00"
+    label: "Fokus des Tages"
+    focus: "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die meistdiskutierte, überraschendste Meldung des Tages im DACH-Raum (jedes Ressort außer Sport-Ergebnissen und Promi-Klatsch), die für die Menschen hier spürbare Folgen hat."
+    notify_subscribers: false
 
 build_window_minutes:
   before: 95    # a run may start up to 95 min before the slot …

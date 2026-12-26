@@ -283,7 +283,10 @@ def cmd_fallback(args) -> int:
     now = now_berlin()
     found = None
     for slot in cfg["slots"]:
-        t = slot_by_id(slot["id"], now)[1]
+        try:
+            t = slot_by_id(slot["id"], now)[1]
+        except ValueError:      # slot not active yet
+            continue
         if timedelta(minutes=10) <= t - now <= timedelta(minutes=75):
             found = (slot, t)
     if args.slot:
