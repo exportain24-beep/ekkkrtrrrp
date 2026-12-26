@@ -1,12 +1,12 @@
-# check_feeds.md – 2026-11-15 16:57 UTC
+# check_feeds.md – 2026-12-26 16:58 UTC
 
-- tagesschau: ok (68)
+- tagesschau: ok (60)
 - tagesschau Inland: ok (49)
 - tagesschau Ausland: ok (70)
-- tagesschau Wirtschaft: ok (26)
-- ZDFheute: ok (204)
-- Deutsche Welle: ok (84)
-- Deutschlandfunk: ok (38)
+- tagesschau Wirtschaft: ok (25)
+- ZDFheute: ok (174)
+- Deutsche Welle: ok (75)
+- Deutschlandfunk: ok (35)
 - SPIEGEL: ok (30)
 - ZEIT ONLINE: ok (15)
 - Süddeutsche: ok (15)
@@ -14,28 +14,28 @@
 - n-tv: ok (50)
 - Handelsblatt: ok (50)
 - WirtschaftsWoche: ok (20)
-- heise online: ok (153)
+- heise online: ok (150)
 - Golem: ok (40)
-- ORF: ok (25)
-- DER STANDARD: ok (160)
-- SRF News: ok (76)
-- NZZ: ok (16)
+- ORF: ok (20)
+- DER STANDARD: ok (129)
+- SRF News: ok (92)
+- NZZ: ok (15)
 - Google News DE: ok (34)
 
-21/21 feeds OK, 1253 articles, 40 Google-Trends terms
+21/21 feeds OK, 1178 articles, 40 Google-Trends terms
 
--  15.8 [CH,DE,INT] (7) Zehntausende protestieren gegen Rundfunkreform in Tschechien
--  15.1 [AT,DE] (6) Van der Bellen: "Mitgefühl ist keine Schwäche"
--  13.5 [AT,CH,DE] (5) Nvidia: Huang-Affäre könnte zu Trump-Skandal werden
--  13.4 [DE] (5) Arzttermin gegen Bezahlung - warum der Vorstoß für Empörung sorgt
--  13.0 [DE] (5) Heils Kandidatur für SPD-Vorsitz aktiviert Klingbeils Fürsprecher
--  13.0 [AT,CH,DE] (5) Krieg im Jemen - Regierungstruppen ziehen sich nach Kämpfen mit Huthi-Miliz von Meerenge B
--  12.2 [DE] (4) Portugal ehrt Ronaldo - und unterliegt Dänemark deutlich
--  11.8 [DE,INT] (4) Papst Leo in Südamerika: Empfangen wie ein lang vermisster alter Freund
--  11.8 [CH,DE,INT] (4) Korruptionsermittlungen in Ungarn: Millionen bei Ex-Minister entdeckt
--  11.4 [CH,DE,INT] (3) Erfolg für SpaceX: "Starship"-Rakete kehrt zur Startrampe zurück
--  11.3 [AT,DE] (4) Argentinien - Präsident Milei will für zweite Amtszeit kandidieren
--  11.2 [AT,DE] (4) Zverev startet mit souveränem Sieg in ATP Finals
--  11.0 [AT,DE] (4) Cyberangriff - Millionen Adressdaten bei Postdienstleister in Frankreich abgegriffen
--  10.7 [DE] (3) Gen Z protestiert erneut - mit deutlich weniger Teilnehmern
--  10.4 [CH,DE] (3) Frauen-Fußball - Dortmund gewinnt Derby gegen Schalke vor Rekordkulisse
+-  15.1 [AT,CH,DE,INT] (7) Selenskyj warnt vor neuen russischen Angriffen
+-  13.3 [CH,DE] (5) Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden
+-  13.0 [DE] (5) Islamistischer Gefährder in Berlin wieder frei
+-  13.0 [DE] (5) Syrische Mutter mit Kind hängt am Flughafen München fest
+-  12.8 [AT,CH,DE] (5) Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt
+-  11.9 [AT,DE,INT] (6) Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte
+-  11.5 [DE,INT] (5) "Gegenmittel zu Hass und Wut" - Steinmeier ermutigt zur Dankbarkeit
+-  11.5 [AT,DE,INT] (4) Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador
+-  11.5 [AT] (2) Harry Potter: Rowling verteidigt Essiedu gegen Rassismus
+-  11.4 [DE,INT] (4) Astronauten im Außeneinsatz zur Reparatur der ISS
+-  11.1 [DE] (4) Verbraucherzentralen: Auch 2027 wird ein teures Jahr
+-  11.1 [DE] (4) Eisenkot kündigt regelmäßige Treffen mit Netanjahu an
+-  10.5 [DE] (5) Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt
+-  10.1 [DE,INT] (4) Viele Tote bei Gefechten mit Boko Haram im Tschad
+-   9.5 [AT,DE] (3) Stadt Calabar - Mindestens 19 Tote bei Gedränge in Nigeria wegen angeblicher Verteilung vo
