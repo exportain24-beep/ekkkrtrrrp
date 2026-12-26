@@ -267,6 +267,31 @@ def smoother(x: float) -> float:
     return x * x * x * (x * (6 * x - 15) + 10)
 
 
+def trim_bars(img: Image.Image) -> Image.Image:
+    """Cuts flat bars an outlet has built into its picture (letterbox, plain colour strip), so no empty band shows in the
+    full-screen crop. Only edge rows/columns of one colour go, at most 22 % per side; a normal photo is not touched."""
+    w, h = img.size
+    g = np.asarray(img.resize((min(w, 480), min(h, 480)), Image.BILINEAR), dtype=np.float32)
+
+    def bar(lines):                                          # lines: (n, length, 3), from the edge inwards
+        def same(ln, ref):                                   # share of the line in the bar colour (a small logo may sit in it)
+            return float((np.abs(ln - ref).max(axis=1) <= 10).mean())
+        limit, n, ref = int(len(lines) * 0.22), 0, np.median(lines[0], axis=0)
+        while n < limit and same(lines[n], ref) >= 0.7:
+            ref = 0.8 * ref + 0.2 * np.median(lines[n], axis=0)
+            n += 1
+        # a real bar ends with a hard edge; a plain sky or wall fades on and must stay
+        if n < 3 or n >= limit or same(lines[n + 2], ref) > 0.35:
+            return 0.0
+        return (n + 1) / len(lines)
+
+    cols = g.transpose(1, 0, 2)
+    t, b, l, r = bar(g), bar(g[::-1]), bar(cols), bar(cols[::-1])
+    if not (t or b or l or r):
+        return img
+    return img.crop((int(w * l), int(h * t), int(math.ceil(w * (1 - r))), int(math.ceil(h * (1 - b)))))
+
+
 class PhotoCache:
     def __init__(self):
         self.full = {}
@@ -279,7 +304,7 @@ class PhotoCache:
             if im.width > 2000:
                 im = im.resize((2000, int(im.height * 2000 / im.width)), Image.LANCZOS)
             try:
-                im = grade(im)
+                im = grade(trim_bars(im))
             except Exception as e:                           # polish is optional, the photo is not
                 print(f"  photo grade skipped: {e}")
             self.full[k] = im
@@ -860,33 +885,61 @@ class SingleRenderer:
         fr.alpha_composite(plate, ((W - plate.width) // 2, y - 6))
         fr.alpha_composite(img, ((W - img.width) // 2 + 8, y))
 
+    PLATE_BOTTOM = 1262      # the lower third ends just above the captions (y 1290)
+
+    def plate(self, b: Beat):
+        """Lower third of a beat, drawn once: red bar with the key word in white, dark bar with the explanation."""
+        key = ("plate", id(b))
+        if key not in self.cap_cache:
+            pad, maxw = 34, 960
+            for size in (176, 156, 136, 118, 100, 84, 70, 58, 48):
+                f = font("black", size)
+                if f.getlength(b.big) <= maxw - 2 * pad:
+                    break
+            x0, y0, x1, y1 = f.getbbox(b.big)
+            cap = f.getbbox("H")                             # same bar height for every word, umlauts and commas still fit
+            top, bot = min(y0, cap[1]), max(y1, cap[3])
+            rw, rh = int(x1 - x0) + 2 * pad, int(bot - top) + 48
+            red = Image.new("RGBA", (rw, rh), (0, 0, 0, 0))
+            d = ImageDraw.Draw(red)
+            for y in range(rh):                              # quiet top light instead of a flat fill
+                q = y / rh
+                d.line([(0, y), (rw, y)], fill=(int(222 - 34 * q), int(28 - 12 * q), int(32 - 12 * q), 255))
+            word = Image.new("RGBA", red.size, (120, 4, 8, 0))   # text on its own layer: it glides while the bar opens
+            d = ImageDraw.Draw(word)
+            d.text((pad - x0 + 3, 24 - top + 4), b.big, font=f, fill=(90, 0, 4, 150))
+            d.text((pad - x0, 24 - top), b.big, font=f, fill=C["white"])
+            bars = [(red, word)]
+            if b.label:
+                fl, lines = fit_text(b.label.upper(), "xbold", maxw - 2 * pad, 2, 56, 38)
+                lh = int(fl.size * 1.2)
+                txt = [" ".join(ln) for ln in lines]
+                dark = Image.new("RGBA", (int(max(fl.getlength(q) for q in txt)) + 2 * pad, lh * len(txt) + 32), (14, 15, 20, 238))
+                d = ImageDraw.Draw(dark)
+                d.rectangle([0, 0, 9, dark.height], fill=C["red"])
+                word = Image.new("RGBA", dark.size, (255, 255, 255, 0))
+                d = ImageDraw.Draw(word)
+                for i, q in enumerate(txt):
+                    d.text((pad, 14 + i * lh), q, font=fl, fill=C["white"])
+                bars.append((dark, word))
+            self.cap_cache[key] = bars
+        return self.cap_cache[key]
+
     def data_card(self, fr, b: Beat, t):
+        """Broadcast lower third: opens from the left on the first word of the beat, the photo above stays free."""
         if not b.big:
             return
-        a = ease((t - b.start) / 0.3)
-        f = None
-        for size in (210, 180, 150, 124, 100):
-            f = font("black", size)
-            if f.getlength(b.big) <= 960:
-                break
+        bars = self.plate(b)
         q = max(0.0, t - b.start)
-        settle = math.exp(-9.5 * q) * math.cos(11 * q)          # damped spring: arrives fast, settles softly
-        y = 690 + int(round(settle * 90))
-        d = ImageDraw.Draw(fr)
-        tw = f.getlength(b.big)
-        x = (W - tw) / 2
-        d.text((x + 6, y + 8), b.big, font=f, fill=(0, 0, 0, int(170 * a)))
-        d.text((x, y), b.big, font=f, fill=C["red"][:3] + (int(255 * a),))
-        if b.label:
-            fl, lines = fit_text(b.label.upper(), "xbold", 940, 2, 62, 40)
-            yy = y + f.getmetrics()[0] + f.getmetrics()[1] + 4
-            for ln in lines:
-                txt = " ".join(ln)
-                lw = fl.getlength(txt)
-                d.rounded_rectangle([(W - lw) / 2 - 18, yy - 4, (W + lw) / 2 + 18, yy + fl.size + 18], radius=10,
-                                    fill=(10, 10, 12, int(200 * a)))
-                d.text(((W - lw) / 2, yy), txt, font=fl, fill=(255, 255, 255, int(255 * a)))
-                yy += fl.size + 26
+        y = self.PLATE_BOTTOM - sum(bg.height for bg, _ in bars)
+        for i, (bg, word) in enumerate(bars):
+            k = ease((q - 0.14 * i) / (0.38 + 0.04 * i))
+            w, shift = int(round(bg.width * k)), int(round((1 - k) * 70))
+            if w >= 2:
+                fr.alpha_composite(bg.crop((0, 0, w, bg.height)), (60, y))
+                if w > shift:
+                    fr.alpha_composite(word.crop((0, 0, w - shift, bg.height)), (60 + shift, y))
+            y += bg.height
 
     def caption(self, fr, b: Beat, t):
         words = b.words

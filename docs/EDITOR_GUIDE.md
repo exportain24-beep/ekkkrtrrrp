@@ -289,6 +289,9 @@ Structure:
 - **0:03–0:22 Facts:** 3–4 `beats`; each beat = 1–2 short spoken sentences (`voice`) + one big on-screen
   number/keyword (`big`, max 14 chars, e.g. „+300 €“, „420.000“, „−6 %“, „A57“) + a short `label` (max 42 chars).
   Explain who/what/where/when and what it means for people in DACH (their money, safety, daily life).
+  **Voice = picture (27 Dec 2026):** `big` is shown as a red lower third from the first word of the beat, so it must be a word or
+  number that is really **spoken in the first sentence of that beat** (✗ `STROMNETZ` while the voice says „Energieversorgung“);
+  keep `label` ≤ 26 chars where possible – one line looks best and leaves more of the photo free.
 - **0:22–0:30 Loop line:** `loop_line` (max 16 words) – an open question or a turn that makes the viewer
   rewatch and leads back into the hook (e.g. "… und genau deshalb sollten Sie jetzt eines wissen:").
 - Total spoken words 62–84.
