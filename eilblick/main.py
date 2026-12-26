@@ -412,6 +412,17 @@ def _cmd_run(args) -> int:
     if not args.no_upload:
         from . import upload_facebook as FB
         from . import upload_youtube as YT
+        # keep the finished video online first: a platform that fails now is served later by `heal`
+        from . import upload_buffer as BU
+        tag = f"media-{date}_{slot['id']}"
+        entry["texts"] = {"description": desc, "tags": tags, "facebook": fb_caption, "tiktok": seo.tiktok_caption(plan),
+                          "x": seo.x_caption(plan), "short": plan.get("hook_text") or plan["youtube_title"]}
+        entry["media"] = {"tag": tag, "video": video.name, "thumb": thumb.name if thumb.exists() else None}
+        for f in [video] + ([thumb] if thumb.exists() else []):
+            try:
+                BU.host_video(f, tag)
+            except Exception as e:
+                notes.append(f"media backup: {e}")
         yc = cfg["youtube"]
         if yc["enabled"]:
             try:
@@ -452,20 +463,20 @@ def _cmd_run(args) -> int:
                         notes.append(f"fb thumbnail: {e}")
             except Exception as e:
                 errors.append(f"Facebook: {e}")
-        from . import upload_buffer as BU
         if BU.key():
             try:
                 due = slot_time.astimezone(timezone.utc)
                 due_iso = due.strftime("%Y-%m-%dT%H:%M:%S.000Z") if due > datetime.now(timezone.utc) + \
                     __import__("datetime").timedelta(minutes=10) else None
+                bad = {}
                 entry["buffer"] = BU.post_video_everywhere(
-                    video, f"media-{date}_{slot['id']}", seo.tiktok_caption(plan), seo.x_caption(plan),
-                    plan.get("hook_text") or plan["youtube_title"], due_iso)
+                    video, tag, entry["texts"]["tiktok"], entry["texts"]["x"], entry["texts"]["short"], due_iso, failed=bad)
+                errors.extend(f"Buffer {k}: {v}" for k, v in bad.items())
             except Exception as e:
                 errors.append(f"Buffer (TikTok/X): {e}")
         if not cfg["youtube"]["post_first_comment"]:
             entry["comment"]["done"] = True
-        if entry.get("youtube_id") or entry.get("facebook_id"):
+        if entry.get("youtube_id") or entry.get("facebook_id") or entry.get("buffer"):
             state.record(entry)
     images.cleanup_tmp()   # news photos deleted right after upload
     log("• Temporary photo folder deleted.")
@@ -803,6 +814,88 @@ def editor_single(plan):
     return single_story(plan)
 
 
+HEAL_HOURS, HEAL_TRIES = 12, 4      # older news is stale: not posted late
+
+
+def missing_platforms(r: dict, now: datetime) -> list[str]:
+    """Platforms a finished Short still has to reach (owner 27 Dec 2026: every video on every platform)."""
+    from . import upload_buffer as BU
+    if not r.get("media") or not r.get("texts") or r.get("heal_tries", 0) >= HEAL_TRIES:
+        return []
+    if datetime.fromisoformat(r["publish_at"]) < now - __import__("datetime").timedelta(hours=HEAL_HOURS):
+        return []
+    cfg, b = settings(), r.get("buffer") or {}
+    out = []
+    if cfg["youtube"]["enabled"] and not r.get("youtube_id"):
+        out.append("youtube")
+    if cfg["facebook"]["enabled"] and not r.get("facebook_id"):
+        out.append("facebook")
+    if BU.key():
+        out += [k for k, alias in (("tiktok", ("tiktok",)), ("twitter", ("twitter", "x"))) if not any(a in b for a in alias)]
+    return out
+
+
+def cmd_heal() -> int:
+    """Publishes finished Shorts on every platform they missed, using the stored video (never a rebuild)."""
+    import requests
+    from . import upload_buffer as BU
+    from . import upload_facebook as FB
+    from . import upload_youtube as YT
+    now = datetime.now(timezone.utc)
+    data, lines, bad = state.load(), [], 0
+    for r in data["runs"]:
+        todo = missing_platforms(r, now)
+        if not todo:
+            continue
+        name, tx, md = f"{r['date']} {r['slot']}", r["texts"], r["media"]
+        r["heal_tries"] = r.get("heal_tries", 0) + 1
+        OUT.mkdir(exist_ok=True)
+        try:
+            files = {}
+            for k in ("video", "thumb"):
+                if md.get(k):
+                    res = requests.get(f"https://github.com/{BU.repo()}/releases/download/{md['tag']}/{md[k]}", timeout=300)
+                    if k == "video":
+                        res.raise_for_status()
+                    if res.ok:
+                        files[k] = OUT / md[k]
+                        files[k].write_bytes(res.content)
+        except Exception as e:
+            bad += 1
+            lines.append(f"- {name}: stored video not available ({e}); missing {', '.join(todo)}")
+            continue
+        at = datetime.fromisoformat(r["publish_at"])
+        for p in todo:
+            try:
+                if p == "youtube":
+                    r["youtube_id"] = YT.upload(files["video"], r["title"], tx["description"], tx["tags"], at, False)
+                    if files.get("thumb"):
+                        try:
+                            YT.set_thumbnail(r["youtube_id"], files["thumb"])
+                        except Exception as e:
+                            lines.append(f"- {name}: YouTube thumbnail {e}")
+                elif p == "facebook":
+                    r["facebook_id"] = FB.upload(files["video"], tx["facebook"], at)
+                else:
+                    due = at.strftime("%Y-%m-%dT%H:%M:%S.000Z") if at > now + __import__("datetime").timedelta(minutes=10) else None
+                    err = {}
+                    got = BU.post_video_everywhere(files["video"], md["tag"], tx["tiktok"], tx["x"], tx["short"], due, only=[p], failed=err)
+                    r["buffer"] = {**(r.get("buffer") or {}), **got}
+                    if err or not got:
+                        raise RuntimeError(err or "channel not connected in Buffer")
+                lines.append(f"- {name}: {p} OK")
+            except Exception as e:
+                bad += 1
+                lines.append(f"- {name}: {p} FAILED {str(e)[:250]}")
+            state.save(data)       # after every platform, so nothing is ever posted twice
+        state.save(data)
+    if lines:
+        _report("heal.md", lines)
+    summary("## Alle Plattformen\n" + ("\n".join(lines) or "Every Short of the last 12 h is on every platform."))
+    log("\n".join(lines) or "heal: every Short is on every platform")
+    return 1 if bad else 0
+
+
 def cmd_buffer_test() -> int:
     """Renders the offline demo and sends it to Buffer as DRAFTS (never published)."""
     from . import upload_buffer as BU
@@ -866,12 +959,12 @@ def main(argv=None) -> int:
     d = sub.add_parser("demo")
     d.add_argument("--slot")
     d.add_argument("--real-voice", action="store_true")
-    for n in ("check-feeds", "check-tokens", "post-comments", "channel-seo", "comments-fetch", "comments-post", "recover", "buffer-test"):
+    for n in ("check-feeds", "check-tokens", "post-comments", "channel-seo", "comments-fetch", "comments-post", "recover", "buffer-test", "heal"):
         sub.add_parser(n)
     a = ap.parse_args(argv)
     fn = {"candidates": lambda: cmd_candidates(a), "fallback": lambda: cmd_fallback(a), "validate-plan": lambda: cmd_validate(a),
           "run": lambda: cmd_run(a), "demo": lambda: cmd_demo(a), "check-feeds": cmd_check_feeds,
-          "check-tokens": cmd_check_tokens, "channel-seo": cmd_channel_seo,
+          "check-tokens": cmd_check_tokens, "heal": cmd_heal, "channel-seo": cmd_channel_seo,
           "comments-fetch": cmd_comments_fetch, "comments-post": cmd_comments_post, "recover": cmd_recover, "buffer-test": cmd_buffer_test, "buffer-delete": lambda: cmd_buffer_delete(a),
           "post-comments": lambda: cmd_post_comments() or 0}[a.cmd]
     return fn()

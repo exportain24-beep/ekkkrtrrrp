@@ -49,7 +49,7 @@ def save(data: dict) -> None:
 
 
 def slot_done(date: str, slot: str) -> bool:
-    return any(r["date"] == date and r["slot"] == slot and (r.get("youtube_id") or r.get("facebook_id"))
+    return any(r["date"] == date and r["slot"] == slot and (r.get("youtube_id") or r.get("facebook_id") or r.get("buffer"))
                for r in load()["runs"])
 
 

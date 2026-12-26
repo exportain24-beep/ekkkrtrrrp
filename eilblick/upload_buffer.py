@@ -61,6 +61,10 @@ def create_video_post(channel_id: str, text: str, video_url: str, due_at_iso: st
 
 
 # ------------------------------------------------------------------ public video URL (GitHub release asset)
+def repo() -> str:
+    return os.environ.get("GITHUB_REPOSITORY", "exportain24-beep/ekkkrtrrrp")
+
+
 def host_video(video, tag: str) -> str:
     """Upload the mp4 as a release asset of this (public) repo → stable public URL for Buffer.
     Releases older than 3 days are removed automatically."""
@@ -136,26 +140,38 @@ def metadata_for(service: str, title: str) -> dict | None:
 
 
 def post_video_everywhere(video, tag: str, tiktok_text: str, x_text: str, title: str,
-                          due_at_iso: str | None, draft: bool = False) -> dict:
+                          due_at_iso: str | None, draft: bool = False, only: list | None = None,
+                          failed: dict | None = None) -> dict:
+    """One failing channel never stops the others; its error goes to `failed` (or is raised at the end)."""
     url = host_video(video, tag)
     print(f"  media URL: {url}")
-    out = {}
+    out, errs = {}, {}
     for c in channels():
         svc = c["service"].lower()
         if svc not in ("tiktok", "twitter", "x"):
             continue
+        if only and ("twitter" if svc == "x" else svc) not in only:
+            continue
         text = tiktok_text if svc == "tiktok" else x_text
         meta = metadata_for(svc, title)
         try:
-            pid = create_video_post(c["id"], text, url, due_at_iso, meta, draft)
-        except RuntimeError as e:
-            if meta:   # retry without metadata if the schema rejected it
-                print(f"  {svc}: retry without metadata ({e})")
+            try:
+                pid = create_video_post(c["id"], text, url, due_at_iso, meta, draft)
+            except RuntimeError as e:
+                if not meta:
+                    raise
+                print(f"  {svc}: retry without metadata ({e})")      # the schema may have rejected it
                 pid = create_video_post(c["id"], text, url, due_at_iso, None, draft)
-            else:
-                raise
+        except Exception as e:
+            print(f"  Buffer {svc} FAILED: {e}")
+            errs[svc] = str(e)[:300]
+            continue
         out[svc] = pid
         print(f"  Buffer {svc} ✓ post {pid} ({'draft' if draft else 'scheduled' if due_at_iso else 'now'})")
+    if failed is not None:
+        failed.update(errs)
+    elif errs:
+        raise RuntimeError(str(errs))
     return out
 
 
