@@ -227,7 +227,7 @@ def cover(img: Image.Image, w: int, h: int, zoom: float = 1.0, fx: float = 0.5, 
     cw, ch = w / scale, h / scale
     x0 = (iw - cw) * fx
     y0 = (ih - ch) * fy
-    return img.resize((w, h), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+    return img.resize((w, h), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
 
 
 def follow_cue(fr: Image.Image, t: float, total: float, y: int = 196):
@@ -247,6 +247,26 @@ def follow_cue(fr: Image.Image, t: float, total: float, y: int = 196):
     d.text((x + 34 + f.getlength(txt), y + 13), sub, font=f2, fill=(255, 235, 235, int(255 * a)))
 
 
+def grade(img: Image.Image) -> Image.Image:
+    """Gentle tonal polish for news photos: lifts flat/dark pictures and adds local clarity. Colours and
+    content stay as they are (no retouching)."""
+    small = np.asarray(img.convert("L").resize((160, 160), Image.BILINEAR), dtype=np.float32)
+    lo, hi = np.percentile(small, (1, 99))
+    lo, hi = min(lo, 28.0), max(hi, 215.0)                   # never stretch by more than a little
+    mid = float(np.clip((small.mean() - lo) / max(1.0, hi - lo), 0.05, 0.95))
+    gamma = float(np.clip(np.log(0.45) / np.log(mid), 0.82, 1.08)) if mid < 0.45 else 1.0
+    x = np.clip((np.arange(256, dtype=np.float32) - lo) / max(1.0, hi - lo), 0, 1) ** gamma
+    x = x + 0.10 * (x * x * (3 - 2 * x) - x)                 # soft S-curve
+    img = img.point([int(round(v * 255)) for v in x] * 3)
+    return img.filter(ImageFilter.UnsharpMask(radius=2.2, percent=45, threshold=3))
+
+
+def smoother(x: float) -> float:
+    """0..1 with zero speed and zero acceleration at both ends."""
+    x = max(0.0, min(1.0, x))
+    return x * x * x * (x * (6 * x - 15) + 10)
+
+
 class PhotoCache:
     def __init__(self):
         self.full = {}
@@ -258,6 +278,10 @@ class PhotoCache:
             im = Image.open(photo.path).convert("RGB")
             if im.width > 2000:
                 im = im.resize((2000, int(im.height * 2000 / im.width)), Image.LANCZOS)
+            try:
+                im = grade(im)
+            except Exception as e:                           # polish is optional, the photo is not
+                print(f"  photo grade skipped: {e}")
             self.full[k] = im
         return self.full[k]
 
@@ -743,14 +767,15 @@ class SingleRenderer:
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
         for y in range(H):
-            if y < 380:
-                a = int(200 * (1 - y / 380))
-            elif y > 700:
-                a = int(235 * min(1, (y - 700) / 520))
-            else:
-                a = 40
+            # continuous falloff (the old version had two visible edges at y = 380 and y = 700)
+            a = int(26 + 180 * (1 - smoother(y / 460)) + 202 * smoother((y - 720) / 560))
             sd.line([(0, y), (W, y)], fill=(8, 8, 10, a))
-        self.shade = shade
+        yy, xx = np.mgrid[0:H:4, 0:W:4]
+        rad = np.hypot((xx / W - 0.5) / 0.72, (yy / H - 0.42) / 0.78)
+        vig = Image.fromarray((np.clip((rad - 0.55) / 0.6, 0, 1) ** 1.6 * 95).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+        vg = Image.new("RGBA", (W, H), (4, 4, 8, 0))
+        vg.putalpha(vig)
+        self.shade = Image.alpha_composite(shade, vg)
 
     def photo_at(self, t):
         if not self.tl.photos:
@@ -759,20 +784,48 @@ class SingleRenderer:
         i = int(t / per)
         return self.tl.photos[i % len(self.tl.photos)], i, (t - i * per) / per
 
+    # camera moves, one per photo: (zoom from, zoom to, x from, x to, y from, y to)
+    MOVES = [(1.05, 1.15, 0.50, 0.50, 0.40, 0.36), (1.16, 1.06, 0.44, 0.54, 0.38, 0.38),
+             (1.07, 1.16, 0.56, 0.47, 0.36, 0.40), (1.15, 1.05, 0.50, 0.50, 0.33, 0.41)]
+
+    def shot(self, ph, i, loc):
+        """Ken Burns with the feel of a real camera: starts moving at once, then glides (never a constant crawl)."""
+        k = 0.62 * loc + 0.38 * ease(loc)
+        z0, z1, x0, x1, y0, y1 = self.MOVES[i % len(self.MOVES)]
+        return cover(self.pc.get(ph), W, H, z0 + (z1 - z0) * k, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k)
+
+    @staticmethod
+    def whip(img, amount, k):
+        """Zoom with motion blur: the average of several shutter positions, mixed in by speed."""
+        if amount < 0.004:
+            return img
+        sm = img.resize((W // 2, H // 2), Image.BILINEAR)
+        acc = np.zeros((H // 2, W // 2, 3), dtype=np.float32)
+        n = 7
+        for q in range(n):
+            acc += np.asarray(cover(sm, W // 2, H // 2, 1 + amount * q / (n - 1), 0.5, 0.4), dtype=np.float32)
+        blur = Image.fromarray((acc / n + 0.5).astype(np.uint8)).resize((W, H), Image.BILINEAR)
+        return Image.blend(img, blur, min(1.0, smoother(k * 1.8)))
+
     def background(self, fr, t):
         ph, i, loc = self.photo_at(t)
         if ph is None:
             fr.paste(C["bg"][:3], (0, 0, W, H))
             fr.alpha_composite(grid_layer())
             return
-        zoom = 1.06 + 0.08 * loc if i % 2 == 0 else 1.14 - 0.08 * loc
-        img = cover(self.pc.get(ph), W, H, zoom, 0.5 + (0.06 * (loc - 0.5) if i % 3 else 0), 0.38)
-        fr.paste(img, (0, 0))
         per = settings()["video"]["seconds_per_image"]
-        if loc * per > per - 0.18 and len(self.tl.photos) > 1:      # quick flash cut to next photo
-            k = (loc * per - (per - 0.18)) / 0.18
-            nxt = self.tl.photos[(i + 1) % len(self.tl.photos)]
-            fr.paste(Image.blend(img, cover(self.pc.get(nxt), W, H, 1.06, 0.5, 0.38), ease_io(k)), (0, 0))
+        img = self.shot(ph, i, loc)
+        many = len(self.tl.photos) > 1
+        # camera move between photos: push out of the old one, land softly in the new one, with real motion blur
+        half = 0.17
+        left, since = per - loc * per, loc * per
+        if many and left < half:
+            k = 1 - left / half
+            img = self.whip(img, 0.16 * k * k, k)
+        elif many and i > 0 and since < half * 1.6:
+            k = 1 - since / (half * 1.6)
+            img = self.whip(img, 0.12 * k * k, k)
+        fr.paste(img, (0, 0))
         fr.alpha_composite(self.shade)
         d = ImageDraw.Draw(fr)
         f = font("med", 24)
@@ -816,7 +869,9 @@ class SingleRenderer:
             f = font("black", size)
             if f.getlength(b.big) <= 960:
                 break
-        y = 690 + int((1 - a) * 60)
+        q = max(0.0, t - b.start)
+        settle = math.exp(-9.5 * q) * math.cos(11 * q)          # damped spring: arrives fast, settles softly
+        y = 690 + int(round(settle * 90))
         d = ImageDraw.Draw(fr)
         tw = f.getlength(b.big)
         x = (W - tw) / 2
