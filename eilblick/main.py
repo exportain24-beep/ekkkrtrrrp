@@ -814,7 +814,7 @@ def editor_single(plan):
     return single_story(plan)
 
 
-HEAL_HOURS, HEAL_TRIES = 12, 4      # older news is stale: not posted late
+HEAL_HOURS, HEAL_TRIES = 12, 12      # older news is stale: not posted late
 
 
 def missing_platforms(r: dict, now: datetime) -> list[str]:
