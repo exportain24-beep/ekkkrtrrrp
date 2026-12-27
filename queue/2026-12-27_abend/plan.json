@@ -1,0 +1,59 @@
+{
+  "format": "single",
+  "candidate_id": 12,
+  "pillar": "POLITIK",
+  "region": "DE",
+  "kicker": "BUNDESTAG",
+  "hook_screen": "AFD-VERBOT PRÜFEN?",
+  "hook_text": "AfD-Verbot: Abstimmung?",
+  "hook_voice": "AfD-Verbot: Grüne stellen die Koalition auf die Probe.",
+  "beats": [
+    {
+      "voice": "Grünen-Fraktionschefin Katharina Dröge braucht nur zweiunddreißig Abgeordnete für einen Gruppenantrag im Bundestag.",
+      "big": "32",
+      "label": "Abgeordnete reichen"
+    },
+    {
+      "voice": "Abgestimmt werden soll nach Gewissen, nicht nach Fraktion. Die Grünen sagen: Jetzt ist der Zeitpunkt gekommen.",
+      "big": "GEWISSEN",
+      "label": "statt Fraktionslinie"
+    },
+    {
+      "voice": "Die Union ist beim Umgang mit der AfD uneins. Dröge hofft auf Stimmen aus CDU und CSU.",
+      "big": "UNION",
+      "label": "uneins beim AfD-Kurs"
+    },
+    {
+      "voice": "Für die Koalition aus CDU und SPD wird das zum Stresstest. Bundesrat und Innenminister schlagen jeweils andere Wege vor.",
+      "big": "STRESSTEST",
+      "label": "für Schwarz-Rot"
+    }
+  ],
+  "loop_line": "Die entscheidende Frage bleibt offen: Stimmen Abgeordnete der Union mit?",
+  "headline": "Grüne planen AfD-Abstimmung",
+  "highlight": ["AfD"],
+  "entities": ["Katharina Dröge", "Bundestag", "AfD"],
+  "youtube_title": "AfD-Verbot: Grüne planen Gewissensabstimmung – macht die Union mit?",
+  "description_lead": "AfD-Verbot prüfen lassen: Die Grünen um Fraktionschefin Katharina Dröge bereiten im Bundestag einen Gruppenantrag vor – die Abgeordneten sollen nach Gewissen abstimmen, nicht nach Fraktionslinie. Für die Koalition aus CDU und SPD wird das zum Stresstest, denn die Union ist beim Umgang mit der AfD uneins.",
+  "tags": [
+    "AfD",
+    "AfD-Verbot",
+    "AfD Verbotsverfahren",
+    "Bundestag",
+    "Grüne",
+    "Katharina Dröge",
+    "CDU",
+    "SPD",
+    "CSU",
+    "Union",
+    "Koalition",
+    "Gruppenantrag",
+    "Bundesrat",
+    "Politik Deutschland",
+    "nachrichten aktuell"
+  ],
+  "hashtags": ["#afd", "#afdverbot", "#bundestag"],
+  "facebook_caption_line1": "AfD-Verbot: Grüne bereiten Gewissensabstimmung im Bundestag vor – Stresstest für die Koalition aus CDU und SPD",
+  "facebook_question": "Sollte der Bundestag ein AfD-Verbot prüfen lassen?",
+  "comment_question": "Soll der Bundestag ein AfD-Verbot prüfen lassen – ja oder nein?"
+}
