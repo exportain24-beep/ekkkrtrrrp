@@ -138,3 +138,4 @@
 - Top 7 Tage: SpaceX 303 (59 %) · Berthold 57 · Krim-Brücke 29. Lebenszeit-Rekord Krim-Brücke 14.082 YT / 83.089 FB.
 - vidIQ-Watch cEoqis1QevA: „GROSSANGRIFF DROHT!“ Sek. 0 auf zerstörtem Wohnblock, Stimme sofort, Deutsch + Bauchbinde korrekt, nichts abgeschnitten; Schwäche: langsame Schwenks über Standfotos.
 - Kein Hebel geändert: Inhaber hat für 27. Dez Renderer/Grafik + 6/Tag umgestellt (render.py, experiments.md) – zweite Änderung würde Messung vermischen.
+- 2026-12-27 05:41 Berlin · Growth-Brief A · vidIQ 7 Calls/30 Credits, Rest 6.040 · YT 44 Abos · 87.346 Views · 119 Videos

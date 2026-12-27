@@ -1,39 +1,42 @@
-# Growth-Brief – Di 17. Nov 2026, 05:45 Berlin (vidIQ, 7 Calls, 30 Credits, Rest ≈ 4.808)
-Tag 2 der 6/Tag-Reihe. Brief = Themenwahl-Hilfe, keine Format-/Slot-Änderung.
+# Growth-Brief – So 27. Dez 2026, 05:41 Berlin (vidIQ, 7 Calls, 30 Credits, Rest 6.040)
+Tag 1 der 6/Tag-Reihe nach dem Neustart. Brief = Themenwahl-Hilfe, keine Format-/Slot-Änderung.
 
 ## Eilblick
-- **29 Abos (+1 seit 16. Nov 13:43) · 62.983 Views (+1.129 seit 13:43; +6.075 seit 16. Nov früh) · 116 Videos.** 30 Tage: +12 Abos, +35.986 Views.
-- 16. Nov (Views · VPH): **Stromsteuer „doch?“ 567 · 37,8 · 3,6x** · Amazon-Satelliten 220 · 12,9 · Dobrindt/Ruanda 138 · 12,5
-  · Commerzbank 66 · 5,1 · **Bond/Pattinson 46 · 4,6** (11 h alt).
-- Nachreifen: Berthold 2.272 · 38,6 VPH · 5,2x · Aiwanger 2.260 · 37 · 5,4x · Reichelt 1.742 · 7,1x · Orbán 1.662 · 3,1x · Sabalenka 1.083 · SpaceX 1.079.
-- Lektion: Merz + Geld im Alltag (Stromsteuer) schlägt Bank/Fusion ohne Gesicht 8:1 – und Merz ist gestern DAS Feed-Thema (unten).
+- **44 Abos (±0 seit 20. Dez) · 87.346 Views (+641 seit 20. Dez; +93 am 26. Dez) · 119 Videos.**
+- Einziger neuer Upload: **Selenskyj „Großangriff vor Silvester“ 484 Views · 48,4 VPH · 3,4x · 4 Likes · 3 Komm.** (10 h alt) – bester Start seit 17. Nov.
+- Schwächster jüngster Upload (letzter Tag vor der Pause, 17. Nov): Tesla Grünheide/Robotaxis 174 Views.
+- Lektion: Krieg + bekannte Person + Frist trägt; Firma/Tech ohne Gesicht nicht (Tesla 174 vs. Krim-Brücke 14.082 am selben Tag).
 
-## Heißeste DACH-Themen in Shorts (vidIQ, seit 16. Nov / diese Woche)
-1. **Merz/CDU unter Druck – Rücktrittsforderungen**: OOPS „CDU fordert Rücktritt…“ 58,0K · 4.264 VPH; „Rücktritt… gefordert“ 37,9K · 3.945 VPH;
-   Finanzfuchs „Bürger wollen Merz ?“ 86,2K · 5.555 VPH; „Keiner will Merz“ 9,9K · 731. → Nur mit belegter Quelle (wer fordert was?), neutral.
-2. **Krim-Brücke angegriffen**: WELT Netzreporter „Großangriff auf die Krim-Brücke“ 40,8K · 4,2K VPH · 2,4x; „Neue Eskalation…“ 35,8K · 1,8K VPH · 3,4x;
-   Stuttgarter Zeitung 73,3K · 1,2K VPH. Einzelthema, Fakten aus russ./ukr. Angaben klar kennzeichnen.
-3. **Deutschlands Ukraine-Kosten**: BSW Bund „Deutschland zahlt immer mehr für den Ukraine-Krieg!“ 22,4K · 2.322 VPH; COMPACT „Deutschland zahlt,
-   keiner dankt es!“ 44,7K · 2.697 VPH. → Als Zahl + Haushalt erzählen, nicht parteiisch.
-4. **USA wollen Pipeline kaufen**: Vindex 44,1K · 2.762 VPH (7 s). Nur bringen, wenn seriöse Quelle bestätigt (sonst Gerücht → weglassen).
-5. **Ilse Aigner (CSU) „Skandal“**: Finanzfuchs 13,6K · 2.388 VPH · 7,7 % Engagement. Erst Sachlage prüfen.
-6. **Geld/Rente/Inflation**: „Warum konnten Boomer besser Geld sparen…“ 25,0K · 1.441 VPH; „EM-Rente um 9 Euro gekürzt – Gericht…“ 14,5K · 784;
-   „Dein Geld wird heimlich weniger“ 11,7K · 735. Passt zu unserem Stromsteuer-Treffer.
-7. **Unfall B311 bei Erbach (3 Tote)**: DONAU 3 FM 242,8K · **626x** · 12,3K VPH (Regionalsender, 3,9K Abos). Nur sachlich, keine Unfallbilder.
-8. **Ost-West-Debatte**: WeltLupe „Was wäre, wenn der Osten aus Deutschland austreten würde?“ 80,8K · 3.340 VPH (3,2K Abos). Gedankenspiel-Format.
-- Wochen-Breakouts (älter, Folge nur mit neuem Fakt): Dresden-Kita-Kinder (eineminutenachrichten 702,8K · 6,5x) · Reichelt-Auto (newstime 50x, faz 7,1x)
-  · Hafencity-Schüsse 71x · New-York-Einsturz (tagesschau 235,9K).
-- Konkurrenz-Liste (7 Kanäle) diese Woche: **keine Breakout-Shorts** gemeldet.
+## Heißeste DACH-Themen in Shorts (vidIQ, seit 26. Dez / diese Woche)
+1. **Sachsen-Anhalt: Ulrich Siegmund (AfD) & neue Landesminister** – eineminutenachrichten „Ulrich Siegmund besucht Berufsfeuerwehr…“
+   203,1K · 17.868 VPH · 671 Komm.; ItsDaniel „AfD-Minister Büttner: Und der leitet die Polizei?“ 14,1K · 2.194 VPH;
+   DACH Medien „Arbeitspflicht…: Ein Modell für Deutschland?“ 32,7K · 4.048 VPH. → Nur neutral: Fakten zu Amt/Entscheidung, beide Seiten.
+2. **Was sich ab 1. Januar 2027 ändert (Geld/Steuern)** – OOPS „Ab dem 1.1.2027“ 78,0K · 10.268 VPH; „Steuererhöhung“ 107,1K · 7.907 VPH;
+   Der Sparfuchs (3,2K Abos!) „5 Geld-Regeln ab 1. Januar: 1.000 € Risiko!“ 64,0K · 5.411 VPH; Pflegegrad 2 ab 2027 7,4K · 496 VPH; neue DHL-Preise 3,1K · 538 VPH.
+3. **Ukraine-Krieg / Verhandlungen** – TSN Deutsch „Ukraine stoppt 30 Panzer Putins!“ 21,4K · **17x** · 1,1K VPH;
+   „Putin lädt Europa nach Moskau ein?“ 104,5K · 3,7x; eigener Selenskyj-Short 3,4x. → Serie weiterdrehen, nur mit neuem Fakt.
+4. **Tagesrückblick „Die letzten 24 Stunden“** – Weltlage (11,3K Abos) 46,3K · **18x** · 353 VPH. Bestätigt unseren 20:45-Slot.
+5. **Bürokratie-/Alltagsärger** – POVellix „80 Euro Strafe – weil die Stadt selbst das Tor abgeschlossen hat!“ 68,5K · 5.790 VPH;
+   Pfand-Short 10,7K · 685 VPH; Führerschein-Kosten 6,6K · 674 VPH.
+6. **Sport + Politik-Konflikt** – NIUS „Handballerin wegen AfD rausgeworfen“ 164K · 4,2x · 1K VPH · 6,4 % Engagement.
+7. **Ausland mit Personen-Story** – tagesschau „Iran: 13-jährige Arefeh Azimi für ihren Mut gefeiert“ 554,6K · 4,7x · 470 VPH;
+   „Israel: Verletzte bei Protesten gegen neue Regierung“ 224,3K · 4,8x.
+8. **Promi-Tod / Verkehr** – FOCUS „Clint Eastwood ist tot“ 117,5K · 6,8x; Merkur „Nach ICE-Unfall bei Potsdam“ 15,4K · 12x; Vogelgrippe 250.000 Hühner 14,8K · 2x.
+   (Gewalt-/Unfall-Opfer-Shorts liefen auch – für uns tabu: keine Opfer-Details, keine Gewaltbilder.)
 
-## Gewinnende Titelmuster
-- Name + Konfliktverb, kurzer Aussagesatz: „CDU fordert Rücktritt von Friedrich Merz #deutschland #politik #aktuell“ (58,0K).
-- Superlativ + Ort im Doppelpunkt-Format: „Großangriff auf die Krim-Brücke: Hunderte ukrainische Drohnen sollen die wichtige Verbindung“ (40,8K).
-- „Deutschland“ + Geld + Ausrufezeichen: „Deutschland zahlt immer mehr für den Ukraine-Krieg!“ (22,4K).
-- Muster: Person/Land zuerst, Verb mit Druck (fordert, zahlt, Angriff), ≤ 8 Wörter; Topkanäle nutzen 6–25 s Länge.
+## Gewinner-Titelmuster
+- Person + konkrete Handlung + „!“: „Ulrich Siegmund besucht Berufsfeuerwehr und Klinikum am Heiligabend!“ (203K)
+- Zahl + Frist + Risiko: „5 Geld-Regeln ab 1. Januar: 1.000 € Risiko!“ (64K bei 3,2K Abos)
+- Rückblick mit 3–4 Stichworten: „Die letzten 24 Stunden: Merz gegen AfD-AG, Drohne im Irak, Chip-Gesetz & Maradona-Urteil“ (18x)
+- Ultrakurze Meldung als Fakt: „Clint Eastwood ist tot“ (6,8x). Konkurrenz-Shorts 7–15 s (OOPS, Vindex) holen 5–10K VPH – Länge prüfen, nicht kopieren.
+- Hinweis: Wettbewerber-Outlier-Abfrage (7 Kanäle, diese Woche) lieferte 0 Breakouts – eineminutenachrichten/DACH Medien tauchen aber oben im Trending auf.
 
-## Keywords (vidIQ country_search DE, Suchvolumen im Land)
-- nachrichten 57.276 · nachrichten aktuell 26.566 · welt nachrichten 2.892 (Wettbewerb/Wachstum: keine Angabe).
-- Tipp: „Nachrichten aktuell“ in Beschreibung/Hashtag (#aktuell, #nachrichten) – Suche liefert bereits 26 % unserer Views.
+## Keywords (vidIQ, YouTube-Suche DE)
+nachrichten 164.328 · nachrichten live 39.970 · nachrichten aktuell 31.331 · welt nachrichten 19.900 · nachrichten heute 18.344
+→ `nachrichten aktuell` / `nachrichten heute` in Beschreibung + Hashtags; `#aktuellenachrichten` (Titel-Tag des 203K-Shorts).
 
-## Leitplanken
-- Keine Herkunfts-/Nationalitäts-Zuspitzung, keine Gerüchte, keine Hetze, keine drastischen Bilder; Politik neutral, Quelle nennen.
+## Heute empfohlen (Priorität)
+1. „Ab 1. Januar 2027“: konkrete Geld-Änderung mit Zahl (Steuer, Pflege, Porto) – Alltagsschmerz, verifiziert.
+2. Ukraine: neuer Fakt zu Großangriff/Verhandlungen als Folge des Selenskyj-Shorts.
+3. Sachsen-Anhalt-Landesregierung: neutral, nur belegte Entscheidungen, Person im Titel.
+4. 20:45 Tagesrückblick im „Die letzten 24 Stunden: …“-Muster.
