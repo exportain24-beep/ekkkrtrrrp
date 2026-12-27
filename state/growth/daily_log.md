@@ -139,3 +139,4 @@
 - vidIQ-Watch cEoqis1QevA: „GROSSANGRIFF DROHT!“ Sek. 0 auf zerstörtem Wohnblock, Stimme sofort, Deutsch + Bauchbinde korrekt, nichts abgeschnitten; Schwäche: langsame Schwenks über Standfotos.
 - Kein Hebel geändert: Inhaber hat für 27. Dez Renderer/Grafik + 6/Tag umgestellt (render.py, experiments.md) – zweite Änderung würde Messung vermischen.
 - 2026-12-27 05:41 Berlin · Growth-Brief A · vidIQ 7 Calls/30 Credits, Rest 6.040 · YT 44 Abos · 87.346 Views · 119 Videos
+- 2026-12-27 13:41 Berlin · Growth-Brief A · vidIQ 6 Calls/25 Credits, Rest 5.970 · YT 44 Abos · 87.737 Views · 121 Videos
