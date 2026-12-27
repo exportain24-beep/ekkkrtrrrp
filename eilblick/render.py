@@ -20,6 +20,7 @@ or below y≈1560 where YouTube/Facebook draw their buttons and captions):
 from __future__ import annotations
 
 import math
+import re
 import subprocess
 from dataclasses import dataclass, field
 from functools import lru_cache
@@ -122,7 +123,10 @@ def fit_text(text: str, kind: str, max_w: int, max_lines: int, start: int, minim
         if len(lines) <= max_lines and all(f.getlength(" ".join(l)) <= max_w for l in lines):
             return f, lines
         size -= 4
-    f = font(kind, minimum)
+    # one word wider than the box ("HISBOLLAH-GENERALSTABSCHEF"): go below the minimum rather than cut letters off
+    while size > 24 and any(font(kind, size).getlength(w) > max_w for w in words):
+        size -= 4
+    f = font(kind, size)
     return f, wrap_words(words, f, max_w)
 
 
@@ -787,8 +791,7 @@ class SingleRenderer:
                 print(f"  photo skipped ({ph.credit}): {e}")
         tl.photos = good
         self.logo = logo_image(70)
-        self.hook_img = text_block(tl.hook_screen.upper(), "black", 980, 3, 190, 96, [tl.hook_screen],
-                                   color=C["red"], hl_color=C["red"], line_gap=1.0)
+        self.hook_img = self.hook_plate(tl.hook_screen.upper())
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         sd = ImageDraw.Draw(shade)
         for y in range(H):
@@ -813,11 +816,23 @@ class SingleRenderer:
     MOVES = [(1.05, 1.15, 0.50, 0.50, 0.40, 0.36), (1.16, 1.06, 0.44, 0.54, 0.38, 0.38),
              (1.07, 1.16, 0.56, 0.47, 0.36, 0.40), (1.15, 1.05, 0.50, 0.50, 0.33, 0.41)]
 
+    # the photo fills the part of the frame that is really seen; text and the platform's buttons lie below it. Filling all 1920 px
+    # showed only the middle third of a press photo and blew faces up until the lower third covered their mouth.
+    STAGE = 1390
+
     def shot(self, ph, i, loc):
         """Ken Burns with the feel of a real camera: starts moving at once, then glides (never a constant crawl)."""
         k = 0.62 * loc + 0.38 * ease(loc)
         z0, z1, x0, x1, y0, y1 = self.MOVES[i % len(self.MOVES)]
-        return cover(self.pc.get(ph), W, H, z0 + (z1 - z0) * k, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k)
+        img = cover(self.pc.get(ph), W, self.STAGE, z0 + (z1 - z0) * k, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k)
+        # below it the picture runs on as its own soft reflection (the shade there is almost opaque): no edge, no black bar
+        rest = H - self.STAGE
+        low = img.resize((W // 12, self.STAGE // 12), Image.BILINEAR).crop((0, (self.STAGE - rest) // 12, W // 12, self.STAGE // 12))
+        low = low.transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(2)).resize((W, rest), Image.BILINEAR)
+        full = Image.new("RGB", (W, H))
+        full.paste(img, (0, 0))
+        full.paste(low, (0, self.STAGE))
+        return full
 
     @staticmethod
     def whip(img, amount, k):
@@ -868,22 +883,51 @@ class SingleRenderer:
         f2 = font("bold", 34)
         d.text((x + f.getlength("FOKUS") + 56, 128), self.tl.kicker.upper(), font=f2, fill=C["white"])
 
+    @staticmethod
+    def hook_plate(text: str) -> Image.Image:
+        """The red shock words on their white plate, as large as they fit. The plate hugs the words, breaks long compounds at
+        their hyphen instead of cutting them, and stays at most 440 px high: the face in the photo above stays free."""
+        pad, maxw, maxh = 34, 960, 440
+        plain = text.split()
+        split = [q for w in plain for q in re.findall(r"[^-–]+[-–]?|[-–]", w)]
+
+        def best(tokens):
+            for size in range(190, 31, -4):
+                f = font("black", size)
+                lines = [" ".join(ln) for ln in wrap_words(tokens, f, maxw - 2 * pad)]
+                if len(lines) <= 3 and len(lines) * size * 0.98 + 40 <= maxh and all(f.getlength(q) <= maxw - 2 * pad for q in lines):
+                    return size, lines
+            return 32, [" ".join(ln) for ln in wrap_words(tokens, font("black", 32), maxw - 2 * pad)][:4]
+
+        size, lines = best(plain)
+        if len(split) > len(plain):
+            s2, l2 = best(split)
+            if s2 >= size * 1.25 and not any(re.search(r"[-–] ", q) for q in l2):
+                size, lines = s2, l2
+        f = font("black", size)
+        lh = int(size * 0.98)
+        cap = f.getbbox("H")
+        w = int(max(f.getlength(q) for q in lines)) + 2 * pad
+        h = lh * (len(lines) - 1) + (cap[3] - cap[1]) + 2 * 32
+        img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+        d.rounded_rectangle([0, 0, w - 1, h - 1], radius=14, fill=(255, 255, 255, 246))
+        d.rectangle([0, 14, 11, h - 15], fill=C["red"])
+        for i, q in enumerate(lines):
+            d.text((pad, 32 - cap[1] + i * lh), q, font=f, fill=(222, 24, 30, 255))
+        return img
+
     def hook(self, fr, t, alpha=1.0):
         k = ease(t / 0.22)
-        sc = 1.12 - 0.12 * k if t > 0 else 1.0       # frame 0 = final layout (thumbnail-ready)
+        sc = 1.08 - 0.08 * k if t > 0 else 1.0       # frame 0 = final layout (thumbnail-ready)
         img = self.hook_img
         if sc != 1.0:
             img = img.resize((int(img.width * sc), int(img.height * sc)), Image.LANCZOS)
         if alpha < 1:
             img = img.copy()
             img.putalpha(img.getchannel("A").point(lambda p: int(p * alpha)))
-        # white "flash" plate behind the red words for maximum contrast
-        plate = Image.new("RGBA", (img.width + 40, img.height + 10), (0, 0, 0, 0))
-        ImageDraw.Draw(plate).rounded_rectangle([0, 0, plate.width, plate.height], radius=18,
-                                                fill=(255, 255, 255, int(235 * alpha)))
-        y = 760 - img.height // 2
-        fr.alpha_composite(plate, ((W - plate.width) // 2, y - 6))
-        fr.alpha_composite(img, ((W - img.width) // 2 + 8, y))
+        # stands where the lower thirds of the beats follow: one place to read, the photo above stays free
+        fr.alpha_composite(img, (60, self.PLATE_BOTTOM - img.height))
 
     PLATE_BOTTOM = 1262      # the lower third ends just above the captions (y 1290)
 

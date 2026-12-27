@@ -288,6 +288,9 @@ Structure:
   (e.g. „HEIZKOSTEN-SCHOCK!“, „GEHEIM-AKTE BERLIN!“, „500 EURO MINUS!“) and `hook_voice` = the shock itself
   in max 12 words, spoken first (e.g. "Wer in Deutschland jetzt nicht aufpasst, zahlt Hunderte Euro mehr!").
   It must be TRUE and backed by the sources – a shocking angle of a real fact, never an exaggeration.
+  **Hook frame (28 Dec 2026):** the words stand on a white plate in the lower third, the face above stays free. Best: 2–3 short
+  words; long compounds with a hyphen ("HISBOLLAH-GENERAL"), so they break there instead of getting tiny. The first photo of
+  the story is frame 0 and the thumbnail: it should show the person or place named in the hook.
 - **0:03–0:22 Facts:** 3–4 `beats`; each beat = 1–2 short spoken sentences (`voice`) + one big on-screen
   number/keyword (`big`, max 14 chars, e.g. „+300 €“, „420.000“, „−6 %“, „A57“) + a short `label` (max 42 chars).
   Explain who/what/where/when and what it means for people in DACH (their money, safety, daily life).
