@@ -1,0 +1,27 @@
+{
+  "format": "single",
+  "candidate_id": 1,
+  "pillar": "WELT",
+  "region": "EU",
+  "kicker": "FINNLAND",
+  "hook_screen": "NATO-ALARM!",
+  "hook_text": "Rakete über Finnland",
+  "hook_voice": "Finnland schießt mutmaßlich russische Rakete ab – die Nato ist alarmiert.",
+  "beats": [
+    {"voice": "Nahe der Absturzstelle liegt ein Munitionslager der Armee. Der Abschuss war am Mittwoch über Zentralfinnland.", "big": "MUNITIONSLAGER", "label": "nahe der Absturzstelle"},
+    {"voice": "Zwei Tage später drang ein russischer Militärjet in Finnlands Luftraum ein. Das Außenministerium untersucht den Vorfall.", "big": "MILITÄRJET", "label": "zwei Tage nach dem Abschuss"},
+    {"voice": "Auch Polen meldet eine russische Drohne, zwanzig Kilometer tief im Land abgestürzt. Eine Provokation sieht Warschau darin nicht.", "big": "20 KM", "label": "tief in Polen abgestürzt"},
+    {"voice": "Finnlands Präsident Alexander Stubb spricht von einem ernsten Vorfall. Eine direkte militärische Bedrohung sieht er aktuell nicht.", "big": "STUBB", "label": "„ernster Vorfall“"}
+  ],
+  "loop_line": "Ob Russland die Nato testet, bleibt offen – Finnland ermittelt weiter.",
+  "headline": "Rakete über Finnland abgeschossen",
+  "highlight": ["Finnland"],
+  "entities": ["Alexander Stubb", "Finnland", "Nato"],
+  "youtube_title": "Rakete über Finnland abgeschossen: Testet Russland die Nato?",
+  "description_lead": "Finnland hat am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum des Landes abgeschossen – nahe einem Munitionslager der Armee. Zwei Tage später drang laut Finnland ein russischer Militärjet in den Luftraum ein, in Polen stürzte eine russische Drohne ab; Präsident Alexander Stubb spricht von einem ernsten Vorfall.",
+  "tags": ["Finnland", "Russland", "Nato", "Alexander Stubb", "Polen", "Luftraumverletzung", "Rakete abgeschossen", "Marschflugkörper", "russische Drohne", "Militärjet", "Ukraine-Krieg", "Sicherheit Europa", "Nato Russland", "nachrichten aktuell"],
+  "hashtags": ["#finnland", "#nato", "#russland"],
+  "facebook_caption_line1": "Nato-Alarm: Finnland schießt mutmaßlich russische Rakete ab – dann folgen ein Militärjet und eine Drohne in Polen",
+  "facebook_question": "Wie sollte die Nato auf die Luftraumverletzungen reagieren?",
+  "comment_question": "Testet Russland die Nato – ja oder nein?"
+}
