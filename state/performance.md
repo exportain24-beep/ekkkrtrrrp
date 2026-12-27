@@ -1,8 +1,8 @@
-# Performance (best first) – 2026-12-27 03:39 UTC
+# Performance (best first) – 2026-12-27 09:23 UTC
 
 | YT views | YT likes | YT comments | FB plays | FB likes | FB comments | slot | title | story 1 |
 |---|---|---|---|---|---|---|---|---|
-| 14082 | 61 | 26 | 83102 | 1256 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
+| 14082 | 61 | 26 | 83122 | 1256 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
 | 3488 | 88 | 23 | 497 | 6 | 15 | 2026-11-14 fokus-politik | Weltmeister Berthold: Querdenker als AfD-Bundespräsident? | AfD schickt Berthold ins Rennen |
 | 2892 | 48 | 7 | 9876 | 131 | 14 | 2026-11-14 abend | Staatsakt für Aiwanger: Warum reichte die Frauenkirche nicht? | Bayern nimmt Abschied von Aiwanger |
 | 2023 | 15 | 7 | 3244 | 128 | 90 | 2026-11-14 fokus-prime | Orbáns Ex-Minister: 17 Millionen im Wald vergraben – woher? | Millionen bei Orbáns Ex-Minister |
@@ -12,13 +12,13 @@
 | 1329 | 9 | 16 | 436 | 2 | 6 | 2026-11-13 fokus-prime | Merz will an den Ukraine-Tisch: Wer spricht jetzt für Europa? | Merz will an den Ukraine-Tisch |
 | 1252 | 10 | 18 | 18 | 0 | 1 | 2026-11-13 nacht | Klopp beendet Nmechas Kronen-Jubel: Jubelt er beim BVB weiter? | Klopp beendet Nmechas Kronen-Jubel |
 | 1191 | 8 | 9 | 7 | 0 | 1 | 2026-11-14 vormittag | Emde-Streit: Linke-Chef bittet um Geduld – wie lange noch? | Linke-Chef verteidigt Emde-Verfahren |
+| 1171 | 11 | 2 | 265 | 1 | 0 | 2026-12-27 fokus-frueh | Rakete über Finnland abgeschossen: Testet Russland die Nato? | Rakete über Finnland abgeschossen |
 | 1157 | 3 | 1 | 1 | 0 | 1 | 2026-11-14 fokus-frueh | USA stoppen alle Flüge: Legt veraltete Technik alles lahm? | USA stoppen alle Flüge |
 | 1117 | 15 | 8 | 263 | 2 | 1 | 2026-11-16 nachmittag | Merz unter Druck: Kommt die Stromsteuer-Senkung jetzt doch? | Merz: Stromsteuer-Senkung doch? |
 | 1075 | 3 | 6 | 7 | 0 | 1 | 2026-11-13 fokus-geld | Klingbeils Rekordhaushalt: 560 Milliarden – wer zahlt die Rechnung? | Rekordhaushalt: 560 Milliarden Euro |
-| 992 | 6 | 11 | 304 | 2 | 2 | 2026-11-13 fokus-frueh | Mercedes stoppt alle Investitionen: Schließen jetzt deutsche Werke? | Mercedes stoppt Investitionen |
 | 623 | 0 | 1 | 160 | 0 | 1 | 2026-11-15 nachmittag | Microsoft-Störung: 15 Verletzte im Phantasialand – wie geht das? | Microsoft-Störung: Chlor-Panne im Park |
 | 543 | 10 | 31 | 4918 | 111 | 206 | 2026-11-13 mittag | Russland droht Deutschland: Platzt jetzt die Eishockey-WM 2027? | Russland droht WM-Gastgeber Deutschland |
-| 458 | 4 | 1 | 521 | 4 | 2 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
+| 527 | 4 | 3 | 763 | 6 | 6 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
 | 397 | 5 | 6 | 878 | 1 | 12 | 2026-11-14 nachmittag | Selenskyj: USA bieten Nato gegen Donbass – tauscht Kiew Land? | USA: Nato-Beitritt gegen Donbass |
 | 383 | 1 | 1 | 268 | 2 | 4 | 2026-11-13 fokus-politik | BVB beendet Rheinmetall-Deal: Haben die Fans gewonnen? | BVB beendet Rheinmetall-Deal |
 | 374 | 1 | 1 | 199 | 0 | 1 | 2026-11-16 mittag | Amazon verliert 40 Satelliten: Kann Bezos Musk noch einholen? | Amazon verliert 40 Satelliten |
