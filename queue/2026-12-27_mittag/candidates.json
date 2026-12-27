@@ -1,0 +1,1787 @@
+{
+ "slot": {
+  "id": "mittag",
+  "format": "single",
+  "time": "12:00",
+  "label": "am Mittag",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Der eine meistberichtete Aufreger des Mittags – bevorzugt Wirtschaft, Preise, Jobs, Technologie mit Wirkung auf die Menschen in DACH.",
+  "pillars": [
+   "WIRTSCHAFT",
+   "TECHNOLOGIE",
+   "POLITIK",
+   "WELT"
+  ],
+  "notify_subscribers": true
+ },
+ "slot_time": "2026-12-27T12:00:00+01:00",
+ "date_text": "Sonntag, 27. Dezember 2026",
+ "already_published": [
+  "Selenskyj warnt vor Großangriff",
+  "Rakete über Finnland abgeschossen"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 26.33,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "NZZ",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
+     "summary": "Ausschreitungen bei Protesten in Israel gegen neue Regierung",
+     "link": "https://www.tagesschau.de/video/video-1707190.html",
+     "image": "https://images.tagesschau.de/image/9c5ef606-02d5-488d-bcc7-8dc5874caf31/AAABoraw--o/AAABnSSvrFg/16x9-big/sendungsbild-1848418.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:49:45+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T01:54:06+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "summary": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf die Straße gegangen, wieder gab es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "image": "https://images.tagesschau.de/image/c1ba4b9b-2216-4ed4-86e3-b6c4e5a5f94c/AAABorQAagk/AAABnSSvrFg/16x9-big/israel-1446.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T01:54:06+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "image": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T16:43:58+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ausschreitungen in Israel bei Demo gegen Regierung Eisenkot",
+     "summary": "Es ist die dritte Samstagsdemonstration von Regierungsgegnern in Israel. Dazu aufgerufen hat auch Ex-Premier Netanjahu. Die Polizei ging gegen gewaltvolle Ausschreitungen vor.",
+     "link": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html",
+     "image": "https://www.zdfheute.de/assets/israel-protest-tel-aviv-100~384x216?cb=1798318028904",
+     "aggregator": false,
+     "published": "2026-12-27T00:54:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
+     "summary": "In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die Polizei auf der Online-Plattform X mit.",
+     "link": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html",
+     "image": "https://bilder.deutschlandfunk.de/3d/6b/f7/f2/3d6bf7f2-0552-49d0-aab3-f3fe174e6535/telaviv-demos-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Erneut Gewalt bei Protesten in Israel",
+     "summary": "Bei Protesten gegen die Regierung des neuen israelischen Ministerpräsidenten Gadi Eisenkot in Tel Aviv ist es Samstagabend erneut zu Ausschreitungen gekommen. Hunderte Menschen durchbrachen laut Liveberichten israelischer Medien Polizeibarrikaden und blockierten die Stadtautobahn Ayalon. Hinter den Protesten steht der abgewählte Regierungschef Benjamin Netanjahu. Er verglich die aktuelle Regierung mit einer Diktatur.",
+     "link": "https://orf.at/stories/3452097/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T21:03:29+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg im Nahen Osten – Ausschreitungen bei Protesten gegen Regierung Eisenkot",
+     "summary": "Es war die dritte Samstagsdemonstration in Folge. Gemäss Berichten verdoppelte die Polizei ihr Aufgebot auf 2000 Kräfte.",
+     "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-ausschreitungen-bei-protesten-gegen-regierung-eisenkot",
+     "image": "https://www.srf.ch/static/cms/images//320ws/84a1cb.webp",
+     "aggregator": false,
+     "published": "2026-12-27T03:56:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 20.73,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "Handelsblatt",
+    "DER STANDARD",
+    "n-tv",
+    "Golem",
+    "derStandard.de"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Finnland meldet Luftraumverletzung durch Russland",
+     "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+     "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T02:51:00+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+     "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+     "image": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T18:09:04+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnland meldet Luftraumverletzung durch Russland",
+     "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+     "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T02:51:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Finnland: Weitere Luftraumverletzung nach Raketenabschuss",
+     "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers meldet Finnland einen weiteren Zwischenfall: Ein russisches Militärflugzeug soll in den Luftraum eingedrungen sein.",
+     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html",
+     "image": "https://www.zdfheute.de/assets/finnland-luftwaffe-schiesst-unbemanntes-flugobjekt-in-zentralfinnland-ab-100~384x216?cb=1798198531348",
+     "aggregator": false,
+     "published": "2026-12-26T01:06:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Flugbewegungen - Polen meldet Luftraumverletzung durch russische Drohne",
+     "summary": "Nach den beiden Luftraumverletzungen in Finnland in den vergangenen Tagen meldet Polen als weiteres NATO-Land ein russisches Flugobjekt.",
+     "link": "https://www.deutschlandfunk.de/polen-meldet-luftraumverletzung-durch-russische-drohne-104.html",
+     "image": "https://bilder.deutschlandfunk.de/3a/64/b6/85/3a64b685-4fd1-488f-a6bb-11c2c1ed0d68/nato-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+     "summary": "Erst ein Marschflugkörper, nun ein Militärflugzeug: Fredy Gsteiger über die Vorfälle in Finnlands Territorium.",
+     "link": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum",
+     "image": "https://www.srf.ch/static/cms/images//320ws/0af80e.webp",
+     "aggregator": false,
+     "published": "2026-12-26T15:30:12+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Finnland: Nahm Russland gezielt ein Munitionsdepot ins Visier?",
+     "summary": "Ein russischer Marschflugkörper wird mitten in Finnland in der Nähe eines Munitionsdepots abgeschossen. Kann es sich um einen Irrflug gehandelt haben – oder testet der Kreml bewusst die Nerven der Europäer?",
+     "link": "https://www.spiegel.de/ausland/finnland-nahm-russland-gezielt-ein-munitionsdepot-ins-visier-a-8f47c84b-7140-431d-a116-9d7ee573d111#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/1c110c44-a740-4cbd-b330-2ba7b1ee3cc0_w520_r2.08_fpx65.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T18:37:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Verteidigung: Finnland und Polen melden mutmaßliche Luftraumverletzungen durch Russland",
+     "summary": "Die finnische Luftwaffe hatte am Mittwoch eine mutmaßlich russische Rakete über dem Zentrum Finnlands abgeschossen. Auch Polen meldet ähnliche Vorfälle.",
+     "link": "https://www.handelsblatt.com/politik/international/verteidigung-finnland-und-polen-melden-mutmassliche-luftraumverletzungen-durch-russland/100280312.html",
+     "image": "https://images.handelsblatt.com/QzWkRftijcMQ/cover/900/506/0/0/0/625/0.5/0.5/archiv-12.05.2026-belgien-bruessel-der-finnische-verteidigungsminister-antti-haekkaenen-spricht-mi.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T18:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 14.18,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "ORF",
+    "SPIEGEL",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:19:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T06:58:19+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T06:58:19+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+     "summary": "Die israelische Armee hat bei dem Luftangriff den Generalstabschef der libanesischen Hisbollah-Miliz getötet. Die Hisbollah bestätigt dessen Tod am Morgen.",
+     "link": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
+     "image": "https://www.zdfheute.de/assets/libanon-hisbollah-angriff-israel-102~384x216?cb=1798349959786",
+     "aggregator": false,
+     "published": "2026-12-27T09:19:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nahost - Hisbollah bestätigt Tod ihres Generalstabschefs bei israelischem Angriff",
+     "summary": "Die libanesische Hisbollah-Miliz hat den Tod ihres Generalstabschefs Bilal Abu Issa bestätigt.",
+     "link": "https://www.deutschlandfunk.de/hisbollah-bestaetigt-tod-ihres-generalstabschefs-bei-israelischem-angriff-102.html",
+     "image": "https://bilder.deutschlandfunk.de/ea/50/e5/a1/ea50e5a1-1c85-4d6b-80c5-617de6ebb4e4/libanon-168-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Hisbollah bestätigt Tod eines Anführers durch Israel",
+     "summary": "",
+     "link": "https://orf.at/stories/3452112/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-27T06:48:31+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon",
+     "summary": "Es ist der erste Schlag dieser Art unter dem neuen Ministerpräsidenten Gadi Eisenkot: Israel hat durch einen Luftschlag einen führenden Kommandeur der Hisbollah getötet. In Beirut soll es nun einen Trauerzug geben.",
+     "link": "https://www.spiegel.de/ausland/hisbollah-bestaetigt-tod-ihres-generalstabschefs-im-libanon-a-42153d1d-10fd-4e79-9e23-89f1d84bff9a#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/2e4aabe4-3a6d-488e-b26a-f58bdaaad60d_w520_r2.08_fpx54_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T07:50:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Libanon: Israel meldet Tötung von Hisbollah-Generalstabschef",
+     "summary": "Bei einem israelischen Luftschlag nahe Beirut soll ein hochrangiger Anführer der Hisbollah getötet worden sein. Der Angriff könnte die ohnehin angespannte Lage im Libanon weiter verschärfen.",
+     "link": "https://www.spiegel.de/ausland/libanon-israel-meldet-toetung-von-hisbollah-generalstabschef-a-a4395a6e-72b7-4b97-9d06-dc1cf601ec4a#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/23f022e7-8b14-4a09-9af4-c9597bfb5bca_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T21:07:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Terror-Milizen: Israel tötet „Generalstabschef“ der Hisbollah im Libanon und Hamas-Kommandeur in Gaza",
+     "summary": "Terror-Milizen: Israel tötet „Generalstabschef“ der Hisbollah im Libanon und Hamas-Kommandeur in Gaza WELT Hisbollah bestätigt Tod eines Kommandeurs durch Israel tagesschau.de Hisbollah bestätigt Tod ihres Generalstabschefs im Libanon Spiegel +++ Nachrichten im Nahost-Krieg +++: Hisbollah-Miliz bestätigt Tod von Kommandeur taz.de Israel tötet zwei ranghohe Gegner aus Hamas und Hisbollah STERN.de",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNEgySzdvOV9xSmJGSGltdDJ0ZW5uQlVZMDdyNm5oYkd1UGVvWHhKd2JaWGVUSmRJOTBkMlE0QmdkUXJkcFhWYXg3MEJDb1B6ZEo5VkUwYXdJMmtxYkhTVWJyaDJfc2ZHZmRfdFFOWlA4V0JVVXhEUFlwaXVYLTdQV2IyU0cxTkxWMEh1ZW95OGotbFlZRUhnY3ZNSU05M3lTMWE5czdqZHVmU1p5NklPN2Rvb2JIR3pCX1JqYmZfRW1peUZpdElfcXRXa3dLUnliai0yX01iVWliQ3JxdkVwQktvZmJFZUZSMDVlcUM1YmpFZEpGaFNaWnRDVTN3bXRjU0E?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T08:12:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 13.73,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Süddeutsche",
+    "DER STANDARD",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "summary": "Mehre Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+     "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:56:13+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
+     "summary": "Spekulationen über möglichen Militäreinsatz der USA in Kuba",
+     "link": "https://www.tagesschau.de/video/video-1707192.html",
+     "image": "https://images.tagesschau.de/image/d1195a8e-f8ea-4e8b-b163-717c0a049d39/AAABoravhQU/AAABnSSvrFg/16x9-big/sendungsbild-1848416.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:48:09+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "summary": "Mehre Tankflugzeuge, ein Kriegsschiff und Drohungen - die US-Regierung erhöht den Druck auf Kuba. Planen die USA einen Angriff? Von den US-Demokraten kommen warnende Worte in Richtung des US-Präsidenten. Kubas Regierung gibt sich entschlossen.",
+     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
+     "image": "https://images.tagesschau.de/image/25c26318-caac-4131-bdcb-fed9ec4a322e/AAABoraeG-M/AAABnSSvrFg/16x9-big/usa-tankflugzeug-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:56:13+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida, zuvor bereits Kriegsschiff vor Kuba gesichtet",
+     "summary": "Vor Kuba mehren sich die Anzeichen für militärische Drohgebärden der USA. Die Luftwaffe verlegte Tankflugzeuge nach Florida - nur 140 Kilometer von Kuba entfernt. Außerdem wurde ein US-Kriegsschiff vor dem Karibik-Staat gesichtet. Kubas Präsident Díaz-Canel erklärte, sein Land würde sich im Fall einer Attacke nicht ergeben.",
+     "link": "https://www.deutschlandfunk.de/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-zuvor-bereits-kriegsschiff-vor-kuba-gesichtet-104.html",
+     "image": "https://bilder.deutschlandfunk.de/28/52/58/76/28525876-7c81-4864-9a01-d13dcb283121/uss-hershel-woody-kriegsschiff-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
+     "summary": "Militärübungen vor Kuba, Kriegsschiffe nahe der Küste, Tankflugzeuge verlegt: Washington verstärkt seine Drohgebärden gegen Havanna. US-Medien berichten über ein mögliches Angriffsziel.",
+     "link": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/ae3807c0-a1d9-4f1f-8cbe-37d1acd6407d_w520_r2.08_fpx46.66_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:18:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA: Spannungen mit Kuba – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+     "summary": "Die sichtbare Präsenz des US-Militärs in der Region facht Sorgen vor einer Eskalation im Konflikt mit Kuba an. Jetzt werden Flugzeuge nach Florida verlegt – das nur 140 Kilometer von dem Inselstaat entfernt liegt.",
+     "link": "https://www.sueddeutsche.de/politik/usa-news-liveblog-china-handelsstreit-kuba-li.3593852",
+     "image": "https://www.sueddeutsche.de/2026/12/27/2af04deb-c6b3-4f40-a979-9fa5d68c779b.jpg?rect=545%2C95%2C3398%2C2549&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-27T01:19:18+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba",
+     "summary": "Trump will laut eigener Aussage in den nächsten Wochen über einen möglichen Militäreinsatz gegen Kuba entscheiden",
+     "link": "https://www.derstandard.at/story/3000000355951/us-armee-verlegt-fast-20-tankflugzeuge-nach-florida-nahe-kuba?ref=rss",
+     "image": "https://i.ds.at/utw5vg/rs:fill:150:0/plain/lido-images/2026/12/23/2c71b24d-1978-4e89-97f7-36754907572b.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T20:41:47+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "US-Angriff auf Kuba: USA könnten laut Berichten Drohnenflotte Kubas angreifen",
+     "summary": "US-Angriff auf Kuba: USA könnten laut Berichten Drohnenflotte Kubas angreifen DIE ZEIT Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba tagesschau.de Havanna spricht von Aggression: US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba n-tv.de USA erwägen offenbar Angriff auf Kubas Drohnenflotte Spiegel Spannungen USA-Kuba: Kuba schließt Kapitulation vor den USA aus DIE ZEIT",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTHlmSU5RdnFwTThnVV9nZnRZYnFybDNCZ2g5SDk4RXJfSzBuNTF5THVRRFVOWnlHMzNuYzJhejdOQUkxZHR0Q09ER0kxVmVoM0ZoRXF3ZDFjMzVURkFza3NzVG1falR5dlZsWndCVWUwZklDQWp4N2k4Y1c0OUhvWmN1eTc5ZVR2VW13VQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T07:54:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 13.11,
+   "outlets": [
+    "ORF",
+    "SPIEGEL",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:30:00+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "China: Gewinne in Autobranche brechen ein",
+     "summary": "",
+     "link": "https://orf.at/stories/3452111/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-27T06:43:41+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
+     "summary": "Günstige E-Autos aus China sind für deutsche Hersteller eine starke Konkurrenz. Doch aktuelle Zahlen zeigen: Trotz hoher Exporte sind die Gewinne der chinesischen Produzenten abgesackt.",
+     "link": "https://www.spiegel.de/wirtschaft/unternehmen/china-gewinne-der-autohersteller-brechen-trotz-hoher-e-auto-exporte-ein-a-fa484f40-8622-41cb-8cb7-51eb9afc6ffb#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/ccee812c-b963-4e44-b51b-fe2236669147_w520_r2.08_fpx33.26_fpy49.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:30:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Konjunktur: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+     "summary": "China exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Das hinterlässt deutliche Spuren in den Bilanzen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/konjunktur-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein/100280380.html",
+     "image": "https://images.handelsblatt.com/EpSlTfin8eoI/cover/900/506/0/0/0/0/0.5/0.5/chinesische-e-autos-vor-dem-export.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T04:22:45+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Konjunktur: Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+     "summary": "China exportiert so viele Autos wie nie zuvor. Doch auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Das hinterlässt deutliche Spuren in den Bilanzen.",
+     "link": "https://www.wiwo.de/politik/konjunktur/konjunktur-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein/100280381.html",
+     "image": "https://images.wiwo.de/2MCcPaWwhRu9/cover/900/506/0/0/0/0/0.5/0.5/chinesische-e-autos-vor-dem-export.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:26:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Ruinöser Exportboom: Gewinne chinesischer Autobauer brechen um 30 Prozent ein",
+     "summary": "China exportiert so viele Autos wie nie zuvor. In den Büchern der Autobauer spiegelt sich der Boom jedoch nicht wider. Auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Eine Rabattschlacht hinterlässt tiefe Spuren.",
+     "link": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
+     "image": "https://www.n-tv.de/img/31680808/1798353651/Img_4_3/250/521361188.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:15:32+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein",
+     "summary": "China: Gewinne der Autohersteller brechen trotz hoher E-Auto-Exporte ein Spiegel Weitere Schlagzeilen und Meinungen in Google News",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUnpuVjg1d0NFZHByblVZZWN1bWtUX0x5aVBNMmJRV1h3VlUxS3U0aHQ5bkVhM0lLS0pIOHlLRC1nR0ZESDB6WGVZcDNSVjc4M0N3NURvWGUyZ25HUnlQNVNhRGZNbFowTGhjMzJoN3J5aUNnMmJRMm9jSy1EajJ5cGN6LTJGT0FRczZJYXMySTJwLWJHdWt2ZzFhamtaQTVWNjdWTG5KeGhOQW9rUWFpdmpSaFR2eDZhbzdWaW9ucjZfUklZRmx0c01GSHhlQjU2bXlpR1hpcjNsbGx4eXlDSGZmdDA5ODJXSVdBcQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T08:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 12.59,
+   "outlets": [
+    "tagesschau",
+    "ORF",
+    "ZEIT ONLINE",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+    "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?"
+   ],
+   "newest": "2026-12-27T07:15:19+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+     "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+     "image": "https://images.tagesschau.de/image/85c579ca-38fa-47bd-9396-cfd1afe56da4/AAABorTcQKw/AAABnSSvrFg/16x9-big/serbien-wahl-124.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T04:03:54+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+     "summary": "Nach dem Wahlsieg der Studentischen Liste stehen die Zeichen in Serbien auf Reform. Heute wählt das Land nun einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html",
+     "image": "https://images.tagesschau.de/image/85c579ca-38fa-47bd-9396-cfd1afe56da4/AAABorTcQKw/AAABnSSvrFg/16x9-big/serbien-wahl-124.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T04:03:54+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Serbien wählt neuen Präsidenten",
+     "summary": "",
+     "link": "https://orf.at/stories/3452096/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T18:14:42+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Serbien: Serbien wählt neuen Staatspräsidenten",
+     "summary": "Nach der Parlamentswahl könnte mit der Präsidentenwahl der Machtwechsel in Serbien gefestigt werden. Der Kandidat der Studentenbewegung gilt als klarer Favorit.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/praesidentschaftswahl-serbien-radomir-saicic-studentenbewegung-aleksandar-vucic",
+     "image": "https://img.zeit.de/politik/2026-12/radomir-saicic-serbien-wahl/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T07:15:19+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+     "summary": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten tagesschau.de Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels? DIE ZEIT Kardinal Német: Machtwechsel in Serbien löst \"gesellschaftliche Depression\" katholisch.de Präsidentschaftswahl in Serbien: Studentenbewegung stellt ausichtvollen Kandidaten ZDFheute Der passende Professor für die Studenten? Wer in Serbien als Favorit der Präsidentschaftswahl gilt Deutschlandfunk",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZk5HSlR5RzZ1OHlXa2JKWjBnNEJZWEwwdC1KUEdTei1NbExFVk9xT3d5ekFfeU9wbHM5TW02SVBaRGhNa1E2Yi1JZmJmY2NhOFZUTFlESUxwTVFfemhaWklIUTh3eHZXQVlkRkplTGhTenRKMlNETlJGMEhFQXhLSEp6elR0Zw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T04:03:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 12.39,
+   "outlets": [
+    "SRF News",
+    "ZEIT ONLINE",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+    "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?"
+   ],
+   "newest": "2026-12-27T09:03:44+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Präsidentschaftswahlen Serbien – Wer ist der designierte Präsident Radomir Saicic?",
+     "summary": "Am Sonntag wählt Serbien einen neuen Präsidenten. Erwartet wird ein Sieg des Kandidaten der Studierenden.",
+     "link": "https://www.srf.ch/news/international/praesidentschaftswahlen-serbien-wer-ist-der-designierte-praesident-radomir-saicic",
+     "image": "https://www.srf.ch/static/cms/images//320ws/d38df8.webp",
+     "aggregator": false,
+     "published": "2026-12-26T16:39:08+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?",
+     "summary": "Mit Radomir Saičić könnte der Kandidat der Studentenliste neuer Präsident Serbiens werden. Sollte er gewählt werden, warten große Aufgaben auf ihn.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/radomir-saicic-praesident-wahl-serbien-studenten-liste",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/serbien-portraet-radomir-saicic-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T09:03:44+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Serbien: Abschied von der Ära Vucic – Serbien wählt ein neues Staatsoberhaupt",
+     "summary": "Wenige Wochen nach der verheerenden Explosion in der Rüstungsfabrik dürfte Radomir Saicic, das neue Staatsoberhaupt in Serbien werden. Sein Sieg soll den umfassenden Machtwechsel festigen.",
+     "link": "https://www.handelsblatt.com/politik/international/serbien-praesidentenwahl-soll-den-umfassenden-machtwechsel-festigen/100280402.html",
+     "image": "https://images.handelsblatt.com/R6p3AoFHSd8c/cover/900/506/0/0/0/580/0.5/0.5/serbias-students-list-presidential-candidate-radomir-saicic-front-left-prepares-his-ballot-for-t.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:38:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 11.53,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "ORF",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+     "summary": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+     "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+     "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:45:20+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
+     "summary": "In Nigeria leiden viele Menschen Hunger. Die Verzweiflung ist groß: Zu Weihnachten endet das Gedränge bei Lebensmittelausgaben immer wieder tödlich. In diesem Jahr sterben insgesamt etwa 40 Menschen.",
+     "link": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
+     "image": "https://images.tagesschau.de/image/f101e13d-3fd4-443b-a1ea-f0d7aa8a8358/AAABorPi4rc/AAABnSSvrFg/16x9-big/nigeria-spendenausgabe-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:45:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nigeria - Rund 40 Tote bei Gedränge um Essensspenden",
+     "summary": "In Nigeria sind im Gedränge um Essensspenden an Weihnachten fast 40 Menschen ums Leben gekommen.",
+     "link": "https://www.deutschlandfunk.de/rund-40-tote-bei-gedraenge-um-essensspenden-104.html",
+     "image": "https://bilder.deutschlandfunk.de/bb/d7/51/76/bbd75176-72fa-4c85-b72d-c18a1275668a/nigeria-114-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Nigeria: Dutzende Tote bei Gedränge um Essensspenden",
+     "summary": "",
+     "link": "https://orf.at/stories/3452092/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T16:48:55+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nigeria: Etwa 40 Menschen sterben im Gedränge bei Ansturm auf Lebensmittel",
+     "summary": "Sie haben verzweifelt versucht, an Lebensmittel zu kommen. In Nigeria sind innerhalb von zwei Tagen mehrere Dutzend Menschen bei einem Massenandrang zu Tode gekommen.",
+     "link": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-im-gedraenge-bei-ansturm-auf-lebensmittel-a-45371ed9-07e2-47ce-8bd5-b64463a18aff#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/a670793f-b485-4f75-b48c-e62b3ce0c355_w520_r2.08_fpx31.33_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T17:44:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 11.53,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "heise online"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+     "summary": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+     "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+     "image": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABoqwvBME/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T08:05:40+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "ISS: Astronauten reparieren Kühlkreislauf an Weihnachten",
+     "summary": "Wegen eines defekten Pumpsystems haben ISS-Astronauten an Heilg Abend einen mehr als sechsstündigen Außeneinsatz absolviert. Nun sollen Ingenieure von der Erde aus helfen.",
+     "link": "https://www.zdfheute.de/panorama/astronauten-ausseneinsatz-iss-weihnachten-100.html",
+     "image": "https://www.zdfheute.de/assets/iss-internationale-raumstation-102~384x216?cb=1793624335319",
+     "aggregator": false,
+     "published": "2026-12-25T08:40:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS",
+     "summary": "Zwei Astronauten der Internationalen Raumstation ISS sollen heute die Reparaturarbeiten am Kühlsystem fortsetzen.",
+     "link": "https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-100.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_c/37/NOVA_c372626304b85da25ffb86ffdcab0557/craft-13587369-asset-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
+     "summary": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
+     "link": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-23T05:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 11.06,
+   "outlets": [
+    "ORF",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:57:06+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Florida: USA verlegen offenbar Flugzeuge in die Nähe Kubas",
+     "summary": "",
+     "link": "https://orf.at/stories/3452103/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T20:35:35+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Angriff auf Kuba: USA könnten laut Berichten Drohnenflotte Kubas angreifen",
+     "summary": "US-Planungen für mögliche militärische und verdeckte Angriffe auf Kuba nehmen laut Medienberichten offenbar Gestalt an. Ein Ziel könnte die Drohnenflotte des Landes sein.",
+     "link": "https://www.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe",
+     "image": "https://img.zeit.de/politik/2026-12/us-angriff-kuba-drohnenflotte-guantanamo-bay-gxe-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T08:45:27+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+     "summary": "Die USA erhöhen den Druck gegen den Inselstaat und verlegen mehrere Flugzeugträger in die Nähe der Grenze. Die Motive des US-Präsidenten sind weiter unklar.",
+     "link": "https://www.handelsblatt.com/politik/international/kuba-us-luftwaffe-verlegt-tankflugzeuge-nach-florida/100280406.html",
+     "image": "https://images.handelsblatt.com/VM7X2zC5XY1c/cover/900/506/740/280/854/351/0.5/0.5/the-national-capitol-building-ahead-of-christmas-eve-dinner-celebrations-in-havana-cuba-december-2.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:57:06+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "US-Kriegsschiff vor Kuba: Vorbote eines Angriffs?",
+     "summary": "Die USA verlegen Flugzeuge und weitere Ausrüstung in Richtung Karibik. Blufft Trump? \"Wir werden sehen\", sagt der US-Präsident und lässt offen, ob er bereits entschieden hat",
+     "link": "https://www.derstandard.at/story/3000000355910/trumps-kriegsschiff-vor-kuba-drohkulisse-oder-vorboten-eines-angriffs?ref=rss",
+     "image": "https://i.ds.at/lQ9nyA/rs:fill:150:0/plain/lido-images/2026/12/26/0c774859-f5c9-4da8-9048-cb52ab9723d1.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T10:23:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.96,
+   "outlets": [
+    "ZDFheute",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+    "Präsidentschaftswahl in Serbien: Vom Chemieprofessor zum Präsidenten des nationalen Wandels?"
+   ],
+   "newest": "2026-12-27T07:28:26+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Serbien wählt einen neuen Präsidenten",
+     "summary": "Im Oktober 2026 gewann die Studentenbewegung die Parlamentswahl in Serbien. Der Machtapparat des Dauerregenten Vučić war gestürzt. Heute wählt Serbien einen Präsidenten.",
+     "link": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html",
+     "image": "https://www.zdfheute.de/assets/serbien-radomir-saicic-wahl-100~384x216?cb=1798307451506",
+     "aggregator": false,
+     "published": "2026-12-27T04:00:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Serbien wählt neuen Präsidenten – Chemieprofessor gilt als Favorit",
+     "summary": "In Serbien wird ein neuer Präsident gewählt. Als Favorit gilt der 65-jährige Chemieprofessor Radomir Saicic, der von der Studentenbewegung nominiert wurde.",
+     "link": "https://www.welt.de/politik/ausland/video6b30bbe023612128b74065c3/radomir-saicic-serbien-waehlt-neuen-praesidenten-chemieprofessor-gilt-als-favorit.html",
+     "image": "https://images.welt.de/6b30bbe023612128b74065c3/f50315dae65e5fdfcbf8fed84f964b17/ci16x9-w1200/2026-12-25t181040z-145269814-rc24fpa024ps-rtrmadp-3-serbia-election-candidate-jpg",
+     "aggregator": false,
+     "published": "2026-12-27T07:28:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.82,
+   "outlets": [
+    "tagesschau",
+    "Handelsblatt",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T05:33:07+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "summary": "Israels Militär meldet Tod von ranghohem Hisbollah-Mitglied",
+     "link": "https://www.tagesschau.de/video/video-1707160.html",
+     "image": "https://images.tagesschau.de/image/0a812304-fa29-4145-93a7-6f6f731974f7/AAABorX8-No/AAABnSSvrFg/16x9-big/sendungsbild-1848340.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T05:33:07+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Konflikt im Libanon: Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Das israelische Militär tötet im Libanon einen ranghohen Hisbollah-Kommandeur. Zum ersten Mal greift Israel unter der neuen Führung ein Ziel bei Beirut an.",
+     "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-bestaetigt-tod-eines-kommandeurs-durch-israel/100280388.html",
+     "image": "https://images.handelsblatt.com/MxvlKHJthAoM/cover/900/506/0/0/107/106/0.5/0.5/nahostkonflikt-libanon.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T05:30:05+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hochrangiges Hisbollah-Mitglied bei israelischem Angriff im Libanon getötet",
+     "summary": "Die libanesische Hisbollah-Miliz bestätigte den Tod ihres Generalstabschefs. Israel kündigte indes weitere Angriffe an",
+     "link": "https://www.derstandard.at/story/3000000355950/israel-hochrangiges-hisbollah-mitglied-im-libanon-get246tet?ref=rss",
+     "image": "https://i.ds.at/aA5XsQ/rs:fill:150:0/plain/lido-images/2026/12/26/de2ecf95-aabf-4a10-9c61-e0fbfa14aeb6.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T20:34:58+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Luftangriff auf Großraum Beirut: Israel meldet Tod von Hisbollah-Generalstabschef",
+     "summary": "Erstmals greift die israelische Armee unter dem neuen Premier Eisenkot die libanesische Hauptstadt Beirut an. Dabei soll der Generalstabschef der Hisbollah getötet worden sein. Es wäre bereits der dritte Kommandeur in Folge, den Israel ausschaltet.",
+     "link": "https://www.n-tv.de/politik/Israel-meldet-Tod-von-Hisbollah-Generalstabschef-id31680585.html",
+     "image": "https://www.n-tv.de/img/31680589/1798327023/Img_4_3/250/641276773.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T22:25:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.53,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "OSZE einigt sich nach Streit auf neuen Vorsitz: Norwegen übernimmt vorerst ab 2027",
+     "summary": "OSZE einigt sich nach Streit auf neuen Vorsitz: Norwegen übernimmt vorerst ab 2027",
+     "link": "https://www.tagesschau.de/video/video-1707162.html",
+     "image": "https://images.tagesschau.de/image/7d286944-4bc9-4f84-8907-429ab728d1e7/AAABorX92Mk/AAABnSSvrFg/16x9-big/sendungsbild-1848342.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T05:34:05+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+     "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+     "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+     "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T01:45:48+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+     "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
+     "link": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+     "image": "https://images.tagesschau.de/image/3d14db33-47b8-4d2f-b2ca-7fe5772b31d3/AAABorUU1Ys/AAABnSSvrFg/16x9-big/osze-cassis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T01:45:48+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Diplomatischer Durchbruch - OSZE einigt sich für vier Jahre auf Vorsitzstaaten",
+     "summary": "Der Ständige Rat der Organisation für Sicherheit und Zusammenarbeit in Europa hat sich für die nächsten vier Jahre auf den Vorsitz geeinigt.",
+     "link": "https://www.deutschlandfunk.de/osze-einigt-sich-fuer-vier-jahre-auf-vorsitzstaaten-106.html",
+     "image": "https://bilder.deutschlandfunk.de/7d/a5/4c/de/7da54cde-4b7d-4845-aec9-350ec83245e7/osze-osce-logo-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Österreich neben drei weiteren Ländern für OSZE-Vorsitz nominiert",
+     "summary": "Ein monatelanger Streit wurde beigelegt: Norwegen, Aserbaidschan, Österreich und Armenien sollen sich den Vorsitz von 2027 bis 2030 teilen. Die formelle Zustimmung steht noch aus",
+     "link": "https://www.derstandard.at/story/3000000355949/oesterreich-neben-drei-weiteren-laendern-fuer-osze-vorsitz-nominiert?ref=rss",
+     "image": "https://i.ds.at/NS3Rtg/rs:fill:150:0/plain/lido-images/2026/11/20/74aa3be2-924c-48cc-baf2-68e0df570de5.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T20:20:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.35,
+   "outlets": [
+    "tagesschau",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:13:39+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+     "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+     "image": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T09:13:39+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+     "summary": "Gesundheitsminister Linnemann will, dass Kassenpatienten schneller an Facharzttermine kommen - in dringenden Fällen innerhalb von sieben Werktagen. Dem Spitzenverband der gesetzlichen Krankenkassen reicht das nicht: Er macht neue Vorschläge.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+     "image": "https://images.tagesschau.de/image/63505315-880b-4e9c-9b75-d7e003182a0c/AAABoIpiGSs/AAABnSSvrFg/16x9-big/wartezimmer-arztpraxis-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T09:13:39+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krankenkassen halten Sieben-Tage-Garantie für Facharzttermin für unzureichend",
+     "summary": "Kassenpatienten sollen schneller an Facharzttermine kommen, Gesundheitsminister Linnemann strebt eine Sieben-Tage-Garantie an. Aus Sicht des GKV-Spitzenverbands reicht das nicht aus.",
+     "link": "https://www.spiegel.de/wirtschaft/krankenkassen-halten-sieben-tage-garantie-fuer-facharzttermin-fuer-unzureichend-a-7ea32a59-fa5a-4b42-b3ab-a86887ba68bd#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/35c406af-f92f-4054-b709-54fc891edc68_w520_r2.08_fpx50.87_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:39:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Hilft nur in dringenden Fällen\": Krankenkassen zweifeln an Linnemanns 7-Tage-Garantie",
+     "summary": "Gesundheitsminister Linnemann will gegen lange Wartezeiten bei Facharztterminen vorgehen. Seine 7-Tage-Frist kommt bei den Krankenkassen aber nicht gut an. Ziel müsse es sein, dass alle Patienten so schnell versorgt würden, wie es medizinisch angemessen sei.",
+     "link": "https://www.n-tv.de/politik/Krankenkassen-zweifeln-an-Linnemanns-7-Tage-Garantie-id31680594.html",
+     "image": "https://www.n-tv.de/img/31680595/1798329066/Img_4_3/250/639640612.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T23:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 9.21,
+   "outlets": [
+    "Handelsblatt",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:12:05+00:00",
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Abgeordnete sollen entscheiden: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "summary": "Bundesrat und Innenminister schlagen unterschiedliche Wege im Umgang mit der AfD vor. Die Grünen setzen auf ein Gruppenverfahren im Bundestag. Wird das ein weiterer Stresstest für die Koalition?",
+     "link": "https://www.handelsblatt.com/politik/deutschland/abgeordnete-sollen-entscheiden-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor/100280382.html",
+     "image": "https://images.handelsblatt.com/tGOfg8UfBOSh/cover/900/506/0/0/107/106/0.5/0.5/bundesrat.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T04:30:13+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "summary": "Verfassungsrechtler und Wissenschaftler bezweifeln, dass die Beweislage für ein AfD-Verbot vor dem Bundesverfassungsgericht ausreicht. Dennoch wollen die Grünen im Bundestag dazu abstimmen lassen. Der Koalition droht ein neuer Belastungstest.",
+     "link": "https://www.welt.de/politik/article6b30bd8d23612128b74065f2/bund-laender-arbeitsgruppe-jetzt-ist-der-zeitpunkt-gekommen-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor.html",
+     "image": "https://images.welt.de/6b30bd8d23612128b74065f2/73e71957c33cc6661eadcf98cf2836f8-master/ci23x11-w1200/dpa-com-261227-935-1831197-jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:10:29+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
+     "summary": "In der Auseinandersetzung um den Umgang mit der AfD gibt es in der Union unterschiedliche Meinungen. Die Grünen schlagen einen Gruppenantrag im Bundestag vor. Für die Koalition könnte das zum Belastungstest werden.",
+     "link": "https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html",
+     "image": "https://www.n-tv.de/img/31680792/1798352751/Img_4_3/250/641298223.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:01:17+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor",
+     "summary": "„Jetzt ist der Zeitpunkt gekommen“ – Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor WELT AfD-Verbot: Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor DIE ZEIT Liveblog zur Bundesregierung: Grüne bereiten Abstimmung zu AfD-Prüfung vor - Politik - SZ.de SZ.de Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor WELT Abgeordnete sollen entscheiden - Grüne bereiten Abstimmung zu AfD-Prüfung im Bundestag vor - Panorama - SZ.de SZ.de",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQYTlSei1GVTVoazJsckoyZDd0amtia3h3T2lOMmxMbFdZT2hVS1c3Q19JaGZVUWhqSUhXUV9mejNXVG1lTzZ4S295c2ZDRXBkeml3QXRsM052ajhiaTRrTlhZZE5IeE1DSUYtRHY0U2lBdUFLRkxIcVRjNGxRSGZyZWdxZ05BU3c4RkVZaFZOWFE3cWxWSkZNSmh3UzdTUE9CbnJRVVI4UUZpUktaM1Q2SDRkTThScXBxVVRJZHBUN0RMVHdSVF9XZ3ZaVVlGQ0YzTTdFejVMeUtrb1Zsd2tsdHF0Rk9ub2xzSDYzNzRXdWo2Y3BrTkEtM0NiVWhCSTU0TFZZd1BKNG1taERSNmMzS1JR?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T08:12:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 9.21,
+   "outlets": [
+    "tagesschau Ausland",
+    "Handelsblatt",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:30:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "EU: Sorgenvoller Blick auf viele Wahlen",
+     "summary": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
+     "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+     "image": "https://images.tagesschau.de/image/b3b8af1f-e41e-4a60-82a9-43b1b7b7c613/AAABop31GJo/AAABnSSvrFg/16x9-big/costa-vdl-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T19:21:23+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kampf um die Zukunft der EU: Superwahljahr 2027: Wohin steuert Europa?",
+     "summary": "Wahlen in Frankreich, Italien und Polen: Für Europa könnte 2027 zum Schicksalsjahr werden. Besonders viel steht für die von Russland angegriffene Ukraine auf dem Spiel.",
+     "link": "https://www.handelsblatt.com/politik/international/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280397.html",
+     "image": "https://images.handelsblatt.com/XiKaVASY5h-l/cover/900/506/0/0/107/107/0.5/0.5/marine-le-pen.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:30:08+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Europäische Union: Superwahljahr 2027 – wohin steuert Europa?",
+     "summary": "Wahlen in Frankreich, Italien und Polen: Für Europa könnte 2027 zum Schicksalsjahr werden. Besonders viel steht für die von Russland angegriffene Ukraine auf dem Spiel.",
+     "link": "https://www.wiwo.de/politik/ausland/kampf-um-die-zukunft-der-eu-superwahljahr-2027-wohin-steuert-europa/100280398.html",
+     "image": "https://images.wiwo.de/7b5UI5xWz4pp/cover/900/506/464/225/310/292/0.5/0.5/marine-le-pen.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 9.0,
+   "outlets": [
+    "SRF News",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:28:19+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Verlegungen vor Florida – Weitere US-Militärbewegungen – Kuba schliesst Kapitulation aus",
+     "summary": "Nach Berichten über ein US-Kriegsschiff vor Kuba sorgen weitere US-Militärbewegungen für Spekulationen.",
+     "link": "https://www.srf.ch/news/international/verlegungen-vor-florida-weitere-us-militaerbewegungen-kuba-schliesst-kapitulation-aus",
+     "image": "https://www.srf.ch/static/cms/images//320ws/bba29f.webp",
+     "aggregator": false,
+     "published": "2026-12-27T08:03:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Spannungen USA-Kuba: Kuba schließt Kapitulation vor den USA aus",
+     "summary": "Havanna spricht von der Gefahr eines US-Angriffs. Ein US-Kriegsschiff vor der Küste und Tankflugzeuge in Florida haben in den vergangenen Tagen die Spekulationen geschürt.",
+     "link": "https://www.handelsblatt.com/politik/international/spannungen-usa-kuba-kuba-schliesst-kapitulation-vor-den-usa-aus/100280352.html",
+     "image": "https://images.handelsblatt.com/mrYfA-OW6Sas/cover/900/506/0/0/107/106/0.5/0.5/lage-in-kuba.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T04:26:21+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Havanna spricht von Aggression: US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba",
+     "summary": "Ein US-Kriegsschiff vor Kubas Küste hat in den vergangenen Tagen für Spekulationen gesorgt. Nun werden auch Tankflugzeuge in den Süden der USA verlegt. Kubas Führung ist nach eigenen Worten auf einen möglichen Angriff vorbereitet.",
+     "link": "https://www.n-tv.de/politik/US-Armee-verlegt-fast-20-Tankflugzeuge-nach-Florida-nahe-Kuba-id31680890.html",
+     "image": "https://www.n-tv.de/img/31680894/1798359603/Img_4_3/250/607543973.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T08:28:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 8.92,
+   "outlets": [
+    "NZZ",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says"
+   ],
+   "newest": "2026-12-27T09:09:00+00:00",
+   "articles": [
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Elon Musk, Sam Altman und Dario Amodei sind die Genies des KI-Zeitalters. Doch Mark Zuckerberg schlägt sie alle",
+     "summary": "Der Meta-Gründer braucht nicht das beste Modell, um das globale KI-Wettrennen zu gewinnen. Jolly reicht ihm.",
+     "link": "https://www.nzz.ch/wirtschaft/elon-musk-sam-altman-und-dario-amodei-sind-die-genies-des-ki-zeitalters-doch-mark-zuckerberg-schlaegt-sie-alle-ld.10101579",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/23/d7fbfb48-71b0-4b3b-b857-10775afbe993.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2500,2500,x449,y0",
+     "aggregator": false,
+     "published": "2026-12-27T04:30:00+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Wirtschaft von oben: Blick in die Gärten der Tech-Elite – wo Altman, Huang und Musk residieren",
+     "summary": "Tech-Bros wie Jensen Huang, Sam Altman, Dario Amodei und Elon Musk sind die Könige des KI-Booms. Satellitenbilder zeigen, ob sie auch wie Monarchen wohnen. Wirtschaft von oben ist eine Kooperation mit LiveEO.",
+     "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/so-wohnen-sam-altman-elon-musk-co.-die-haeuser-der-ki-milliardaere-von-oben/100279031.html",
+     "image": "https://images.wiwo.de/j6jUkct6AOek/cover/900/506/1674/1400/1096/886/0.5/0.5/haus-altman.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:09:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 8.71,
+   "outlets": [
+    "SRF News",
+    "Handelsblatt",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T07:18:22+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Cyberangriffe und Datenlecks – Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+     "summary": "Coinbase bestätigt, Ziel von Hackerangriffen geworden zu sein.",
+     "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase",
+     "image": "https://www.srf.ch/static/cms/images//320ws/df0037.webp",
+     "aggregator": false,
+     "published": "2026-12-27T04:42:12+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+     "summary": "Kundengelder seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/krypto-hacker-erbeuten-firmengelder-bei-kryptoboerse-coinbase/100280358.html",
+     "image": "https://images.handelsblatt.com/whLjtmniy2b-/cover/900/506/0/0/107/106/0.5/0.5/coinbase.jpeg",
+     "aggregator": false,
+     "published": "2026-12-27T00:32:21+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+     "summary": "Kundengelder sind laut dem Unternehmen nicht betroffen",
+     "link": "https://www.derstandard.at/story/3000000355959/hacker-erbeuten-firmengelder-bei-kryptob246rse-coinbase?ref=rss",
+     "image": "https://i.ds.at/wEyk1A/rs:fill:150:0/plain/lido-images/2026/12/27/f9c5616c-5c1d-4e2d-8dd0-719c4dbc8c0d.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T07:18:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 8.68,
+   "outlets": [
+    "ZDFheute",
+    "ORF",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T01:31:00+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Polen: Mutmaßlich russische Drohne in Luftraum eingedrungen",
+     "summary": "Erneut meldet ein Nato-Land eine Luftraumverletzung durch Russland. Eine wohl russische Drohne kam nach Einschätzung des polnischen Militärs wohl unabsichtlich vom Kurs ab.",
+     "link": "https://www.zdfheute.de/politik/ausland/polen-drohne-luftraum-ukraine-krieg-russland-100.html",
+     "image": "https://www.zdfheute.de/assets/nato-flagge-120~384x216?cb=1798332928991",
+     "aggregator": false,
+     "published": "2026-12-27T01:31:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Mutmaßlich russische Drohne in Polen abgestürzt",
+     "summary": "",
+     "link": "https://orf.at/stories/3452099/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T19:42:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+     "summary": "Der russische Angriffskrieg gegen die Ukraine hat erneut Auswirkungen auf einen Nato-Staat. Nach Angaben des polnischen Militärs hat eine Drohne den Luftraum des Landes verletzt. Sie ist bei Hrubieszow im Südosten niedergegangen.",
+     "link": "https://www.spiegel.de/ausland/polen-russische-drohne-verletzt-luftraum-des-nato-lands-a-e2e28e08-006b-4f21-9d75-82ed3f1794a5#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/dfa9733c-1abb-4af3-ad2e-4606c69e07b8_w520_r2.08_fpx44.99_fpy66.59.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T20:31:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nato verfolgt die Lage: Russische Drohne stürzt in Polen ab",
+     "summary": "Nach russischen Luftraumverletzungen in Finnland und Rumänien ist die Nato alarmiert. Die polnische Armee meldet eine Drohne, die zwanzig Kilometer ins Land eingedrungen und dann abgestürzt ist. Die Regierung in Warschau geht nicht von einer Provokation Moskaus aus.",
+     "link": "https://www.n-tv.de/politik/Russische-Drohne-stuerzt-in-Polen-ab-id31680619.html",
+     "image": "https://www.n-tv.de/img/31680620/1798335982/Img_4_3/250/2026-12-21T091820Z_1688751934_RC29APADMWC0_RTRMADP_3_UKRAINE-CRISIS-POLAND-RUSSIA.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T00:56:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 8.63,
+   "outlets": [
+    "tagesschau Inland",
+    "ZDFheute",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T06:28:51+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+     "summary": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+     "image": "https://images.tagesschau.de/image/a278ab6a-963f-4225-8fe6-0083ba35dbcf/AAABop6MJTE/AAABnSSvrFg/16x9-big/polizei-flughafen-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-22T18:40:44+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Mutter mit Tochter nach Syrien zurückgeführt",
+     "summary": "Über Wochen wurden eine syrische Frau und ihre Tochter am Flughafen München an der Einreise nach Deutschland gehindert. Nun wurden sie nach Syrien zurückgeschickt - trotz Kritik.",
+     "link": "https://www.zdfheute.de/politik/deutschland/syrien-abschiebung-mutter-tochter-muenchen-100.html",
+     "image": "https://www.zdfheute.de/assets/flughafen-muenchen-122~384x216?cb=1798301840577",
+     "aggregator": false,
+     "published": "2026-12-26T16:26:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Mutter und Tochter nach Syrien zurückgebracht – Pro Asyl fordert Rückholung",
+     "summary": "Der Fall einer syrischen Mutter und ihres vierjährigen Kindes am Münchner Flughafen ist beendet: Die beiden wurden am Samstagmorgen mit einer Linienmaschine nach Damaskus zurückgebracht.",
+     "link": "https://www.welt.de/politik/deutschland/video6b30acd1a11b8fcd3184a2a5/nach-wochen-im-transit-mutter-und-tochter-nach-syrien-zurueckgebracht-pro-asyl-fordert-rueckholung.html",
+     "image": "https://images.welt.de/6b30acd1a11b8fcd3184a2a5/0b3a9cd9966163e7a1fcbf8b34032970/ci16x9-w1200/dpa-com-261226-935-1830231-jpg",
+     "aggregator": false,
+     "published": "2026-12-27T06:28:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 8.43,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T05:16:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Warum Weihnachten kein Dickmacher sein muss",
+     "summary": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
+     "link": "https://www.tagesschau.de/wissen/weihnachtsvoellerei-gewichtszunahme-100.html",
+     "image": "https://images.tagesschau.de/image/1c7fd8c9-f39f-419a-978f-a05535652650/AAABoqcNi7M/AAABnSSvrFg/16x9-big/plaetzchen-weihnachten-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-24T07:56:53+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
+     "summary": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
+     "image": "https://images.tagesschau.de/image/8364afcf-02d4-4b6f-9bf6-e427de171d89/AAABophU2KE/AAABnSSvrFg/16x9-big/passant-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-23T16:42:35+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Was hilft gegen Einsamkeit an den Feiertagen?",
+     "summary": "Weihnachten ist das Fest der Gemeinschaft - doch für viele auch ein sehr einsames. Psychologe Leon Windscheid erklärt, warum wir uns so fühlen und was man dagegen tun kann.",
+     "link": "https://www.zdfheute.de/ratgeber/gesundheit/windscheid-psychologe-einsamkeit-weihnachten-100.html",
+     "image": "https://www.zdfheute.de/assets/leon-windscheid-126~384x216?cb=1798019877815",
+     "aggregator": false,
+     "published": "2026-12-23T11:26:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Sie haben an den Feiertagen gemerkt: Sie wollen sich trennen. Aber ist jetzt der ideale Zeitpunkt dafür?",
+     "summary": "Gerade über Weihnachten geraten Paare in die Krise. Warum ist das so? Und woran spürt man, dass man die Beziehung wirklich beenden will? Trennungsexpertin Carlotta Welding gibt Rat.",
+     "link": "https://www.spiegel.de/kultur/sie-haben-an-den-feiertagen-gemerkt-sie-wollen-sich-trennen-aber-ist-jetzt-der-ideale-zeitpunkt-dafuer-a-3166617a-00f4-4d73-9785-9fc03f2ab515#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/faa2ae92-9224-4a53-9347-8b3ac3148288_w520_r2.08_fpx38_fpy54.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T05:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 8.23,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Parteien - SPD-Generalsekretär Klüssendorf kündigt Kurswechsel bei Außenpolitik an",
+     "summary": "SPD-Generalsekretär Klüssendorf hat einen außenpolitischen Kurswechsel seiner Partei in Aussicht gestellt.",
+     "link": "https://www.deutschlandfunk.de/spd-generalsekretaer-kluessendorf-kuendigt-kurswechsel-bei-aussenpolitik-an-102.html",
+     "image": "https://bilder.deutschlandfunk.de/e3/35/58/e6/e33558e6-86d1-4d8d-96a1-2f523a94cf63/kluessendorf-spd-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+     "summary": "Gespräche mit Russland und ein Umdenken bei der Aufrüstung: Ein »Manifest« sorgte in der SPD vor anderthalb Jahren für einen Knall. Beim anstehenden Parteitag könnte das Folgen haben.",
+     "link": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-spd-generalsekretaer-tim-kluessendorf-kuendigt-kurswechsel-in-der-aussenpolitik-an-a-39494b0c-891f-49f6-ad62-b799c0b25435#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/3a8d994d-f538-4fe3-b4d7-b159eb161758_w520_r2.08_fpx68.7_fpy48.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T07:16:00+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an",
+     "summary": "Ukraine-Krieg: SPD-Generalsekretär Tim Klüssendorf kündigt Kurswechsel in der Außenpolitik an Spiegel SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD DIE ZEIT „Mehr Friedensperspektiven und Diplomatie“ Klüssendorf stellt Kurswechsel der SPD bei Außenpolitik in Aussicht Der Tagesspiegel \"Mehr über Frieden sprechen\": Klüssendorf verkündet SPD-Kurswechsel bei Verteidigung und Außenpolitik n-tv.de Generalsekretär Klüssendorf: „In den Sack hauen, ist auch keine Lösung“ RND.de",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMUs2R050Z2xVdTZjQTdnUGNqWVhLajRCQ0xNY0R6LW85U3h1T1RwdDJ3N3JyYVdEMWkxQ2ZjQUpubnN0cUZueUNJMGtDLTNDN1JicVdJa1VhR3JKQzRIR0hrdjNJU1pXc09GOHBhNzg4b3NYLUtWZ2JJOHE0a0NsWVZQclhhMFZKcHBZZkVzTnRueVJlMnYyclAwUHFXQlA1cjdmU2JjbGVibEVSRWRadm16bC1lTjg1c0drVUhQQWpwb1VYWDlvdWdmX1pCb3I5a2I3S29TREthWGtjaHhvV3VWT1pNRmtUbXZZMG0yME5IVmMyQzMwZHR3SXpKY1U1MjBVeXJBNWVvZw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T07:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.73,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:12+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Wetterphänomen - El Niño: Stadt in Paraguay wird wegen Hochwassers evakuiert, Hitzewelle in Bolivien und Brasilien",
+     "summary": "In Paraguay soll die Stadt Alberdi wegen drohenden Hochwassers evakuiert werden.",
+     "link": "https://www.deutschlandfunk.de/el-ni-o-stadt-in-paraguay-wird-wegen-hochwassers-evakuiert-hitzewelle-in-bolivien-und-brasilien-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a2/01/16/64/a2011664-f343-47f3-ba39-b5d4cc0b8bc5/paraguay-hochwasser-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "13 Tote bei Hitzewelle in Bolivien",
+     "summary": "",
+     "link": "https://orf.at/stories/3452109/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-27T06:34:43+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "„Von Wassermassen umgeben“: Stadt in Paraguay wird evakuiert",
+     "summary": "",
+     "link": "https://orf.at/stories/3452087/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-26T15:40:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.73,
+   "outlets": [
+    "tagesschau Inland",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:11:06+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wetter an Weihnachten wird windig und grau",
+     "summary": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
+     "link": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
+     "image": "https://images.tagesschau.de/image/7e736b57-082d-4d74-bdeb-9e4c91762cf5/AAABoqLPNq8/AAABnSSvrFg/16x9-big/regen-weihnachtsbaum-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-23T13:06:54+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wetteraussichten: Wetter bleibt grau und trüb",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/27/wetter-bleibt-grau-und-trueb",
+     "image": "https://img.zeit.de/news/2026-12/27/wetter-bleibt-grau-und-trueb-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.73,
+   "outlets": [
+    "tagesschau",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:09:39+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "summary": "Am Sonntag tagsüber im Südosten zunächst Regen, ansonsten viele Wolken, etwas Sonne, ein paar Schauer, im norddeutschen Tiefland ist es meist trocken.",
+     "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+     "image": "https://images.tagesschau.de/image/e7904a01-0786-494a-996d-b1dfd43b3049/AAABoraMaDs/AAABnSSvrFg/16x9-big/teaserbild-124.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:11:12+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wetter: Schauer und milde Temperaturen in Hessen",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/27/schauer-und-milde-temperaturen-in-hessen",
+     "image": "https://img.zeit.de/news/2026-12/27/schauer-und-milde-temperaturen-in-hessen-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T09:09:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.65,
+   "outlets": [
+    "Deutschlandfunk",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T09:14:29+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "\"Tatsächlich herrscht hier Chaos\" - Bundesnetzagentur kritisiert Baustellen-Management der Deutschen Bahn",
+     "summary": "Die Bundesnetzagentur zeigt sich unzufrieden mit dem Baustellen-Management der Deutschen Bahn. Behördenchef Müller sagte der Rheinischen Post, zuletzt seien im Fernverkehr nur noch 17 Prozent der Baumaßnahmen angekündigt worden.",
+     "link": "https://www.deutschlandfunk.de/bundesnetzagentur-kritisiert-baustellen-management-der-deutschen-bahn-102.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_4/c1/FILE_4c1eac098333e205222b3d907f5df921/46830669-k-jpg-102-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T09:11:12+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Deutsche Bahn: Bundesnetzagentur wirft Bahn schlechtes Baustellen-Management vor",
+     "summary": "Die Deutsche Bahn kündige Bauarbeiten zu spät an, kritisiert der Präsident der Bundesnetzagentur. Die Kommunikation der Bahn nennt er inakzeptabel. Es herrsche »Chaos«.",
+     "link": "https://www.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme-bundesnetzagentur-klaus-mueller-gxe",
+     "image": "https://img.zeit.de/mobilitaet/2026-12/deutsche-bahn-baustellen-management-it-probleme-bundesnetzagentur-klaus-mueller-gxe-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-27T09:14:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.62,
+   "outlets": [
+    "tagesschau",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-27T08:50:59+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
+     "summary": "Saarländische Ministerpräsidentin Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
+     "link": "https://www.tagesschau.de/video/video-1707194.html",
+     "image": "https://images.tagesschau.de/image/187319be-07f3-4225-91e9-cf5a04a2601e/AAABorayHvI/AAABnSSvrFg/16x9-big/sendungsbild-1848414.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T08:50:59+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Hohe Benzinpreise: Rehlinger zweifelt an Entlastung durch Spritpreisdeckel",
+     "summary": "Der Tankrabatt geht, der Spritpreisdeckel kommt. Der Regierungschefin des Saarlandes schwant nichts Gutes.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/hohe-benzinpreise-rehlinger-zweifelt-an-entlastung-durch-spritpreisdeckel/100280365.html",
+     "image": "https://images.handelsblatt.com/bVx-4YTXMSm9/cover/900/506/0/0/125/125/0.5/0.5/spritpreisdeckel-soll-ab-januar-aktiviert-werden.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T03:00:04+00:00"
+    }
+   ]
+  }
+ ]
+}
