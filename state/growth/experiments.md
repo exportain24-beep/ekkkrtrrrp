@@ -8,6 +8,7 @@
 | 2026-12-27 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik + 6/Tag laufen ab heute) | – | YT Ø + FB Ø je Upload-Tag | 26. Dez YT 286 (1 Video, 5 h) / FB – | Bewertung 29. Dez | – |
 | 2026-12-27 | Wochen-Review: **keine strukturelle Änderung** (Inhaber-Hebel Neustart 6/Tag + Grafik laufen seit heute; nicht mischen). Nur WHAT-WINS-Datentabelle aktualisiert | docs/EDITOR_GUIDE.md (Daten) | YT Ø + FB Ø je Upload-Tag | 26. Dez YT 527 / FB 763 · 27. Dez fokus-frueh YT 1.171 (4 h) / FB 265 | Bewertung 29.–30. Dez; Kandidaten für 3. Jan in weekly_2026-12-27.md | – |
 | 2026-12-28 | Grafik (Inhaber-Auftrag 27. Dez 2026): Hook-Tafel im unteren Drittel statt über dem Gesicht, lange Wörter nicht mehr abgeschnitten, Pressefoto zeigt ca. 38 % mehr Breite | eilblick/render.py | Viewed vs. swiped + Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts vom 27. Dez | Bewertung ab 30. Dez | läuft |
+| 2026-12-28 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik-Upgrade 28. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 27. Dez YT Ø 975 (6, 4–17 h) / FB Ø 350 (3 reife) | Bewertung 30. Dez | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.

@@ -140,3 +140,15 @@
 - Kein Hebel geändert: Inhaber hat für 27. Dez Renderer/Grafik + 6/Tag umgestellt (render.py, experiments.md) – zweite Änderung würde Messung vermischen.
 - 2026-12-27 05:41 Berlin · Growth-Brief A · vidIQ 7 Calls/30 Credits, Rest 6.040 · YT 44 Abos · 87.346 Views · 119 Videos
 - 2026-12-27 13:41 Berlin · Growth-Brief A · vidIQ 6 Calls/25 Credits, Rest 5.970 · YT 44 Abos · 87.737 Views · 121 Videos
+
+## 2026-12-27 (Lauf 28. Dez 00:25 Berlin · vidIQ: 6 Calls + 2 Polls, 40 Credits, Rest ≈ 5.930) – kein zusätzlicher Hebel (Inhaber-Grafik-Upgrade 28. Dez in render.py ist der Hebel des Tages)
+- 27. Dez: 6 Uploads, alle FOKUS (05:15–18:30 UTC). YT (öffentlich 22:22 UTC): 5.849 Views, Ø 975 (Median 966) nach 4–17 h – bester erster Upload-Tag seit Start (14. Nov Ø 694, 15. Nov Ø 253).
+- FB 27. Dez (performance.md 16:53 UTC): Finnland 520 · Netanjahu 265 · Kuba 264 · AfD 1 (1,4 h) → Ø 350 (3 reife); fokus-politik/-prime noch nicht gemessen. vidIQ-FB weiter nicht verbunden.
+- 26. Dez Selenskyj: YT 784 / FB 1.354 (20 Likes, 22 Komm.).
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 27. Dez: YT Ø 975 / FB Ø 350.
+- Bestes: Finnland-Rakete j8IBl3UDV_A YT 1.478 / FB 520 (Breakout 7,8); Tempo-Bestes: Selenskyj-Raketenwerk x9S77dl6zv0 936 in 4 h (312 VPH), Hisbollah uHOm4yM5Aw8 873 in 5 h (218 VPH).
+- Schlechtestes: AfD-Verbot/Grüne I_YIRmnJOY8 YT 372 in 7 h (62 VPH) / FB 1 (jung).
+- YT-Analytics 14.–25. Dez: Ø 75 Views/Tag, 0 Abos, 0 Shares (22. Dez 150). Traffic 20.–27. Dez: Suche 566 (97 %), Shorts-Feed 9 (Analytics-Verzug, Neustart noch nicht drin).
+- vidIQ-Watch j8IBl3UDV_A: „NATO-ALARM!“ Sek. 0, Stimme sofort, Untertitel fehlerfrei; nur 3 Fotos im Loop, Tafel abgeschnitten „NAHE DER ABSTURZSTEL“ (vor 28.-Dez-Fix gerendert).
+- vidIQ-Watch I_YIRmnJOY8: „AFD-VERBOT PRÜFEN?“ Sek. 0, Deutsch fehlerfrei, nichts abgeschnitten; nur 2 Bilder über 37 s, kein neues Ereignis im Hook.
+- Kein Hebel geändert: render.py-Upgrade (28. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat „Bildvielfalt ≥ 4 Fotos“ bleibt in experiments.md (Befund jetzt 6 von 8 Watches).
