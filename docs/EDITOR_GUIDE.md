@@ -173,18 +173,20 @@ Data: single-story Shorts get the most views/hour in DACH news (own FOKUS + comp
    - Facebook: the same keyword in `facebook_caption_line1` (still no links).
    - When the owner sends a new keyword list, update `config/keywords.yaml` (`trending.terms`, `expires` = 3 days later).
 
-## WHAT WINS – our own data (13 Nov 2026, YouTube + Facebook) – read this before choosing a story
+## WHAT WINS – our own data (lifetime 13 Nov – 27 Dec 2026, 40 videos, YouTube + Facebook; weekly review 27 Dec) – read this before choosing a story
 | Video | YouTube | Facebook | why |
 |---|---|---|---|
-| Fall Fabian: Lebenslang für Gina H. | 1.712 | **9.106** plays, 268 likes | true crime + court verdict, child victim, motive, "LEBENSLANG!" as one-word hook, court photo |
-| Orbán-Bruder festgenommen: Menschenhandel | 44 | **17.640** plays, 736 likes, 108 comments | scandal + arrest of a powerful family, clear villain question |
-| Eishockey-WM 2027: Nein zu Russland | 531 | **7.684** | sport + politics conflict that every fan has an opinion on |
-| Trump: Ukraine wird „andere Form“ haben | 1.200 | – | war/peace with a shocking quote |
-| Merz droht EU mit Haushalts-Blockade | 1.143 | – | Chancellor threatens – conflict with a known face |
-| Habeck: „Trump-Regierung hat die Ukraine verraten“ | 1.021 | – | strong quote, accusation |
-| Selenskyj in Berlin / Kushner / Nvidia-Spionin | 865–1.490 | – | big names, war, scandal |
-**Losers (< 60 views):** Blatter/FIFA, DAX-Rekord, EU-Abo-Fallen, IG Metall, China-Autos der Bundeswehr, Vodafone-Jobs,
-Milliardärssteuer Kalifornien, Tagesrückblick-Wiederholungen – dry institutional/economic topics without a face, a victim or a fight.
+| Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | **14.082** | **83.162** plays, 1.256 likes | war + infrastructure shock + open reaction question, 32 s – all-time record on both platforms |
+| Rakete über Finnland abgeschossen: Testet Russland die Nato? (27 Dec 06:15) | 1.171 in 4 h | 265 | **fastest start ever (~290 views/h)** – Russia vs. NATO security, clear yes/no question |
+| Weltmeister Berthold: Querdenker als AfD-Bundespräsident? | 3.488 | 497 | famous person + AfD + controversy, 88 likes |
+| Staatsakt für Aiwanger | 2.892 | **9.876** | mourning a well-known politician + conflict question |
+| Orbáns Ex-Minister: 17 Millionen im Wald vergraben | 2.023 | 3.244 | scandal + big number + powerful person |
+| Reichelts Auto angezündet | 1.748 | 308 | known person + attack (no violent images) |
+| Selenskyj warnt: Großangriff vor Silvester (26 Dec, after 39 days pause) | 527 | 763 | war + person + deadline |
+| Russland droht Deutschland: Platzt die Eishockey-WM 2027? | 543 | 4.918, 206 comments | sport + politics conflict – FB comment magnet |
+**Losers (< 120 YT views):** Nvidia/Trump 40 (4th Nvidia video in 48 h), Solarförderung 65, Handwerk-Krise 80, Commerzbank 95,
+Meta-Strafe 108, Quantum-Hack 117, Bond/Pattinson 119 – companies, associations and agencies without a face or a fight,
+repeats of the same story, and anything before 10:00 UTC on Facebook (morning slots FB median 5–30 plays).
 **So the order of preference among equally popular stories:** (1) crime & justice with a verdict/arrest (no gore, no
 victim details, no nationality framing), (2) scandal / downfall of a powerful person, (3) war & peace with Trump/Putin/
 Selenskyj/Merz and a sharp quote, (4) a known politician threatening/accusing/resigning, (5) money in your pocket
