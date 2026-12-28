@@ -1,33 +1,33 @@
-# Performance (best first) – 2026-12-28 03:39 UTC
+# Performance (best first) – 2026-12-28 09:23 UTC
 
 | YT views | YT likes | YT comments | FB plays | FB likes | FB comments | slot | title | story 1 |
 |---|---|---|---|---|---|---|---|---|
-| 14085 | 61 | 26 | 83184 | 1255 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
-| 3491 | 88 | 23 | 497 | 6 | 15 | 2026-11-14 fokus-politik | Weltmeister Berthold: Querdenker als AfD-Bundespräsident? | AfD schickt Berthold ins Rennen |
+| 14085 | 61 | 26 | 83188 | 1255 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
+| 3494 | 88 | 23 | 497 | 6 | 15 | 2026-11-14 fokus-politik | Weltmeister Berthold: Querdenker als AfD-Bundespräsident? | AfD schickt Berthold ins Rennen |
 | 2895 | 48 | 7 | 9877 | 131 | 14 | 2026-11-14 abend | Staatsakt für Aiwanger: Warum reichte die Frauenkirche nicht? | Bayern nimmt Abschied von Aiwanger |
 | 2024 | 15 | 7 | 3244 | 128 | 90 | 2026-11-14 fokus-prime | Orbáns Ex-Minister: 17 Millionen im Wald vergraben – woher? | Millionen bei Orbáns Ex-Minister |
 | 1626 | 3 | 1 | 3 | 0 | 1 | 2026-11-15 fokus-frueh | SpaceX Starship aus dem All gefangen: Was lief trotzdem schief? | SpaceX fängt Starship aus dem All |
-| 1488 | 11 | 5 | 688 | 4 | 4 | 2026-12-27 fokus-frueh | Rakete über Finnland abgeschossen: Testet Russland die Nato? | Rakete über Finnland abgeschossen |
+| 1493 | 11 | 5 | 699 | 5 | 5 | 2026-12-27 fokus-frueh | Rakete über Finnland abgeschossen: Testet Russland die Nato? | Rakete über Finnland abgeschossen |
+| 1444 | 5 | 6 | 570 | 14 | 3 | 2026-12-27 fokus-prime | Selenskyj trifft Russlands Raketenwerk: Wie antwortet Moskau jetzt? | Ukraine trifft Russland mit eigenen Raketen |
 | 1381 | 1 | 1 | 640 | 2 | 3 | 2026-11-15 mittag | Sabalenka-Eklat: Galt ihr Wutausbruch wirklich nicht Switolina? | Sabalenka entschuldigt sich |
-| 1375 | 4 | 2 | 338 | 4 | 2 | 2026-12-27 fokus-prime | Selenskyj trifft Russlands Raketenwerk: Wie antwortet Moskau jetzt? | Ukraine trifft Russland mit eigenen Raketen |
 | 1329 | 9 | 16 | 436 | 2 | 6 | 2026-11-13 fokus-prime | Merz will an den Ukraine-Tisch: Wer spricht jetzt für Europa? | Merz will an den Ukraine-Tisch |
 | 1252 | 10 | 18 | 18 | 0 | 1 | 2026-11-13 nacht | Klopp beendet Nmechas Kronen-Jubel: Jubelt er beim BVB weiter? | Klopp beendet Nmechas Kronen-Jubel |
-| 1218 | 5 | 17 | 284 | 2 | 3 | 2026-12-27 mittag | Netanjahu gegen Eisenkot: Droht Israel jetzt ein Bürgerkrieg? | Netanjahu mobilisiert gegen Eisenkot |
+| 1218 | 5 | 17 | 286 | 2 | 3 | 2026-12-27 mittag | Netanjahu gegen Eisenkot: Droht Israel jetzt ein Bürgerkrieg? | Netanjahu mobilisiert gegen Eisenkot |
+| 1202 | 12 | 7 | 8 | 0 | 1 | 2026-12-27 fokus-politik | Israel tötet Hisbollah-General: Droht jetzt der nächste Krieg? | Israel tötet Hisbollah-General |
 | 1191 | 8 | 9 | 7 | 0 | 1 | 2026-11-14 vormittag | Emde-Streit: Linke-Chef bittet um Geduld – wie lange noch? | Linke-Chef verteidigt Emde-Verfahren |
-| 1166 | 12 | 3 | 1 | 0 | 0 | 2026-12-27 fokus-politik | Israel tötet Hisbollah-General: Droht jetzt der nächste Krieg? | Israel tötet Hisbollah-General |
 | 1160 | 3 | 1 | 1 | 0 | 1 | 2026-11-14 fokus-frueh | USA stoppen alle Flüge: Legt veraltete Technik alles lahm? | USA stoppen alle Flüge |
-| 1154 | 3 | 7 | 318 | 2 | 2 | 2026-12-27 nachmittag | Trump droht Kuba: Greifen die USA jetzt wirklich an? | Trump erhöht den Druck auf Kuba |
+| 1158 | 3 | 7 | 343 | 2 | 4 | 2026-12-27 nachmittag | Trump droht Kuba: Greifen die USA jetzt wirklich an? | Trump erhöht den Druck auf Kuba |
 | 1120 | 15 | 8 | 263 | 2 | 1 | 2026-11-16 nachmittag | Merz unter Druck: Kommt die Stromsteuer-Senkung jetzt doch? | Merz: Stromsteuer-Senkung doch? |
-| 894 | 6 | 3 | 1599 | 31 | 29 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
-| 666 | 1 | 3 | 298 | 1 | 3 | 2026-12-27 abend | AfD-Verbot: Grüne planen Gewissensabstimmung – macht die Union mit? | Grüne planen AfD-Abstimmung |
+| 924 | 7 | 3 | 1619 | 32 | 29 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
+| 786 | 4 | 1 | 36 | 0 | 0 | 2026-12-28 fokus-frueh | Serbien wählt Studenten-Kandidat: Ist Vučićs Ära jetzt vorbei? | Serbien wählt Saičić zum Präsidenten |
+| 704 | 1 | 6 | 375 | 3 | 3 | 2026-12-27 abend | AfD-Verbot: Grüne planen Gewissensabstimmung – macht die Union mit? | Grüne planen AfD-Abstimmung |
 | 627 | 0 | 1 | 160 | 0 | 1 | 2026-11-15 nachmittag | Microsoft-Störung: 15 Verletzte im Phantasialand – wie geht das? | Microsoft-Störung: Chlor-Panne im Park |
 | 397 | 5 | 6 | 878 | 1 | 12 | 2026-11-14 nachmittag | Selenskyj: USA bieten Nato gegen Donbass – tauscht Kiew Land? | USA: Nato-Beitritt gegen Donbass |
-| 383 | 1 | 1 | 268 | 2 | 4 | 2026-11-13 fokus-politik | BVB beendet Rheinmetall-Deal: Haben die Fans gewonnen? | BVB beendet Rheinmetall-Deal |
 | 376 | 1 | 1 | 199 | 0 | 1 | 2026-11-16 mittag | Amazon verliert 40 Satelliten: Kann Bezos Musk noch einholen? | Amazon verliert 40 Satelliten |
 | 364 | 4 | 5 | 395 | 0 | 1 | 2026-11-15 fokus-politik | Reichelt-Anschlag: Bekennerschreiben aufgetaucht – ist es echt? | Reichelt-Anschlag: Bekennerschreiben |
 | 325 | 1 | 1 | 49 | 0 | 1 | 2026-11-14 morgen | Tanker rammt Kreuzfahrtschiff: „Wie auf der Titanic“ | Tanker rammt Kreuzfahrtschiff |
 | 303 | 3 | 3 | 6 | 0 | 1 | 2026-11-14 fokus-geld | Microsoft schaltet sich selbst ab: Wie abhängig ist Ihr Büro? | Microsoft-Update stoppt Outlook, Teams |
-| 286 | 1 | 3 | 30 | 0 | 2 | 2026-11-15 morgen | Frührente: Abschläge rauf – wer früher geht, verliert mehr Rente | Frührente: Höhere Abschläge geplant |
+| 287 | 1 | 3 | 30 | 0 | 2 | 2026-11-15 morgen | Frührente: Abschläge rauf – wer früher geht, verliert mehr Rente | Frührente: Höhere Abschläge geplant |
 | 271 | 3 | 5 | 376 | 1 | 2 | 2026-11-16 fokus-politik | Dobrindts Ruanda-Plan: Abschiebezentrum ab 2027 – stoppt ihn die SPD? | Dobrindts Ruanda-Plan: SPD bremst |
 | 253 | 0 | 1 | 431 | 7 | 3 | 2026-11-14 fokus-pause | Trump trifft Putin und Xi: Entscheiden sie jetzt ohne Europa? | Trump trifft Putin und Xi in China |
 | 247 | 2 | 3 | 237 | 0 | 1 | 2026-11-15 fokus-prime | Babiš gegen den Rundfunk: 200.000 in Prag – kommt Staatsfernsehen? | Babiš gegen den Rundfunk |
