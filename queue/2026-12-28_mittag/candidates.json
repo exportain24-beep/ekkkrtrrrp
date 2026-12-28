@@ -1,0 +1,1826 @@
+{
+ "slot": {
+  "id": "mittag",
+  "format": "single",
+  "time": "12:00",
+  "label": "am Mittag",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Der eine meistberichtete Aufreger des Mittags – bevorzugt Wirtschaft, Preise, Jobs, Technologie mit Wirkung auf die Menschen in DACH.",
+  "pillars": [
+   "WIRTSCHAFT",
+   "TECHNOLOGIE",
+   "POLITIK",
+   "WELT"
+  ],
+  "notify_subscribers": true
+ },
+ "slot_time": "2026-12-28T12:00:00+01:00",
+ "date_text": "Montag, 28. Dezember 2026",
+ "already_published": [
+  "Selenskyj warnt vor Großangriff",
+  "Rakete über Finnland abgeschossen",
+  "Netanjahu mobilisiert gegen Eisenkot",
+  "Trump erhöht den Druck auf Kuba",
+  "Grüne planen AfD-Abstimmung",
+  "Israel tötet Hisbollah-General",
+  "Ukraine trifft Russland mit eigenen Raketen",
+  "Serbien wählt Saičić zum Präsidenten"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 20.88,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "NZZ",
+    "DER STANDARD",
+    "WELT",
+    "n-tv",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:19:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt",
+     "summary": "In Leverkusen ist ein Mehrfamilienhaus teilweise eingestürzt. Die Feuerwehr geht von elf Vermissten aus. Vor dem Einsturz wurden der Polizei Explosionsgeräusche gemeldet.",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+     "image": "https://images.tagesschau.de/image/87a8c447-fb60-4847-8ae0-955d146226b0/AAABortWvJU/AAABnSSvrFg/16x9-big/hauseinsturz-rettungskraefte-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T09:19:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wohnhaus in Leverkusen eingestürzt - Elf Vermisste",
+     "summary": "Ein mehrstöckiges Wohnhaus in Leverkusen ist eingestürzt. Elf Menschen werden nach Angaben der Feuerwehr vermisst.",
+     "link": "https://www.zdfheute.de/video/leverkusen-hauseinsturz-video-102.html",
+     "image": "https://www.zdfheute.de/assets/leverkusen-hauseinsturz-100~384x216?cb=1798440521057",
+     "aggregator": false,
+     "published": "2026-12-28T06:48:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Hauseinsturz in Leverkusen: Toter in Trümmern gefunden",
+     "summary": "In Leverkusen ist am frühen Morgen ein Mehrfamilienhaus eingestürzt. Laut NRW-Innenminister Reul wurde ein Toter in den Trümmern gefunden. Die Helfer suchen weiter nach Vermissten.",
+     "link": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html",
+     "image": "https://www.zdfheute.de/assets/wohnhaus-in-leverkusen-eingestuerzt-100~384x216?cb=1798444655280",
+     "aggregator": false,
+     "published": "2026-12-28T08:05:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nordrhein-Westfalen - Vierstöckiges Haus in Leverkusen eingestürzt - Reul: Ein Toter geborgen",
+     "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Einsatzkräfte in den Trümmern nach Vermissten. Nordrhein-Westfalens Innenminister Reul sagte, ein Toter sei geborgen worden. Mehrere Menschen seien gerettet worden.",
+     "link": "https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-reul-ein-toter-geborgen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/b2/63/fa/78/b263fa78-33ca-43b8-9399-8770f993e116/leverkusen-haus-einsturz-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Nordrhein-Westfalen – Wohnhaus stürzt in Leverkusen ein – eine tote Person geborgen",
+     "summary": "In der Nacht ist in Leverkusen ein Mehrfamilienhaus eingestürzt. Mehrere Menschen werden noch vermisst.",
+     "link": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-stuerzt-in-leverkusen-ein-eine-tote-person-geborgen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/c33efe.webp",
+     "aggregator": false,
+     "published": "2026-12-28T08:36:45+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Leverkusen: Mehrfamilienhaus eingestürzt – Suche nach Vermissten läuft",
+     "summary": "Am frühen Montagmorgen ist ein vierstöckiges Mehrfamilienhaus in Leverkusen eingestürzt. Die Einsatzkräfte suchen unter Hochdruck nach mehreren Vermissten, die unter den Trümmern begraben sein könnten.",
+     "link": "https://www.spiegel.de/panorama/leverkusen-mehrfamilienhaus-eingestuerzt-suche-nach-vermissten-laeuft-a-9a1ee6f0-0b78-4d13-a98e-23dd7d4d6fbc#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/eefe0145-ce0a-46b7-a111-53af49d950fd_w520_r2.08_fpx45_fpy51.15.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:09:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Leverkusen: Mehrfamilienhaus eingestürzt – Großeinsatz läuft",
+     "summary": "Die Feuerwehr sucht in einem eingestürzten Wohnhaus in Leverkusen nach verschütteten Menschen. Derzeit gehen die Einsatzkräfte von elf Vermissten aus. Eine Person konnte bereits gerettet werden.",
+     "link": "https://www.spiegel.de/panorama/leverkusen-mehrfamilienhaus-eingestuerzt-grosseinsatz-laeuft-a-17d16d42-1dfc-4e87-8e5c-16959c96ab22#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/f168b832-5563-46ce-b9c3-a091520bbeff_w520_r2.08_fpx41.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T05:43:00+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Wohnhaus in Leverkusen eingestürzt – eine Person tot in den Trümmern gefunden",
+     "summary": "In der westdeutschen Stadt ist am frühen Morgen ein Mehrfamilienhaus eingestürzt. Die Feuerwehr sucht in den Trümmern nach Überlebenden.",
+     "link": "https://www.nzz.ch/panorama/wohnhaus-in-leverkusen-eingestuerzt-evakuierungen-laufen-ld.10102505",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/28/b455017f-08d0-44c6-a9b2-411f397206b7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3668,3668,x916,y0",
+     "aggregator": false,
+     "published": "2026-12-28T09:09:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 18.06,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "summary": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+     "image": "https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T07:54:52+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "summary": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+     "image": "https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T07:54:52+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "summary": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+     "image": "https://images.tagesschau.de/image/111b78e7-3422-40fa-912b-8ad5110bea53/AAABoruUjGw/AAABnSSvrFg/16x9-big/montage-marder-apc-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T07:54:52+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Anfrage der Linken - Deutsche Rüstungsexporte erreichen 2026 Rekordwert",
+     "summary": "Die Bundesregierung hat in diesem Jahr Rüstungsexporte im Umfang von mehr als 20 Milliarden Euro genehmigt.",
+     "link": "https://www.deutschlandfunk.de/deutsche-ruestungsexporte-erreichen-2026-rekordwert-100.html",
+     "image": "https://bilder.deutschlandfunk.de/2f/0f/50/0a/2f0f500a-41ed-4885-a705-1d35a7f09f10/deutsche-ruestungsexporte-tuerkei-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Deutsche Rüstungsexporte übersteigen Wert von 20 Milliarden Euro – neuer Rekord",
+     "summary": "Deutschland hat 2026 so Waffenausfuhren im Wert von mindestens 20,71 Milliarden Euro genehmigt. Besonders ein Land sticht heraus. Außenminister Wadephul sieht die Rüstungsbranche als »Teil einer klug verstandenen Außenpolitik«.",
+     "link": "https://www.spiegel.de/politik/deutschland/deutsche-ruestungsexporte-uebersteigen-wert-von-20-milliarden-euro-neuer-rekord-a-0ed4a5b6-2a98-469c-b21b-5645d2fc5e4b#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/6cc5e6ca-d9bc-43de-9705-bc31831e3d9a_w520_r2.08_fpx38_fpy54.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:58:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wirtschaftsrisiko: Die Folgen des Klimawandels kosten Deutschland in diesem Jahr 20 Milliarden Euro",
+     "summary": "Hitze, Niedrigwasser, Waldbrände und Energiepreise haben 2026 so hohe Kosten verursacht wie noch nie. Das Handelsblatt Research Institute zeigt mit exklusiven Berechnungen die Auswirkungen.",
+     "link": "https://www.handelsblatt.com/unternehmen/energie/klima-klimawandel-kostet-deutschland-in-diesem-jahr-20-milliarden-euro/100271028.html",
+     "image": "https://images.handelsblatt.com/yFZAdwCgqotZ/cover/900/506/0/0/314/313/0.5/0.5/koeln.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:05:36+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekord von 20 Milliarden Euro",
+     "summary": "Die Bundesregierung genehmigt Rüstungsexporte für über 20 Milliarden Euro – ein historischer Höchstwert. Wer die Waffen erhält.",
+     "link": "https://www.wiwo.de/politik/deutschland/waffenlieferungen-20-milliarden-deutsche-ruestungsexporte-erreichen-rekordwert/100280500.html",
+     "image": "https://images.wiwo.de/DNxnW7mss-Nm/cover/900/506/0/0/107/107/0.5/0.5/friedrich-merz.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:47:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Von AI-Slopocalypse bis Mikropenis: Die Gurken-Awards 2026",
+     "summary": "Mit \"GTA 6\" gab es das größte Spiel aller Zeiten, und zugleich so viele Games-Veröffentlichungen wie nie zuvor. Auch zum Fremdschämen gab es jede Menge Anlässe",
+     "link": "https://www.derstandard.at/story/3000000354528/von-ai-slopocalypse-bis-mikropenis-die-gurken-awards-2026?ref=rss",
+     "image": "https://i.ds.at/ZDme-Q/rs:fill:150:0/plain/lido-images/2026/09/16/74328ccb-895b-458d-a578-a547eef1ed9b.png",
+     "aggregator": false,
+     "published": "2026-12-27T05:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 16.41,
+   "outlets": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "Golem"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:06:16+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz mit Merz und Klingbeil",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) und Vizekanzler Lars Klingbeil (SPD) zum Abschluss des G20-Gipfels",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-mit-merz-und-klingbeil-5255262-100~384x216?cb=1797376705210",
+     "aggregator": false,
+     "published": "2026-12-15T21:40:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+     "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80301288_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Trump empfängt Eisenkot: Rückendeckung und hohe Erwartungen",
+     "summary": "Es war das erste, mit Spannung erwartete Treffen von US-Präsident Donald Trump mit Israels neuem Regierungschef Gadi Eisenkot. Ein Thema: der Konflikt mit dem Iran.",
+     "link": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80282630_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-23T10:44:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
+     "summary": "Die Klatsche bei den US-Wahlen zum Kongress hatte US-Präsident Trump zunächst zu etwas mehr Zurückhaltung veranlasst. Die Mäßigung hat jetzt ein Ende, wie die jüngste Attacke gegen die Fed zeigt.",
+     "link": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/4ffa943a-652a-4b34-8e4e-94ce9ad743be_w520_r2.08_fpx38.67_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:31:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nvidia-Skandal: Donald Trump verzichtet auf Veto – schärfere Exportregeln ab 2027",
+     "summary": "Der US-Präsident lehnt das Exportkontrollgesetz über KI-Chips ab und will es nicht unterschreiben. Weil Donald Trump zugleich auf ein Veto verzichtet, tritt das Gesetz am 1. Januar in Kraft. China hat bereits Gegenmaßnahmen angedroht.",
+     "link": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/7db0332a-370e-425b-b20a-723a9c50fa7b_w520_r2.08_fpx33.32_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T23:24:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Angriff auf Kuba: Donald Trump meldet US-Angriff auf Kuba",
+     "summary": "Der US-Präsident hat einen Angriff auf Militäreinrichtungen im Hafen von Havanna gemeldet. Ziel sei gewesen, das Drohnen- und Raketenprogramm Kubas zu zerschlagen.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/us-militaer-hat-laut-donald-trump-kuba-angegriffen",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/imago0891258363h-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-28T09:06:16+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Angriff auf Kuba: Donald Trump meldet US-Angriff auf Kuba",
+     "summary": "Der US-Präsident hat einen Angriff auf Militäreinrichtungen im Hafen von Havanna gemeldet. Ziel sei gewesen, das Drohnen- und Raketenprogramm Kubas zu zerschlagen.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/us-militaer-hat-laut-donald-trump-kuba-angegriffen",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/imago0891258363h-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-28T09:06:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 15.86,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "Handelsblatt",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Saicic gewinnt Präsidentschaftswahl in Serbien",
+     "summary": "Saicic gewinnt Präsidentschaftswahl in Serbien",
+     "link": "https://www.tagesschau.de/video/video-1707454.html",
+     "image": "https://images.tagesschau.de/image/848f7621-3619-4bdc-9da4-02edb8952c63/AAABorr1rSI/AAABnSSvrFg/16x9-big/sendungsbild-1848666.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:44:11+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
+     "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+     "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T02:05:24+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
+     "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+     "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T02:05:24+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Serbien: Studenten-Kandidat Saicic gewinnt Präsidentschaftswahl",
+     "summary": "Vom Chemielabor in den Präsidentenpalast: Radomir Saicic gewinnt Serbiens Präsidentenwahl deutlich. Doch für die von Studenten getragene Protestbewegung beginnt die eigentliche Bewährungsprobe erst mit dem Regieren.",
+     "link": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80302294_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:27:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
+     "summary": "In Serbien hat der Kandidat der Studentenliste, Saičić, die Präsidentschaftswahl gewonnen. Wie die Wahlkommission in Belgrad mitteilte, sind inzwischen fast alle Stimmen ausgezählt. Saičić erhielt demnach knapp 85 Prozent.",
+     "link": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-116.html",
+     "image": "https://bilder.deutschlandfunk.de/c8/7c/57/05/c87c5705-23bf-4c78-9111-00b24a0f6916/saicic-serbien-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
+     "summary": "Der Favorit Saicic soll 83.7 Prozent der Stimmen erhalten haben. Aufgestellt hatte ihn die Studentenbewegung.",
+     "link": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
+     "image": "https://www.srf.ch/static/cms/images//320ws/33215b.webp",
+     "aggregator": false,
+     "published": "2026-12-27T22:09:59+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Serbien: Radomir Saičić gewinnt Präsidentschaftswahl nach Machtwechsel",
+     "summary": "In Serbien festigt sich der Machtwechsel: Nach dem Erfolg der Studentenliste bei den Parlamentswahlen im Oktober hat ihr Kandidat Radomir Saičić nun auch die Präsidentschaftswahl für sich entschieden.",
+     "link": "https://www.spiegel.de/ausland/wahl-in-serbien-radomir-saicic-wird-neuer-praesident-a-084734a0-cd50-498f-b938-c8d7cb1c8a4d#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/6a649f7c-066b-4b3f-a244-1372dd4de69a_w520_r2.08_fpx30_fpy45.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:16:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Klarer Wahlsieger: Machtwechsel in Serbien geht weiter: Saicic wird Präsident",
+     "summary": "Das vorläufige Ergebnis ist eindeutig: Der Chemieprofessor und Kandidat der Studentenbewegung, Saicic, gewinnt die Präsidentenwahl. Doch der Machtwechsel in Serbien ist noch nicht abgeschlossen.",
+     "link": "https://www.handelsblatt.com/politik/international/klarer-wahlsieger-machtwechsel-in-serbien-geht-weiter-saicic-wird-praesident/100280472.html",
+     "image": "https://images.handelsblatt.com/Q0VjXodXif-Y/cover/900/506/0/0/107/106/0.5/0.5/serbien-waehlt-neuen-praesidenten.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:31:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 15.16,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Handelsblatt",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch",
+     "summary": "Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es Ausschreitungen.",
+     "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
+     "image": "https://images.tagesschau.de/image/f9610261-e83f-4a07-adb4-3e94b6c8a97c/AAABorq0TdU/AAABnSSvrFg/16x9-big/bangladesch-252.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:54:08+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Ausschreitungen vor Rückkehr von Ex-Premier Hasina nach Bangladesch",
+     "summary": "Bangladeschs Ex-Regierungschefin Hasina will heute aus dem Exil in Indien in ihr Heimatland zurückkehren - obwohl sie dort wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt ist. Vor ihrer erwarteten Ankunft gab es Ausschreitungen.",
+     "link": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
+     "image": "https://images.tagesschau.de/image/f9610261-e83f-4a07-adb4-3e94b6c8a97c/AAABorq0TdU/AAABnSSvrFg/16x9-big/bangladesch-252.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:54:08+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Proteste vor Rückkehr von Ex-Regierungschefin Hasina nach Bangladesch",
+     "summary": "Trotz eines Todesurteils will Bangladeschs gestürzte Regierungschefin Sheikh Hasina aus dem indischen Exil zurückkehren. Tausende ihrer Anhänger demonstrieren. Die Behörden verstärken die Sicherheitsvorkehrungen.",
+     "link": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80297122_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-26T13:42:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Asien - Frühere Regierungschefin von Bangladesch an Rückkehr in ihr Heimatland gehindert",
+     "summary": "Die frühere Ministerpräsidentin von Bangladesch, Hasina, ist an der Rückkehr in ihr Heimatland gehindert worden.",
+     "link": "https://www.deutschlandfunk.de/fruehere-regierungschefin-von-bangladesch-an-rueckkehr-in-ihr-heimatland-gehindert-100.html",
+     "image": "https://bilder.deutschlandfunk.de/e0/60/3f/21/e0603f21-784a-4ec6-9e85-15a5dbd40136/grenze-indien-bangladesch-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bangladesch: Ex-Regierungschefin Sheikh Hasina scheitert mit Rückkehr in Heimatland",
+     "summary": "In Bangladesch droht Sheikh Hasina die Todesstrafe. Dennoch will die frühere Regierungschefin aus dem indischen Exil zurück in ihre Heimat. Mit ihrem Vorhaben ist sie an der Grenze vorerst gescheitert.",
+     "link": "https://www.spiegel.de/ausland/bangladesch-ex-regierungschefin-sheikh-hasina-scheitert-mit-rueckkehr-in-heimatland-a-b58db175-6751-49ab-a21c-9abebf1a41db#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b21b686a-d5c5-4abc-b645-391302c4be07_w520_r2.08_fpx47.33_fpy45.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:04:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ex-Premierministerin: Bangladesch verweigert ehemaliger Premierministerin Sheikh Hasina die Rückkehr",
+     "summary": "Nach ihrer Flucht nach Indien steht Sheikh Hasina an der Grenze zu Bangladesch – doch die Rückkehr bleibt ihr verwehrt. Sie will es erneut versuchen.",
+     "link": "https://www.handelsblatt.com/politik/international/ex-premier-bangladesch-verweigert-sheikh-hasina-die-rueckkehr/100280574.html",
+     "image": "https://images.handelsblatt.com/Ht2D66jwNvkO/cover/900/506/0/0/247/247/0.5/0.5/bangladeshs-ousted-prime-minister-sheikh-hasina-who-said-that-she-was-turned-back-while-attempting.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:03:06+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Sheikh Hasina mobilisiert Bangladesh: Grenzübertritt oder Bluff?",
+     "summary": "Die ehemalige Premierministerin von Bangladesh will am Montag aus dem indischen Exil in ihr Heimatland zurückkehren. Die Ankündigung sorgt für Proteste ihrer Anhänger und Gegner. Kommt sie diesmal wirklich?",
+     "link": "https://www.nzz.ch/international/sheikh-hasina-vor-der-heimkehr-bluff-oder-neuer-politischer-aufbruch-ld.10101987",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/27/d64a3dc6-e408-4847-a2eb-6405adb4c328.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5061,5061,x1060,y0",
+     "aggregator": false,
+     "published": "2026-12-28T04:31:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 13.36,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:15:12+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Angriffskrieg - 3 Tote durch russische Angriffe in Saporischschja in der Südukraine",
+     "summary": "In der südukrainischen Stadt Saporischschja sind durch neue Angriffe der russischen Armee drei Menschen getötet worden.",
+     "link": "https://www.deutschlandfunk.de/3-tote-durch-russische-angriffe-in-saporischschja-in-der-suedukraine-100.html",
+     "image": "https://bilder.deutschlandfunk.de/0a/4f/ec/c5/0a4fecc5-7088-4ae2-8cc3-b628c78ace99/kiew-angriff-russischer-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Tote bei neuen russischen Drohnenangriffen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452177/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T04:15:20+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Vor Auftritt von Rapper – Über 20 Tote bei Gedränge vor Konzert in Kamerun",
+     "summary": "Bei einem Gedränge in Kameruns Hauptstadt Jaunde sind mindestens 21 Menschen ums Leben gekommen.",
+     "link": "https://www.srf.ch/news/international/vor-auftritt-von-rapper-ueber-20-tote-bei-gedraenge-vor-konzert-in-kamerun",
+     "image": "https://www.srf.ch/static/cms/images//320ws/f48c654.webp",
+     "aggregator": false,
+     "published": "2026-12-27T15:06:14+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Sieben Tote bei russischen Drohnenangriffen in der Ukraine",
+     "summary": "Selenskyj warnte am Sonntag vor massiven russischen Angriffen vor Neujahr. Nach dem Ende der Weihnachtswaffenruhe meldeten beide Seiten wieder Angriffe",
+     "link": "https://www.derstandard.at/jetzt/livebericht/3000000356010/sieben-tote-bei-russischen-drohnenangriffen-in-der-ukraine?ref=rss",
+     "image": "https://i.ds.at/XyyiQA/rs:fill:150:0/plain/lido-images/2026/12/28/dbe66f90-1691-4927-8b87-6c6206d71062.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T05:13:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 12.36,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt",
+     "summary": "Nach erneuten Ausschreitungen in Tel Aviv verurteilen Premierminister Eisenkot und Staatspräsident Herzog die Gewalt. Der Nationale Sicherheitsrat prüft Maßnahmen, besonders gegen Angriffe auf arabische Israelis.",
+     "link": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html",
+     "image": "https://images.tagesschau.de/image/5ff340e4-c77e-4827-ae0f-e333f7d03157/AAABori1qnM/AAABnSSvrFg/16x9-big/proteste-israel-198.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T18:14:03+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "image": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T16:43:58+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Proteste in Tel Aviv: Mehr als 120 Verletzte",
+     "summary": "Bei Protesten in Tel Aviv kam es am Samstagabend zu Ausschreitungen. Mehr als 120 Menschen wurden verletzt, darunter mehr als 30 Polizisten.",
+     "link": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html",
+     "image": "https://www.zdfheute.de/assets/feuer-bei-demos-israel-100~384x216?cb=1798391786746",
+     "aggregator": false,
+     "published": "2026-12-27T16:42:32+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ausschreitungen in Israel bei Demo gegen Regierung Eisenkot",
+     "summary": "Die Proteste gegen die neue Regierung in Israel sind erneut eskaliert. Nun kündigt Regierungschef Eisenkot ein entschiedenes Vorgehen gegen Gewalttäter an.",
+     "link": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html",
+     "image": "https://www.zdfheute.de/assets/israel-protest-tel-aviv-100~384x216?cb=1798318028904",
+     "aggregator": false,
+     "published": "2026-12-27T15:32:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
+     "summary": "In Israel ist es bei Kundgebungen gegen die Regierung von Premier Eisenkot erneut zu Ausschreitungen gekommen. Ex-Ministerpräsident Netanjahu bekräftigte, die Proteste würden bis zum Sturz der Regierung fortgesetzt.",
+     "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80299321_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T10:59:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
+     "summary": "Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen Spektrums seien aufgerufen, verantwortungsvoll zu handeln.",
+     "link": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-112.html",
+     "image": "https://bilder.deutschlandfunk.de/f7/3f/91/3f/f73f913f-46ec-4d50-a75e-e87f56b8b525/telavviv-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Israel: Netanjahu ruft zum Sturz der Regierung auf - Schwere Ausschreitungen in Tel Aviv",
+     "summary": "Israel: Netanjahu ruft zum Sturz der Regierung auf - Schwere Ausschreitungen in Tel Aviv WELT Eisenkot reagiert auf Gewalt bei Protesten WEB.DE Sicherheitsrat Israels berät: Eisenkot und Herzog verurteilen Gewalt tagesschau.de Gewaltsame Proteste gegen neue Regierung: Israel an der Schwelle zum Bürgerkrieg Der Tagesspiegel Israel: Warum der Hass mit der neuen Regierung nicht einfach verschwinden wird Spiegel",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZG8waUFfeVdkcnFKRkN1eVQzQnppSmtGRjg2QlZROHVaU3dQVFNjVk1zOVJWYWRldkxGNUdmZ3V2RnJwOXR3aWRyOF9aTnlRUWpGSFFNVGNqQm1CLXljdzE3cGJjYU9rX3E5R3RnejFpR3hFMjhUc1RqMjc5aHhCN1JsdzBVa3hvYm9QbUR1b2kyWmJFdXJRcWZwNlZMekNyQlEteU5sRzRZaFBlb25lc0xQMkxtZzlzZ3k5QS00ZFphakdMdnYxNXViZVczcEVVX0o3Rm5uVU45QlotZThSZ1U0MF9Lb0lNM1lOYXB4WQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T07:34:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 11.26,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "Handelsblatt",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Mutmaßlicher Schmuggel von Nvidia-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
+     "summary": "Im Zusammenhang mit der Spionage-Affäre beim US-Konzern Nvidia ist in Singapur Anklage gegen sieben Unternehmen erhoben worden.",
+     "link": "https://www.deutschlandfunk.de/singapur-klagt-cloud-anbieter-megaspeed-an-100.html",
+     "image": "https://bilder.deutschlandfunk.de/4c/29/f4/ab/4c29f4ab-d35b-469a-bc7a-0ab310e0aef9/megaspeed-nvidia-chiphersteller-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+     "summary": "",
+     "link": "https://orf.at/stories/3452184/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T06:12:40+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Schmuggel: Singapur erhebt Anklage gegen Megaspeed wegen Nvidia-Chips",
+     "summary": "Der Firma wird vorgeworfen, beim Schmuggel von hochmodernen Nvidia-Chips nach China geholfen zu haben. Im Falle einer Verurteilung droht Megaspeed eine Geldstrafe.",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/schmuggel-singapur-erhebt-anklage-gegen-megaspeed-wegen-nvidia-chips/100280532.html",
+     "image": "https://images.handelsblatt.com/uDDThYJwOTGX/cover/900/506/0/0/270/269/0.5/0.5/files-the-logo-of-data-center-company-megaspeed-international-is-pictured-at-its-office-in-the-oce.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T05:35:02+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
+     "summary": "Grund soll der mutmaßliche Schmuggel von KI-Chips nach China sein",
+     "link": "https://www.derstandard.at/story/3000000356054/singapur-klagt-fr252heren-nvidia-kunden-megaspeed-an?ref=rss",
+     "image": "https://i.ds.at/ykeYtg/rs:fill:150:0/plain/lido-images/2026/12/28/9938de3f-7210-4de9-9e81-03351a4edfbd.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:01:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 11.06,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Süddeutsche",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Skispringen - Vierschanzentournee startet in Oberstdorf - erstmals auch komplett für Frauen",
+     "summary": "Im Skispringen beginnt heute im bayerischen Oberstdorf die 75. Vierschanzentournee.",
+     "link": "https://www.deutschlandfunk.de/vierschanzentournee-startet-in-oberstdorf-erstmals-auch-komplett-fuer-frauen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/40/2c/ea/36/402cea36-e76b-4838-afaf-88abb4c9968a/reisch-skispringen-hinzenbach-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee für Frauen im Skispringen: Eva Ganster über langen Weg zur Gleichberechtigung",
+     "summary": "Als Mädchen durfte Eva Ganster zunächst nicht einmal von einer Schneeschanze springen. Vor der ersten Vierschanzentournee der Frauen erzählt die frühere Skispringerin, wie sie sich ihren Platz erkämpfte.",
+     "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-fuer-frauen-im-skispringen-eva-ganster-ueber-langen-weg-zur-gleichberechtigung-a-e6e8b47b-cfae-4c3b-8b4d-d8e0c1ac1373#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/60914dd4-6724-401e-964c-cb0453db7f61_w520_r2.08_fpx45_fpy48.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:06:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee: Format, Preisgeld, Favoriten: So startet die erste Tournee der Frauen",
+     "summary": "Nach Jahren des Ringens, des Werbens und der Enttäuschungen findet erstmals die Vierschanzentournee der Frauen statt. Die wichtigsten Fragen und Antworten zur Premiere.",
+     "link": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-frauen-premiere-prevc-li.3597504",
+     "image": "https://www.sueddeutsche.de/2026/12/21/628635ef-d436-4ae1-81cf-2753ddf0448a.jpg?rect=443%2C0%2C3557%2C2668&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-28T07:48:12+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Frauen lange diskriminiert: Medizinischer Quatsch wird bei der Tournee endlich getilgt",
+     "summary": "Zum 75. Mal dürfen die Männer bereits die Vierschanzentournee springen, die Frauen steigen nach langem Kampf erstmals rund um den Jahreswechsel auf die Schanzen zwischen Oberstdorf und Bischofshofen. Generationen vor ihnen kämpfen gegen Lügen von Funktionären.",
+     "link": "https://www.n-tv.de/sport/Medizinischer-Quatsch-wird-bei-der-Tournee-endlich-getilgt-id31681047.html",
+     "image": "https://www.n-tv.de/img/31681049/1798365328/Img_4_3/250/637694287.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T17:36:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 10.34,
+   "outlets": [
+    "tagesschau",
+    "ORF",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T06:48:16+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
+     "summary": "Trump will Gesetz zur Kontrolle von KI-Chip-Exporten nicht unterzeichnen",
+     "link": "https://www.tagesschau.de/video/video-1707458.html",
+     "image": "https://images.tagesschau.de/image/ca0ba893-b964-4fe4-93d1-680cd22c4a00/AAABorr5XJ8/AAABnSSvrFg/16x9-big/sendungsbild-1848668.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:47:32+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Trump will Gesetz zu Chipexporten doch nicht unterzeichnen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452172/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-27T22:29:06+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen und warnt vor drittem Weltkrieg",
+     "summary": "Gleichzeitig bezeichnete der US-Präsident den wichtigen Chipproduzenten Taiwan als Teil Chinas, was in Taipeh für Irritationen sorgte",
+     "link": "https://www.derstandard.at/story/3000000356027/trump-will-gesetz-zu-chip-exporten-doch-nicht-unterzeichnen-und-warnt-vor-drittem-weltkrieg?ref=rss",
+     "image": "https://i.ds.at/hbbhuQ/rs:fill:150:0/plain/lido-images/2026/12/28/17ceaaba-b4ef-495e-90f6-2406048872ca.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:48:16+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Es tritt wohl trotzdem in Kraft: Trump will Gesetz für schärfere Chip-Exportkontrollen doch nicht unterzeichnen",
+     "summary": "Donald Trump spricht sich aus Sorge vor einer schlechteren Beziehung zu China gegen schärfere Exportkontrollen aus, wollte aber trotzdem ein entsprechendes Gesetz unterzeichnen. Nun hat der US-Präsident es sich zwar wieder anders überlegt, das Vorhaben wird aber offenbar dennoch bald in Kraft treten.",
+     "link": "https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html",
+     "image": "https://www.n-tv.de/img/31681906/1798415310/Img_4_3/250/imago0369721014h.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T22:49:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 10.13,
+   "outlets": [
+    "tagesschau Ausland",
+    "SRF News",
+    "NZZ",
+    "heise online"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T05:33:47+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+     "summary": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+     "link": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "image": "https://images.tagesschau.de/image/ffca76a4-61b9-4a54-bf3d-5b8a9e8a1099/AAABoqhLJfs/AAABnSSvrFg/16x9-big/smart-glasses-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-24T14:16:26+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
+     "summary": "Verantwortlich ist nicht nur, wer heimlich filmt, sondern auch Meta. Das sagt ein Gericht in Amsterdam.",
+     "link": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+     "image": "https://www.srf.ch/static/cms/images//320ws/c1bcaa.webp",
+     "aggregator": false,
+     "published": "2026-12-24T18:38:42+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "MELDUNGEN WIRTSCHAFT - Gericht verbietet Meta-Brillen in den Niederlanden",
+     "summary": "Die neuesten Meldungen aus der Wirtschaft.",
+     "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+     "image": "https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+     "aggregator": false,
+     "published": "2026-12-28T05:33:47+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+     "summary": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
+     "link": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-24T14:19:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.86,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T10:11:58+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T10:11:58+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
+     "summary": "Die israelische Armee hat bei dem Luftangriff den Generalstabschef der libanesischen Hisbollah-Miliz getötet. Die Hisbollah bestätigt dessen Tod am Morgen.",
+     "link": "https://www.zdfheute.de/politik/ausland/hisbollah-generalstabschef-tot-angriff-israel-100.html",
+     "image": "https://www.zdfheute.de/assets/libanon-hisbollah-angriff-israel-102~384x216?cb=1798349959786",
+     "aggregator": false,
+     "published": "2026-12-27T09:19:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Zivilschutz - Vier Tote bei israelischen Angriffen im Gazastreifen",
+     "summary": "Bei neuen israelischen Angriffen im Gazastreifen sind nach palästinensischen Angaben vier Menschen getötet worden.",
+     "link": "https://www.deutschlandfunk.de/vier-tote-bei-israelischen-angriffen-im-gazastreifen-108.html",
+     "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.1,
+   "outlets": [
+    "tagesschau",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
+    "Harry Potter Season 2's Kit Harington Reacts To J.K. Rowling’s Controversies",
+    "\"I'd always known that I'd wanted to be in it\": Kit Harington explains why he accepted Gilderoy Lockhart role in 'Harry Potter' amid controversy"
+   ],
+   "newest": "2026-12-27T20:13:56+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Harry Potter kehrt zurück - diesmal als Serie",
+     "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+     "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+     "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T07:17:33+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Harry Potter kehrt zurück - diesmal als Serie",
+     "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+     "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+     "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T07:17:33+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Lohnt sich die Serie?: Meisterwerk oder \"Totenbeschwörung\" - neuer \"Harry Potter\" spaltet Kritiker",
+     "summary": "Der berühmteste Zauberlehrling der Welt ist zurück, und die Kritiker streiten. Die jungen Stars heimsen Lob ein, teils sogar auf Kosten von Emma Watson und Daniel Radcliffe. Doch nicht alle sind verzaubert. Einige sprechen der Neuauflage sogar die Daseinsberechtigung ab.",
+     "link": "https://www.n-tv.de/leute/Meisterwerk-oder-Totenbeschwoerung-neuer-Harry-Potter-spaltet-Kritiker-id31681775.html",
+     "image": "https://www.n-tv.de/img/31681777/1798398449/Img_4_3/250/imago0889875466h.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T20:13:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.03,
+   "outlets": [
+    "SPIEGEL",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:52:38+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Deutsche Bahn: Fahren bleibt auch 2027 eine Geduldsprobe",
+     "summary": "Den Andrang zu Weihnachten hat die Bahn überraschend gut bewältigt. Trotzdem schwört Bahn-Manager Philipp Nagl die Reisenden auf 24 weitere Monate »Geduldsprobe« ein.",
+     "link": "https://www.spiegel.de/wirtschaft/bahnfahren-bleibt-auch-2027-eine-geduldsprobe-a-35e1bb35-6f10-47fd-805f-0c849d7822b9#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/1590d053-7cca-4444-a592-378c6acd21d2_w520_r2.08_fpx40.88_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:46:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Baustelle Bahn: Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
+     "summary": "Von den „Reparaturjahren des deutschen Schienennetzes“ spricht Bahn-Manager Philipp Nagl. Denn die Bahn baut so viel wie nie. Das bedeutet 24 weitere Monate „Geduldsprobe“.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/baustelle-bahn-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe/100280495.html",
+     "image": "https://images.handelsblatt.com/dGLYSix67zUn/cover/900/506/0/0/107/106/0.5/0.5/bauarbeiten-auf-der-ice-strecke-berlin-hannover.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T08:52:38+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Mobilität: „24 weitere Monate Geduldsprobe“ – Deutsche Bahn schwört Kunden auf harte Zeiten ein",
+     "summary": "Die Fernzüge der Deutschen Bahn sind so unpünktlich wie nie. Bahn-Manager Nagl spricht von den „Reparaturjahren des deutschen Schienennetzes“. Das macht sich an mehreren Stellen bemerkbar.",
+     "link": "https://www.handelsblatt.com/unternehmen/dienstleister/deutsche-bahn-bahn-schwoert-ihre-kunden-auf-weiter-harte-zeiten-ein/100280546.html",
+     "image": "https://images.handelsblatt.com/xqsYMHWsjRJR/cover/900/506/0/0/46/1041/0.5/0.5/einblicke-bei-einer-bahnfahrt-mit-start-in-goettingen-hbf-nach-hannover-hbf-auf-der-ice-strecke-bei.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:41:48+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Umfassende Sanierungen: Deutsche Bahn stimmt Kunden auf zwei Jahre Geduldsprobe ein",
+     "summary": "Bereits jetzt ist der Fernverkehr der Deutschen Bahn so unpünktlich wie nie. Dennoch schwört Bahn-Manager Philipp Nagl die Fahrgäste auf weitere zwei Jahre \"harte Zeiten\" ein. Grund sind demnach die umfassenden Sanierungen des Streckennetzes.",
+     "link": "https://www.n-tv.de/wirtschaft/Deutsche-Bahn-stimmt-Kunden-auf-zwei-Jahre-Geduldsprobe-ein-id31682257.html",
+     "image": "https://www.n-tv.de/img/31682262/1798439429/Img_4_3/250/555840710.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:28:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.27,
+   "outlets": [
+    "tagesschau Ausland",
+    "SRF News",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T05:41:20+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+     "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+     "link": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+     "image": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T23:36:34+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Präsidentenwahl in Serbien – Der neue Präsident ist alles andere als ein Proeuropäer",
+     "summary": "Der neue Präsident Serbiens heisst Radomir Saicic. Mit ihm vervollständigt die Studentenliste den Machtwechsel.",
+     "link": "https://www.srf.ch/news/international/praesidentenwahl-in-serbien-der-neue-praesident-ist-alles-andere-als-ein-proeuropaeer",
+     "image": "https://www.srf.ch/static/cms/images//320ws/6fc5d0.webp",
+     "aggregator": false,
+     "published": "2026-12-28T05:41:20+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Kurs auf die EU?: Kandidat der Studentenliste gewinnt Präsidentenwahl in Serbien",
+     "summary": "In Serbien könnte ein neues Zeitalter anbrechen. Nach dem Sieg der Studentenliste bei den Parlamentswahlen schafft es ihr Kandidat nun ins Präsidentenamt. Das Ergebnis ist dabei eindeutig.",
+     "link": "https://www.n-tv.de/politik/Kandidat-der-Studentenliste-gewinnt-Praesidentenwahl-in-Serbien-id31681816.html",
+     "image": "https://www.n-tv.de/img/31681822/1798407090/Img_4_3/250/641342470.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T20:49:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.01,
+   "outlets": [
+    "ZDFheute",
+    "WELT",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:49:04+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Chef der Rentenkommission: \"Droht ein historisches Versagen\"",
+     "summary": "Heftige Kritik an den Renten-Plänen der Regierung: Renten-Kommissionschef Frank-Jürgen Weise fordert rasche Entscheidungen. Auch die Arbeitgeber erhöhen den Druck auf die SPD.",
+     "link": "https://www.zdfheute.de/politik/deutschland/rentenreform-union-spd-warnung-weise-100.html",
+     "image": "https://www.zdfheute.de/assets/rentnerpaar-102~384x216?cb=1798441726393",
+     "aggregator": false,
+     "published": "2026-12-28T08:22:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Es droht ein historisches Versagen“, warnt der Chef der Rentenkommission",
+     "summary": "Der Vorsitzende der Alterssicherungskommission übt scharfe Kritik an den Rentenplänen der schwarz-roten Koalition. Frank-Jürgen Weise fordert vor allem die SPD zum Umdenken auf.",
+     "link": "https://www.welt.de/politik/deutschland/article6b320ada5a25007e0a36dd4e/rente-es-droht-ein-historisches-versagen-warnt-der-chef-der-rentenkommission.html",
+     "image": "https://images.welt.de/6b320ada5a25007e0a36dd4e/360ee93ec13b7ac45de8ee808ed80677/ci23x11-w1200/1782203377963-afp-b7yb3za-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T08:49:04+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Rentenreform: Chef der Rentenkommission warnt vor Scheitern der Reformpläne",
+     "summary": "Rentenreform: Chef der Rentenkommission warnt vor Scheitern der Reformpläne DIE ZEIT „Es droht ein historisches Versagen“, warnt der Chef der Rentenkommission WELT Blinder Fleck in Reformdebatte: Im Rentenstreit wird das gewichtigste Detail bislang ignoriert n-tv.de Rente: Rückschlag bei Reformvorhaben – warum die Frührente zum Fluch wird Spiegel Rentenpläne der Regierung stehen in der Kritik WEB.DE",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWkhneC1yRzdZMzJydWc4RXRZelJ4eHdPVWVCUG5FOGt0RVpMX3F5Yjh6TGJsQ0drZFFNYmlHMjNnNzBvVFFSNVRmVGxBZktvQTZlUGRTSXFrSnhxOHI1TWdJMUJyOXI0bVY5RTE3T0ppN2wxd1dlMUZhaTlTODVmc0NyZjZ2MXdwTVhERjBuNUZCZXZFODdDMkdDUUhJVEhUSHdxNk5TUzhDZWQ0bDg5aWU4Z0xuUXRWVmhmaFhUdDNsRXZEbzgwdzFR?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T00:56:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.01,
+   "outlets": [
+    "ORF",
+    "DER STANDARD",
+    "Spiegel"
+   ],
+   "regions": [
+    "AT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:49:00+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Trump: Notenbank „größter Feind“ der USA",
+     "summary": "",
+     "link": "https://orf.at/stories/3452176/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T01:01:40+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Trump nennt Notenbank den \"größten und gefährlichsten Feind\" der USA",
+     "summary": "Laut dem US-Präsidenten sollten die Vereinigte Staaten die weltweit niedrigsten Zinssätze haben. Die Fed erhöhte Anfang Dezember erneut den Leitzins im Kampf gegen die Inflation",
+     "link": "https://www.derstandard.at/story/3000000356025/trump-nennt-notenbank-den-gr246223ten-und-gef228hrlichsten-feind-der-usa?ref=rss",
+     "image": "https://i.ds.at/OXRHJw/rs:fill:150:0/plain/lido-images/2026/12/28/8efd7227-c092-49f2-83c2-624c473f5c42.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T06:23:42+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA",
+     "summary": "Fed: Donald Trump bezeichnet US-Notenbank als »größten und gefährlichsten Feind« der USA Spiegel Donald Trump als gefährlichster Feind der USA bezeichnet: Es handelt sich nicht um ein Land Yahoo! Finanzen Deutschland Trump nennt Notenbank den \"größten und gefährlichsten Feind\" der USA Der Standard Trump kritisiert erneut tiefe Zinsen in der Schweiz Watson \"Gefährlichster Feind\": Trump verschärft den Ton im Zinsstreit mit der Fed wallstreetONLINE",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeUVoa2picTlEOHFGX0hkVEd1a0FMR0dWZFktS1BkRDhIakNQRnQ0Q3VwOTBwbG5vNEw0b2J3UHEzSVhFRlI4SFM1eDAtM242U3ZxV2VGV3plNGpHSEtKZXVvRVdmUmVCOWEwVWcxaGZXbzg3TGxUNm9vQmhjSFNZeXd5WWNBZXlRTE5VU0xTUGZjc2wwdkswVzBWNHVPbkowaVBHT1g3aFpxRUgxZ0M2WThWdUZ2Z0x1eE8zQ25mdEVLU2I2SWpiVjBwWHRRczRuQm9CNTctVm50b3dPQzJybEE5WDc?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T08:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 7.86,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+     "summary": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+     "image": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T16:10:27+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Astronauten beginnen weiteren Außeneinsatz an der ISS",
+     "summary": "Ein erster Anlauf war an Heiligabend trotz mehrerer Stunden Arbeit gescheitert - jetzt haben Astronauten der Internationalen Raumstation einen neuen Versuch gestartet, ein defektes Kühlsystem zu reparieren.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-100.html",
+     "image": "https://images.tagesschau.de/image/a9a85f3b-78a8-4b02-bfe1-ec5960bd6c0d/AAABorfhGVg/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T16:10:27+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+     "summary": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
+     "link": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
+     "image": "https://images.tagesschau.de/image/63da1c7b-6080-4e3f-9fd7-435dbda3137d/AAABorfgTVk/AAABnSSvrFg/16x9-big/iss-raumstation-astronauten-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T08:05:40+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS",
+     "summary": "Zwei Astronauten der Internationalen Raumstation ISS haben einen weiteren Außeneinsatz begonnen. Sie versuchen, ein defektes Kühlsystem zu reparieren. Bereits an Heiligabend hatten sie mehrere Stunden damit verbracht.",
+     "link": "https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-118.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_c/37/NOVA_c372626304b85da25ffb86ffdcab0557/craft-13587369-asset-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 7.81,
+   "outlets": [
+    "tagesschau",
+    "WirtschaftsWoche",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T07:55:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+     "summary": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+     "image": "https://images.tagesschau.de/image/7206bade-3fe0-4b0d-8a1b-0b05b0aee24e/AAABoayBGVE/AAABnSSvrFg/16x9-big/bauarbeiter-144.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T06:46:58+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+     "summary": "Durchhalten, weil es besser werden soll: Auch in den kommenden Jahren wird auf wichtigen Bahnstrecken gebaut. Für Fahrgäste heißt das häufig: längere Fahrtzeiten. InfraGO-Chef Nagl lobt aber auch den bisherigen Fortschritt.",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+     "image": "https://images.tagesschau.de/image/7206bade-3fe0-4b0d-8a1b-0b05b0aee24e/AAABoayBGVE/AAABnSSvrFg/16x9-big/bauarbeiter-144.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T06:46:58+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Deutsche Bahn: Warum Fahrgästen zwei Jahre Geduldsprobe drohen",
+     "summary": "Die Deutsche Bahn kündigt für 2027 mindestens 28.000 Baustellen an. Fahrgäste müssen sich auf Umleitungen, Verspätungen und eine lange Geduldsprobe einstellen.",
+     "link": "https://www.wiwo.de/unternehmen/dienstleister/baustelle-bahn-bahn-schwoert-auf-harte-zeiten-ein-zwei-jahre-geduldsprobe/100280496.html",
+     "image": "https://images.wiwo.de/6jvR4pE2elSQ/cover/900/506/0/0/107/106/0.5/0.5/bauarbeiten-auf-der-ice-strecke-berlin-hannover.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:55:00+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Zwei weitere Jahre mit Großbaustellen: Bahn schickt Fahrgäste auf Umwege - weitere Geduldsproben",
+     "summary": "Zwei weitere Jahre mit Großbaustellen: Bahn schickt Fahrgäste auf Umwege - weitere Geduldsproben tagesschau.de Deutsche Bahn: Bahn bezeichnet nächste Jahre wegen Sanierung als »Geduldsprobe« DIE ZEIT Baustellen ohne Ende: Bahnfahren bleibt auch 2027 eine Geduldsprobe Spiegel Bilanz 2026: DB InfraGO verbaut mehr als 20 Milliarden Euro für bessere Infrastruktur DB Konzern Deutsche Bahn: Zwei weitere Jahre Baustellen und Verspätungen BILD",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjR5UUdUTkZmM0E0c0x3UDNjMGJhaVBXQ1hsYVBrVDFMcUMwYXdiMFpMVVMtV1lvbTBhV0FQWl9uVWZlT1ExZWVMNEY3a3FIVkJ2ZDdMeUpHREM5VkNsdlBQN050QVF3TlM2TF9TWnhfdGJfTV9MZndlQVFzNmhNbUo2QW9haXQ3VkE?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T05:57:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 7.72,
+   "outlets": [
+    "ORF",
+    "DER STANDARD",
+    "FAZ"
+   ],
+   "regions": [
+    "AT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T07:56:01+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "ZDF denkt über „Wetten, dass..?“-Fortsetzung nach",
+     "summary": "",
+     "link": "https://orf.at/stories/3452197/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T07:56:01+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "ZDF denkt über Fortsetzung von \"Wetten, dass..?\" nach",
+     "summary": "Kaulitz-Brüder sorgten mit Comeback-Ausgabe Anfang Dezember für hohes Publikumsinteresse – Wer moderieren könnte, ist offen",
+     "link": "https://www.derstandard.at/story/3000000356038/zdf-denkt-ueber-fortsetzung-von-wetten-dass-nach?ref=rss",
+     "image": "https://i.ds.at/jzxntw/rs:fill:150:0/plain/lido-images/2026/12/28/e408e648-b83c-4105-bfa8-292e87b09185.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:43:44+00:00"
+    },
+    {
+     "source": "FAZ",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "ZDF denkt über Fortsetzung von \"Wetten, dass..?\" nach",
+     "summary": "ZDF denkt über Fortsetzung von \"Wetten, dass..?\" nach FAZ \"Wetten, dass..?\"-Zukunft: Jetzt spricht der ZDF-Chef Klartext T-Online Nach Quotenerfolg der Kaulitz-Brüder: ZDF-Chef spricht über weitere Neuauflage von „Wetten, dass..?“ FOCUS online Fortsetzung von «Wetten, dass..?»? - ZDF denkt darüber nach - Panorama - SZ.de SZ.de „Wetten, dass..?“: ZDF erwägt Fortsetzung – auch ohne die Kaulitz-Brüder? Berliner Morgenpost",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSE1uVlFOb3VBSTNQVmNNQTV2Q1l0RktDQTN5YUNjR0M4SzJhQlB3NzYtQVFBbGVjd05abGRPcHR4NVRuckhHQ0pPYVM5allPQk9TRTJnVG5veVVTNjdzSndrN2w5SkIxOXliUFZtTDI5WWJIM2R2Wm9pUThaSmlsOFBBU2JxanlOWW0yM0J2TC1HellxYnJ0N3FId2cydnpJMFVxYmZnbU53UWw3RmhYdjNuX3FZbU1faUVuVDZVLTV5b2VkOGc5UVNDODI?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T06:06:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 7.67,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:17:00+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Tokio - Japan richtet zwei zum Tode verurteilte Männer hin",
+     "summary": "In Japan sind zwei zum Tode verurteilte Männer hingerichtet worden.",
+     "link": "https://www.deutschlandfunk.de/japan-richtet-zwei-zum-tode-verurteilte-maenner-hin-100.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_1/96/FILE_196b748aa8ca4db9d9c832aa4f3fcca6/20257416-jpg-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Japan: Zwei zum Tode verurteilte Mörder hingerichtet",
+     "summary": "In Japan sind die Todesurteile gegen zwei Männer vollstreckt worden. Ein 36-Jähriger wurde wegen Mordes an 19 Menschen in einem Behindertenheim gehängt. Ein 73-Jähriger wurde wegen Raubmordes hingerichtet.",
+     "link": "https://www.spiegel.de/panorama/justiz/japan-zwei-zum-tode-verurteilte-moerder-hingerichtet-a-45bfabdd-83ba-4eb2-971a-19e3a88cfb81#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/5dc0252a-0001-0004-0000-000001027476_w520_r2.08_fpx59.47_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.56,
+   "outlets": [
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:16:28+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "\"La Boisserie\" - Anwesen von Charles de Gaulle zu historischem Denkmal erklärt",
+     "summary": "Das ehemalige Wohnhaus des früheren französischen Präsidenten de Gaulle ist zum historischen Denkmal erklärt worden. Das Kulturministerium in Paris teilte mit, es handele sich um einen symbolträchtigen Erinnerungsort, der untrennbar mit der Persönlichkeit de Gaulles und der französischen Geschichte verbunden sei.",
+     "link": "https://www.deutschlandfunk.de/anwesen-von-charles-de-gaulle-zu-historischem-denkmal-erklaert-110.html",
+     "image": "https://bilder.deutschlandfunk.de/ab/b4/07/85/abb40785-392c-49ff-bc1f-8fb9115aa4a7/la-boisserie-de-gaulle-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:16:28+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Anwesen von Charles de Gaulle zu historischem Denkmal erklärt",
+     "summary": "Das Anwesen La Boisserie liegt rund 250 Kilometer südöstlich von Paris. Der für Besucher frei zugängliche \"symbolträchtige Erinnerungsort\" bleibt im Besitz der Familie",
+     "link": "https://www.derstandard.at/story/3000000356011/anwesen-von-charles-de-gaulle-zu-historischem-denkmal-erkl228rt?ref=rss",
+     "image": "https://i.ds.at/fRvfjw/rs:fill:150:0/plain/lido-images/2026/12/27/1655d853-22cf-441c-a760-02e399e57593.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T17:23:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.55,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:14:38+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Angriffe auf Karibikstaat: Fünf Dinge, die man über Kuba wissen sollte",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/28/fuenf-dinge-die-man-ueber-kuba-wissen-sollte",
+     "image": "https://img.zeit.de/news/2026-12/28/fuenf-dinge-die-man-ueber-kuba-wissen-sollte-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-28T09:14:38+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Angriffe auf Karibikstaat: Fünf Dinge, die man über Kuba wissen sollte",
+     "summary": "Im Kalten Krieg war die Karibikinsel der äußerste Vorposten der Kommunisten, die Raketenkrise brachte die Welt an den Rand eines Atomkriegs. Nun greifen die USA in Kuba an.",
+     "link": "https://www.handelsblatt.com/politik/international/us-angriffe-auf-karibikstaat-fuenf-dinge-die-man-ueber-kuba-wissen-sollte/100280586.html",
+     "image": "https://images.handelsblatt.com/c9ntS5tiDfVC/cover/900/506/0/0/107/107/0.5/0.5/us-angriff-auf-kuba.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:14:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.54,
+   "outlets": [
+    "tagesschau",
+    "DER STANDARD",
+    "Spiegel"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T07:07:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+     "summary": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+     "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+     "image": "https://images.tagesschau.de/image/82ef0422-dd8d-4d92-a3ac-eed710395b0b/AAABornxviE/AAABnSSvrFg/16x9-big/trump-5504.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:44:17+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto",
+     "summary": "Der US-Kongress will den Export von KI-Chips nach China strenger kontrollieren - und hat dafür ein Gesetz verabschiedet. Präsident Trump kündigte nun an, nicht zu unterzeichnen. Stoppen will er es aber auch nicht.",
+     "link": "https://www.tagesschau.de/ausland/amerika/trump-ki-chips-china-100.html",
+     "image": "https://images.tagesschau.de/image/82ef0422-dd8d-4d92-a3ac-eed710395b0b/AAABornxviE/AAABnSSvrFg/16x9-big/trump-5504.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T04:44:17+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "China droht den USA: Trump will doch Exportkontrollen für KI-Chips",
+     "summary": "Obwohl sich der US-Präsident zunächst gegen ein Gesetz zur Verschärfung der Exportkontrollen für hochmoderne KI-Chips nach China gewehrt hatte, will er es nun doch unterschreiben",
+     "link": "https://www.derstandard.at/story/3000000355885/china-droht-den-usa-trump-will-doch-exportkontrollen-fuer-ki-chips?ref=rss",
+     "image": "https://i.ds.at/5BmMIg/rs:fill:150:0/plain/lido-images/2026/12/25/f218e24f-f72e-413b-a90f-0e7f05f1b62a.jpg",
+     "aggregator": false,
+     "published": "2026-12-25T07:07:17+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft",
+     "summary": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt 2027 in Kraft Spiegel US-Chipexporte: Trump unterschreibt nicht - will aber kein Veto tagesschau.de Bitcoinkurs sinkt: US-Militärschlag gegen Kuba belastet Kryptomarkt Finanzen.net Donald Trump soll wegen Chipgesetz vor drittem Weltkrieg gewarnt haben Spiegel USA News: Trump lässt Exportkontrollgesetz zu KI-Chips ohne seine Unterschrift in Kraft treten SZ.de",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd3VQYm1VOWZFQnoybFFTTUhHZkhZdFdCMjA5d3BjaHZBbGRqdldkNXp2NWxPTzNFeTVBeS0xcXFXQnh5V2RmT2Z5NVdIWXdzOFZPeXpmNEU4b0xGM3M4cFBzVGVWZlNuOUZaNjhiTFdMV3A4RTdGN1Q1Z3BjNnE5NHNPSjBvUnNSbVpVMDlQcVFsQS05MW9sTVZUNjVkaHNzbFJUVHhqZTZXSjh2b3ZTdUVvVHdRWTFwbFlQQ3pYY0gwSHc4RjZCSnZLTEZha3Rld1JPSlZsSzY4OWg5Z3RfekVvYzdlQVVnWi1OWQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T07:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.46,
+   "outlets": [
+    "SRF News",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:39:00+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Newsquiz der Woche – Wo wurde in der Schweiz eine neue Seilbahn eröffnet?",
+     "summary": "Wie gut sind Sie informiert? Finden Sie es heraus – in unserem Newsquiz.",
+     "link": "https://www.srf.ch/news/gesellschaft/newsquiz-der-woche-wo-wurde-in-der-schweiz-eine-neue-seilbahn-eroeffnet",
+     "image": "https://www.srf.ch/static/cms/images//320ws/a14f839.webp",
+     "aggregator": false,
+     "published": "2026-12-26T10:54:38+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gehaltsvergleich: Verdienen Sie genug? Berechnen Sie es!",
+     "summary": "Ab einem Gehalt von etwa 70.000 Euro zählt man in Deutschland zu den bestverdienenden 30 Prozent. Finden Sie mit unserem Rechner heraus, wie Sie im Vergleich zu anderen Gutverdienern dastehen.",
+     "link": "https://www.handelsblatt.com/unternehmen/management/deutschland-wo-stehen-sie-mit-ihrem-gehalt-im-vergleich/100272003.html",
+     "image": "https://images.handelsblatt.com/pFj4N6MPOLjG/cover/900/506/0/0/0/0/0.5/0.5/gehaltsrechner.gif",
+     "aggregator": false,
+     "published": "2026-12-28T08:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.36,
+   "outlets": [
+    "ZDFheute",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:03:00+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Vierschanzentournee 2026/27: Das müssen Sie wissen",
+     "summary": "Novum zur 75. Ausgabe! Die Frauen springen auch alle vier Schanzen. Wie sind die Deutschen in Form? Wer sind die Favoriten? Alle Infos zur Vierschanzentournee live bei ZDF und ARD.",
+     "link": "https://www.zdfheute.de/sport/wintersport/vierschanzentournee-2026-27-faq-100.html",
+     "image": "https://www.zdfheute.de/assets/goldener-adler-100~384x216?cb=1797938015346",
+     "aggregator": false,
+     "published": "2026-12-25T09:05:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee 2026/2027: Zeitplan, Springen, Sieger, Schanzen",
+     "summary": "In Deutschland und Österreich wird vom 28. Dezember bis zum 6. Januar die Vierschanzentournee ausgetragen. Den Zeitplan, die bisherigen Ergebnisse und weitere Informationen rund um das Skisprungevent finden Sie hier.",
+     "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-2026-2027-zeitplan-springen-sieger-schanzen-a-1208d6e3-0cf2-4c5c-a2ef-4c45a9954144#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b130e5b8-9cf1-4733-b8c9-855e373cded3_w520_r2.08_fpx55.33_fpy44.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T08:03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.32,
+   "outlets": [
+    "SPIEGEL",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T09:08:21+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Darts-WM: Martin Schindler gelingt erster deutscher WM-Neundarter",
+     "summary": "Als Martin Schindler den Pfeil in der Doppel-12 versenkt, kennt das Ally Pally kein Halten mehr. Mit dem ersten WM-Neundarter eines Deutschen Dartsprofis zieht er ins Achtelfinale ein. Auch Beau Greaves gelingt Historisches.",
+     "link": "https://www.spiegel.de/sport/darts-wm-martin-schindler-gelingt-erster-deutscher-wm-neundarter-a-f162cc9a-8727-46e5-ac14-c57bdf32f355#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/e2c220a9-2222-4d81-aa51-50ed00ee1a10_w520_r2.08_fpx53.99_fpy44.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:53:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Neundarter-Wahnsinn! Schindler schreibt Geschichte – Highlights der zweiten Session von Tag 14 im Video",
+     "summary": "Martin Schindler bringt den Ally Pally zum Beben. Als erstem Deutschen gelingt ihm bei der Darts-WM das perfekte Leg. Er setzt sich gegen Krzysztof Ratajski durch und steht im Achtelfinale. Die Highlights der zweiten Session von Tag 14 im Video.",
+     "link": "https://www.welt.de/sport/darts/video6b3223adc4219ced89dc759e/darts-wm-neundarter-wahnsinn-schindler-schreibt-geschichte-highlights-der-zweiten-session-von-tag-14-im-video.html",
+     "image": "https://images.welt.de/6b3223adc4219ced89dc759e/9afd54e0e6ddb3edd118aeb9ec1f9e4b-master/ci16x9-w1200/apdpa-49d5d5efcf8340a09c7a79fc90b88849-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T09:08:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.31,
+   "outlets": [
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T08:31:45+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Havanna: USA attackieren Kuba – was Washington erreichen will",
+     "summary": "Erst Venezuela, dann Iran – jetzt Kuba. Die USA haben Hafenanlagen in Havanna attackiert. Welche Ziele verfolgt Washington?",
+     "link": "https://www.spiegel.de/ausland/was-die-usa-auf-kuba-erreichen-wollen-a-652876ca-66ab-4683-bd94-46caae55a20d#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/d73c9fab-9e67-4692-9424-a45e49ddf328_w520_r2.08_fpx33.29_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T05:07:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Konflikt in der Karibik: Trumps nächste Front: Was wollen die USA in Kuba erreichen?",
+     "summary": "Erst Venezuela, dann der Iran - und jetzt Kuba: Die USA nehmen die Führung in Havanna nun auch militärisch in die Mangel. Was über die Absichten der Trump-Regierung bekannt ist.",
+     "link": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-naechste-front-was-wollen-die-usa-in-kuba-erreichen/100280570.html",
+     "image": "https://images.handelsblatt.com/pZLwOzv1r8JC/cover/900/506/0/0/107/106/0.5/0.5/kuba.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T08:31:45+00:00"
+    }
+   ]
+  }
+ ]
+}
