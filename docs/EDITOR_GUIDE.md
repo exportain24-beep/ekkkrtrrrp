@@ -297,6 +297,9 @@ Structure:
   **Voice = picture (27 Dec 2026):** `big` is shown as a red lower third from the first word of the beat, so it must be a word or
   number that is really **spoken in the first sentence of that beat** (✗ `STROMNETZ` while the voice says „Energieversorgung“);
   keep `label` ≤ 26 chars where possible – one line looks best and leaves more of the photo free.
+  **One picture per sentence (29 Dec 2026):** the renderer cuts on the start of every beat and takes several shots out of each press photo
+  (main person, whole scene, travel, detail), copies of one agency photo are shown only once. So each beat should be about one visible thing, 4–8 s
+  long, and a candidate with photos from ≥ 2 outlets that show different scenes wins between equally strong stories.
 - **0:22–0:30 Loop line:** `loop_line` (max 16 words) – an open question or a turn that makes the viewer
   rewatch and leads back into the hook (e.g. "… und genau deshalb sollten Sie jetzt eines wissen:").
 - Total spoken words 62–84.

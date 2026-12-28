@@ -29,6 +29,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+from . import shots
 from .config import ASSETS, FONTS, settings
 
 W, H = 1080, 1920
@@ -308,7 +309,7 @@ class PhotoCache:
             if im.width > 2000:
                 im = im.resize((2000, int(im.height * 2000 / im.width)), Image.LANCZOS)
             try:
-                im = grade(trim_bars(im))
+                im = grade(shots.denoise(trim_bars(im)))
             except Exception as e:                           # polish is optional, the photo is not
                 print(f"  photo grade skipped: {e}")
             self.full[k] = im
@@ -789,7 +790,16 @@ class SingleRenderer:
                 good.append(ph)
             except Exception as e:
                 print(f"  photo skipped ({ph.credit}): {e}")
-        tl.photos = good
+        # two outlets often show the same agency photo: keep the larger one, a real second picture is worth more
+        kept = []
+        for ph in sorted(good, key=lambda p: -(p.w * p.h)):
+            if not any(shots.same_photo(self.pc.get(q), self.pc.get(ph)) for q in kept):
+                kept.append(ph)
+        if len(kept) < len(good):
+            print(f"  {len(good) - len(kept)} photo(s) are copies of another one, not shown twice")
+        tl.photos = [ph for ph in good if ph in kept]
+        self.director = shots.Director(W, self.STAGE)
+        self.cuts = shots.plan_shots(tl.beats, tl.total, len(tl.photos), settings()["video"]["seconds_per_image"])
         self.logo = logo_image(70)
         self.hook_img = self.hook_plate(tl.hook_screen.upper())
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -806,25 +816,23 @@ class SingleRenderer:
         self.shade = Image.alpha_composite(shade, vg)
 
     def photo_at(self, t):
-        if not self.tl.photos:
-            return None, 0, 0
-        per = settings()["video"]["seconds_per_image"]
-        i = int(t / per)
-        return self.tl.photos[i % len(self.tl.photos)], i, (t - i * per) / per
-
-    # camera moves, one per photo: (zoom from, zoom to, x from, x to, y from, y to)
-    MOVES = [(1.05, 1.15, 0.50, 0.50, 0.40, 0.36), (1.16, 1.06, 0.44, 0.54, 0.38, 0.38),
-             (1.07, 1.16, 0.56, 0.47, 0.36, 0.40), (1.15, 1.05, 0.50, 0.50, 0.33, 0.41)]
+        if not self.tl.photos or not self.cuts:
+            return None, None, 0
+        c = next((c for c in self.cuts if t < c.end), self.cuts[-1])
+        return self.tl.photos[c.photo], c, max(0.0, min(1.0, (t - c.start) / max(0.1, c.end - c.start)))
 
     # the photo fills the part of the frame that is really seen; text and the platform's buttons lie below it. Filling all 1920 px
     # showed only the middle third of a press photo and blew faces up until the lower third covered their mouth.
     STAGE = 1390
 
-    def shot(self, ph, i, loc):
+    def shot(self, ph, cut, loc):
         """Ken Burns with the feel of a real camera: starts moving at once, then glides (never a constant crawl)."""
         k = 0.62 * loc + 0.38 * ease(loc)
-        z0, z1, x0, x1, y0, y1 = self.MOVES[i % len(self.MOVES)]
-        img = cover(self.pc.get(ph), W, self.STAGE, z0 + (z1 - z0) * k, x0 + (x1 - x0) * k, y0 + (y1 - y0) * k)
+        try:
+            img = self.director.picture(str(ph.path), self.pc.get(ph), cut, loc, k)
+        except Exception as e:                               # a plain centre crop is better than no photo
+            print(f"  shot fallback: {e}")
+            img = cover(self.pc.get(ph), W, self.STAGE, 1.05 + 0.1 * k)
         # below it the picture runs on as its own soft reflection (the shade there is almost opaque): no edge, no black bar
         rest = H - self.STAGE
         low = img.resize((W // 12, self.STAGE // 12), Image.BILINEAR).crop((0, (self.STAGE - rest) // 12, W // 12, self.STAGE // 12))
@@ -848,21 +856,19 @@ class SingleRenderer:
         return Image.blend(img, blur, min(1.0, smoother(k * 1.8)))
 
     def background(self, fr, t):
-        ph, i, loc = self.photo_at(t)
+        ph, cut, loc = self.photo_at(t)
         if ph is None:
             fr.paste(C["bg"][:3], (0, 0, W, H))
             fr.alpha_composite(grid_layer())
             return
-        per = settings()["video"]["seconds_per_image"]
-        img = self.shot(ph, i, loc)
-        many = len(self.tl.photos) > 1
-        # camera move between photos: push out of the old one, land softly in the new one, with real motion blur
+        img = self.shot(ph, cut, loc)
+        # camera move between shots: push out of the old one, land softly in the new one, with real motion blur
         half = 0.17
-        left, since = per - loc * per, loc * per
-        if many and left < half:
-            k = 1 - left / half
+        left, since = cut.end - t, t - cut.start
+        if left < half and cut is not self.cuts[-1]:
+            k = 1 - max(0.0, left) / half
             img = self.whip(img, 0.16 * k * k, k)
-        elif many and i > 0 and since < half * 1.6:
+        elif cut.turn > 0 and since < half * 1.6:
             k = 1 - since / (half * 1.6)
             img = self.whip(img, 0.12 * k * k, k)
         fr.paste(img, (0, 0))
