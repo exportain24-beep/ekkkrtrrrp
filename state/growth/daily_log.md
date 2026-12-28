@@ -153,3 +153,4 @@
 - vidIQ-Watch I_YIRmnJOY8: „AFD-VERBOT PRÜFEN?“ Sek. 0, Deutsch fehlerfrei, nichts abgeschnitten; nur 2 Bilder über 37 s, kein neues Ereignis im Hook.
 - Kein Hebel geändert: render.py-Upgrade (28. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat „Bildvielfalt ≥ 4 Fotos“ bleibt in experiments.md (Befund jetzt 6 von 8 Watches).
 - 2026-12-28 05:41 Berlin · Growth-Brief A · Credits 5.900 übrig (30 genutzt) · Abos 45 · Views 87.975
+- 2026-12-28 13:41 Berlin · Growth-Brief A · Credits 5.875 übrig (25 genutzt) · Abos 47 · Views 95.380

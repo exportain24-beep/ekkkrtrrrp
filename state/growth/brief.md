@@ -1,37 +1,38 @@
-# Growth-Brief – 28. Dez 2026, 05:41 Berlin (vidIQ, 30 Credits)
+# Growth-Brief – 28. Dez 2026, 13:41 Berlin (vidIQ, 25 Credits)
 
 ## Kanal
-- **45 Abos (+1 in 7 T, erstes Abo seit 14. Dez) · 87.975 Views (+1.221 in 7 T; davon +629 am 27. Dez) · 125 Videos.**
-- Upload-Tag 27. Dez (6 FOKUS + 26. Dez) nach 10–24 h:
-  - Beste VPH: Selenskyj-Raketenwerk 1.408 Views / **141 VPH** · Hisbollah-General 1.187 / 108 VPH · Trump/Kuba 1.153 / 77 VPH.
-  - Bester Breakout: Finnland-Rakete 1.491 (6,9x) · Netanjahu/Eisenkot 1.218 (3,2x, **17 Komm.**).
-  - Schwächstes: AfD-Verbot/Grüne 672 / **52 VPH** (1 Like).
-  - Lehre: Abendslots mit Krieg + Gegenschlag-Frage (18:30/17:30) laufen am schnellsten; Parteitaktik ohne Ereignis bleibt Schlusslicht.
+- **47 Abos (+2 seit 05:41, +3 in 7 T) · 95.380 Views (+7.405 seit 05:41; +8.626 in 7 T) · 126 Videos.** Bester Tag seit Wochen.
+- Letzte Uploads (Stand 13:41):
+  - Beste VPH: **Hauseinsturz Leverkusen 481 Views in 1 h (481 VPH)** · Serbien/Vučić 1.187 / 170 VPH (7 h) · Selenskyj-Raketenwerk 1.455 / 81 VPH.
+  - Bester Breakout: Finnland-Rakete 1.499 (7,2x) · Selenskyj Großangriff 1.000 (3,7x) · Netanjahu/Eisenkot 1.224 (3,5x, **17 Komm.**).
+  - Schwächstes: AfD-Verbot/Grüne 800 / **38 VPH** (2 Likes).
+  - Lehre: Ein konkretes Ereignis mit Ort (Leverkusen, 28 s) startet am schnellsten; Parteitaktik ohne Ereignis bleibt Schlusslicht.
 
 ## Heiße DACH-Themen in Shorts (seit 27. Dez bzw. diese Woche)
-1. **Bundeswehr & KI-Musterung** – „Bundeswehr will mit KI aussortieren“ 153.905 Views, 12.280 VPH (Vindex, 7 s). Wehrdienst/Bundeswehr = Massenthema.
-2. **Merz unter Beschuss / Wagenknecht** – Weltwoche: „…dass dieser Merz endlich fällt!“ 14.174 / 1.829 VPH; „Einer der dümmsten Aussenminister…“ 13.209 / 1.943 VPH (12–13 % Engagement). Zitat-Konflikt mit Gesicht.
-3. **Rundfunkbeitrag/ÖRR** – „AfD kündigt ARD und ZDF? Sie zahlen weiter!“ 10.195 / 1.264 VPH von Kanal mit **533 Abos** (Erklär-Fakt, 71 s). Neutral als Fakt-Check machbar.
-4. **Geld & Bargeld** – „Kein Zugriff auf das eigene Geld! EZB-Aufseherin rät: Bargeld zu Hause bereithalten“ 51.314 / 2.193 VPH (Kanal 1.470 Abos).
-5. **Ab 1. Januar 2027** – „Ab 1. Januar: Das ändert sich für dein Geld 💶 #Mindestlohn #Deutschlandticket“ 8.730 / 523 VPH (Kanal **27 Abos**). Jahreswechsel-Service jetzt drehen.
-6. **Israel-Proteste** – tagesschau „Ausschreitungen bei Protesten in Israel“ 96.100 / **1.100 VPH** (2x) → passt zu unserem Netanjahu/Eisenkot-Strang (Folge mit neuem Fakt).
-7. **Ukraine-Front** – TSN „UKRAINE STOPPT 30 PANZER PUTINS!“ 24.700 / 221 VPH (**17x**); Putin-Einladung nach Moskau 104.700 (3,8x).
-8. **Löhne/Rente im Vergleich** – „Baggerfahrer in Kanada verdient 3x mehr als in Deutschland“ 419.530 / **28.702 VPH**; Rente-Shorts 3.900–7.000 VPH.
-- Weitere Outlier der Woche: Iran-Mädchen Arefeh Azimi (tagesschau 563.900, 4,6x) · Clint Eastwood tot (FOCUS 118.000, 6,6x) ·
-  Millionencoup Gelsenkirchen (RTL WEST 134.000, 223 VPH) · Tagesrückblick „Die letzten 24 Stunden: …“ (Weltlage 46.500, **17x**).
+1. **Rente & Politiker** – „Schluss mit den Rentenprivilegien für Politiker!“ 6.551 Views in ~3 h / **2.397 VPH, 28,5 % Engagement**; „Die Rente ist gesichert“ 31.789 / 2.393 VPH.
+2. **Geld & Bargeld** – „Kein Zugriff auf das eigene Geld! EZB-Aufseherin rät: Bargeld zu Hause bereithalten“ 56.446 / 1.928 VPH (Kanal 1.470 Abos).
+3. **Ab 1. Januar 2027** – „Ab 1. Januar: Das ändert sich für dein Geld 💶“ 21.887 / **834 VPH** (Kanal **27 Abos**, +150 % seit 05:41).
+4. **Merz unter Beschuss / Wagenknecht** – Weltwoche: Außenminister-Zitat 26.864 / 1.855 VPH; „…dass dieser Merz endlich fällt!“ 26.384 / 1.569 VPH (10 % Eng.).
+5. **Finnland/Russland** – wissensweb „Finnland schießt russischen Marschflugkörper ab“ 102.400 / **1.700 VPH** (3,1x) → unser Finnland-Strang trägt.
+6. **Rundfunkbeitrag/ÖRR** – „AfD kündigt ARD und ZDF? Sie zahlen weiter!“ 10.195 / 1.264 VPH (Kanal 533 Abos). Neutral als Fakt-Check.
+7. **Israel-Proteste** – tagesschau „Ausschreitungen bei Protesten in Israel“ 98.000 / 336 VPH (2,8x) → Netanjahu-Folge nur mit neuem Fakt.
+8. **Sport & Politik** – NIUS „Handballerin wegen AfD rausgeworfen“ 175.100 / 342 VPH (4,3x, 6,5 % Eng.). Nur neutral, beide Seiten.
+- Weitere: Löhne „Baggerfahrer in Kanada verdient 3x mehr als in Deutschland“ 452.712 / **19.943 VPH** · Iran-Mädchen Arefeh Azimi (tagesschau 565.100, 4,8x) ·
+  Clint Eastwood tot (FOCUS 118.100, 6,5x) · Millionencoup Gelsenkirchen (RTL WEST 134.100, 223 VPH) · Tagesrückblick „Die letzten 24 Stunden: …“ (Weltlage 46.500, **17x**).
 - Konkurrenz-Liste (7 Kanäle): diese Woche keine Breakout-Shorts gemeldet.
 
 ## Gewinner-Titelmuster
-- **Zahl/Fakt + Ausrufezeichen:** „Kein Zugriff auf das eigene Geld! EZB-Aufseherin rät: Bargeld zu Hause bereithalten“
-- **Frage + Gegenantwort:** „AfD kündigt ARD und ZDF? Sie zahlen weiter!“
+- **Forderung/Fakt + „!“:** „Schluss mit den Rentenprivilegien für Politiker!“
+- **Klarer Aussagesatz, Akteur zuerst:** „Finnland schießt russischen Marschflugkörper ab“
 - **Datum als Hook:** „Ab 1. Januar: Das ändert sich für dein Geld 💶“
-- Zitat in «» mit Name vorn (Wagenknecht) und Vergleich mit Zahl (Kanada 3x) tragen ebenfalls.
-- Nicht kopieren: inhaltsleere Titel („🔴 das müsst ihr sehen🔴“), Spott-/Rage-Formate – passen nicht zu unseren Grenzen.
+- Auch stark: Frage + Gegenantwort („AfD kündigt ARD und ZDF? Sie zahlen weiter!“), Zahl-Vergleich („3x mehr“).
+- Nicht kopieren: inhaltsleere Titel („🔴 das müsst ihr sehen🔴“), Spott-/Rage-Formate, Herkunfts-Framing.
 
-## Keywords (vidIQ, Suchvolumen DE)
+## Keywords (vidIQ, Suchvolumen DE, Lauf 05:41 – dieser Lauf ohne Keyword-Abfrage)
 nachrichten 164.244 · nachrichten live 39.865 · **nachrichten aktuell 31.248** · welt nachrichten 22.704 · nachrichten heute 18.296.
 → „nachrichten aktuell“ / „nachrichten heute“ in Tags + #aktuellenachrichten; Personenname zuerst im Titel.
 
-## Für heute (aus den Daten)
-- Ein Slot „Ab 1. Januar 2027: das ändert sich“ (Mindestlohn, Deutschlandticket – nur verifizierte Fakten).
-- Bundeswehr/Wehrdienst und Merz-Konflikt mit Gesicht + Zitat; Israel-Folge nur mit neuem Fakt. Politik neutral, keine Gerüchte.
+## Für den Rest des Tages (aus den Daten)
+- Service-Slot „Ab 1. Januar 2027: das ändert sich“ bzw. Rente-Fakt – nur verifizierte Zahlen, Quelle nennen.
+- Leverkusen-Folge nur mit neuem bestätigten Fakt (Ursache). Abends Krieg/Geopolitik mit Gegenschlag-Frage (Finnland/Ukraine).
+- Politik neutral, keine Gerüchte, keine Opferdetails.
