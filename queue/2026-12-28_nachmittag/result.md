@@ -1,22 +1,12 @@
-## BUILD FAILED
+## Eilblick nachmittag – Montag, 28. Dezember 2026 14:30
+**Trump greift Kuba an: Hat jetzt ein Krieg begonnen?** (37.1s)
 
-```
-Traceback (most recent call last):
-  File "/home/runner/work/ekkkrtrrrp/ekkkrtrrrp/eilblick/main.py", line 343, in cmd_run
-    return _cmd_run(args)
-           ^^^^^^^^^^^^^^
-  File "/home/runner/work/ekkkrtrrrp/ekkkrtrrrp/eilblick/main.py", line 369, in _cmd_run
-    plan = editor.load_plan(d / "plan.json")
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ekkkrtrrrp/ekkkrtrrrp/eilblick/editor.py", line 223, in load_plan
-    return json.loads(Path(path).read_text(encoding="utf-8"))
-                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1027, in read_text
-    with self.open(mode='r', encoding=encoding, errors=errors) as f:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/pathlib.py", line 1013, in open
-    return io.open(self, mode, buffering, encoding, errors, newline)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/ekkkrtrrrp/ekkkrtrrrp/queue/2026-12-28_nachmittag/plan.json'
+1. Trump greift Kuba an
 
-```
+YouTube: https://youtube.com/shorts/IibkKXVgI5E
+
+Facebook reel id: 1481064410772191
+
+Buffer (TikTok/X): {'tiktok': '6b32517808f19e7bb3f605f1'}
+
+**Errors:** Buffer twitter: Buffer createPost: Invalid post: This channel is disconnected. Reconnect it in Buffer to schedule or publish posts.
