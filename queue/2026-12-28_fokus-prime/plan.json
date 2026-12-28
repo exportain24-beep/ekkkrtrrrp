@@ -1,0 +1,28 @@
+{
+  "format": "single",
+  "candidate_id": 27,
+  "pillar": "WELT",
+  "region": "EU",
+  "kicker": "FINNLAND",
+  "hook_screen": "PUTIN GIBT ZU!",
+  "hook_text": "Putin gibt Fehler zu",
+  "hook_voice": "Putin gibt zu: Die Rakete über Finnland war russisch.",
+  "new_development": "Putin räumt im Telefonat mit Finnlands Präsident Stubb erstmals ein, dass die abgeschossene Rakete russisch war – ein „technischer Fehler“.",
+  "beats": [
+    {"voice": "Stubb hörte es am Telefon: Putin spricht von einem technischen Fehler.", "big": "FEHLER", "label": "Putins Erklärung an Stubb"},
+    {"voice": "Abgeschossen hatte Finnland den russischen Marschflugkörper vergangene Woche. Präsident Stubb nennt den Vorfall äußerst ernst.", "big": "ABGESCHOSSEN", "label": "von Finnlands Luftwaffe"},
+    {"voice": "Zwei Tage danach drang auch ein russisches Flugzeug in den Luftraum des Nato-Staates ein.", "big": "ZWEI TAGE", "label": "dann: Flugzeug im Luftraum"},
+    {"voice": "Moskau empfängt unterdessen den slowakischen Regierungschef Fico. Er kritisiert bei Putin die EU-Sanktionen.", "big": "MOSKAU", "label": "Fico kritisiert Sanktionen"}
+  ],
+  "loop_line": "Also nur ein Fehler – oder testet Russland gerade die Nato?",
+  "headline": "Putin räumt Raketen-Fehler ein",
+  "highlight": ["Putin"],
+  "entities": ["Wladimir Putin", "Alexander Stubb", "Finnland", "Robert Fico"],
+  "youtube_title": "Putin gibt zu: Rakete über Finnland – nur ein technischer Fehler?",
+  "description_lead": "Kremlchef Wladimir Putin räumt im Telefonat mit Finnlands Präsident Alexander Stubb ein, dass der über Finnland abgeschossene Marschflugkörper russisch war, und spricht von einem technischen Fehler. Zugleich empfängt Putin in Moskau den slowakischen Regierungschef Robert Fico, der die EU-Sanktionen kritisiert.",
+  "tags": ["Putin", "Wladimir Putin", "Finnland", "Russland", "Nato", "Alexander Stubb", "Marschflugkörper", "Rakete Finnland", "Luftraumverletzung", "Robert Fico", "Slowakei", "Moskau", "EU-Sanktionen", "nachrichten aktuell"],
+  "hashtags": ["#putin", "#finnland", "#nato"],
+  "facebook_caption_line1": "Putin gibt zu: Die über Finnland abgeschossene Rakete war russisch – angeblich ein technischer Fehler",
+  "facebook_question": "Glauben Sie Putins Erklärung vom technischen Fehler?",
+  "comment_question": "Technischer Fehler oder Test für die Nato – was glauben Sie?"
+}
