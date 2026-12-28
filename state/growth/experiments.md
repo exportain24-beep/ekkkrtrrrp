@@ -10,6 +10,7 @@
 | 2026-12-28 | Grafik (Inhaber-Auftrag 27. Dez 2026): Hook-Tafel im unteren Drittel statt über dem Gesicht, lange Wörter nicht mehr abgeschnitten, Pressefoto zeigt ca. 38 % mehr Breite | eilblick/render.py | Viewed vs. swiped + Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts vom 27. Dez | Bewertung ab 30. Dez | läuft |
 | 2026-12-28 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik-Upgrade 28. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 27. Dez YT Ø 975 (6, 4–17 h) / FB Ø 350 (3 reife) | Bewertung 30. Dez | – |
 | 2026-12-29 | Grafik (Inhaber-Auftrag 27. Dez 2026): Bildregie – Schnitt auf jeden Satz, 4 Einstellungen je Pressefoto (Person, Szene, Fahrt, Detail), doppelte Agenturfotos nur einmal, Nachtrauschen entfernt | eilblick/shots.py, eilblick/render.py | Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts vom 28. Dez | Bewertung ab 31. Dez | läuft |
+| 2026-12-29 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Bildregie 29. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 28. Dez YT Ø 1.010 (6, 3–18 h) / FB Ø 303 (3 reife) | Bewertung 31. Dez | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.
@@ -17,3 +18,4 @@
   Frühestens nachdem die 6/Tag-Reihe 48 h gelaufen ist (ab 18. Nov), Messgröße: YT Ø + FB Ø je Upload-Tag.
 - **Hook-Karte nicht abschneiden:** Stromsteuer-Short zeigte „STROMSTEUER-WEN“ statt „STROMSTEUER-WENDE“ (vidIQ-Watch 16. Nov).
   Erst prüfen, ob es ein Render-/Längenproblem ist (1 Fall, noch kein Muster ≥ 3).
+- **Themen-Sperre 24 h auch für Land/Konflikt:** Kuba 27. Dez 1.225 → Kuba-Folge 28. Dez 38 YT (FB 229); Gegenbeispiel Putin/Finnland-Folge 967 in 3 h (großer neuer Fakt). Erst ≥ 3 Fälle sammeln.

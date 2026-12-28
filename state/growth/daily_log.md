@@ -154,3 +154,14 @@
 - Kein Hebel geändert: render.py-Upgrade (28. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat „Bildvielfalt ≥ 4 Fotos“ bleibt in experiments.md (Befund jetzt 6 von 8 Watches).
 - 2026-12-28 05:41 Berlin · Growth-Brief A · Credits 5.900 übrig (30 genutzt) · Abos 45 · Views 87.975
 - 2026-12-28 13:41 Berlin · Growth-Brief A · Credits 5.875 übrig (25 genutzt) · Abos 47 · Views 95.380
+
+## 2026-12-28 (Lauf 29. Dez 00:25 Berlin · vidIQ: 6 Calls + 4 Polls, 40 Credits, Rest ≈ 5.835) – kein zusätzlicher Hebel (Inhaber-Bildregie 29. Dez in shots.py/render.py ist der Hebel des Tages)
+- 28. Dez: 6 Uploads, alle FOKUS (05:15–18:30 UTC). YT (öffentlich 23:25 UTC): 6.057 Views, Ø 1.010 (Median 731) nach 3–18 h. 27. Dez jetzt 7.912, Ø 1.319.
+- FB 28. Dez (performance.md 16:53 UTC): Leverkusen 404 · Serbien 277 · Kuba 229 · Rüstung 2 (1,4 h) → Ø 303 (3 reife); fokus-politik/-prime noch nicht gemessen. FB 27. Dez: 3.132, Ø 522.
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 28. Dez: YT Ø 1.010 / FB Ø 303.
+- Bestes: Hauseinsturz Leverkusen fk7DqcEdEoA YT 2.932 in 12 h (267 VPH, Breakout 2,3) / FB 404. Tempo-Bestes: Putin/Finnland yfZ3yV26yRs 967 in 3 h (322 VPH, Rekord).
+- Schlechtestes: Trump greift Kuba an IibkKXVgI5E YT 38 in 10 h (4,75 VPH) / FB 229 – zweites Kuba-Video binnen 24 h.
+- YT-Analytics 26. Dez: 1.835 Views / 869 engaged / Ø 62 % / 0 Abos / 0 Shares (14.–25. Dez Ø 75/Tag). Traffic 21.–28. Dez: Shorts-Feed 1.724 (72 %), Suche 598 (25 %).
+- vidIQ-Watch fk7DqcEdEoA: Trümmerfoto Sek. 0, „HAUS-EINSTURZ!“ + „11 Menschen vermisst“, Deutsch fehlerfrei, Quellen sichtbar; Schwäche 2–3 Standbilder, TTS-Stimme flach.
+- vidIQ-Watch IibkKXVgI5E: „ANGRIFF AUF KUBA!“ Sek. 0, Deutsch fehlerfrei; nur EIN verpixeltes Hafenfoto über 38 s + Glitch, wirkt spekulativ → Absprung.
+- Kein Hebel geändert: Inhaber-Bildregie (29. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat neu: Themen-Sperre 24 h auch für Länder (Kuba 1.225 → 38), außer bei großem neuem Fakt (Putin/Finnland).
