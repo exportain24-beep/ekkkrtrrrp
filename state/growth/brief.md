@@ -1,43 +1,37 @@
-# Growth-Brief – So 27. Dez 2026, 13:41 Berlin (vidIQ, 6 Calls, 25 Credits, Rest 5.970)
-Tag 1 der 6/Tag-Reihe. Brief = Themenwahl-Hilfe, keine Format-/Slot-Änderung.
+# Growth-Brief – 28. Dez 2026, 05:41 Berlin (vidIQ, 30 Credits)
 
-## Eilblick
-- **44 Abos (±0 seit 20. Dez) · 87.737 Views (+391 seit gestern, +1.032 seit 20. Dez) · 121 Videos.**
-- Beste: **„Rakete über Finnland abgeschossen: Testet Russland die Nato?“ 1.278 Views · 183 VPH · 10,6x Breakout** (05:15 UTC, 11 Likes, 5 Komm.)
-  – höchster Breakout seit Krim-Brücke (54,8x). Netanjahu/Eisenkot „Droht Israel jetzt ein Bürgerkrieg?“ 498 Views in ~1 h (8 Komm.!).
-- Schwächste: Selenskyj „Großangriff vor Silvester“ 541 Views · 30 VPH · 3,1x (Abend-Upload, flacht ab).
-- Lektion: Sicherheits-Schock mit Nato/Russland-Bezug + Frage nach Eskalation („Testet Russland…?“) zündet im Feed; Folge-Thema Ukraine ohne neuen Fakt nicht.
+## Kanal
+- **45 Abos (+1 in 7 T, erstes Abo seit 14. Dez) · 87.975 Views (+1.221 in 7 T; davon +629 am 27. Dez) · 125 Videos.**
+- Upload-Tag 27. Dez (6 FOKUS + 26. Dez) nach 10–24 h:
+  - Beste VPH: Selenskyj-Raketenwerk 1.408 Views / **141 VPH** · Hisbollah-General 1.187 / 108 VPH · Trump/Kuba 1.153 / 77 VPH.
+  - Bester Breakout: Finnland-Rakete 1.491 (6,9x) · Netanjahu/Eisenkot 1.218 (3,2x, **17 Komm.**).
+  - Schwächstes: AfD-Verbot/Grüne 672 / **52 VPH** (1 Like).
+  - Lehre: Abendslots mit Krieg + Gegenschlag-Frage (18:30/17:30) laufen am schnellsten; Parteitaktik ohne Ereignis bleibt Schlusslicht.
 
-## Heißeste DACH-Themen in Shorts (vidIQ, seit 26. Dez / diese Woche)
-1. **Sachsen-Anhalt: Ulrich Siegmund (AfD)** – eineminutenachrichten „…besucht Berufsfeuerwehr und Klinikum am Heiligabend!“ 264,4K · 13.524 VPH · 866 Komm.;
-   Weltwoche „Hahne: Keine Sternsinger in Magdeburg…“ 49,8K · 1.922 VPH. → Nur neutral: belegte Entscheidungen, beide Seiten.
-2. **Was sich ab 1.1.2027 ändert / Steuern** – OOPS „Steuererhöhung“ 108,7K · 7.451 VPH · 269 Komm.; „Ab dem 1.1.2027“ 81,7K · 8.442 VPH;
-   „Pflegegrad 2 ab 2027: Dieses Geld verfällt jedes Vierteljahr!“ 18,1K · 708 VPH (2,5K Abos); „Berlin plant Steuererhöhungen“ 4,5K · 284 VPH.
-3. **Merz / Koalition unter Druck** – nataleo „Friedrich Merz unter Druck“ 41,9K · 2.081 VPH · 11,6 % Engagement; LACROIX-Satire „Wenn die eigene Politik
-   die Wähler vertreibt“ 256,9K · 12.856 VPH; „Minister lebt an der Realität vorbei“ 14,7K · 801 VPH (653 Abos).
-4. **Russland/Ukraine/Nato** – TSN Deutsch „Ukraine stoppt 30 Panzer Putins!“ 22,3K · **17x**; eigener Finnland-Short 10,6x.
-5. **Israel / Nahost-Innenpolitik** – tagesschau „Israel: Verletzte bei Protesten gegen neue Regierung“ 224,5K · 4,9x; eigener Netanjahu-Short 498 VPH.
-6. **Gedankenexperiment Blackout** – Aha in 60 (179 Abos!) „Was wäre, wenn ganz Deutschland eine Woche keinen Strom hat?“ 153,7K · 6.880 VPH · 450 Komm.
-7. **Sport + Politik / Personen-Story Ausland** – NIUS „Handballerin wegen AfD rausgeworfen“ 168,2K · 4,2x · 418 VPH;
-   tagesschau „Iran: … Arefeh Azimi für ihren Mut gefeiert“ 557,3K · 4,6x.
-8. **Promi-Tod / Kriminalfall Wirtschaft / Verkehr** – FOCUS „Clint Eastwood ist tot“ 117,6K · 6,6x; RTL West „Millionencoup Gelsenkirchen:
-   Gutachten legt veraltete Technik nahe“ 133,3K · 223 VPH; Merkur „Nach ICE-Unfall bei Potsdam“ 15,6K · 12x; Rückblick „Die letzten 24 Stunden…“ (Weltlage) 46,4K · 17x.
-- Tabu trotz Reichweite: Herkunfts-/Migrations-Zuspitzung („…dritte Welt“, „Inhaftieren oder abschieben?!“), Opfer-/Gewalt-Shorts, Weidel-„Eklat“-Clip
-  (UA-Kanal, Tags verweisen auf 2019 = altes Material), „Putin lädt Europa ein?“ (nur „Berichte“ = Gerücht).
+## Heiße DACH-Themen in Shorts (seit 27. Dez bzw. diese Woche)
+1. **Bundeswehr & KI-Musterung** – „Bundeswehr will mit KI aussortieren“ 153.905 Views, 12.280 VPH (Vindex, 7 s). Wehrdienst/Bundeswehr = Massenthema.
+2. **Merz unter Beschuss / Wagenknecht** – Weltwoche: „…dass dieser Merz endlich fällt!“ 14.174 / 1.829 VPH; „Einer der dümmsten Aussenminister…“ 13.209 / 1.943 VPH (12–13 % Engagement). Zitat-Konflikt mit Gesicht.
+3. **Rundfunkbeitrag/ÖRR** – „AfD kündigt ARD und ZDF? Sie zahlen weiter!“ 10.195 / 1.264 VPH von Kanal mit **533 Abos** (Erklär-Fakt, 71 s). Neutral als Fakt-Check machbar.
+4. **Geld & Bargeld** – „Kein Zugriff auf das eigene Geld! EZB-Aufseherin rät: Bargeld zu Hause bereithalten“ 51.314 / 2.193 VPH (Kanal 1.470 Abos).
+5. **Ab 1. Januar 2027** – „Ab 1. Januar: Das ändert sich für dein Geld 💶 #Mindestlohn #Deutschlandticket“ 8.730 / 523 VPH (Kanal **27 Abos**). Jahreswechsel-Service jetzt drehen.
+6. **Israel-Proteste** – tagesschau „Ausschreitungen bei Protesten in Israel“ 96.100 / **1.100 VPH** (2x) → passt zu unserem Netanjahu/Eisenkot-Strang (Folge mit neuem Fakt).
+7. **Ukraine-Front** – TSN „UKRAINE STOPPT 30 PANZER PUTINS!“ 24.700 / 221 VPH (**17x**); Putin-Einladung nach Moskau 104.700 (3,8x).
+8. **Löhne/Rente im Vergleich** – „Baggerfahrer in Kanada verdient 3x mehr als in Deutschland“ 419.530 / **28.702 VPH**; Rente-Shorts 3.900–7.000 VPH.
+- Weitere Outlier der Woche: Iran-Mädchen Arefeh Azimi (tagesschau 563.900, 4,6x) · Clint Eastwood tot (FOCUS 118.000, 6,6x) ·
+  Millionencoup Gelsenkirchen (RTL WEST 134.000, 223 VPH) · Tagesrückblick „Die letzten 24 Stunden: …“ (Weltlage 46.500, **17x**).
+- Konkurrenz-Liste (7 Kanäle): diese Woche keine Breakout-Shorts gemeldet.
 
-## Gewinner-Titelmuster (echte Titel)
-- Person + konkrete Handlung + „!“: „Ulrich Siegmund besucht Berufsfeuerwehr und Klinikum am Heiligabend!“ (264K)
-- Geld + Frist + Verlust: „Pflegegrad 2 ab 2027: Dieses Geld verfällt jedes Vierteljahr!“ (18K bei 2,5K Abos)
-- Was-wäre-wenn mit Alltagsschock: „Was wäre, wenn ganz Deutschland eine Woche keinen Strom hat?“ (154K bei 179 Abos)
-- Eigenes Muster bestätigt: Fakt + Doppelpunkt + Eskalationsfrage („Rakete über Finnland abgeschossen: Testet Russland die Nato?“ 10,6x).
-- Wettbewerber-Outlier (7 Kanäle, diese Woche): erneut 0 Breakouts.
+## Gewinner-Titelmuster
+- **Zahl/Fakt + Ausrufezeichen:** „Kein Zugriff auf das eigene Geld! EZB-Aufseherin rät: Bargeld zu Hause bereithalten“
+- **Frage + Gegenantwort:** „AfD kündigt ARD und ZDF? Sie zahlen weiter!“
+- **Datum als Hook:** „Ab 1. Januar: Das ändert sich für dein Geld 💶“
+- Zitat in «» mit Name vorn (Wagenknecht) und Vergleich mit Zahl (Kanada 3x) tragen ebenfalls.
+- Nicht kopieren: inhaltsleere Titel („🔴 das müsst ihr sehen🔴“), Spott-/Rage-Formate – passen nicht zu unseren Grenzen.
 
-## Keywords (vidIQ, YouTube-Suche DE, Lauf 05:41 heute)
-nachrichten 164.328 · nachrichten live 39.970 · nachrichten aktuell 31.331 · welt nachrichten 19.900 · nachrichten heute 18.344
-→ `nachrichten aktuell` / `nachrichten heute` in Beschreibung + Hashtags; `#aktuellenachrichten`.
+## Keywords (vidIQ, Suchvolumen DE)
+nachrichten 164.244 · nachrichten live 39.865 · **nachrichten aktuell 31.248** · welt nachrichten 22.704 · nachrichten heute 18.296.
+→ „nachrichten aktuell“ / „nachrichten heute“ in Tags + #aktuellenachrichten; Personenname zuerst im Titel.
 
-## Heute Nachmittag/Abend empfohlen (Priorität)
-1. „Ab 1. Januar 2027“: eine konkrete Geld-Änderung mit Zahl (Steuer, Pflege) – verifiziert, Verlust-Frame.
-2. Nato/Russland-Sicherheit: neuer belegter Fakt nach Finnland (kein Wiederholen ohne Neuigkeit).
-3. Merz/Koalition: belegter Streitpunkt, Person im Titel, neutral.
-4. Tagesrückblick im „Die letzten 24 Stunden: …“-Muster.
+## Für heute (aus den Daten)
+- Ein Slot „Ab 1. Januar 2027: das ändert sich“ (Mindestlohn, Deutschlandticket – nur verifizierte Fakten).
+- Bundeswehr/Wehrdienst und Merz-Konflikt mit Gesicht + Zitat; Israel-Folge nur mit neuem Fakt. Politik neutral, keine Gerüchte.
