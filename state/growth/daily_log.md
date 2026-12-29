@@ -166,3 +166,4 @@
 - vidIQ-Watch IibkKXVgI5E: „ANGRIFF AUF KUBA!“ Sek. 0, Deutsch fehlerfrei; nur EIN verpixeltes Hafenfoto über 38 s + Glitch, wirkt spekulativ → Absprung.
 - Kein Hebel geändert: Inhaber-Bildregie (29. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat neu: Themen-Sperre 24 h auch für Länder (Kuba 1.225 → 38), außer bei großem neuem Fakt (Putin/Finnland).
 - 2026-12-29 05:41 Berlin · Growth-Brief A · Credits 5.805 übrig (30 genutzt) · Abos 48 · Views 97.093
+- 2026-12-29 13:41 Berlin · Growth-Brief A · Credits 5.780 übrig (25 genutzt) · Abos 52 · Views 103.781 · Hinweis: Kretschmer-Short doppelt hochgeladen
