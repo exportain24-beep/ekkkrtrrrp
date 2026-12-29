@@ -1,5 +1,20 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-30 Whole heads under the logo bar, data shot for numbers (FOKUS)
+- Safety check: all videos of 29 Dec rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. The 29 Dec shots.py cut heads
+  (Merz at 11 s and 20 s, Kujat, Kretschmer behind the logo): fixed below. Not graphics: fokus-frueh of 29 Dec was built by two overlapping runs
+  (52442867819, 52445462917) and uploaded twice to YouTube, Facebook and TikTok - reported to the owner.
+- Research: charts in video - few values, one strong colour, rest grey, reveal in step with the voice,
+  onlinejournalismblog.com/2026/06/23/showing-charts-on-video-here-are-two-essential-techniques-to-make-them-effective
+- Weakness: numbers that only mean something in comparison (186 seats, 176 needed; 310 votes, 316 needed) were a word over one more portrait.
+- Change: 1) `framed()` keeps hair and forehead below the logo bar; a photo cut tight above the hair stands lower, its background runs on softly above;
+  `head_hint()` also finds tilted heads. 2) optional beat field `chart` (bar, share, seats), checked by validate-plan. Old plans render as before.
+- Files: eilblick/shots.py, eilblick/charts.py (new), render.py, main.py, editor.py, docs/EDITOR_GUIDE.md, state/growth/experiments.md
+- Test: py_compile, demo video, 8 photos x 4 shots and two full FOKUS renders before/after (stand-ins: frames of published videos); 101 s -> 107 s for 40 s of
+  video, with three charts 73 s.
+- Result: kept. Watch: does the desk use `chart` only with sourced numbers? Revert commit: none.
+- Next idea: map as an own shot for places; the photo of the person who is named at that moment.
+
 ## 2026-12-29 Picture direction: several shots per press photo, cut on the sentences (FOKUS)
 - Safety check: all six Shorts of 28 Dec rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer.
 - Research: one still gives many shots - wide to detail, pan to the subject, the move serves the story,

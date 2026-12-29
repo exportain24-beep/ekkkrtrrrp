@@ -300,6 +300,14 @@ Structure:
   **One picture per sentence (29 Dec 2026):** the renderer cuts on the start of every beat and takes several shots out of each press photo
   (main person, whole scene, travel, detail), copies of one agency photo are shown only once. So each beat should be about one visible thing, 4–8 s
   long, and a candidate with photos from ≥ 2 outlets that show different scenes wins between equally strong stories.
+  **Data shot (30 Dec 2026):** a beat about a number that only means something in comparison (votes, seats, share, money, before/after) gets an optional
+  `chart`; it replaces the photo of that beat by a clean graphic. At most 1 (rarely 2) per video, never for a single loose number (`43`, `140 KM`):
+  - `"chart": {"type": "bar", "unit": "Mrd. €", "rows": [["Ukraine", 6.2, "sechs"], ["Israel", 1.0, "Israel"]]}` 2–4 rows, same unit, zero-based
+  - `"chart": {"type": "share", "value": 84, "text": "für Saičić", "rest": "alle anderen"}` part of 100 % (never for „+55 %“ or „−6 %“)
+  - `"chart": {"type": "seats", "total": 350, "majority": 176, "rows": [["PP + Vox", 186]]}` parliament with majority line
+
+  First row = what the sentence is about (red). Third value of a row = a word of this beat's `voice`: the row appears exactly on it. Every number must stand
+  in the sources of the story; nothing calculated, rounded or guessed. No `chart` when one of the numbers is missing there.
 - **0:22–0:30 Loop line:** `loop_line` (max 16 words) – an open question or a turn that makes the viewer
   rewatch and leads back into the hook (e.g. "… und genau deshalb sollten Sie jetzt eines wissen:").
 - Total spoken words 62–84.

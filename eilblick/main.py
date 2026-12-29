@@ -153,12 +153,12 @@ def make_video_single(plan, slot, slot_time, story, photos, offline_voice=False)
         segs = [speed_up(sg, f) for sg in segs]
     t = 0.12
     spans, beats, sfx = [], [], [("sting", 0.0)]
-    meta = [("", "")] + [(b.get("big", ""), b.get("label", "")) for b in plan["beats"]] + [("", "")]
-    for i, (sg, (big, label)) in enumerate(zip(segs, meta)):
+    meta = [("", "", None)] + [(b.get("big", ""), b.get("label", ""), b.get("chart")) for b in plan["beats"]] + [("", "", None)]
+    for i, (sg, (big, label, chart)) in enumerate(zip(segs, meta)):
         spans.append((t, sg.audio))
         end = t + sg.duration + 0.12
         beats.append(Beat(start=t if i else 0.0, end=end, words=[(w, t + a, t + b) for w, a, b in sg.words],
-                          big=big, label=label))
+                          big=big, label=label, chart=chart))
         if 0 < i < len(segs) - 1:
             sfx.append(("whoosh", max(0, t - 0.2)))
         t = end

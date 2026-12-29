@@ -29,7 +29,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from . import shots
+from . import charts, shots
 from .config import ASSETS, FONTS, settings
 
 W, H = 1080, 1920
@@ -758,6 +758,7 @@ class Beat:
     words: list          # [(word, abs_start, abs_end)]
     big: str = ""
     label: str = ""
+    chart: dict | None = None    # data shot (charts.py), None = photo
 
 
 @dataclass
@@ -800,6 +801,14 @@ class SingleRenderer:
         tl.photos = [ph for ph in good if ph in kept]
         self.director = shots.Director(W, self.STAGE)
         self.cuts = shots.plan_shots(tl.beats, tl.total, len(tl.photos), settings()["video"]["seconds_per_image"])
+        self.charts = {}
+        for b in tl.beats:
+            if b.chart and not charts.errors(b.chart):
+                try:
+                    bottom = self.PLATE_BOTTOM - (sum(bg.height for bg, _ in self.plate(b)) if b.big else 0)
+                    self.charts[id(b)] = charts.Chart(b.chart, b.start, b.words, font, bottom)
+                except Exception as e:                       # the photo stays, the video never fails because of a chart
+                    print(f"  data shot skipped: {e}")
         self.logo = logo_image(70)
         self.hook_img = self.hook_plate(tl.hook_screen.upper())
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -861,6 +870,17 @@ class SingleRenderer:
             fr.paste(C["bg"][:3], (0, 0, W, H))
             fr.alpha_composite(grid_layer())
             return
+        data = next((b for b in self.tl.beats if id(b) in self.charts and b.start <= t < b.end), None)
+        if data is not None:                                 # one calm, blurred picture behind the numbers, no cuts
+            key = ("back", id(data))
+            if key not in self.cap_cache:
+                still = charts.backdrop(self.shot(ph, cut, 0.5)).convert("RGBA")
+                still.alpha_composite(self.shade)
+                self.cap_cache[key] = (still, ph.credit)
+            still, credit = self.cap_cache[key]
+            fr.paste(still, (0, 0))
+            self.credit(fr, credit)
+            return
         img = self.shot(ph, cut, loc)
         # camera move between shots: push out of the old one, land softly in the new one, with real motion blur
         half = 0.17
@@ -873,9 +893,13 @@ class SingleRenderer:
             img = self.whip(img, 0.12 * k * k, k)
         fr.paste(img, (0, 0))
         fr.alpha_composite(self.shade)
+        self.credit(fr, ph.credit)
+
+    @staticmethod
+    def credit(fr, name):
         d = ImageDraw.Draw(fr)
         f = font("med", 24)
-        cr = f"Bild: {ph.credit}"[:60]
+        cr = f"Bild: {name}"[:60]
         d.rounded_rectangle([40, 1506, 64 + f.getlength(cr), 1542], radius=8, fill=(0, 0, 0, 150))
         d.text((52, 1510), cr, font=f, fill=(235, 235, 240, 255))
 
@@ -1041,6 +1065,8 @@ class SingleRenderer:
         if t < tl.hook_end:
             self.hook(fr, t)
         else:
+            if id(beat) in self.charts:
+                self.charts[id(beat)].draw(fr, t)
             self.data_card(fr, beat, t)
         self.caption(fr, beat, t)
         self.sources(fr)

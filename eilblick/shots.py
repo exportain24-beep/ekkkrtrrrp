@@ -11,7 +11,7 @@ import math
 from dataclasses import dataclass
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 
 try:
     import cv2
@@ -84,6 +84,43 @@ def faces(img: Image.Image) -> tuple[list[tuple[float, float, float]], bool]:
     except Exception as e:
         print(f"  face search skipped: {e}")
         return [], False
+
+
+def head_hint(img: Image.Image) -> tuple[float, float, float] | None:
+    """A head the strict search misses (tilted, looking down): searched again mirrored and tilted by 15 degrees, believed only when
+    at least three tries of two detectors agree. Good enough to keep the head inside the frame, never for a close-up."""
+    if cv2 is None:
+        return None
+    try:
+        w = 700
+        h = max(1, int(img.height * w / img.width))
+        g = cv2.equalizeHist(cv2.cvtColor(np.asarray(img.resize((w, h), Image.BILINEAR)), cv2.COLOR_RGB2GRAY))
+        m = max(60, int(h * 0.2))
+        hits = []
+        for name in ("frontalface_alt2", "frontalface_default", "frontalface_alt"):
+            c = cv2.CascadeClassifier(cv2.data.haarcascades + f"haarcascade_{name}.xml")
+            for flip in (False, True):
+                for deg in (-15, 0, 15):
+                    a = g[:, ::-1].copy() if flip else g
+                    rot = cv2.getRotationMatrix2D((w / 2, h / 2), deg, 1)
+                    if deg:
+                        a = cv2.warpAffine(a, rot, (w, h), borderMode=cv2.BORDER_REPLICATE)
+                    back = cv2.invertAffineTransform(rot)
+                    for x, y, q, r in c.detectMultiScale(a, 1.06, 4, minSize=(m, m)):
+                        px, py = back @ np.array([x + q / 2, y + r / 2, 1.0])
+                        hits.append((w - px if flip else px, py, float(r), name))
+        best = []
+        for q in hits:
+            same = [o for o in hits if math.hypot(o[0] - q[0], o[1] - q[1]) < 0.35 * q[2] and 0.7 < o[2] / q[2] < 1.45]
+            if len(same) > len(best) and len({o[3] for o in same}) >= 2:
+                best = same
+        if len(best) < 3:
+            return None
+        x, y, r = (float(np.median([o[j] for o in best])) for j in range(3))
+        return x / w, y / h, r / h
+    except Exception as e:
+        print(f"  head search skipped: {e}")
+        return None
 
 
 def interest(img: Image.Image, share: float) -> tuple[float, float]:
@@ -159,10 +196,13 @@ class Director:
             f, alone = faces(img)
             first, far = interest(img, share)
             x = f[0][0] if f else first
+            head = f[0] if f else head_hint(img)
+            if head and not f:
+                x = head[0]
             if f:                                            # the other person, else the side the main shot does not show
                 others = [q[0] for q in f[1:] if q[2] > 0.5 * f[0][2] and abs(q[0] - x) > 0.4 * share]
                 far = others[0] if others else (far if abs(far - x) > 0.4 * share else (0.0 if x > 0.5 else 1.0))
-            self.info[key] = {"share": share, "face": f[0] if f else None, "alone": alone, "x": x, "far": far}
+            self.info[key] = {"share": share, "face": f[0] if f else None, "head": head, "alone": alone, "x": x, "far": far}
         return self.info[key]
 
     def window(self, img, cx, cy, size, w=None, h=None):
@@ -173,6 +213,50 @@ class Director:
         x = min(max(cx * img.width - cw / 2, 0), img.width - cw)
         y = min(max(cy * img.height - ch / 2, 0), img.height - ch)
         return img.resize((w, h), Image.BICUBIC, box=(x, y, x + cw, y + ch))
+
+    BAR = 196            # the logo bar ends here: hair and forehead stay below it
+
+    def framed(self, img, i, cx, cy, size):
+        """window(), but the head stays whole and below the logo bar. Press photos are often cut tight above the hair: then the
+        photo stands a little lower and runs on upwards as its own soft reflection."""
+        head = i["head"]
+        s = min(img.width / self.w, img.height / self.h) * min(1.0, size)
+        if not head:
+            return self.window(img, cx, cy, size)
+        ch = self.h * s
+        y = min(max(cy * img.height - ch / 2, 0), img.height - ch)
+        hair = (head[1] - 0.82 * head[2]) * img.height
+        short = self.BAR - (hair - y) / s                    # stage pixels the hair is too high
+        if short <= 0 or abs(head[0] - cx) > 0.5 * i["share"] + 0.1:
+            return self.window(img, cx, cy, size)
+        up = min(y, short * s)
+        drop = int(min(self.BAR, short - up / s))
+        if drop < 6:
+            return self.window(img, cx, (y - up + ch / 2) / img.height, size)
+        h = self.h - drop
+        s = min(img.width / self.w, img.height / h) * min(1.0, size)
+        pic = self.window(img, cx, max(0.0, (y - up) / img.height) + h * s / 2 / img.height, size, self.w, h)
+        out = Image.new("RGB", (self.w, self.h))
+        out.paste(pic, (0, drop))
+        # above the photo only its background goes on: the thin top edge, stretched and very soft (a mirrored head would be a dark blob)
+        rim = np.asarray(pic.crop((0, 0, self.w, 10)).resize((40, 1), Image.BOX), dtype=np.float32)[0].copy()
+        mid = 0.5 + (head[0] - cx) * img.width / (self.w * s)
+        half = 0.62 * head[2] * img.height / (self.w * s)
+        a, b = int(40 * (mid - half)), int(40 * (mid + half)) + 1
+        left, right = rim[max(0, a - 1)] if a > 0 else None, rim[min(39, b)] if b < 40 else None
+        if left is not None or right is not None:            # the colour of the head itself does not go on above it
+            left, right = (right if left is None else left), (left if right is None else right)
+            for c in range(max(0, a), min(40, b)):
+                q = (c - a) / max(1, b - a)
+                rim[c] = left * (1 - q) + right * q
+        rim = Image.fromarray(rim[None].clip(0, 255).astype(np.uint8)).filter(ImageFilter.BoxBlur(4))
+        out.paste(rim.resize((self.w, drop), Image.BICUBIC), (0, 0))
+        # the seam melts away over a few lines
+        q = min(56, h)
+        soft = pic.crop((0, 0, self.w, q)).filter(ImageFilter.GaussianBlur(14))
+        ramp = Image.linear_gradient("L").resize((self.w, q)).transpose(Image.FLIP_TOP_BOTTOM)
+        out.paste(soft, (0, drop), ramp)
+        return out
 
     def picture(self, key, img: Image.Image, shot: Shot, loc: float, k: float) -> Image.Image:
         """loc = 0..1 of the shot, k = the same eased like a camera that moves at once and then glides."""
@@ -189,18 +273,20 @@ class Director:
             # stays inside the photo from the first frame on, otherwise the move would stand still at the edge
             lo, hi = i["share"] * 0.47, 1 - i["share"] * 0.47
             x0, x1 = (min(max(q, lo), hi) if lo < hi else 0.5 for q in (x0, x))
-            return self.window(img, x0 + (x1 - x0) * _smooth(0.04 + 0.96 * loc), eye(0.94), 0.94)
+            return self.framed(img, i, x0 + (x1 - x0) * _smooth(0.04 + 0.96 * loc), eye(0.94), 0.94)
         if shot.kind in ("close", "travel"):
             # not closer than the photo has pixels for
             floor = max(0.62, min(0.9, 400 / max(1.0, min(img.width, img.height * self.w / self.h))))
-            want = min(0.86, max(floor, face[2] * 2.9)) if face else max(floor, 0.68)
+            want = min(0.86 if face[2] < 0.3 else 0.97, max(floor, face[2] * 2.9)) if face else max(floor, 0.68)
             if face and not i["alone"]:                      # never a close-up of somebody who may only stand next to the person in the news
                 want = 0.88
             cx = x if face or shot.kind == "travel" else (x + i["far"]) / 2
-            return self.window(img, cx, eye(want) if face else 0.5, want * (1.06 - 0.06 * k))
+            if i["head"] and not face:                       # a head we are not sure of: keep it whole, do not go close
+                want, cx = 0.92, x
+            return self.framed(img, i, cx, eye(want) if face else 0.44, want * (1.06 - 0.06 * k))
         z0, z1 = (0.99, 0.90) if side < 0 else (0.90, 0.99)
         z = z0 + (z1 - z0) * k
-        return self.window(img, x + side * 0.012 * (k - 0.5), eye(z), z)
+        return self.framed(img, i, x + side * 0.012 * (k - 0.5), eye(z), z)
 
     def wide(self, key, img, i, k):
         """The whole scene: nearly the full width of the press photo, sharp, on its own soft enlargement."""
@@ -208,7 +294,6 @@ class Director:
         ph = int(min(800, w * img.height / img.width * 1.32))
         if key not in self.soft:
             bg = self.window(img, i["x"], 0.45, 0.9, w // 10, h // 10)
-            from PIL import ImageFilter
             bg = bg.filter(ImageFilter.GaussianBlur(5)).resize((w, h), Image.BILINEAR)
             self.soft[key] = Image.blend(bg, Image.new("RGB", (w, h), (10, 11, 15)), 0.42)
         out = self.soft[key].copy()
