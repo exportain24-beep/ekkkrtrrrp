@@ -167,3 +167,14 @@
 - Kein Hebel geändert: Inhaber-Bildregie (29. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat neu: Themen-Sperre 24 h auch für Länder (Kuba 1.225 → 38), außer bei großem neuem Fakt (Putin/Finnland).
 - 2026-12-29 05:41 Berlin · Growth-Brief A · Credits 5.805 übrig (30 genutzt) · Abos 48 · Views 97.093
 - 2026-12-29 13:41 Berlin · Growth-Brief A · Credits 5.780 übrig (25 genutzt) · Abos 52 · Views 103.781 · Hinweis: Kretschmer-Short doppelt hochgeladen
+
+## 2026-12-29 (Lauf 30. Dez 00:25 Berlin · vidIQ: 6 Calls + 4 Polls, 40 Credits, Rest ≈ 5.740) – kein zusätzlicher Hebel (Inhaber-Grafik 30. Dez in shots.py/charts.py/render.py ist der Hebel des Tages)
+- 29. Dez: 6 Slots, 7 Uploads (Kretschmer doppelt), alle FOKUS (05:15–18:30 UTC). YT (öffentlich 23:25 UTC): 9.873 Views, Ø 1.410 je Upload / Ø 1.646 je Slot nach 5–18 h. 28. Dez jetzt 9.210, Ø 1.535 · 27. Dez 8.427, Ø 1.405.
+- FB 29. Dez (performance.md 16:54 UTC): Kretschmer 610 · Kujat 247 · Leverkusen-Folge 233 · Kuba/Merz 194 (1,4 h) → Ø 363 (3 reife); fokus-politik/-prime noch nicht gemessen. FB 28. Dez: 3.527, Ø 588 · 27. Dez: 3.730, Ø 622.
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 29. Dez: YT Ø 1.646 je Slot / FB Ø 363.
+- Bestes: Kretschmer/Gas aus Russland _oRsAKcNROM YT 2.551 (123 Likes, 42 Komm., Breakout 1,8) + Duplikat 5Z6URIhxQHo 1.740 / FB 610. Tempo: Kujat 1.827 (228 VPH), Kanzlerwahl 853 in 4 h (213 VPH).
+- Schlechtestes: Kuba/Merz schweigt Xgkyjh37zhs YT 606 in 8 h (101 VPH) / FB 194 (jung) – 3. Kuba-Video in 3 Tagen. Spanien 463 in 3 h (154 VPH) zu jung.
+- YT-Analytics 27. Dez: 7.700 Views / 3.250 engaged (42 %) / Ø 54 % / +4 Abos / 4 Shares. Traffic 22.–29. Dez: Shorts-Feed 8.768 (87 %), Suche 1.041 (10 %).
+- vidIQ-Watch _oRsAKcNROM: „GAS AUS RUSSLAND?“ Sek. 0, Stimme sofort, Schnitt alle 2–3 s, Deutsch + Umlaute fehlerfrei, nichts abgeschnitten; nur 2 Porträts, TTS flach.
+- vidIQ-Watch Xgkyjh37zhs: „MERZ SCHWEIGT“ Sek. 0, Deutsch fehlerfrei; laut vidIQ zeigt das Porträt einen britischen Politiker, nicht Merz – Bild–Text-Zuordnung von Hand prüfen (Irreführungs-Risiko); nur 3 Bilder im Loop.
+- Kein Hebel geändert: Inhaber-Grafik 30. Dez läuft, zweite Änderung würde Messung vermischen. Kandidaten neu: Bild muss die im Text genannte Person zeigen; Duplikat-Sperre beim Upload.

@@ -12,6 +12,7 @@
 | 2026-12-29 | Grafik (Inhaber-Auftrag 27. Dez 2026): Bildregie – Schnitt auf jeden Satz, 4 Einstellungen je Pressefoto (Person, Szene, Fahrt, Detail), doppelte Agenturfotos nur einmal, Nachtrauschen entfernt | eilblick/shots.py, eilblick/render.py | Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts vom 28. Dez | Bewertung ab 31. Dez | läuft |
 | 2026-12-30 | Grafik (Inhaber-Auftrag 27. Dez 2026): Köpfe nie mehr angeschnitten oder hinter dem Logo; neue Daten-Einstellung (`chart`: Balken, Anteil, Sitze) statt Porträt bei Vergleichszahlen | eilblick/shots.py, eilblick/charts.py, eilblick/render.py | Ø Wiedergabedauer in % (Videos mit `chart` gegen ohne) + YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts 27.–29. Dez | Bewertung ab 1. Jan | läuft |
 | 2026-12-29 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Bildregie 29. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 28. Dez YT Ø 1.010 (6, 3–18 h) / FB Ø 303 (3 reife) | Bewertung 31. Dez | – |
+| 2026-12-30 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik 30. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 29. Dez YT Ø 1.646 je Slot (6 Slots/7 Uploads, 5–18 h) / FB Ø 363 (3 reife) | Bewertung 1. Jan | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.
@@ -20,3 +21,6 @@
 - **Hook-Karte nicht abschneiden:** Stromsteuer-Short zeigte „STROMSTEUER-WEN“ statt „STROMSTEUER-WENDE“ (vidIQ-Watch 16. Nov).
   Erst prüfen, ob es ein Render-/Längenproblem ist (1 Fall, noch kein Muster ≥ 3).
 - **Themen-Sperre 24 h auch für Land/Konflikt:** Kuba 27. Dez 1.225 → Kuba-Folge 28. Dez 38 YT (FB 229); Gegenbeispiel Putin/Finnland-Folge 967 in 3 h (großer neuer Fakt). Erst ≥ 3 Fälle sammeln.
+  Stand 30. Dez: 3. Kuba-Video in 3 Tagen 1.276 → 51 → 606 YT; Folgen mit neuem Fakt tragen (Leverkusen „Vorsatz?“ 1.833). 2 Fälle Kuba, weiter sammeln.
+- **Bild zeigt die genannte Person:** Kuba/Merz 29. Dez – Text „Merz schweigt“, Porträt laut vidIQ ein britischer Politiker. Erst Plan/Bildquelle prüfen; Regelverstoß „nicht irreführend“, nicht nur Wachstum.
+- **Duplikat-Sperre beim Upload:** Kretschmer 29. Dez zweimal hochgeladen (28 s Abstand) – Abos/Kommentare verteilen sich auf 2 Videos.
