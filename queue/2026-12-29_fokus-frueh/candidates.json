@@ -1,0 +1,1842 @@
+{
+ "slot": {
+  "id": "fokus-frueh",
+  "format": "single",
+  "time": "06:15",
+  "label": "Fokus am Morgen",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die wichtigste Eilmeldung der Nacht, die die Menschen in Deutschland, Österreich und der Schweiz heute betrifft.",
+  "notify_subscribers": false
+ },
+ "slot_time": "2026-12-29T06:15:00+01:00",
+ "date_text": "Dienstag, 29. Dezember 2026",
+ "already_published": [
+  "Rakete über Finnland abgeschossen",
+  "Netanjahu mobilisiert gegen Eisenkot",
+  "Trump erhöht den Druck auf Kuba",
+  "Grüne planen AfD-Abstimmung",
+  "Israel tötet Hisbollah-General",
+  "Ukraine trifft Russland mit eigenen Raketen",
+  "Serbien wählt Saičić zum Präsidenten",
+  "Wohnhaus in Leverkusen eingestürzt",
+  "Trump greift Kuba an",
+  "Rüstungsexporte erreichen Rekord",
+  "Kugelbomben-Lager in Berlin entdeckt",
+  "Putin räumt Raketen-Fehler ein"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 21.87,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "SPIEGEL",
+    "Süddeutsche",
+    "Handelsblatt",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "summary": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+     "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "image": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T18:57:36+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "summary": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+     "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "image": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T18:57:36+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+     "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+     "image": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T18:09:04+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnland meldet Luftraumverletzung durch Russland",
+     "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+     "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T02:51:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Telefonat mit Stubb - Putin räumt Eindringen von russischem Flugkörper in finnischen Luftraum ein",
+     "summary": "Der russische Staatschef Putin hat eingeräumt, dass vergangene Woche ein russischer Flugkörper in den Luftraum Finnlands eingedrungen ist. Putin erklärte in einem Telefonat mit dem finnischen Präsidenten Stubb, er bedauere die Verletzung des Luftraums, die nicht absichtlich geschehen sei. Vielmehr habe es sich um eine technische Fehlfunktion gehandelt.",
+     "link": "https://www.deutschlandfunk.de/putin-raeumt-eindringen-von-russischem-flugkoerper-in-finnischen-luftraum-ein-110.html",
+     "image": "https://bilder.deutschlandfunk.de/a9/97/99/a8/a99799a8-21ae-406c-827f-b1fbe71e20b0/abschuss-finnland-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Finnland: Putin räumt Eindringen russischer Rakete ein",
+     "summary": "",
+     "link": "https://orf.at/stories/3452249/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T16:17:04+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg in der Ukraine – Putin bestätigt Raketen-Zwischenfall über Finnland",
+     "summary": "Die russische Rakete soll wegen eines technischen Fehlers in den Luftraum des Nachbarlandes eingedrungen sein, so Putin.",
+     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-bestaetigt-raketen-zwischenfall-ueber-finnland",
+     "image": "https://www.srf.ch/static/cms/images//320ws/16e120.webp",
+     "aggregator": false,
+     "published": "2026-12-28T16:26:40+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein",
+     "summary": "Kurz vor Weihnachten schießt Finnland einen russischen Marschflugkörper in seinem Luftraum ab. In einem Telefonat mit Alexander Stubb räumt Putin die Luftraumverletzung ein und spricht von einem »technischen Fehler«.",
+     "link": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b536aade-48fc-4ad5-b3ac-c7195be67592_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 17.37,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "ORF",
+    "SPIEGEL",
+    "Süddeutsche",
+    "Handelsblatt",
+    "NZZ",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T23:56:15+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Reaktionen in den USA nach Angriff auf Kuba",
+     "summary": "Reaktionen in den USA nach Angriff auf Kuba",
+     "link": "https://www.tagesschau.de/tagesthemen/video-1708000.html",
+     "image": "https://images.tagesschau.de/image/c80ddfd8-04e0-4fd3-96b4-8d2eeede2f95/AAABor8TcGM/AAABnSSvrFg/16x9-big/sendungsbild-1849210.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T23:56:15+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+     "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+     "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80218074_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba bricht nach Angriff diplomatische Beziehungen zu USA ab",
+     "summary": "Nach dem US-Angriff auf Kuba bricht der Karibikstaat seine diplomatischen Beziehungen zu den USA ab. Das gab Außenminister Rodríguez Parrilla in Havanna bekannt.",
+     "link": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80307126_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T14:34:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "US-Demokraten kritisieren Angriff auf Kuba",
+     "summary": "Die US-Demokraten haben den Militärschlag der USA gegen Kuba scharf kritisiert. Der Angriff am Montag sei „absolut verfassungswidrig, unprovoziert“ und zu 100 Prozent vorhersehbar gewesen, so die demokratische Abgeordnete Maxine Dexter. In den Reihen der Republikaner, der Partei von Präsident Donald Trump, herrscht Skepsis. International wurde der Angriff als Völkerrechtsbruch kritisiert und vor einer weiteren Eskalation gewarnt.",
+     "link": "https://orf.at/stories/3452206/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T13:43:22+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "News des Tages: Angriff der USA auf Kuba, Hauseinsturz in Leverkusen, WWF-Artenliste zu Gewinnern und Verlierern 2026",
+     "summary": "Mit dem Schlag gegen Kuba will Trump von eigener Schwäche ablenken. In Leverkusen suchen Retter in den Trümmern eines Hauses nach Überlebenden. Und: Numbat und Kākāpō machen Tierschützern Hoffnung. Das ist die Lage am Montagabend.",
+     "link": "https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/0fb372c3-843d-4dc6-a445-e7c34c92f75c_w520_r2.08_fpx28.09_fpy49.93.png",
+     "aggregator": false,
+     "published": "2026-12-28T17:11:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Künstler in Kuba: Hauptsache, es wird alles anders",
+     "summary": "Nur noch ein Viertel des Orchesters ist in Kuba: Schon vor dem Angriff der USA war das Leben auf der Insel kaum zu ertragen, erzählt Dirigent José Antonio Méndez Padrón. Viele seiner Musiker verließen das Land – und hoffen, bald zurückkehren zu können.",
+     "link": "https://www.sueddeutsche.de/kultur/havana-lyceum-orchestra-kuba-usa-angriff-li.3602191",
+     "image": "https://www.sueddeutsche.de/2026/12/28/348e82f9-ec32-4c3c-b937-04e21c394f47.jpg?rect=142%2C0%2C2279%2C1709&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-28T17:26:47+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Dax aktuell: Sechster Dax-Gewinntag in Folge – Rüstungsaktie an der Spitze des Leitindex",
+     "summary": "Der Angriff der USA auf Kuba, das umstrittene Chip-Gesetz aus Washington: Zum Wochenstart gab es viele geopolitische Unsicherheitsfaktoren. Der Dax aber zeigte sich unbeirrt.",
+     "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-sechster-gewinntag-in-folge-dax-schliesst-erneut-im-plus/100280554.html",
+     "image": "https://images.handelsblatt.com/O0jcVGGoDRuT/cover/900/506/0/1/0/0/0.5/0.5/graph-aktienkurs-aktienchart-dax-online-dax-bericht.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:50:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Attacke auf Havanna: USA drohen Kuba mit weiteren Angriffen – die Rückkehr des Imperialismus",
+     "summary": "Der US-Präsident brüstet sich mit einem „erfolgreichen Präzisionsschlag“. Experten warnen vor einer Welt, in der souveräne Staaten zur Beute von Großmächten werden.",
+     "link": "https://www.handelsblatt.com/politik/international/kuba-trumps-luftangriff-auf-havanna-die-rueckkehr-des-imperialismus/100280615.html",
+     "image": "https://images.handelsblatt.com/Bv4g-aZ72Ahh/cover/900/506/0/0/0/351/0.5/0.5/palm-beach-florida-december-28-u.s.-president-donald-trump-leaves-after-holding-a-press-conferen.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:14:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 16.03,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "ORF",
+    "SRF News",
+    "Handelsblatt",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T01:19:20+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+     "summary": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+     "image": "https://images.tagesschau.de/image/14b83a27-0cc1-4e2d-a5af-5d150de7c533/AAABor1S7zM/AAABnSSvrFg/16x9-big/trump-5524.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T16:41:17+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "tagesschau 20:00 Uhr",
+     "summary": "US-Präsident Trump wertet Angriffe seines Militärs auf Kuba als vollen Erfolg, Die Lage nach dem Angriff in Kuba, Internationale Kritik auf die US-Militärangriffe, Mindestens zwei Tote bei Hauseinsturz in Leverkusen, Mehrheit der Wirtschaftsverbände erwartet 2027 ein höheres Produktionsvolumen, Norwegerin Eirin Maria Kvandal holt Sieg bei Auftakt der ersten Vierschanzentournee der Frauen in Oberstdorf, Das Wetter",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707942.html",
+     "image": "https://images.tagesschau.de/image/bd8e502d-263e-47b3-8e77-57bb46d99a98/AAABor4f264/AAABnSSvrFg/16x9-big/sendungsbild-1849154.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T20:08:04+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: Zerstörung von kubanischen Drohnen als Ziel",
+     "summary": "US-Angriff auf Kuba: Zerstörung von kubanischen Drohnen als Ziel",
+     "link": "https://www.tagesschau.de/tagesthemen/video-1707976.html",
+     "image": "https://images.tagesschau.de/image/eac8a7e9-2ffe-49c5-af27-4bd4197f8556/AAABor7nMUU/AAABnSSvrFg/16x9-big/sendungsbild-1849194.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T23:06:01+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "summary": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/85d130a0-a2de-475b-a80d-15b8a4a6f0d5/AAABoryFvi8/AAABnSSvrFg/16x9-big/flaggen-usa-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T12:20:38+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+     "summary": "US-Präsident Trump hat den Angriff auf Ziele in Kuba mit einer direkten Bedrohung durch kubanische Drohnen begründet. Man werde nun Gespräche mit der Regierung in Havanna führen - \"und dann lasst uns sehen, was passiert\".",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+     "image": "https://images.tagesschau.de/image/14b83a27-0cc1-4e2d-a5af-5d150de7c533/AAABor1S7zM/AAABnSSvrFg/16x9-big/trump-5524.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T16:41:17+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Angriffe der USA: Was Trump von Kuba verlangt",
+     "summary": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/85d130a0-a2de-475b-a80d-15b8a4a6f0d5/AAABoryFvi8/AAABnSSvrFg/16x9-big/flaggen-usa-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T12:20:38+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
+     "summary": "Nach den US-Luftschlägen auf Kuba spricht Donald Trump von einer \"direkten Bedrohung\". Das Land habe ein Waffenprogramm mit Drohnen, Raketen und Torpedos aufgebaut.",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-usa-angriff-kuba-pressekonferenz-100.html",
+     "image": "https://www.zdfheute.de/assets/us-praesident-donald-trump-pk-104~384x216?cb=1798470367113",
+     "aggregator": false,
+     "published": "2026-12-28T16:52:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Das sagt Trump zu Kuba",
+     "summary": "US-Präsident Trump äußert sich zu den Angriffen gegen Kuba. International gibt es scharfe Kritik an seinem Vorgehen. ZDFheute live zeigt die Pressekonferenz und ordnet sie ein.",
+     "link": "https://www.zdfheute.de/video/zdfheute-live/kuba-trump-pressekonferenz-video-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-trump-pressekonferenz-tn-clean-100~384x216?cb=1798465274758",
+     "aggregator": false,
+     "published": "2026-12-28T14:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 15.47,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SRF News",
+    "WirtschaftsWoche",
+    "Golem",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+     "summary": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+     "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+     "image": "https://images.tagesschau.de/image/609e5890-ddd7-419c-bb01-520c68c1c7a2/AAABor4ZAVQ/AAABnSSvrFg/16x9-big/usa-kuba-136.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T19:02:28+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+     "summary": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/d6470179-a852-478c-8f12-d8b69c8df009/AAABoryABu4/AAABnSSvrFg/16x9-big/trump-5516.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T11:53:56+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
+     "summary": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
+     "link": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
+     "image": "https://images.tagesschau.de/image/609e5890-ddd7-419c-bb01-520c68c1c7a2/AAABor4ZAVQ/AAABnSSvrFg/16x9-big/usa-kuba-136.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T19:02:28+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
+     "summary": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/d6470179-a852-478c-8f12-d8b69c8df009/AAABoryABu4/AAABnSSvrFg/16x9-big/trump-5516.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T11:53:56+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Was Donald Trump in Kuba wirklich erreichen will",
+     "summary": "Die USA haben in der vergangenen Nacht Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele oder wirtschaftliche Interessen.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
+     "image": "https://www.zdfheute.de/assets/donald-trump-1864~384x216?cb=1798448417032",
+     "aggregator": false,
+     "published": "2026-12-28T12:54:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Was zum US-Angriff auf Kuba bekannt ist",
+     "summary": "Das US-Militär hat laut Präsident Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm des Karibikstaats.",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
+     "image": "https://www.zdfheute.de/assets/karte-kuba-usa-venezuela-100~384x216?cb=1798451242531",
+     "aggregator": false,
+     "published": "2026-12-28T14:13:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "\"Trump spricht explizit von Systemwechsel\"",
+     "summary": "Die USA haben in der Nacht die kubanische Hauptstadt Havanna angegriffen. ZDF-Korrespondentin Claudia Bates berichtet, welche Ziele US-Präsident Trump mit dem Militärschlag verfolgt.",
+     "link": "https://www.zdfheute.de/video/heute-nachrichten/usa-angriff-kuba-ziele-einordnung-video-100.html",
+     "image": "https://www.zdfheute.de/assets/sgs-bates-usa-angriff-kuba-100~384x216?cb=1798482789426",
+     "aggregator": false,
+     "published": "2026-12-28T18:00:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump: Angriffe des US-Militärs auf Kuba",
+     "summary": "Das US-Militär hat nach Angaben von US-Präsident Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm.",
+     "link": "https://www.zdfheute.de/video/zdfheute-xpress/kuba-usa-angriffe-video-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-usa-angriff-100~384x216?cb=1798450896507",
+     "aggregator": false,
+     "published": "2026-12-28T15:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 14.05,
+   "outlets": [
+    "ZDFheute",
+    "ORF",
+    "SRF News",
+    "SPIEGEL",
+    "Süddeutsche",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T19:41:38+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA greifen Kuba an",
+     "summary": "Das US-Militär hat nach Angaben von US-Präsident Trump gezielt das Drohnen- und Raketenprogramm des Landes angegriffen. ZDFheute live ordnet die aktuelle Lage ein.",
+     "link": "https://www.zdfheute.de/video/zdfheute-live/usa-kuba-angriff-video-100.html",
+     "image": "https://www.zdfheute.de/assets/usa-kuba-angriff-tn-clean-100~384x216?cb=1798443270989",
+     "aggregator": false,
+     "published": "2026-12-28T09:00:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "US-Angriff „Verstoß gegen Völkerrecht“",
+     "summary": "In der Nacht auf Montag hat das US-Militär einen Schlag gegen Kuba ausgeführt. Dabei ist laut US-Präsident Donald Trump eine Militäreinrichtung zerstört worden. Die Führung in Havanna protestiert heftig, die Attacke verstoße gegen das Völkerrecht. Der kubanische Außenminister Bruno Rodriguez erklärte die diplomatischen Beziehungen zu den USA für abgebrochen.",
+     "link": "https://orf.at/stories/3452214/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T12:06:26+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "USA greifen Kuba an – «Kubas Drohnen sind keine echte Bedrohung für die USA»",
+     "summary": "Sicherheitsexperte Christoph Schuck zweifelt Trumps Begründung für den US-Angriff an – und warnt vor naiven Hoffnungen.",
+     "link": "https://www.srf.ch/news/international/usa-greifen-kuba-an-kubas-drohnen-sind-keine-echte-bedrohung-fuer-die-usa",
+     "image": "https://www.srf.ch/static/cms/images//320ws/d453fb.webp",
+     "aggregator": false,
+     "published": "2026-12-28T12:15:51+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA greifen Ziele in Kuba an: Drei Erkenntnisse aus Donald Trumps Pressekonferenz",
+     "summary": "In seinem Privatclub Mar-a-Lago erklärt US-Präsident Trump seine Entscheidung, militärische Ziele in Kuba anzugreifen. Doch wie belastbar sind die Rechtfertigungen der Regierung? Die drei wichtigsten Erkenntnisse.",
+     "link": "https://www.spiegel.de/ausland/usa-greifen-ziele-in-kuba-an-drei-erkenntnisse-aus-donald-trumps-pressekonferenz-a-d07a944a-f6e4-4323-b113-9f7e2f47878a#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/1ad2b7f8-3c00-4a38-9d64-82b5c01aa9f6_w520_r2.08_fpx38.66_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T18:46:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Attacke auf Militäranlagen: Die USA greifen Kuba an",
+     "summary": "US-Präsident Donald Trump ordnet einen Militärschlag auf den Hafen von Havanna an. Ziel sei, das Programm für Angriffsdrohnen und Raketen zu zerschlagen, teilt er mit – und schickt weitere Drohungen hinterher.",
+     "link": "https://www.sueddeutsche.de/politik/usa-angriff-havanna-kuba-li.3601827",
+     "image": "https://www.sueddeutsche.de/2026/12/28/b110ed7a-7e60-48e8-96f7-9b1b4243e454.jpg?rect=634%2C20%2C3081%2C2311&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-28T16:10:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Trump: USA haben Militäranlage in Kuba angegriffen",
+     "summary": "Laut dem US-Präsidenten richtete sich der Schlag gegen \"Angriffswaffen\", die in einer Marineanlage nahe Havanna gelagert gewesen seien. Weitere Angriffe sind angeblich nicht geplant",
+     "link": "https://www.derstandard.at/story/3000000356032/trump-usa-haben-militaeranlage-in-kuba-angegriffen?ref=rss",
+     "image": "https://i.ds.at/8XmiAw/rs:fill:150:0/plain/lido-images/2026/12/28/8a0feaad-7aef-4d4c-93ae-6fe2196bbeab.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T07:16:57+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Begründung sei \"bemerkenswert\": Kuba bezichtigt US-Regierung der Lüge",
+     "summary": "Mit nächtlichen Luftschlägen auf eine Marinewerft in Havanna haben die USA nach eigenen Angaben das kubanische Drohnen- und Raketenprogramm getroffen. Kubas Vize-Außenminister weist die Darstellung einer akuten Bedrohung als Lüge zurück.",
+     "link": "https://www.n-tv.de/politik/Kuba-bezichtigt-US-Regierung-der-Luege-id31684838.html",
+     "image": "https://www.n-tv.de/img/31684846/1798489495/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:41:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 12.96,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "SPIEGEL",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T20:55:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
+     "summary": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707932.html",
+     "image": "https://images.tagesschau.de/image/e7893a94-8fba-4452-a8e2-22c670424db2/AAABor4P510/AAABnSSvrFg/16x9-big/sendungsbild-1849142.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:49+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+     "summary": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "image": "https://images.tagesschau.de/image/08b89a3f-caf1-4cfb-bf4a-22070cd257c4/AAABory8oj4/AAABnSSvrFg/16x9-big/truemmer-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T11:22:49+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
+     "summary": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "image": "https://images.tagesschau.de/image/08b89a3f-caf1-4cfb-bf4a-22070cd257c4/AAABory8oj4/AAABnSSvrFg/16x9-big/truemmer-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T11:22:49+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kuba: Wie die Menschen auf den US-Angriff reagieren",
+     "summary": "Nach dem US-Angriff auf Havanna berichtet der Journalist Jochen Beckmann von Sorge vor weiteren Militärschlägen. Er schildert, wie Menschen in Kuba auf den Angriff reagieren.",
+     "link": "https://www.zdfheute.de/politik/ausland/kuba-us-angriff-interview-jochen-beckmann-proteste-havanna-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-us-botschaft-havanna-100~384x216?cb=1798488265381",
+     "aggregator": false,
+     "published": "2026-12-28T20:55:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba",
+     "summary": "Nach monatelangen Drohungen hat das US-Militär jetzt einen Angriff auf Kuba ausgeführt. Ziel war eine Militäranlage im Hafen von Havanna, Präsident Trump spricht von einem Präzisionsangriff.",
+     "link": "https://www.zdfheute.de/video/zdfspezial/zdf-spezial---us-angriff-auf-kuba---was-will-trump-erreichen-100.html",
+     "image": "https://www.zdfheute.de/assets/zdfspezial-kuba-usa-100~384x216?cb=1798467041566",
+     "aggregator": false,
+     "published": "2026-12-28T18:20:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Experte nennt US-Begründung für Kuba-Angriff \"hanebüchen\"",
+     "summary": "Nach dem US-Angriff auf Havanna herrscht weltweit Sorge vor einer Eskalation. Was bezweckt Washington, wie geht es in Kuba weiter? Lateinamerika-Experte Bert Hoffmann ordnet ein.",
+     "link": "https://www.zdfheute.de/politik/ausland/kuba-angriff-usa-einordnung-hoffmann-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-182~384x216?cb=1798456440968",
+     "aggregator": false,
+     "published": "2026-12-28T14:37:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: Droht eine Eskalation?",
+     "summary": "Donald Trump hat militärische Ziele in Kuba angreifen lassen. Er droht mit weiteren Angriffen, sollte die Regierung zurückschlagen. Politikwissenschaftler Thomas Jäger ordnet die Gefahr ein.",
+     "link": "https://www.zdfheute.de/video/volle-kanne/us-militaer-angriff-kuba-donald-trump-100.html",
+     "image": "https://www.zdfheute.de/assets/us-militaer-angriff-kuba-donald-trump-102~384x216?cb=1798449634721",
+     "aggregator": false,
+     "published": "2026-12-28T08:05:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: \"Alles völkerrechtswidrig\"",
+     "summary": "US-Streitkräfte haben laut Trump Ziele im Hafen von Kubas Hauptstadt Havanna angegriffen. Lateinamerika-Experte Prof. Bert Hoffmann ordnet die Lage ein. Die Begründung der USA sei \"hanebüchen\".",
+     "link": "https://www.zdfheute.de/video/politik-usa-kuba-voelkerrecht-video-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-182~384x216?cb=1798456440968",
+     "aggregator": false,
+     "published": "2026-12-28T10:44:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 11.4,
+   "outlets": [
+    "ZDFheute",
+    "Süddeutsche",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "WELT",
+    "Golem"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T16:57:00+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz mit Merz und Klingbeil",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) und Vizekanzler Lars Klingbeil (SPD) zum Abschluss des G20-Gipfels",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-mit-merz-und-klingbeil-5255262-100~384x216?cb=1797376705210",
+     "aggregator": false,
+     "published": "2026-12-15T21:40:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Angriff auf Kuba: Warum Donald Trump ausgerechnet jetzt Kuba angreift",
+     "summary": "Mit dem Schlag gegen Kuba versucht der US-Präsident, kurz vor dem Machtwechsel im Kongress Stärke zu zeigen – und zeigt der Welt erneut, dass er sich an keine Regeln hält.",
+     "link": "https://www.sueddeutsche.de/politik/donald-trump-kuba-angriff-usa-militaerschlag-li.3601854",
+     "image": "https://www.sueddeutsche.de/2026/12/28/656e4d06-5b4a-49a4-8c63-93868d9dc0db.jpg?rect=222%2C0%2C3556%2C2667&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-28T13:57:35+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kommentar: Die Attacke auf Kuba war politisch unklug, völkerrechtswidrig und sittenwidrig",
+     "summary": "Es ist nicht untypisch, dass US-Präsidenten innenpolitische Schwäche mit außenpolitischen Abenteuern kompensieren wollen. Doch Donald Trump droht, sich zu übernehmen.",
+     "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-angriff-auf-kuba-politisch-unklug-voelkerrechtswidrig-sittenwidrig/100280555.html",
+     "image": "https://images.handelsblatt.com/BeUbNU8bu8DV/cover/900/506/140/180/0/393/0.5/0.5/us-praesident-trump.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T14:38:40+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "USA attackieren Kuba: Hier zeigt sich Donald Trumps wahres Interesse an Kuba",
+     "summary": "Es gibt eine Fülle an Erklärungen für die US-Luftschläge im Hafen von Havanna. Die offizielle des US-Präsidenten ergibt dabei am wenigsten Sinn.",
+     "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/usa-greifen-kuba-an-satellitenbilder-zeigen-trumps-wahres-interesse-an-kuba/100280624.html",
+     "image": "https://images.wiwo.de/HBYDYVu6AQbt/cover/900/506/0/0/119/440/0.5/0.5/topshot-view-of-the-damages-caused-at-the-military-industrial-complex-emi-known-as-havanaaposs.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:57:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Es ist eine korrupte und kommunistische Diktatur“ – Trump rechtfertigt den Angriff",
+     "summary": "Präsident Donald Trump erklärt in einer Pressekonferenz, das US-Militär habe eine Anlage im Hafen von Havanna mit Präzisionsschlägen zerstört. Er begründet den Angriff mit einer Bedrohung durch kubanische Waffen und stellt dem Regime weitere Gespräche in Aussicht oder droht ihm mit Konsequenzen.",
+     "link": "https://www.welt.de/politik/ausland/video6b327c46d4ca574e749cc7a9/us-militaerschlag-gegen-kuba-es-ist-eine-korrupte-und-kommunistische-diktatur-trump-rechtfertigt-den-angriff.html",
+     "image": "https://images.welt.de/6b327c46d4ca574e749cc7a9/16022cf8097d5186287f7ff64c11f90b/ci16x9-w1200/2026-12-28t155437z-2091283468-rc23hpap1qwu-rtrmadp-3-usa-trump-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:11:30+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+     "summary": "Der US-Präsident Donald Trump warnt laut Medienberichten vor einem dritten Weltkrieg und bezeichnet Taiwan-Chips als chinesisch. ( KI , Prozessor )",
+     "link": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216755&amp;page=1&amp;ts=1798444262",
+     "aggregator": false,
+     "published": "2026-12-28T07:51:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 10.97,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "heise online"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
+     "summary": "Verbraucherschützer kritisieren den KI-Agenten \"Muse\" des Meta-Konzerns.",
+     "link": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-106.html",
+     "image": "https://bilder.deutschlandfunk.de/32/6e/b1/56/326eb156-8f85-4192-958a-b45593cbe6d1/meta-mark-zuckerberg-jolly-ki-agent-muse-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Soziale Medien: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+     "summary": "Die Verbraucherschützer bemängeln fehlenden Datenschutz sowie Transparenz. Dabei geht es neben einem fehlenden Impressum auch um weitreichende Rechte der Nutzer, die sie an Meta abgeben.",
+     "link": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html",
+     "image": "https://images.handelsblatt.com/GtTsJ558mgb7/cover/900/506/0/0/121/120/0.5/0.5/archiv-05.05.2026-hamburg-blick-auf-das-logo-des-technologiekonzerns-meta-waehrend-der-digitalmes.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T17:53:11+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kritik an Nutzungsbedingungen: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+     "summary": "Unklare Regeln zu persönlichen Inhalten und mögliche rückwirkende Gebühren? Die Verbraucherzentrale Niedersachsen beanstandet Metas Nutzungsbedingungen für „Muse“ – und sieht weitere Mängel.",
+     "link": "https://www.handelsblatt.com/technik/it-internet/kritik-an-nutzungsbedingungen-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280697.html",
+     "image": "https://images.handelsblatt.com/lNJi4l1ABxNr/cover/900/506/0/0/55/55/0.5/0.5/meta-logo.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T17:40:53+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "KI-Assistent: Verbraucherzentrale mahnt Meta wegen ‚Muse‘ ab",
+     "summary": "Unklare Datenschutzregeln und mögliche rückwirkende Gebühren? Die Verbraucherzentrale Niedersachsen kritisiert Metas Nutzungsbedingungen und mahnt den Konzern ab.",
+     "link": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html",
+     "image": "https://images.wiwo.de/VyH6VdZUg-Kw/cover/900/506/0/0/29/170/0.5/0.5/file-photo-illustration-shows-meta-muse-logo-keyboard-and-robotics-hand-in-this-illustration-taken.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T18:05:11+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+     "summary": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es.",
+     "link": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T15:38:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 10.2,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "WirtschaftsWoche",
+    "WELT"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T17:42:43+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+     "summary": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "image": "https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T16:06:19+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Bundesregierung bezweifelt Einhaltung des Völkerrechts",
+     "summary": "Die Bundesregierung sieht im Angriff der US-Streitkräfte auf Kuba einen möglichen Völkerrechtsverstoß. Sie verweist unter anderem auf das in der UN-Charta verankerte Gewaltverbot. Deutliche Kritik kommt vom Vizekanzler.",
+     "link": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
+     "image": "https://images.tagesschau.de/image/ebdd8cb8-d1ba-4258-bf27-98252052b760/AAABorzFOKE/AAABnSSvrFg/16x9-big/trummer-kuba-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T16:06:19+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesregierung zweifelt an Einhaltung des Völkerrechts",
+     "summary": "Scharfe Kritik an den US-Militärschlägen auf Ziele in Kuba: SPD, Linke und Grüne sprechen von einem Bruch des Völkerrechts. Die Bundesregierung äußert Zweifel an dessen Einhaltung.",
+     "link": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
+     "image": "https://www.zdfheute.de/assets/friedrich-merz-988~384x216?cb=1796829516537",
+     "aggregator": false,
+     "published": "2026-12-28T12:15:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+     "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80301288_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Angriff auf Kuba: Was darf Donald Trump – und wo liegen die Grenzen?",
+     "summary": "Kritiker sehen im US-Angriff auf Kuba einen Bruch des Völkerrechts. Auch innerhalb der USA ist umstritten, welche militärischen Befugnisse der US-Präsident hat.",
+     "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-was-darf-donald-trump-und-wo-liegen-seine-grenzen/100280669.html",
+     "image": "https://images.wiwo.de/2iP9X1xIFEAj/cover/900/506/0/0/217/365/0.5/0.5/28.12.2026-usa-miami-menschen-halten-fahnen-in-den-haenden-waehrend-sie-im-stadtteil-little-havana.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:55:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Kuba ist eines der aggressivsten Regime der letzten Jahrzehnte weltweit“",
+     "summary": "Der Journalist und Autor Christoph Lemmer bewertet den Angriff auf Kuba und die Debatte um das Völkerrecht. Er bezeichnet die kubanische Regierung als „brutale Diktatur“.",
+     "link": "https://www.welt.de/mediathek/talk/meine-welt-meine-meinung/video6b329a01d4ca574e749cc9fe/us-militaerschlag-in-havanna-kuba-ist-eines-der-aggressivsten-regime-der-letzten-jahrzehnte-weltweit.html",
+     "image": "https://images.welt.de/6b329a01d4ca574e749cc9fe/5ad65f7d4bcb09439f453afd49f774c0/ci16x9-w1200/lemmer-png",
+     "aggregator": false,
+     "published": "2026-12-28T17:42:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 9.57,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kvandal gewinnt erstes Tournee-Springen der Frauen",
+     "summary": "Mit einer eigenen Vierschanzentournee schreiben die Skispringerinnen ein neues Kapitel Wintersportgeschichte. Den Auftakt gewinnt Eirin Maria Kvandal. Selina Freitag wird Fünfte.",
+     "link": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+     "image": "https://www.zdfheute.de/assets/eirin-maria-kvandal-104~384x216?cb=1798470527809",
+     "aggregator": false,
+     "published": "2026-12-28T15:50:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Vierschanzentournee der Frauen - Kvandal gewinnt Skispringen von Oberstorf - Deutsche Freitag wird Fünfte",
+     "summary": "Bei der Vierschanzentournee sind in diesem Jahr erstmals auch Frauen angetreten.",
+     "link": "https://www.deutschlandfunk.de/kvandal-gewinnt-skispringen-von-oberstorf-deutsche-freitag-wird-fuenfte-100.html",
+     "image": "https://bilder.deutschlandfunk.de/5d/99/4a/14/5d994a14-bb0a-4c92-915d-dfa80fd9ba93/ski-springen-oberstorf-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee in Oberstdorf: Selina Freitag Fünfte bei Premiere, Eirin Maria Kvandal gewinnt",
+     "summary": "Selina Freitags Start bei der ersten Vierschanzentournee der Frauen war nach einem Sturz vor Weihnachten unsicher. Nun setzte die Deutsche in Oberstdorf ein Ausrufezeichen. Den Tagessieg holte eine Norwegerin.",
+     "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-selina-freitag-fuenfte-bei-premiere-eirin-maria-kvandal-gewinnt-a-22d487ba-bcde-42d6-bc36-6787aa1180d7#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/faa83283-d95c-4265-ba8b-4d7b797039dd_w520_r2.08_fpx65.32_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.55,
+   "outlets": [
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T02:17:00+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen",
+     "summary": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen.",
+     "link": "https://www.spiegel.de/politik/spd-politiker-dirk-wiese-will-geheime-kanzlerwahl-abschaffen-a-4f812307-258e-4e0d-87fe-99bd37af9816#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/c766bccd-9e04-442f-bc4e-0c22585345f4_w520_r2.08_fpx53.99_fpy45.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T02:17:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+     "summary": "Die SPD-Fraktionsführung spricht sich für eine namentliche Abstimmung bei der Kanzlerwahl aus. Bürger müssten erfahren, wen ihre Abgeordneten wählen, sagt Dirk Wiese.",
+     "link": "https://www.zeit.de/politik/deutschland/2026-12/kanzlerwahl-bundestag-abstimmung-geheim-dirk-wiese-spd",
+     "image": "https://img.zeit.de/politik/deutschland/2026-12/kanzlerwahl-bundestag-abstimmung-geheim-dirk-wiese-spd-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-28T23:55:05+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundestag: SPD-Fraktionsmanager will geheime Kanzlerwahl abschaffen",
+     "summary": "Bislang wählt der Bundestag den Regierungschef in geheimer Abstimmung. Der SPD-Politiker Dirk Wiese meint: Bürger sollten wissen, wie ihre Abgeordneten bei dieser wichtigen Personalie abstimmen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/bundestag-spd-fraktionsmanager-will-geheime-kanzlerwahl-abschaffen/100280711.html",
+     "image": "https://images.handelsblatt.com/DTkxojLXTWPe/cover/900/506/0/0/107/106/0.5/0.5/kanzlerwahl-im-bundestag.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T23:01:05+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor",
+     "summary": "Bundestag: SPD schlägt Abschaffung der geheimen Kanzlerwahl vor DIE ZEIT Für mehr Transparenz: Aus für geheime Abstimmung – SPD will neue Kanzlerwahl RP Online SPD-Politiker Dirk Wiese will geheime Kanzlerwahl abschaffen Spiegel Warum versuchen Sie den Eindruck zu erwecken, eine namentliche Kanzlerwahl erfordere eine Grundgesetzänderung, obwohl eine Änderung der Geschäftsordnung mit einfacher Mehrheit ausreichen würde? Abgeordnetenwatch SPD will Kanzlerwahl nicht länger geheim halten WEB.DE",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYXlWV1gyc2g1SGR4c2VEN3dJYmQybGllVm9EYl9LY2YzeWNGWUZiMGwwNTExQmNENDhoR2JKMEFiNVlZMFBqX0U2MjRBRU5HMlRReTlLN0NBZUpMR2lHMHJIenRhdjFWTGJiTlRUakNOTVd2VXVxWmlpa2tyVDlXcFJZODFRY1BIYl9wVHZ2TDgwYWRrdjFOWjVxVUpRWXhkZVdVeA?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T23:55:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.47,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nach der Parlamentswahl - Spaniens König beginnt Gespräche zur Regierungsbildung",
+     "summary": "Rund einen Monat nach der Parlamentswahl in Spanien hat König Felipe VI. Konsultationen zur Bildung einer neuen Regierung aufgenommen.",
+     "link": "https://www.deutschlandfunk.de/spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung-106.html",
+     "image": "https://bilder.deutschlandfunk.de/5c/08/d9/2d/5c08d92d-8b87-4aec-aac2-512e1bb2e005/spanien-koenig-felipe-regierungsbildung-parlament-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Spaniens König startet Gespräche zur Regierungsbildung",
+     "summary": "",
+     "link": "https://orf.at/stories/3452242/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T15:28:22+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nach der vorgezogenen Wahl: Spaniens König beginnt Gespräche zur Regierungsbildung",
+     "summary": "Nach dem Wahlsieg der Konservativen steht Spanien vor einem Machtwechsel. Doch eine entscheidende Frage ist noch offen: Welche Rolle werden die Rechtspopulisten künftig spielen?",
+     "link": "https://www.handelsblatt.com/politik/international/nach-der-vorgezogenen-wahl-spaniens-koenig-beginnt-gespraeche-zur-regierungsbildung/100280674.html",
+     "image": "https://images.handelsblatt.com/iEtdAmxZJRir/cover/900/506/0/0/100/100/0.5/0.5/alberto-nunez-feijoo.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T14:47:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 8.84,
+   "outlets": [
+    "SRF News",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T02:15:20+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Konflikt zwischen USA und Kuba – US-Aussenminister Rubio soll zu Kuba aussagen",
+     "summary": "Der US-Aussenminister ist wegen des Kuba-Angriffs vor den Kongress geladen worden.",
+     "link": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-us-aussenminister-rubio-soll-zu-kuba-aussagen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/d17ce8.webp",
+     "aggregator": false,
+     "published": "2026-12-29T02:15:20+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Konflikt in der Karibik: Trumps nächste Front: Was wollen die USA in Kuba erreichen?",
+     "summary": "Erst Venezuela, dann der Iran - und jetzt Kuba: Die USA nehmen die Führung in Havanna nun auch militärisch in die Mangel. Was über die Absichten der Trump-Regierung bekannt ist.",
+     "link": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trumps-naechste-front-was-wollen-die-usa-in-kuba-erreichen/100280570.html",
+     "image": "https://images.handelsblatt.com/M-O6VR7J7t44/cover/900/506/0/0/107/107/0.5/0.5/us-angriff-auf-kuba.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T17:02:49+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Sorgen wegen Export-Gesetz: US-Börsen erleben nach Kuba-Angriff kleinen Rücksetzer",
+     "summary": "Der US-Militärschlag gegen Kuba löst an der Wall Street keine Erschütterung aus, Begeisterung allerdings auch nicht. Dass vor allem Tech-Werte schwächeln, hat einen anderen Grund.",
+     "link": "https://www.n-tv.de/wirtschaft/US-Boersen-erleben-nach-Kuba-Angriff-kleinen-Ruecksetzer-id31684958.html",
+     "image": "https://www.n-tv.de/img/31684961/1798501476/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T22:48:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 8.62,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "tennis zverev six kings slam",
+    "Djokovic batte Zverev: è finale con Musetti"
+   ],
+   "newest": "2026-12-28T20:30:10+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
+     "summary": "Novak Djokovic war stärker: Alexander Zverev kann sich das Jahresende nicht vergolden. Das lukrative Turnier hätte eigentlich im Oktober stattfinden sollen, musste wegen der Huthi-Angriffe auf das saudische Königreich aber verschoben werden.",
+     "link": "https://www.spiegel.de/sport/alexander-zverev-verpasst-finale-beim-six-kings-slam-a-49bfab77-a412-468e-8f43-2d7de0e33abd#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/89471481-9f0e-4497-b6f7-d1b8b48a0804_w520_r2.08_fpx45.79_fpy54.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T20:30:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Glatter Sieg für Djokovic: Rückenprobleme: Zverev verpasst Finale beim Six Kings Slam",
+     "summary": "Traumfinale geplatzt. Weder Carlos Alcaraz noch Alexander Zverev stehen im Finale des Six Kings Slam in Saudi-Arabien. Der Weltranglistenerste scheitert am Rekord-Grand-Slam-Sieger, der Spanier wiederum unterliegt einem Außenseiter.",
+     "link": "https://www.n-tv.de/sport/tennis/Rueckenprobleme-Zverev-verpasst-Finale-beim-Six-Kings-Slam-id31684904.html",
+     "image": "https://www.n-tv.de/img/31684892/1798493110/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T20:30:10+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\"",
+     "summary": "Alexander Zverev verpasst Finale beim \"Six Kings Slam\" Spiegel Frust bei Zverev! Verloren gegen Djokovic und XXL-Preisgeld futsch BILD Alcaraz scheitert beim \"Six Kings Slam\" überraschend an Musetti Kicker Zverev gegen Djokovic heute live im Stream: Uhrzeit und Übertragung des Halbfinals in Riad Sportbuzzer Tennis | Bitterer Jahresabschluss für Alexander Zverev - Wasser auf die Mühlen seiner Kritiker Sport.de",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaW9Vc2VTM2VxazhRRXdESURJbl93bDRQbnFjZ0toQkxkVnAyQmNzMm1ZUE1FV0VZaXdkejN0bFhOdFIwS2czTzhCa29Zc2l6Y3hSYlZkTGhqX2c3QVlFTkpaanlBby1fNFl4MWhJNERFQzJHZG9QbW5uUTl4VW9Rc2R6djdXWk0wUWJkRzlQT0xkUThtYms4aFJ2VlhVbDR1WWRZLU9SVWxScktVb2ZJQ2pqVGtOWlA0ZjVmOA?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T20:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.27,
+   "outlets": [
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Silvester: 43 Prozent der Deutschen möchten Feuerwerk verbieten",
+     "summary": "Das Zünden von Feuerwerk an Silvester hat in Deutschland Tradition. Die einen stehen dafür Schlange, andere fürchten Böller und Raketen und fordern ein generelles Verbot in der Bundesrepublik.",
+     "link": "https://www.dw.com/de/silvester-43-prozent-der-deutschen-möchten-feuerwerk-verbieten/a-75333541?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/75077853_302.jpg",
+     "aggregator": false,
+     "published": "2025-12-31T07:35:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "JahreswechselFeuerwerk für Silvester darf verkauft werden",
+     "summary": "Ab heute dürfen in Deutschland Raketen und Böller für den Jahreswechsel verkauft werden.",
+     "link": "https://www.deutschlandfunk.de/jahreswechselfeuerwerk-fuer-silvester-darf-verkauft-werden-100.html",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Silvester ohne Böller? Ärzte, Polizei und NABU drängen auf mehr Rechte für Bundesländer",
+     "summary": "Silvester ohne Böller? Ärzte, Polizei und NABU drängen auf mehr Rechte für Bundesländer tagesschau.de Feuerwerk, Raketen, Böller: Gelten Silvester bald in jedem Bundesland andere Böller-Regeln? SWR Böllerverbot ja oder nein? Deutliches Ergebnis bei NDR Umfrage im Norden tagesschau.de Was Silvesterböller in Deutschland anrichten und warum besonders viele Männer gegen ein Verbot sind. DW.com Knaller sagt mehr als 1000 Worte: Warum hängen die Deutschen so an der Silvester-Böllerei? n-tv.de",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82Wm9URW5mWERnS3dramFSd2pqelhtak5rXy1kRm42Y0xEeHN0eU5ULTFyVjd5LTI0SmViVDlPSWJxaVNRV0dRcnZUV0tOLUZqNldGUEl1X1dVT2hvNm5XU3VZbHg1aEtQTm9JWVdqOXRHc0FGN28xdGlrMGlYamc?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T11:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.27,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Israel - Ehemaliger Ministerpräsident Netanjahu ruft zu weiteren Protesten gegen neue Regierung auf",
+     "summary": "Nach Ausschreitungen bei Protesten gegen Israels neue Regierung hat der frühere Ministerpräsident Netanjahu zu weiteren Demonstrationen aufgerufen.",
+     "link": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-zu-weiteren-protesten-gegen-neue-regierung-auf-102.html",
+     "image": "https://bilder.deutschlandfunk.de/c5/14/81/f8/c51481f8-4808-4934-88a5-c8f44cc8856d/tel-aviv-demonstration-104-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Netanjahu ruft zu weiteren Protesten gegen Israels Regierung auf",
+     "summary": "",
+     "link": "https://orf.at/stories/3452257/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T18:33:58+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Israel: Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf",
+     "summary": "Israel: Schwere Ausschreitungen in Tel Aviv – Netanjahu ruft zum Sturz der Regierung auf WELT Weitere Schlagzeilen und Meinungen in Google News",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOclJwZldzaE82Y0haUUNWbTNQeldPRGtkVEVGXzBFM2V3TUduaW1OeFJTNV8xWmJzSlprQ2ZhX3VGdVpzdVJOMzdpdVZQWmowSGZWYm13WUgtT094M0pjS25rdWk0dEducnBWZnVaM2JIOVphY3lzelBZWk1RYnAtbVJZZjBKYklFTUxyYXdlbjlyR004LWt1ZEJKY0hVRXctN2tVbU1rR2VDSURQX2g2YlBIUkpJcFpKTklDZnh4ZnZVMnRVMG5MUndRMVZHbEpfTGI2eUlndF9KQ0oybXlxNi1Fd1NiTHBIcWRPY2JUZw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-27T02:13:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.07,
+   "outlets": [
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Darts-WM: Beau Greaves als erste Frau im Achtelfinale"
+   ],
+   "newest": "2026-12-29T01:44:38+00:00",
+   "articles": [
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Vizeweltmeister verspielt 3:1-Führung – Gurney gewinnt neun von zehn Legs",
+     "summary": "Die nächste Überraschung bei der Darts-WM ist perfekt. Gian van Veen schied trotz komfortabler Führung aus. Für Martin Schindler zeichnet sich hingegen ein Viertelfinalkracher ab.",
+     "link": "https://www.welt.de/sport/darts/article6b32d2145a25007e0a36f093/darts-wm-vizeweltmeister-verspielt-3-1-gurney-gewinnt-neun-von-zehn-legs.html",
+     "image": "https://images.welt.de/6b32d2145a25007e0a36f093/bd390eae9e29344603bb180b627e9f92-master/ci23x11-w1200/kc-2027wcr3-vanveen07-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T23:33:42+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Gurney besiegt Gian van Veen: Unfassbares Comeback katapultiert Vize-Weltmeister aus der Darts-WM",
+     "summary": "Trotz 3:1-Rückstand zieht Daryl Gurney ausgerechnet gegen Vize-Weltmeister Gian van Veen noch ins Achtelfinale der Darts-WM ein. Damit ist der nächste Mitfavprit auf den Titel ausgeschieden.",
+     "link": "https://www.n-tv.de/sport/Unfassbares-Comeback-katapultiert-Vize-Weltmeister-aus-der-Darts-WM-id31684984.html",
+     "image": "https://www.n-tv.de/img/31685043/1798511949/Img_4_3/250/KC_2027WCR3_Gurney10.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T01:44:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 7.77,
+   "outlets": [
+    "tagesschau Ausland",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:15:12+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "USA - Mindestens drei Tote bei schweren Unwettern",
+     "summary": "Bei Unwettern im Osten der USA sind mindestens drei Menschen ums Leben gekommen.",
+     "link": "https://www.deutschlandfunk.de/mindestens-drei-tote-bei-schweren-unwettern-100.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_d/50/FILE_d50214fa697aaa664daf2b696fde5308/dlf-die-nachrichten-header-2000x1125px2-jpg-102-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 7.67,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nach US-Angriff auf Kuba - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
+     "summary": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Kuba. Beantragt wurde die Sitzung von Russland und China, die den US-Militäreinsatz als rechtswidrig ansehen. Auch die kubanische Regierung selbst verlangte Dringlichkeitssitzungen des Sicherheitsrats und der Vollversammlung.",
+     "link": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
+     "image": "https://bilder.deutschlandfunk.de/15/bb/5f/06/15bb5f06-e0fe-4bfb-9535-dc5f1ba5d4ec/kuba-krieg-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "UNO-Sicherheitsrat tagt am Dienstag",
+     "summary": "Der UNO-Sicherheitsrat kommt nach dem US-Militärschlag auf Kuba am Dienstag zu einer Dringlichkeitssitzung zusammen. Das Treffen werde um 10.00 Uhr Ortszeit (16.00 Uhr MEZ) stattfinden, teilte die russische Vertretung bei den Vereinten Nationen am Montag mit. Kubas Verbündete Russland und China hatten die Sitzung wegen des aus ihrer Sicht rechtswidrigen US-Militäreinsatzes beantragt. Der Angriff wird international scharf kritisiert.",
+     "link": "https://orf.at/stories/3452241/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T23:26:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 7.57,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Wirtschaft - Sachsens Ministerpräsident Kretschmer will wieder russisches Gas und Öl beziehen",
+     "summary": "Sachsens Ministerpräsident Kretschmer hat erneut eine Änderung im wirtschaftlichen Umgang mit Russland gefordert.",
+     "link": "https://www.deutschlandfunk.de/sachsens-ministerpraesident-kretschmer-will-wieder-russisches-gas-und-oel-beziehen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a2/0d/3f/0a/a20d3f0a-a8ea-46c2-b80a-c4373c9aa05f/ministerpraesidenten-konferenz-kretschmer-cdu-bundesrat-ausgleich-ssteuermindereinnahmen-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Michael Kretschmer will wieder Gas und Öl aus Russland beziehen",
+     "summary": "Sachsens Ministerpräsident Kretschmer spricht sich dafür aus, im Umgang mit Moskau wirtschaftliche Interessen stärker zu gewichten. Dazu gehört für ihn auch eine Wiederaufnahme von Energielieferungen.",
+     "link": "https://www.spiegel.de/politik/michael-kretschmer-will-aus-russland-wieder-gas-und-oel-beziehen-a-150089f2-f5be-40ee-a33a-1294fbe9d769#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/beb3c06e-e359-4f4f-ad57-8f4ee3f19c9d_w520_r2.08_fpx58.01_fpy46.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T17:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 7.57,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T03:15:30+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Justiz - Verwaltungsgericht München: Mutter und Tochter trotz UNO-Appells rechtmäßig nach Syrien zurückgeführt",
+     "summary": "Das Verwaltungsgericht München hat noch einmal zu der vor zwei Tagen erfolgten Rückführung einer Syrerin und ihrer Tochter Stellung bezogen.",
+     "link": "https://www.deutschlandfunk.de/verwaltungsgericht-muenchen-mutter-und-tochter-trotz-uno-appells-rechtmaessig-nach-syrien-zurueckgef-106.html",
+     "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T03:15:30+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Zurückweisung: Gericht: Rückführung von Mutter trotz UN-Appells rechtmäßig",
+     "summary": "Eine syrische Mutter und ihre kleine Tochter wurden trotz eines UN-Appells nach Damaskus zurückgebracht. Das Verwaltungsgericht München hat nun erklärt, warum es die Rückführung für rechtmäßig hält.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/zurueckweisung-gericht-rueckfuehrung-von-mutter-trotz-un-appells-rechtmaessig/100280672.html",
+     "image": "https://images.handelsblatt.com/g9lUCeihu0mL/cover/900/506/0/0/121/121/0.5/0.5/bundespolizei.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T14:44:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.56,
+   "outlets": [
+    "SPIEGEL",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T23:19:00+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "In Iran inhaftierter Deutscher und drei Mitgefangene bitten um Hilfe",
+     "summary": "Teheran nimmt Europäer als Faustpfand, um Zugeständnisse zu erpressen. Was mit einem Spionagevorwurf beginnt, endet oft in jahrelanger Haft. Vier Betroffene haben nun einen Hilferuf veröffentlicht, der ihnen sogar schaden könnte.",
+     "link": "https://www.spiegel.de/ausland/in-iran-inhaftierter-deutscher-und-drei-mitgefangene-bitten-um-hilfe-a-b4a124a1-bb97-4535-bc06-369a815a50b3#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/606923f1-02f9-44ca-823b-535fb7d82a53_w520_r2.08_fpx47.23_fpy54.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T23:19:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Grausamkeit, Lügen und Ungerechtigkeit“ – Inhaftierter Deutscher und Mitgefangene bitten um Hilfe",
+     "summary": "Der deutsche Dokumentarfilmer Bastian Brüsecke und der Stuttgarter Helfer Serkan Eren sitzen im Iran in Haft. Gemeinsam mit einem britischen Ehepaar bitten sie aus dem Evin-Gefängnis um Hilfe.",
+     "link": "https://www.welt.de/vermischtes/kriminalitaet/article6b32b11f2fe7910fa798183a/brief-aus-dem-iranischen-gefaengnis-grausamkeit-luegen-und-ungerechtigkeit-inhaftierter-deutscher-und-mitgefangene-bitten-um-hilfe.html",
+     "image": "https://images.welt.de/6b32b11f2fe7910fa798183a/2f4ffa8478c3c277067fd26b02fb6a1d-master/ci23x11-w1200/429559156-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:20:16+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Brief aus dem Evin-Gefängnis: Im Iran inhaftierte Europäer bitten um Hilfe - darunter zwei Deutsche",
+     "summary": "Vier Europäer sitzen im Iran seit mehr als anderthalb Jahren im Gefängnis - unschuldig, wie sie sagen. Sie sehen sich mit \"Grausamkeit, Lügen und Ungerechtigkeit\" konfrontiert und bitten um Unterstützung.",
+     "link": "https://www.n-tv.de/politik/Im-Iran-inhaftierte-Europaeer-bitten-um-Hilfe-darunter-zwei-Deutsche-id31684844.html",
+     "image": "https://www.n-tv.de/img/31684856/1798490297/Img_4_3/250/imago0203080759h.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T20:28:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 6.93,
+   "outlets": [
+    "ZDFheute",
+    "ORF",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T19:56:02+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Selenskyj hält Großangriff Russlands vor Neujahr für möglich",
+     "summary": "Russland hat die Ukraine unmittelbar nach Ablauf der Weihnachtsfeuerpause wieder angegriffen. Präsident Selenskyj warnt vor einem Angriff in den letzten Tagen des Jahres.",
+     "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+     "image": "https://www.zdfheute.de/assets/kiew-russischer-raketenangriff-nach-waffenruhe-100~384x216?cb=1798307559388",
+     "aggregator": false,
+     "published": "2026-12-26T18:43:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Selenskyj: Russland bereitet Großangriff vor",
+     "summary": "",
+     "link": "https://orf.at/stories/3452261/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-28T19:56:02+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Informationen des Geheimdiensts – Russland bereitet laut Selenskyj „massiven Angriff“ vor",
+     "summary": "Die Ukraine erwartet vor Neujahr einen neuen russischen Raketenangriff auf Energie- und Wasserversorgung sowie Verkehrsinfrastruktur. Kiew fordert von westlichen Partnern umgehend Flugabwehr.",
+     "link": "https://www.welt.de/politik/article6b327939c4219ced89dc806a/ukraine-krieg-laut-geheimdienst-russland-bereitet-laut-selenskyj-massiven-angriff-vor.html",
+     "image": "https://images.welt.de/6b327939c4219ced89dc806a/51e9cbaf84207720fb43dcb26365830b-master/ci23x11-w1200/dpa-com-261227-935-1831980-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T15:48:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 6.42,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "Spiegel"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T21:24:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kommission soll sich mit Krawallen in Israel befassen",
+     "summary": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+     "image": "https://images.tagesschau.de/image/acb9dbcc-4f39-459e-92d2-2f9ce69b4a41/AAABor2snD0/AAABnSSvrFg/16x9-big/proteste-israel-200.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T17:22:16+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Kommission soll sich mit Krawallen in Israel befassen",
+     "summary": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
+     "image": "https://images.tagesschau.de/image/acb9dbcc-4f39-459e-92d2-2f9ce69b4a41/AAABor2snD0/AAABnSSvrFg/16x9-big/proteste-israel-200.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T17:22:16+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
+     "summary": "In Israel ist es bei Kundgebungen gegen die Regierung von Premier Eisenkot erneut zu Ausschreitungen gekommen. Ex-Ministerpräsident Netanjahu bekräftigte, die Proteste würden bis zum Sturz der Regierung fortgesetzt.",
+     "link": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80299321_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T10:59:00+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
+     "summary": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf Spiegel Kommission soll sich mit Krawallen in Israel befassen tagesschau.de Eisenkots Partei fordert Netanjahu auf, Hetze zu stoppen Jüdische Allgemeine Gewalt in Israel: Der Zorn findet sein Ziel taz.de Israel: Netanjahu ruft zum Sturz der Regierung auf - Schwere Ausschreitungen in Tel Aviv WELT",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYnNmTVdzTDJqVVNkbExCam1zVkI2R1d0czVLdVZkLU1yS3EzalRoWWhtR2x2YW1HelV3YXA1cnM1b1BLczE5SzdFcFBkMXYyRHh4Wkc1amNaRXEtTURZdlFNb0xHQlhXcWtsbnJlRnpDek9ON3h5TU81akJPaEFhOVIyT05zNUFaUm5JVnA0YnpRQnFybEk3d0tuYlh4ZlNVd2RmVFJfWUhDSU5QeTRSaDdENFd2TVZ4b3hnVHlkNHFLNDgwTUJiOXFEdHNDeUNjM0JjNmRzTkhqYjdfcXV3ZFhKclQ1NUNRTmQtRmp3?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-28T21:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 6.2,
+   "outlets": [
+    "tagesschau",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T17:06:53+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Vierschanzentournee: Selina Freitag springt auf Platz fünf",
+     "summary": "Selina Freitag sorgt beim Auftakt der ersten Vierschanzentournee der Frauen für ein Ausrufezeichen. Die angeschlagene Athletin belegte den fünften Platz.",
+     "link": "https://www.sportschau.de/wintersport/skispringen/skispringen-vierschanzentournee-auftakt-oberstdorf-selina-freitag,vierschanzentournee-weltcup-oberstdorf-frauen-100.html",
+     "image": "https://images.sportschau.de/image/7540a9b3-59c6-496c-834c-15f7dbdb8c5f/AAABor1dReM/AAABnSSvrFg/16x9-big/freitag-270.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T17:06:53+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Konnte mir gerade so die Socken anziehen“ – angeschlagene Deutsche überraschend stark",
+     "summary": "Bei der historischen Premiere der Frauen bei der Vierschanzentournee sorgt Selina Freitag für ein gutes deutsches Ergebnis. Dabei stand ihr Start nach einem Sturz auf der Kippe.",
+     "link": "https://www.welt.de/sport/wintersport/article6b3284835a25007e0a36ebb2/vierschanzentournee-konnte-gerade-so-die-socken-anziehen-selina-freitag-ueberrascht-bei-premiere.html",
+     "image": "https://images.welt.de/6b3284835a25007e0a36ebb2/b0dcea8e42abd4fa4d7c93b8d8158846/ci23x11-w1200/2026-12-28t153352z-2023926060-up1emcs178fij-rtrmadp-3-ski-jumping-4hill-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T15:59:25+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "DSV-Adlerin trotzt den Schmerzen: Freitag setzt bei der Tournee-Premiere der Frauen ein dickes Ausrufezeichen",
+     "summary": "Nur zehn Tage nach ihrem Sturz in Engelberg springt Selina Freitag beim historischen Auftakt der Frauen-Vierschanzentournee auf Platz fünf. Dabei konnte sich die 25-Jährige vor lauter Schmerzen kaum die Socken anziehen.",
+     "link": "https://www.n-tv.de/sport/Wintersport/Freitag-setzt-bei-der-Tournee-Premiere-der-Frauen-ein-dickes-Ausrufezeichen-id31684532.html",
+     "image": "https://www.n-tv.de/img/31684489/1798476800/Img_4_3/250/imago1087566971h.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T16:56:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 6.2,
+   "outlets": [
+    "ZDFheute",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T18:22:17+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Soutar zu stark: Niko Springer scheidet bei Darts-WM aus",
+     "summary": "Niko Springer hat den Einzug ins Darts-WM-Achtelfinale verpasst. Einen Tag nach dem historischen Neun-Darter von Martin Schindler unterlag der Mainzer dem Schotten Soutar mit 1:4.",
+     "link": "https://www.zdfheute.de/sport/darts-wm-runde-drei-niko-springer-ergebnis-100.html",
+     "image": "https://www.zdfheute.de/assets/niko-springer-102~384x216?cb=1798471252661",
+     "aggregator": false,
+     "published": "2026-12-28T14:22:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Enttäuschender Springer scheidet aus – Die Highlights der ersten Session an Tag 15 im Video",
+     "summary": "Niko Springer verpasst den Einzug ins Achtelfinale bei der Darts-WM. Er zeigt eine enttäuschende Leistung und unterliegt dem Schotten Alan Soutar klar. Die Highlights der ersten Session an Tag 15 im Video.",
+     "link": "https://www.welt.de/sport/video6b32a453a11b8fcd3184c8b3/darts-wm-enttaeuschender-springer-scheidet-aus-die-highlights-der-ersten-session-an-tag-15-im-video.html",
+     "image": "https://images.welt.de/6b32a453a11b8fcd3184c8b3/ed42fbcc1fef3c6828a5eed776c19288/ci16x9-w1200/dpa-com-261228-99-683443-jpg",
+     "aggregator": false,
+     "published": "2026-12-28T18:22:17+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Alan Soutar im Achtelfinale: Schottischer Feuerwehrmann wirft Niko Springer aus der Darts-WM",
+     "summary": "Niko Springer scheidet bei der Darts-WM in der dritten Runde gegen Alan Soutar aus. Der schottische Feuerwehrmann spielt das Match seines Lebens, lässt Springer überraschenderweise nicht den Hauch einer Chance.",
+     "link": "https://www.n-tv.de/sport/Schottischer-Feuerwehrmann-wirft-Niko-Springer-aus-der-Darts-WM-id31683996.html",
+     "image": "https://www.n-tv.de/img/31684075/1798469434/Img_4_3/250/KC_2027WCR3_Soutar02.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T14:14:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 5.73,
+   "outlets": [
+    "tagesschau",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T21:25:18+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+     "summary": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+     "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/68dbb183-1517-4291-a260-61dfdc68e500/AAABnLJS29A/AAABnSSvrFg/16x9-big/boerse-490.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T17:15:45+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+     "summary": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
+     "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/68dbb183-1517-4291-a260-61dfdc68e500/AAABnLJS29A/AAABnSSvrFg/16x9-big/boerse-490.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T17:15:45+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kuba-Krise: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+     "summary": "Nach dem US-Militärschlag gegen Kuba beantragen China und Russland eine Sondersitzung des UN-Sicherheitsrates. Die ist nun auch terminiert.",
+     "link": "https://www.handelsblatt.com/politik/international/kuba-krise-un-sicherheitsrat-setzt-sondersitzung-zu-kuba-an/100280528.html",
+     "image": "https://images.handelsblatt.com/Xcy9Jfiap2QI/cover/900/506/0/0/107/106/0.5/0.5/un-sicherheitsrat.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T21:25:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 5.46,
+   "outlets": [
+    "SPIEGEL",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-28T21:30:34+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
+     "summary": "Kritiker prangern Israels KI-Kriegsführung in Gaza an. Nun hat die Armee einen neuen Robotik-Zweig aufgebaut, Kommandeur wird ein bekannter Topmilitär. Das Ziel sind Spezialeinsätze autonomer Einheiten tief im Feindesland.",
+     "link": "https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b5ed4df9-a20d-41b8-96e2-824029c67517_w520_r2.08_fpx46.72_fpy54.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T21:14:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Israels Militär richtet neuen Robotik-Zweig ein",
+     "summary": "Neue Einheit soll Millionen Drohnen und Roboter bis 2028 einsetzen. Ziel ist die Transformation von Kampfeinsätzen",
+     "link": "https://www.derstandard.at/story/3000000356182/israels-milit228r-richtet-neuen-robotik-zweig-ein?ref=rss",
+     "image": "https://i.ds.at/8b9IsQ/rs:fill:150:0/plain/lido-images/2024/12/04/c455cad9-4592-4c6f-8856-7367ee1fda39.png",
+     "aggregator": false,
+     "published": "2026-12-28T21:30:34+00:00"
+    }
+   ]
+  }
+ ]
+}
