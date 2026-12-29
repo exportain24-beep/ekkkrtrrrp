@@ -165,3 +165,4 @@
 - vidIQ-Watch fk7DqcEdEoA: Trümmerfoto Sek. 0, „HAUS-EINSTURZ!“ + „11 Menschen vermisst“, Deutsch fehlerfrei, Quellen sichtbar; Schwäche 2–3 Standbilder, TTS-Stimme flach.
 - vidIQ-Watch IibkKXVgI5E: „ANGRIFF AUF KUBA!“ Sek. 0, Deutsch fehlerfrei; nur EIN verpixeltes Hafenfoto über 38 s + Glitch, wirkt spekulativ → Absprung.
 - Kein Hebel geändert: Inhaber-Bildregie (29. Dez) läuft, zweite Änderung würde Messung vermischen. Kandidat neu: Themen-Sperre 24 h auch für Länder (Kuba 1.225 → 38), außer bei großem neuem Fakt (Putin/Finnland).
+- 2026-12-29 05:41 Berlin · Growth-Brief A · Credits 5.805 übrig (30 genutzt) · Abos 48 · Views 97.093
