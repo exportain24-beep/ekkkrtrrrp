@@ -1,0 +1,1744 @@
+{
+ "slot": {
+  "id": "fokus-politik",
+  "format": "single",
+  "time": "18:30",
+  "label": "Fokus Politik",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die eine große politische oder sicherheitspolitische Enthüllung bzw. Eilmeldung des Tages aus Berlin, Wien, Bern oder Brüssel (Regierung, Kanzleramt, Hackerangriffe, Spionage, große Entscheidungen, Skandale).",
+  "notify_subscribers": false
+ },
+ "slot_time": "2026-12-30T18:30:00+01:00",
+ "date_text": "Mittwoch, 30. Dezember 2026",
+ "already_published": [
+  "Kugelbomben-Lager in Berlin entdeckt",
+  "Putin räumt Raketen-Fehler ein",
+  "Kretschmer will Gas aus Russland",
+  "Leverkusen: Polizei prüft auch Vorsatz",
+  "BSW schickt Ex-General Kujat ins Rennen",
+  "Merz schweigt zu Trumps Kuba-Angriff",
+  "SPD will geheime Kanzlerwahl abschaffen",
+  "Feijóo soll Spanien regieren",
+  "Nato rüstet sich gegen Atom-Satellit",
+  "Russland greift vor Feuerpause an",
+  "Anschlagsplan auf Drohnenfirma",
+  "Leverkusen: Ermittlungen gegen Bewohner"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 20.78,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "Süddeutsche",
+    "Handelsblatt",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Reaktionen der Bundesregierung auf US-Angriff auf Kuba",
+     "summary": "Reaktionen der Bundesregierung auf US-Angriff auf Kuba",
+     "link": "https://www.tagesschau.de/video/video-1708678.html",
+     "image": "https://images.tagesschau.de/image/3f24fe8b-59e8-4e29-bd16-31ab619529ce/AAABoscrWDo/AAABnSSvrFg/16x9-big/sendungsbild-1850048.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T13:39:37+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog zu US-Angriff: ++ Bundesregierung: Angriff nicht im Einklang mit Völkerrecht ++",
+     "summary": "Die Bundesregierung stellt die völkerrechtliche Legitimität des US-Angriffs auf Kuba deutlicher als zuvor infrage. Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt.",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/b0a12b68-877f-4ab6-92b2-6d9e03eb7389/AAABosbVg9o/AAABnSSvrFg/16x9-big/sebastian-hille-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T15:40:45+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T14:47:17+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+     "summary": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+     "link": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/65111e08-ca94-48a9-8a50-0af0417ee97e/AAABmsmOtdU/AAABnSSvrFg/16x9-big/kanzleramt-286.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T15:38:25+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T14:47:17+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: Berlin wird deutlicher",
+     "summary": "Die Bundesregierung distanziert sich deutlicher vom US-Angriff auf Kuba. Die bisherigen Informationen sprächen nicht dafür, dass er völkerrechtlich gerechtfertigt sei.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-angriff-bundesregierung-deutschland-kritik-voelkerrecht-100.html",
+     "image": "https://www.zdfheute.de/assets/kanzleramt-150~384x216?cb=1796285300451",
+     "aggregator": false,
+     "published": "2026-12-30T13:16:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Stimmen aus Kuba",
+     "summary": "Der US-Angriff auf Havanna hat in Kuba unterschiedliche Reaktionen ausgelöst. Viele Menschen kritisieren das Vorgehen der USA und hoffen auf eine Deeskalation der Lage.",
+     "link": "https://www.zdfheute.de/video/politik-stimmen-kuba-angriffe-video-100.html",
+     "image": "https://www.zdfheute.de/assets/havanna-kuba-us-angriffe-100~384x216?cb=1798572318853",
+     "aggregator": false,
+     "published": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Exil-Kubaner in Miami feiern US-Angriff",
+     "summary": "Nach dem US-Militärschlag gegen Kuba haben sich in Miamis Viertel Little Havana zahlreiche Exil-Kubaner versammelt, um zu feiern. Sie hoffen auf einen Regimewechsel.",
+     "link": "https://www.zdfheute.de/video/politik-kuba-angriff-miami-reaktion-exil-kubaner-video-100.html",
+     "image": "https://www.zdfheute.de/assets/miami-little-havana-freude-angriff-usa-kuba-100~384x216?cb=1798492115343",
+     "aggregator": false,
+     "published": "2026-12-28T21:42:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 17.68,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "SRF News",
+    "NZZ",
+    "WELT",
+    "Der Tagesspiegel"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Feuerwehr birgt acht Tote nach Hauseinsturz in Leverkusen",
+     "summary": "Feuerwehr birgt acht Tote nach Hauseinsturz in Leverkusen",
+     "link": "https://www.tagesschau.de/video/video-1708676.html",
+     "image": "https://images.tagesschau.de/image/620419de-4743-43b7-9861-13cd0fcf7072/AAABoscqmPY/AAABnSSvrFg/16x9-big/sendungsbild-1850046.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T13:39:38+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Hauseinsturz in Leverkusen: Staatsanwaltschaft prüft Verfahren wegen achtfachen Mordes",
+     "summary": "Nach dem Hauseinsturz in Leverkusen sind die Rettungsarbeiten am Mittag beendet worden. Acht Tote wurden geborgen. Die Staatsanwaltschaft prüft, ob sie ein Verfahren wegen achtfachen Mordes gegen einen 56-Jährigen einleitet.",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
+     "image": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABosejWtY/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T15:46:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tote nach Hauseinsturz in Leverkusen",
+     "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Rettungskräfte weiter nach Vermissten. Mindestens zwei Menschen kamen ums Leben, mehrere Menschen wurden verletzt.",
+     "link": "https://www.zdfheute.de/video/panorama-leverkusen-wohnhaus-einsturz-tote-video-100.html",
+     "image": "https://www.zdfheute.de/assets/leverkusen-einsturz-truemmer-suchhund-100~384x216?cb=1798479497466",
+     "aggregator": false,
+     "published": "2026-12-28T17:06:50+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Deutschland: Acht Tote aus eingestürztem Haus in Leverkusen geborgen",
+     "summary": "Nach dem Einsturz eines Mehrfamilienhauses in der westdeutschen Stadt Leverkusen sind alle acht Vermissten aus den Trümmern geborgen worden. Die Behörden ermitteln inzwischen gegen einen 56-jährigen Hausbewohner.",
+     "link": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80319473_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:11:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nordrhein-Westfalen - Feuerwehr-Einsatz in Leverkusen nach 50 Stunden beendet - acht Tote durch Haus-Einsturz",
+     "summary": "Nach dem Hauseinsturz in Leverkusen hat die Feuerwehr ihren Einsatz am Mittag beendet. Ein Sprecher teilte mit, alle möglichen Fundstellen seien kontrolliert worden. Hinweise auf weitere Überlebende gebe es nicht.",
+     "link": "https://www.deutschlandfunk.de/feuerwehr-einsatz-in-leverkusen-nach-50-stunden-beendet-acht-tote-durch-haus-einsturz-100.html",
+     "image": "https://bilder.deutschlandfunk.de/ac/50/6b/28/ac506b28-7099-45b2-957f-7b201339d689/hauseinsturz-leverkusen-tote-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Nordrhein-Westfalen – Nach Hauseinsturz in Leverkusen: Feuerwehr beendet Einsatz",
+     "summary": "Gegen einen 56-jährigen Hausbewohner wird ermittelt, wie die Staatsanwaltschaft und die Polizei in Köln mitteilten.",
+     "link": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-feuerwehr-beendet-einsatz",
+     "image": "https://www.srf.ch/static/cms/images//320ws/e3fa32.webp",
+     "aggregator": false,
+     "published": "2026-12-30T14:13:53+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Mehrfamilienhaus in Leverkusen eingestürzt – die Feuerwehr beendet nach 50 Stunden Einsatz die Suche nach Überlebenden",
+     "summary": "In der westdeutschen Stadt ist am frühen Montagmorgen ein Mehrfamilienhaus eingestürzt. Acht Personen sind ums Leben gekommen, darunter ein siebenjähriges Mädchen.",
+     "link": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/28/8f84ac08-5a23-49f5-a777-b0310572221d.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5464,5464,x1364,y0",
+     "aggregator": false,
+     "published": "2026-12-30T12:48:22+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Acht Tote in Leverkusen – Wohnungstür des Verdächtigen liefert neue Hinweise auf Explosion",
+     "summary": "Es verdichten sich Hinweise, dass ein 56-jähriger Hausbewohner für die Tragödie in Leverkusen verantwortlich ist. Die Zahl der Todesopfer stieg inzwischen auf acht, der Einsatz wird fortgesetzt.",
+     "link": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-acht-tote-wohnungstuer-des-verdaechtigen-liefert-neue-hinweise-auf-explosion.html",
+     "image": "https://images.welt.de/6b33cf476f599241500ff1c8/dd96f89897478fa67923dc42b399e219/ci23x11-w1200/dpa-com-261230-936-183836-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 16.08,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [
+    "torwart",
+    "Brasilianischer Torwart stirbt bei Horror-Unfall",
+    "Diógenes Vinicius da Silva: Fußballer stirbt mit Sohn, Mutter und Nanny bei Unfall"
+   ],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Fußball - Trauer: Brasilianischer Torhüter Diógenes bei Bootsunglück ums Leben gekommen",
+     "summary": "Die brasilianische Fußballwelt trauert um den Torwart Diógenes Vinícius da Silva vom Erstligisten FC Santos. Der 25-jährige ertrank bei einem Bootsunglück vor der Küste von Rio de Janeiro, wie die Behörden mitteilten.",
+     "link": "https://www.deutschlandfunk.de/trauer-brasilianischer-torhueter-di-genes-bei-bootsunglueck-ums-leben-gekommen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/d0/18/69/2b/d018692b-c2de-4e4c-99a2-1349740ebaa6/fussball-brasilien-torwart-torhueter-diogenes-da-silva-tot-tod-bootsunglueck-santos-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "FC Santos: Teamkollege von Neymar bei Bootsunglück mit Familie gestorben",
+     "summary": "Ein Ausflug mit zwei Motorbooten endete für den brasilianischen Torhüter Diógenes Vinícius da Silva tödlich. Auch seine Mutter und sein kleiner Sohn überlebten nicht.",
+     "link": "https://www.spiegel.de/sport/fussball/fc-santos-teamkollege-von-neymar-bei-bootsunglueck-mit-familie-gestorben-a-75af1355-2c7e-426b-b7a4-2c310d46b7f1#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/7874f4e5-3bb9-4f2c-ad03-ba3097464f25_w520_r2.08_fpx45.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:07:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Torhüter von brasilianischem Topklub Santos bei Bootsunglück verstorben",
+     "summary": "Der 25-jährige Diógenes kam beim Untergang eines Motorboots ebenso ums Leben wie sein kleiner Sohn, seine Mutter und das Kindermädchen",
+     "link": "https://www.derstandard.at/story/3000000356415/torhueter-von-brasilianischem-topklub-santos-bei-bootsunglueck-verstorben?ref=rss",
+     "image": "https://i.ds.at/TPbvOg/rs:fill:150:0/plain/lido-images/2026/12/30/f6756e90-5feb-44f5-b29d-99348cd77623.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:23:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Auch Mutter und Sohn sind tot: Santos-Torhüter stirbt bei schrecklichem Bootsunglück",
+     "summary": "Der brasilianische Fußball trauert um Diógenes. Der Torwart des FC Santos wird nach einem Bootsunfall mit mehreren Toten zunächst vermisst, wenig später verkündet die Polizei den Tod des Profis. Auch seine Mutter und sein Sohn kommen ums Leben.",
+     "link": "https://www.n-tv.de/sport/fussball/Santos-Torhueter-Diogenes-stirbt-bei-schrecklichem-Bootsunglueck-id31689447.html",
+     "image": "https://www.n-tv.de/img/31689159/1798627318/Img_4_3/250/634865680.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:58:00+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "FC Santos: Teamkollege von Neymar bei Bootsunglück mit Familie gestorben",
+     "summary": "FC Santos: Teamkollege von Neymar bei Bootsunglück mit Familie gestorben Spiegel Brasilianischer Torwart stirbt bei Horror-Unfall BILD Fußball - Trauer: Brasilianischer Torhüter Diógenes bei Bootsunglück ums Leben gekommen Deutschlandfunk Vermisster Neymar-Teamkollege nach Bootsunfall tot geborgen WEB.DE Teamkollege von Superstar tot – auch Mutter und Baby gestorben T-Online",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVmE5ZnItVEFPb3otU0Fva25DZVY0SEFJcmxzR01oTFhTOGxoVnJsM3UxdFlRMkluVTBldzZIUnAwOC04eXhnVkF2SlRUN3ZyMTdvTnN5OVB3Tnh0Wmk0c2w2Y2xicUZDOTNhTzh6NGVFSnhLMm0tZk4zN3YzSHIzelhiNmxUYld4aHRMeE1ydXVlci1BcjhlSTVHU01XV3hOaDZtRjc4dDNSYzkyYVBueTNGZjV3bkV4cktweHh4WTFtNjFrRThvWURuN1VvajE1aTZVV295ZmJWYU1QMEF4SG1tRQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T14:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 13.28,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "DER STANDARD",
+    "n-tv",
+    "Golem",
+    "Spiegel"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "summary": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "image": "https://images.tagesschau.de/image/2d873e64-4b4e-46b1-bb36-2d367af2d57e/AAABohdVFtY/AAABnSSvrFg/16x9-big/generalbundesanwalt-115.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T14:04:02+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "summary": "Nach der Enthüllung von Plänen für einen Brandanschlag in Baden-Württemberg hat die Bundesanwaltschaft die Ermittlungen an sich gezogen. Sie vermutet Russland dahinter. Die Bundesregierung erwägt diplomatische Schritte.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "image": "https://images.tagesschau.de/image/2d873e64-4b4e-46b1-bb36-2d367af2d57e/AAABohdVFtY/AAABnSSvrFg/16x9-big/generalbundesanwalt-115.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T14:04:02+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Zwei Verdächtige - Bundesanwaltschaft übernimmt Ermittlungen zu mutmaßlichem Anschlagsplan in Südbaden",
+     "summary": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer wegen eines mutmaßlich geplanten Brandanschlags auf ein Unternehmen in Südbaden übernommen.",
+     "link": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html",
+     "image": "https://bilder.deutschlandfunk.de/86/b7/c8/1e/86b7c81e-2a78-455c-a1b0-bb29cdd261fc/bundesanwaltschaft-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Geplanter Anschlag auf Drohnen-Zulieferer: Bundesanwaltschaft übernimmt Ermittlungen",
+     "summary": "Zwei Letten sollen im russischen Auftrag einen Brandanschlag auf einen Drohnen-Zulieferer geplant haben. Ermittler entdeckten das Material rechtzeitig",
+     "link": "https://www.derstandard.at/story/3000000356374/geplanter-anschlag-auf-drohnen-zulieferer-bundesanwaltschaft-252bernimmt-ermittlungen?ref=rss",
+     "image": "https://i.ds.at/GNmKoA/rs:fill:150:0/plain/lido-images/2026/12/30/0eb73efc-b147-41ee-876b-2807004ade3f.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:33:24+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Russische Drahtzieher?: Bundesanwaltschaft ermittelt wegen Anschlagsplan auf Drohnenfirma",
+     "summary": "Die Bundesanwaltschaft wirft zwei Letten vor, einen Brandanschlag auf ein Unternehmen in Südbaden geplant zu haben. Die Ermittler vermuten, dass die beiden Verdächtigen von russischen Stellen angeleitet wurden.",
+     "link": "https://www.n-tv.de/politik/Bundesanwaltschaft-ermittelt-wegen-Anschlagsplan-auf-Drohnenfirma-id31689231.html",
+     "image": "https://www.n-tv.de/img/31672440/1797951708/Img_4_3/250/636800047.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:20:36+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant",
+     "summary": "Die Bundesanwaltschaft ermittelt wegen mutmaßlicher Sabotagepläne auf einen deutschen Drohnen-Hersteller. ( Militär , Politik )",
+     "link": "https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216838&amp;page=1&amp;ts=1798636862",
+     "aggregator": false,
+     "published": "2026-12-30T13:21:02+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Anschlagspläne in Baden-Württemberg: Bundesanwaltschaft übernimmt Ermittlungen",
+     "summary": "Anschlagspläne in Baden-Württemberg: Bundesanwaltschaft übernimmt Ermittlungen Spiegel Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant? tagesschau.de Baden-Württemberg: Bundesregierung behält sich nach geplantem Anschlag diplomatische Schritte vor Spiegel Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt ZDFheute GBA: Übernahme der Ermittlungen zur Vorbereitung eines Brandanschlags im Landkreis Breisgau-Hochschwarzwald Presseportal",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWWlvMjVPTE9uUUlEYWkyazNOU1ByZnF1Tk5nSlBlNDU1NmxkaUtZc2FYZF9hMzJzVmZtUnJxYVd6WHVoYlRTMmdoaVdwQVRXdW9YT1NGTnJxNzY3WDBaa05XcGd4Z25MRkloZjN5WTVnYnBLSXc1V1UxWmNrRWJZd1FnbnlLRmtYVXlFLVN4QWdrYXVhZ1lvN1JfZERZMEJuc3RyZ2tFT2FnSm5LLTlVT21nSTN4VlJVTnNlQmZBLUpuUUxEVXJCVjlHTm9kb0QtNlc3anFNTXF5Qmh2S0FqY2JVeUdZc2JPQXI0Ynp4MkI2YUw5YlE?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T09:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 11.98,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "polizei"
+   ],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Polizei ermittelt nach Brand in Langenhagen",
+     "summary": "Die Polizei ermittelt die Brandursache des Feuers. Ein möglicher Auslöser könnten Feuerwerkskörper sein.",
+     "link": "https://www.zdfheute.de/video/panorama-langenhagen-wohnungsbrand-100.html",
+     "image": "https://www.zdfheute.de/assets/brand-langenhagen-bild-100~384x216?cb=1798626748253",
+     "aggregator": false,
+     "published": "2026-12-30T09:13:52+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Österreich - Feuer in SPÖ-Zentrale: Polizei ermittelt wegen Brandstiftung",
+     "summary": "Nach einem Feuer in der Parteizentrale der österreichischen Sozialdemokraten in Wien ermitteln die Behörden wegen Brandstiftung.",
+     "link": "https://www.deutschlandfunk.de/feuer-in-spoe-zentrale-polizei-ermittelt-wegen-brandstiftung-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a1/7e/ed/44/a17eed44-b40c-49fc-92e5-dfed76b83378/spoe-zentrale-wien-oesterreich-brandstiftung-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Feuerwerkskörper fliegen aus Fenster – Sieben Verletzte bei Brand in Mehrfamilienhaus",
+     "summary": "Bei einem Brand in einem Mehrfamilienhaus in Langenhagen nahe Hannover sind sieben Menschen leicht verletzt worden. Offenbar geriet Feuerwerk in einer Wohnung in Brand. Das Haus ist vorerst unbewohnbar.",
+     "link": "https://www.welt.de/vermischtes/video6b34e7f405caf6f0d9125b56/langenhagen-feuerwerkskoerper-fliegen-aus-fenster-sieben-verletzte-bei-brand-in-mehrfamilienhaus.html",
+     "image": "https://images.welt.de/6b34e7f405caf6f0d9125b56/8e5b8ad403fa3217dc507d7613aad368/ci16x9-w1200/dpa-com-261229-936-183796-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:34:22+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Feuerwerkskörper fliegen aus Fenster – Sieben Verletzte bei Brand in Mehrfamilienhaus",
+     "summary": "In Langenhagen bei Hannover hört die Feuerwehr bei einem Brandeinsatz mehrere Explosionen. Die Polizei prüft, ob Feuerwerkskörper das Feuer ausgelöst haben. Das Gebäude ist vorerst unbewohnbar.",
+     "link": "https://www.welt.de/vermischtes/article6b34e42605caf6f0d9125ab1/langenhagen-feuerwerkskoerper-fliegen-aus-fenster-sieben-verletzte-bei-brand-in-mehrfamilienhaus.html",
+     "image": "https://images.welt.de/6b34e42605caf6f0d9125ab1/dc7cc47e239c6ce3c18c058de6c81374/ci23x11-w1200/dpa-com-261229-936-183796-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:18:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 11.88,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "n-tv",
+    "FAZ"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "image": "https://images.tagesschau.de/image/77d54f79-a945-45b4-bc34-ae1648aca861/AAABosaR76E/AAABnSSvrFg/16x9-big/tuerkei-s400-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T11:08:00+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "image": "https://images.tagesschau.de/image/77d54f79-a945-45b4-bc34-ae1648aca861/AAABosaR76E/AAABnSSvrFg/16x9-big/tuerkei-s400-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T11:08:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Militär - Russische Raketenabwehr aus der Türkei abgezogen",
+     "summary": "Die Türkei hat ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgegeben.",
+     "link": "https://www.deutschlandfunk.de/russische-raketenabwehr-aus-der-tuerkei-abgezogen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/ae/c5/25/ca/aec525ca-9826-4789-99ae-5a34cff84ef4/kampfjet-f-35-usa-jet-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Rüstung: Türkei: Russisches Flugabwehrsystem außer Landes gebracht",
+     "summary": "Jahrelang belastete der Streit um das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA. Nun kommt Erdogan Washington einen Schritt entgegen.",
+     "link": "https://www.handelsblatt.com/politik/international/ruestung-tuerkei-russisches-flugabwehrsystem-ausser-landes-gebracht/100281106.html",
+     "image": "https://images.handelsblatt.com/HTpcJahLUFt3/cover/900/506/0/0/104/104/0.5/0.5/tuerkischer-praesident-recep-tayyip-erdogan.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:52:04+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Jahrelanger Streit mit den USA: Russisches Abwehrsystem S-400 laut Türkei außer Landes gebracht",
+     "summary": "Aus Sicht Washingtons waren die S-400 ein unvereinbares Sicherheitsrisiko für die Nato. Jetzt gibt die Türkei den Abzug des russischen Waffensystems aus dem Land bekannt. Das ebnet Ankara den Weg, um den hochmodernen Kampfjet F-35 aus den USA zu kaufen.",
+     "link": "https://www.n-tv.de/politik/Russisches-Abwehrsystem-S-400-laut-Tuerkei-ausser-Landes-gebracht-id31689182.html",
+     "image": "https://www.n-tv.de/img/31689263/1798628812/Img_4_3/250/641616994.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:07:53+00:00"
+    },
+    {
+     "source": "FAZ",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Türkei gibt Raketenabwehrsystem S-400 ab – Weg frei für F-35-Kauf aus USA",
+     "summary": "Türkei gibt Raketenabwehrsystem S-400 ab – Weg frei für F-35-Kauf aus USA FAZ Russisches Abwehrsystem S-400 nicht mehr in der Türkei tagesschau.de Türkei: Ankara bringt russisches S-400-Luftabwehrsystem außer Landes Spiegel Jahrelanger Streit mit den USA: Russisches Abwehrsystem S-400 laut Türkei außer Landes gebracht n-tv.de Türkei will F-35 – doch wohin mit den russischen S-400? ESUT - Europäische Sicherheit & Technik",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVliblJNQWZoTl9zVjBOQm92YmFvdTN4ODFJWkhIM0VaUHRjTmR5c1BpUlBTWjZaUTVmN3E5Y1JYeElrTld0MVhDQS1Hem9YR1BydnVSWFk4Z213aUt2VloxUlpwY2xIRzZ3cG9MMjhPZzZkalU5ZGY2dGcxcnBiSERoTXl1N3FwSHRpVGFLSF9hXzhmbzZnZ1V5RkpCTHNjMWgxV1JLQmItc1J5bkt3S180M2NQeWlfMHc0Q2VRbjJJVGQ5aG9sTERvVjNJMkhWaS0w?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T11:57:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 11.39,
+   "outlets": [
+    "tagesschau Ausland",
+    "ORF",
+    "SPIEGEL",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:52:53+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Neue Welle von Cyberangriffen trifft Frankreich",
+     "summary": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispiellosener Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+     "image": "https://images.tagesschau.de/image/29d86f50-f216-4db3-b9b4-ad6fefcf961c/AAABosdvI4M/AAABnSSvrFg/16x9-big/sebastien-lecornu-112.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T15:52:53+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Premier: „Welle von Cyberangriffen“ trifft Frankreich",
+     "summary": "",
+     "link": "https://orf.at/stories/3452423/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T15:25:45+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Frankreich: Große Welle von Cyberangriffen trifft Frankreich",
+     "summary": "Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.",
+     "link": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/718d56b6-e722-4a70-b9f6-79dafa83a03f_w520_r2.08_fpx40.66_fpy54.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:51:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Premier: Große Welle von Cyberangriffen trifft Frankreich",
+     "summary": "Premier Lecornu geht von Unterbrechungen staatlicher Dienste aus. Die Webseite der französischen Nationalversammlung und die Seite der Parlamentswahlen wurden gehackt",
+     "link": "https://www.derstandard.at/story/3000000356443/premier-gro223e-welle-von-cyberangriffen-trifft-frankreich?ref=rss",
+     "image": "https://i.ds.at/53eA3g/rs:fill:150:0/plain/lido-images/2026/12/30/d6756af1-125e-4ae0-88f0-0f82b808c21d.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:16:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 11.28,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+     "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
+     "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+     "image": "https://images.tagesschau.de/image/45d96ab7-f0c1-4810-bead-8f3690d909d7/AAABn5S_RL8/AAABnSSvrFg/16x9-big/bundesverfassungsgericht-344.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T12:19:28+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
+     "summary": "Das Bundesverfassungsgericht hat den Klagen von zwei Frauen stattgegeben, deren Asylanträge in Grenzverfahren am Frankfurter Flughafen abgelehnt worden waren. Es sah das Grundrecht der Schutzsuchenden auf effektiven Rechtsschutz verletzt.",
+     "link": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
+     "image": "https://images.tagesschau.de/image/45d96ab7-f0c1-4810-bead-8f3690d909d7/AAABn5S_RL8/AAABnSSvrFg/16x9-big/bundesverfassungsgericht-344.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T12:19:28+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Beschleunigte Grenzverfahren - Bundesverfassungsgericht gibt Beschwerden von asylsuchenden Frauen statt",
+     "summary": "Das Bundesverfassungsgericht hat den Beschwerden von zwei Frauen stattgegeben, deren Asylanträge im Sommer in beschleunigten Grenzverfahren am Frankfurter Flughafen abgelehnt wurden. Die beiden seien in ihrem Grundrecht auf effektiven Rechtsschutz verletzt worden, heißt es in der Entscheidung. Sie befinden sich derzeit in einer Erstaufnahmeeinrichtung.",
+     "link": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-statt-100.html",
+     "image": "https://bilder.deutschlandfunk.de/4a/ad/f8/50/4aadf850-21bf-4f81-b164-9623457d0f51/frankfurter-flughafen-stacheldraht-flugzeug-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundesverfassungsgericht: Was Karlsruhe zum Rechtsschutz in Asylverfahren sagt",
+     "summary": "Zwei asylsuchende Frauen werden am Frankfurter Flughafen bei beschleunigten EU-Grenzverfahren abgelehnt. Jetzt hat das Bundesverfassungsgericht sich damit befasst. Worum geht es?",
+     "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt/100281003.html",
+     "image": "https://images.handelsblatt.com/jo3iOq94Am2P/cover/900/506/0/0/131/131/0.5/0.5/einreisekontrolle-am-flughafen.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:07:34+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundesverfassungsgericht: Asylverfahren im Flughafen - Karlsruhe gibt Klagen statt",
+     "summary": "In beschleunigten Grenzverfahren am Frankfurter Flughafen wurden die Asylanträge von zwei genitalverstümmelten Frauen abgelehnt. Jetzt hat das Bundesverfassungsgericht über ihre Klagen entschieden.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt/100281076.html",
+     "image": "https://images.handelsblatt.com/WNhiBMU4ZqZT/cover/900/506/0/0/108/108/0.5/0.5/einreisekontrolle-am-flughafen.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:28:29+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Da müsste man grundsätzlich mal überlegen, was bringt Dublin?“",
+     "summary": "Zwei Frauen wehren sich gegen die Ablehnung ihrer Asylanträge am Frankfurter Flughafen und bekommen vor dem Bundesverfassungsgericht Recht. Migrationsexperte Gerald Knaus erklärt, was das für schnelle Abschiebungen bedeutet.",
+     "link": "https://www.welt.de/politik/deutschland/video6b351d4e05caf6f0d9126171/asylantraege-migrationsexperte-gerald-knaus-haelt-das-dublin-system-fuer-gescheitert-und-fordert-ein-umdenken-in-der-asylpolitik.html",
+     "image": "https://images.welt.de/6b351d4e05caf6f0d9126171/231b4be34c3145220f7868e69a536658/ci16x9-w1200/537656249-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:48:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 10.38,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Vor der Silvesternacht - Feuerwerk geklaut: Bei Durchsuchung illegale Böller gefunden - Panorama - SZ.de"
+   ],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Pyrotechnikerin testet illegale Böller",
+     "summary": "Jedes Jahr werden Böller zu Silvester diskutiert. Für einige gehören sie zum Fest dazu, für andere sind sie eine reine Gefahr. Pyrotechnikerin Mebel Hummig hat illegale Böller getestet.",
+     "link": "https://www.zdfheute.de/video/hallo-deutschland/boeller-silvester-test-100.html",
+     "image": "https://www.zdfheute.de/assets/silvester-illegale-boeller-100~384x216?cb=1797948051543",
+     "aggregator": false,
+     "published": "2026-12-22T16:10:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Silvester - Vizekanzler Klingbeil warnt vor illegalen Böllern",
+     "summary": "Vor dem Jahreswechsel hat Finanzminister und Vizekanzler Klingbeil vor den Gefahren durch verbotenes Feuerwerk gewarnt.",
+     "link": "https://www.deutschlandfunk.de/vizekanzler-klingbeil-warnt-vor-illegalen-boellern-102.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_7/65/NOVA_76521ba09843b1e5cc9a183eeb10da15/craft-13590278-asset-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 10.35,
+   "outlets": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "ORF",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T12:09:43+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz mit Merz und Klingbeil",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) und Vizekanzler Lars Klingbeil (SPD) zum Abschluss des G20-Gipfels",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-mit-merz-und-klingbeil-5255262-100~384x216?cb=1797376705210",
+     "aggregator": false,
+     "published": "2026-12-15T21:40:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+     "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80301288_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "US-Attacke Störfaktor für Kuba-Gespräche",
+     "summary": "Die US-Regierung setzt nach dem Militärschlag in Kuba laut US-Präsident Donald Trump auf Gespräche mit der dortigen kommunistischen Führung. Trump verwies am Dienstag auf Außenminister Marco Rubio, der mit Gesprächen mit kubanischen Vertretern in Kuba betraut sei. Das „Wall Street Journal“ („WSJ“) berichtete indes unter Berufung auf informierte Kreise, dass der US-Angriff jene Verhandlungen erschwert haben könnte, bei denen es zuvor bereits Fortschritte gegeben habe. Trump habe die Gespräche mit dem Militärschlag vorantreiben wollen, hieß es weiter.",
+     "link": "https://orf.at/stories/3452363/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T12:09:43+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nordkorea: Kim Jong Un hegt „positive Gefühle“ gegenüber Donald Trump",
+     "summary": "Nordkoreas Machthaber Kim bekräftigt das gute Verhältnis zum US-Präsidenten Trump – nicht aber zu dessen Regierung. Den US-Schlag auf Kuba verurteilt Kim.",
+     "link": "https://www.handelsblatt.com/politik/international/nordkorea-kim-jong-un-hegt-positive-gefuehle-gegenueber-donald-trump/100281045.html",
+     "image": "https://images.handelsblatt.com/d2RRgYFBMjIQ/cover/900/506/0/0/65/150/0.5/0.5/donald-trump-und-kim-jong-un.jpeg",
+     "aggregator": false,
+     "published": "2026-12-30T10:24:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.48,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+     "summary": "Beim bisher größten Gefangenenaustausch zwischen der Ukraine und Russland läuft die letzte Phase mit der geplanten Übergabe von insgesamt 1.400 Soldaten. Die staatliche belarussische Nachrichtenagentur Belta meldete, dass jede Seite zunächst 350 Soldaten übergebe.",
+     "link": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
+     "image": "https://bilder.deutschlandfunk.de/0e/0d/d7/b6/0e0dd7b6-5370-47e5-b32f-c9a65b696133/grosser-gefangengenaustausch-silvester-ukraine-russland-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Russland-Ukraine-Krieg: Größter Gefangenenaustausch auf der Zielgeraden",
+     "summary": "An zwei Tagen sollen insgesamt 1400 Kriegsgefangene aus Russland und der Ukraine in Freiheit kommen. Die letzte Etappe des bisher größten Austauschs ist gestartet.",
+     "link": "https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/a38983fa-8d52-498e-928d-3fc9195e7042_w520_r2.08_fpx69.95_fpy50.97.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:32:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krieg gegen die Ukraine: Russland und Ukraine setzen großen Gefangenenaustausch fort",
+     "summary": "Je 350 Ukrainer und Russen kehren in ihre jeweilige Heimat zurück. Die Freilassung von insgesamt 3.404 Gefangenen soll um weitere 1.000 Menschen ausgeweitet werden.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/gefangenenaustausch-ukraine-russland-belarus-kriegsgefangene-gxe",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/ukraine-krieg-news-liveblog-ukrainian-servicemen-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-30T15:23:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.28,
+   "outlets": [
+    "Deutschlandfunk",
+    "heise online",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Berufung zurückgezogen - Meta zahlt in Italien 25 Millionen Euro Bußgeld wegen Datenschutzverstößen",
+     "summary": "Der US-Technologiekonzern Meta hat seine Berufung gegen ein Bußgeld von 25 Millionen Euro in Italien zurückgezogen.",
+     "link": "https://www.deutschlandfunk.de/meta-zahlt-in-italien-25-millionen-euro-bussgeld-wegen-datenschutzverstoessen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/fe/df/5a/09/fedf5a09-7960-47ba-8ec1-40c6dbf8655c/meta-facebook-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+     "summary": "Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.",
+     "link": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T12:50:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+     "summary": "Der Konzern hatte auf seinen Plattformen Facebook und Instagram Wählerdaten von Nutzern erhoben, gespeichert und zusammengeführt",
+     "link": "https://www.derstandard.at/story/3000000356404/meta-muss-italien-25-millionen-euro-strafe-zahlen?ref=rss",
+     "image": "https://i.ds.at/THcIvw/rs:fill:150:0/plain/lido-images/2026/12/30/e1abcdc4-b26d-47dd-9fa1-0d323e1e6d89.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:37:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.28,
+   "outlets": [
+    "Deutschlandfunk",
+    "heise online",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "US-Kongress - Anhörung mit Chefs von KI-Unternehmen im Februar",
+     "summary": "Im US-Repräsentantenhaus ‌soll es am 9. Februar eine Anhörung mit den Chefs führender Unternehmen im Bereich der Künstlichen Intelligenz geben.",
+     "link": "https://www.deutschlandfunk.de/anhoerung-mit-chefs-von-ki-unternehmen-im-februar-100.html",
+     "image": "https://bilder.deutschlandfunk.de/68/71/d7/d5/6871d7d5-68c9-4c39-b0c1-efd527224b60/kuenstliche-intelligenz-ki-ai-datenstroeme-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+     "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+     "link": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T13:34:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Führende KI-Chefs im Februar zu Anhörung im US-Kongress",
+     "summary": "Unter anderem sollen Musk, Altman, Amodei und Zuckerberg zu Regeln für Künstliche Intelligenz befragt werden, hieß es von Demokraten im Ausschuss für Energie und Handel",
+     "link": "https://www.derstandard.at/story/3000000356311/f252hrende-ki-chefs-im-februar-zu-anh246rung-im-us-kongress?ref=rss",
+     "image": "https://i.ds.at/-ucHog/rs:fill:150:0/plain/lido-images/2026/12/29/ac005f19-2000-43f9-b699-8d08c9acca2c.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T17:06:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.25,
+   "outlets": [
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:45:45+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Leverkusen: Was über das eingestürzte Haus und den Tatverdächtigen bekannt ist",
+     "summary": "Eine Explosion zerstört ein Haus, acht Menschen sterben – und ein Bewohner steht unter Verdacht, die Detonation ausgelöst zu haben. Was über den Fall in Leverkusen bekannt ist: der Überblick.",
+     "link": "https://www.spiegel.de/panorama/justiz/leverkusen-was-ueber-das-eingestuerzte-haus-und-den-tatverdaechtigen-bekannt-ist-a-ecf7688d-11af-46db-b401-afd13bb728fc#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b2f3f350-107b-44e3-9279-faad14ffc252_w520_r2.08_fpx60.03_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:40:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Hauseinsturz in Leverkusen: Haftbefehl gegen Bewohner nach Hauseinsturz in Leverkusen erlassen",
+     "summary": "Der bereits tatverdächtige Bewohner des eingestürzten Hauses in Leverkusen steht laut Ermittlern unter Mordverdacht. Das Amtsgericht Köln hat einen Haftbefehl erlassen.",
+     "link": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen",
+     "image": "https://img.zeit.de/gesellschaft/zeitgeschehen/2026-12/haftbefehl-gegen-bewohner-nach-hauseinsturz-in-leverkusen-erlassen-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-30T15:45:45+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Alle Vermissten tot aus eingestürztem Haus in Leverkusen geborgen",
+     "summary": "Die Zahl der Toten steigt damit auf acht, unter ihnen ist ein siebenjähriges Mädchen. Ein 56-Jähriger steht unter Verdacht",
+     "link": "https://www.derstandard.at/story/3000000356325/sechstes-todesopfer-nach-hauseinsturz-in-leverkusen-geborgen?ref=rss",
+     "image": "https://i.ds.at/bl_PlQ/rs:fill:150:0/plain/lido-images/2026/12/30/fa42354a-3f29-4ada-8711-d492353e09c0.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T05:20:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.96,
+   "outlets": [
+    "SRF News",
+    "SPIEGEL",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T14:34:27+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Globale Demografie – Weltbevölkerung wächst auf 8.34 Milliarden Menschen",
+     "summary": "Mehr als drei Viertel der Menschen leben in Asien und Afrika. In der EU schrumpft die Bevölkerung.",
+     "link": "https://www.srf.ch/news/international/globale-demografie-weltbevoelkerung-waechst-auf-8-34-milliarden-menschen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/6548cf.webp",
+     "aggregator": false,
+     "published": "2026-12-30T14:34:27+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Demografie: Weltbevölkerung steigt auf 8,34 Milliarden Menschen",
+     "summary": "Die globale Bevölkerungszahl ist in diesem Jahr weiter gestiegen. Allerdings verlangsamt sich das Wachstum. Zwischen den Weltregionen gibt es enorme Unterschiede.",
+     "link": "https://www.spiegel.de/wissenschaft/mensch/weltbevoelkerung-auf-der-erde-leben-jetzt-geschaetzt-8-34-milliarden-menschen-a-505360f1-afd6-4b7e-baa6-5aa64e889969#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/1c5f947b-c119-40d0-9623-6514a99d4d23_w520_r2.08_fpx62.66_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:40:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Weltbevölkerung steigt auf rund 8,34 Milliarden Menschen",
+     "summary": "Noch vor einem Jahr ging die Deutsche Stiftung Weltbevölkerung von knapp 8,23 Milliarden Menschen aus. Mehr als drei Viertel der Weltbevölkerung lebt in Afrika und Asien",
+     "link": "https://www.derstandard.at/story/3000000356380/weltbev246lkerung-steigt-auf-rund-834-milliarden-menschen?ref=rss",
+     "image": "https://i.ds.at/lSA9Dw/rs:fill:150:0/plain/lido-images/2026/12/30/a9d3df14-cb6a-42d1-83ec-866931077484.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:59:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.9,
+   "outlets": [
+    "tagesschau",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "65 Kilo leichter: Martina Reuter kehrt verändert ins \"Frühstücksfernsehen\" zurück"
+   ],
+   "newest": "2026-12-30T09:36:38+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Harry Potter kehrt zurück - diesmal als Serie",
+     "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+     "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+     "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T07:17:33+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "MELDUNGEN KULTUR - Neue «Harry Potter»-Serie bricht Zuschauerrekord von HBO",
+     "summary": "Die neuesten Meldungen aus dem Feuilleton.",
+     "link": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/17/1d246aa6-4aee-4b84-9fa3-1c2578af2ae6.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2667,2667,x667,y0",
+     "aggregator": false,
+     "published": "2026-12-30T09:36:38+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hat Harry Potter mein Leben zerstört?",
+     "summary": "Harry Potter schürte in den 2000er-Jahren die Hoffnung, zu etwas Besonderem bestimmt zu sein. Nun kehrt die Geschichte als Serie zurück. Paul Buschnegg fragt, was davon geblieben ist",
+     "link": "https://www.derstandard.at/story/3000000356249/hat-harry-potter-mein-leben-zerstoert?ref=rss",
+     "image": "https://i.ds.at/azCLUA/rs:fill:150:0/plain/lido-images/2026/12/29/2f1c1108-9062-476b-8b3a-f5269761a557.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.9,
+   "outlets": [
+    "tagesschau",
+    "heise online",
+    "DER STANDARD",
+    "Golem"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T09:54:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+     "summary": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
+     "link": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T09:54:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Kühlkreislauf der ISS nach drei Außeneinsätzen wieder repariert",
+     "summary": "Kühlpumpe nach mehrtägiger Reparaturmission erfolgreich ausgetauscht. Der defekte Kreislauf war kurz vor Weihnachten ausgefallen",
+     "link": "https://www.derstandard.at/story/3000000356329/k252hlkreislauf-der-iss-nach-drei-au223eneins228tzen-wieder-repariert?ref=rss",
+     "image": "https://i.ds.at/OUHd5Q/rs:fill:150:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T05:31:46+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "Dritter Außeneinsatz: Kühlsystem der ISS repariert",
+     "summary": "Kurz vor Weihnachten ist eine Pumpe ausgefallen, die die Wärme der Elektronik ableiten soll. Die Reparatur ist nicht wie geplant verlaufen. ( ISS , Nasa )",
+     "link": "https://www.golem.de/news/dritter-ausseneinsatz-kuehlsystem-der-iss-repariert-2612-216824.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216824&amp;page=1&amp;ts=1798618802",
+     "aggregator": false,
+     "published": "2026-12-30T08:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 8.85,
+   "outlets": [
+    "tagesschau",
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T13:39:35+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Staatsanwaltschaft verdächtigt Russland, Anschlag auf Drohnenzulieferer geplant zu haben",
+     "summary": "Staatsanwaltschaft verdächtigt Russland, Anschlag auf Drohnenzulieferer geplant zu haben",
+     "link": "https://www.tagesschau.de/video/video-1708680.html",
+     "image": "https://images.tagesschau.de/image/f5c86c72-62d5-45fd-831c-f802b0e295ea/AAABoscsggI/AAABnSSvrFg/16x9-big/sendungsbild-1850050.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T13:39:35+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Baden-Württemberg: Bundesregierung behält sich nach geplantem Anschlag diplomatische Schritte vor",
+     "summary": "Nach einem geplanten Anschlag auf eine Rüstungsfirma in Südbaden führt die Spur nach Russland. Der Vorsitzende des Verteidigungsausschusses äußert sich alarmiert.",
+     "link": "https://www.spiegel.de/politik/deutschland/baden-wuerttemberg-bundesregierung-behaelt-sich-nach-geplantem-anschlag-diplomatische-schritte-vor-a-b0ef8f14-6e05-41aa-82de-91f0fc18fe99#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/2fb3ddef-0db8-46f5-ac44-b4c0f948dc6d_w520_r2.08_fpx30.79_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:26:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Rüstungsfirma: Bundesanwaltschaft ermittelt: Russland hinter Anschlagsplan?",
+     "summary": "Zwei Männer sollen in Südbaden einen Anschlag auf ein Rüstungsunternehmen geplant haben. Die Bundesanwaltschaft ermittelt - und auch die Bundesregierung äußert sich.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-ermittelt-russland-hinter-anschlagsplan/100281059.html",
+     "image": "https://images.handelsblatt.com/QfHWBOMtAw52/cover/900/506/0/0/107/107/0.5/0.5/russische-fahne.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:33:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 8.8,
+   "outlets": [
+    "SPIEGEL",
+    "Handelsblatt",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T14:24:00+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Solaranlagen: Noch keine EU-Genehmigung für Förderung ab 2027",
+     "summary": "Ab 1. Januar droht beim Kauf einer neuen Solaranlage eine Förderlücke. Grund ist die ausstehende EU-Genehmigung für das neue EEG. Die Grünen machen Wirtschaftsministerin Reiche verantwortlich.",
+     "link": "https://www.spiegel.de/wirtschaft/soziales/solaranlagen-noch-keine-eu-genehmigung-fuer-foerderung-ab-2027-a-739a98eb-7994-4ebc-8ecb-e4f4e379bae7#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/2e98c4e8-d67a-433b-a599-6a32b37f5a7e_w520_r2.08_fpx66.62_fpy49.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:03:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Neues EEG gilt ab Januar: EU-Genehmigung für Förderung neuer Solaranlagen fehlt noch",
+     "summary": "Wer ab Januar eine neue Solaranlage in Betrieb nimmt, könnte zunächst ohne Förderung dastehen. Die EU-Genehmigung auf Grundlage des neuen EEG steht noch aus. 2026 war ein Boom-Jahr für die Branche.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/neues-eeg-gilt-ab-januar-eu-genehmigung-fuer-foerderung-neuer-solaranlagen-fehlt-noch/100281120.html",
+     "image": "https://images.handelsblatt.com/f1AXZyVcLfOs/cover/900/506/0/0/107/106/0.5/0.5/solarpark.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:01:44+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Solarbranche: Noch keine EU-Genehmigung für Förderung neuer Solaranlagen",
+     "summary": "Wer ab Januar eine neue Solaranlage in Betrieb nimmt, könnte ohne Förderung dastehen: Die EU-Genehmigung für das neue EEG fehlt noch.",
+     "link": "https://www.wiwo.de/politik/europa/solaranlage-foerderluecke-droht-wegen-fehlender-eu-genehmigung/100281125.html",
+     "image": "https://images.wiwo.de/otg3wEkjuu6o/cover/900/506/608/880/853/609/0.5/0.5/montage-von-solarmodulen-auf-dem-dach-eines-gewerbebetriebs-ueber-400-photovoltaik-module-werden-auf.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 8.61,
+   "outlets": [
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T14:08:45+00:00",
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Autobauer: Stellantis verkauft Anteil an US-Batterie Joint-Venture",
+     "summary": "Stellantis trennt sich von seinem Anteil an StarPlus Energy. Das Geld soll den Umbau finanzieren, mit dem der Konzern unter anderem seine teure Elektrifizierungsstrategie zurückfährt.",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-stellantis-verkauft-anteil-an-us-batterie-joint-venture/100281084.html",
+     "image": "https://images.handelsblatt.com/Jv6UguiA4C-h/cover/900/506/0/0/107/107/0.5/0.5/stellantis.jpeg",
+     "aggregator": false,
+     "published": "2026-12-30T11:01:09+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Stellantis: Stellantis verkauft Anteil an US-Batterie-Joint-Venture für 812 Millionen Dollar",
+     "summary": "Der Autobauer trennt sich von seiner 49-Prozent-Beteiligung an StarPlus Energy. Samsung SDI übernimmt das Joint Venture 2027 vollständig.",
+     "link": "https://www.wiwo.de/unternehmen/auto/stellantis-stellantis-verkauft-anteil-an-us-batterie-joint-venture-fuer-812-millionen-dollar/100281083.html",
+     "image": "https://images.wiwo.de/fG-Bcgl55Tt4/cover/900/506/0/0/287/287/0.5/0.5/file-photo-the-logo-of-stellantis-sits-on-the-companyaposs-building-in-poissy-near-paris-france.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:49:42+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Stellantis verkauft Beteiligung an US-Batterie-Joint-Venture",
+     "summary": "Der französische Autobauer bekommt für seinen 49-Prozent-Anteil an StarPlus Energy 812 Millionen Dollar",
+     "link": "https://www.derstandard.at/story/3000000356422/stellantis-verkauft-beteiligung-an-us-batterie-joint-venture?ref=rss",
+     "image": "https://i.ds.at/W6_RXQ/rs:fill:150:0/plain/lido-images/2026/12/30/3a544e4a-4311-47ab-8b01-2dfabb339b29.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T14:08:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 8.48,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+     "summary": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+     "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+     "image": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosWqER4/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T23:05:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+     "summary": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche.",
+     "link": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+     "image": "https://bilder.deutschlandfunk.de/c1/69/ce/dc/c169cedc-bf07-4e1a-bd88-405f6a14fbe2/katharina-reiche-106-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“",
+     "summary": "Negativpreis für Bundesregierung: Nabu kritisiert Energiepolitik mit „Dinosaurier des Jahres“ WELT NABU verleiht Negativpreis für Energiepolitik der Bundesregierung tagesschau.de Highlights 2026: Hunde-Helden, Schafsinvasion und Dirty-Dancing-Roboter SWR „Dinosaurier des Jahres“: Katherina Reiche schon jetzt ein Fossil taz.de Umwelt-Negativpreis für Energiepolitik der Bundesregierung ZDFheute",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1p3eDdRd0dRX3M5VDlOS1pKVzJhamVwSFBsWVZoRFYxV1k4bW9CeW43Y1JseVoxdjVLdTM2TkJXMzBicEdqa2NQZGYyTWpsQkw5TnV4UmgzUVByNlBPSnA0VUNTWHFRSWVjS2VyYnMtUzJJVlk5YVVWZmJaOEpRNV92OXRyMWJLcmMyRUgtSGxtbi11dXVmcGZvaU9nSmJTR1RRR0cxbU9yLXRmalN0Q1NwTW1xTkJTX0NCY1M3bEZjNUJqYW90cExKZ1lPRFRtOFg2aGNlTHliQjljNEJPWEtOWURJQ2VvTU1ySHdHSzVuRkk?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T08:04:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.88,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kritik von Verbraucherzentrale an höheren Zuzahlungen für Medikamente",
+     "summary": "Kritik von Verbraucherzentrale an höheren Zuzahlungen für Medikamente",
+     "link": "https://www.tagesschau.de/video/video-1708582.html",
+     "image": "https://images.tagesschau.de/image/8b7d452a-1a5c-418d-9a8c-26269fcab48f/AAABosYM0qg/AAABnSSvrFg/16x9-big/sendungsbild-1849942.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T08:24:33+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Gesundheitswesen - Verbraucherzentralen kritisieren höhere Zuzahlungen für Arzneimittel und Krankenhausaufenthalte",
+     "summary": "Die Verbraucherzentralen kritisieren die steigenden Zuzahlungen für gesetzlich Versicherte.",
+     "link": "https://www.deutschlandfunk.de/verbraucherzentralen-kritisieren-hoehere-zuzahlungen-fuer-arzneimittel-und-krankenhausaufenthalte-102.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_1/a2/FILE_1a2997bf1dc03bcba88736e7a5159925/gesundheitskosten-jpg-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.88,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Gesetzliche Krankenkassen lehnen mögliche Strafgebühren zur Vergabe von Facharztterminen ab",
+     "summary": "Gesetzliche Krankenkassen lehnen mögliche Strafgebühren zur Vergabe von Facharztterminen ab",
+     "link": "https://www.tagesschau.de/video/video-1708568.html",
+     "image": "https://images.tagesschau.de/image/76202ba4-0202-4216-9387-e05cfaab810f/AAABosXo-io/AAABnSSvrFg/16x9-big/sendungsbild-1849918.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:45:15+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Reformvorhaben - Kassen gegen Patienten-Steuerung mit Strafzahlungen",
+     "summary": "Der Spitzenverband der gesetzlichen Krankenkassen lehnt mögliche Strafzahlungen bei der geplanten stärkeren Steuerung von Patienten zu Facharztterminen ab.",
+     "link": "https://www.deutschlandfunk.de/kassen-gegen-patienten-steuerung-mit-strafzahlungen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/18/5d/df/6f/185ddf6f-aec4-41bf-b5ea-e7cb5968f985/hausarzt-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.88,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T04:10:26+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T04:10:26+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+     "summary": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht. Diesel und Benzin könnten ab dem 1. Januar je nach Sorte 20 bis 30 Cent teurer werden, sagte Verbandssprecher Rabl der \"Rheinischen Post\".",
+     "link": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+     "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.73,
+   "outlets": [
+    "tagesschau",
+    "n-tv",
+    "T-Online"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T14:29:43+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "summary": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "image": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T14:29:43+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "summary": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "image": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T14:29:43+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Hunderte sollen zurückkehren: Größter Gefangenenaustausch im Ukraine-Krieg - letzte Etappe läuft an",
+     "summary": "Pünktlich zu Neujahr sollen 1400 Menschen aus Russland und der Ukraine freikommen. Nach einer Kiewer Statistik kamen insgesamt bereits mehr als 10.000 Gefangene zurück auf ukrainisches Staatsgebiet. Unklar ist, wie viele Kriegsgefangene es auf jeder Seite noch gibt.",
+     "link": "https://www.n-tv.de/politik/Groesster-Gefangenenaustausch-im-Ukraine-Krieg-letzte-Etappe-laeuft-an-id31689855.html",
+     "image": "https://www.n-tv.de/img/31689888/1798638476/Img_4_3/250/641642209.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:32:31+00:00"
+    },
+    {
+     "source": "T-Online",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Ukraine-Krieg I Hunderte Kriegsgefangene kommen vor Silvester nach Hause",
+     "summary": "Ukraine-Krieg I Hunderte Kriegsgefangene kommen vor Silvester nach Hause T-Online Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet tagesschau.de Trump nach Putin-Telefonat: 1404 Gefangene sollen getauscht werden BILD Krieg gegen die Ukraine: Russland und Ukraine setzen großen Gefangenenaustausch fort DIE ZEIT Viele Angriffe und Gefangenenaustausch vor neuer Waffenruhe WELT",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWGFSSEpiWHR5bU94bEY5ZWRVMU0yU29JQ3QtcGYyYWo2b2xBaWNiUFBRSG5aYzFRY2JJRmJQRHZCWlFqWjVlQ3V3UldrQ2pzYWZkQ0hLNUJ1YnlIMkpJWWhtdDRnMGVQMEw4Ym5mSXQtRW5kTGwzNHhXTHZGS2lyaFkwMVd2blBzMW9xckpZTE1fbWxOeWo5Vzd3WWRwc3NqVXFEQmdUajF0MWxOMkRVQ2VQbkxBYi1tdVM2azBnTFNsaDIxZW9TelBiMWhiZUU?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T14:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.7,
+   "outlets": [
+    "tagesschau",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:37:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
+     "summary": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
+     "image": "https://images.tagesschau.de/image/934cc061-3a67-4e7c-8b22-a7a20f0542d2/AAABoscQIEU/AAABnSSvrFg/16x9-big/boote-duerre-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T13:49:22+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wetterbilanz 2026: Hitzerekorde, Niedrigwasser und Schneechaos",
+     "summary": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/wetterbilanz-2026-100.html",
+     "image": "https://images.tagesschau.de/image/934cc061-3a67-4e7c-8b22-a7a20f0542d2/AAABoscQIEU/AAABnSSvrFg/16x9-big/boote-duerre-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T13:49:22+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wetterbilanz 2026 des DWD: Nie gab es an einem einzigen Tag so viele Tornados",
+     "summary": "Hitze und Trockenheit haben das Wetter in diesem Jahr bestimmt. Der Deutsche Wetterdienst registrierte gleich mehrere Extreme. Der Klimawandel trägt daran einen großen Anteil.",
+     "link": "https://www.spiegel.de/wissenschaft/natur/wetterbilanz-2026-des-dwd-nie-gab-es-an-einem-einzigen-tag-so-viele-tornados-a-b0f4cba3-9a2e-4f5e-bc0d-5339fcf30cd3#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/23c1b534-2151-451f-8123-5a02d287454c_w520_r2.08_fpx54.97_fpy65.23.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.57,
+   "outlets": [
+    "SRF News",
+    "heise online"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:49:36+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Cyberangriffe und Datenlecks – Mieterinnen- und Mieterverband meldet Cyberangriff",
+     "summary": "Personen-, Kontakt- und Zahlungsdaten seien betroffen, wie der Verband meldet – jedoch keine Kreditkarteninformationen.",
+     "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-mieterinnen-und-mieterverband-meldet-cyberangriff",
+     "image": "https://www.srf.ch/static/cms/images//320ws/45c0e5.webp",
+     "aggregator": false,
+     "published": "2026-12-30T15:49:36+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
+     "summary": "Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.",
+     "link": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-27T16:50:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.48,
+   "outlets": [
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T15:50:45+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Berlin - Rot-Grün-Rot verhandelt weiter",
+     "summary": "In Berlin haben Linke, Grüne und SPD ihre Koalitionsverhandlungen fortgesetzt.",
+     "link": "https://www.deutschlandfunk.de/rot-gruen-rot-verhandelt-weiter-100.html",
+     "image": "https://bilder.deutschlandfunk.de/cf/3a/6e/cf/cf3a6ecf-95e8-4ace-8532-25eebe7d4323/rotes-rathaus-berlin-104-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:45+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Mit ihren Steuerplänen hilft die Berliner Linke ausgerechnet wohlhabenden Eliten",
+     "summary": "Grüne, SPD und Linke suchen in Berlin nach neuen Einnahmequellen und wollen die Grunderwerbsteuer anheben. Normalverdiener ohne üppiges Eigenkapital werden damit zur lebenslangen Miete verdonnert.",
+     "link": "https://www.welt.de/finanzen/plus6b339622a11b8fcd3184d677/mit-ihren-steuerplaenen-hilft-die-berliner-linke-ausgerechnet-wohlhabenden-eliten.html",
+     "image": "https://images.welt.de/6b339622a11b8fcd3184d677/220ced9485a39fdcc7dec46f2f7c6fe6/ci23x11-w1200/gettyimages-1088942110-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:34:51+00:00"
+    }
+   ]
+  }
+ ]
+}
