@@ -180,3 +180,14 @@
 - Kein Hebel geändert: Inhaber-Grafik 30. Dez läuft, zweite Änderung würde Messung vermischen. Kandidaten neu: Bild muss die im Text genannte Person zeigen; Duplikat-Sperre beim Upload.
 - 30.12.2026 05:41 Berlin · Growth-Brief · vidIQ 30 Credits, Rest 5.710 · 59 Abos · 108.093 Views · 138 Videos
 - 30.12.2026 13:41 Berlin · Growth-Brief · vidIQ 25 Credits, Rest 5.685 · 60 Abos · 117.996 Views · 139 Videos
+
+## 2026-12-30 (Lauf 31. Dez 00:25 Berlin · vidIQ: 6 Calls + 3 Polls, 40 Credits, Rest ≈ 5.645) – kein zusätzlicher Hebel (Inhaber-Grafik 31. Dez `map` in maps.py/render.py ist der Hebel des Tages)
+- 30. Dez: 6 Uploads, alle FOKUS (05:15–18:30 UTC). YT (öffentlich ≈23:25 UTC): 7.345 Views, Ø 1.224 nach 3–18 h. 29. Dez jetzt 16.184, Ø 2.697 je Slot · 28. Dez 10.103, Ø 1.684 · 27. Dez 8.478, Ø 1.413.
+- FB 30. Dez (performance.md 16:54 UTC): Nato 257 · Ukraine 238 · Anschlagsplan 138 · Leverkusen 58 (1,4 h) → Ø 211 (3 reife); fokus-politik/-prime noch nicht gemessen. FB 29. Dez: 4.930, Ø 822 · 28. Dez: 3.687, Ø 615 · 27. Dez: 3.848, Ø 641.
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 30. Dez: YT Ø 1.224 / FB Ø 211 (jung).
+- Bestes: Leverkusen „8 Tote“ sbIc65bZdsU YT 1.439 in 6 h (240 VPH, Breakout 1,2) / FB 58 (1,4 h). Tempo: Pistorius/AfD yoBLtL1r22A 955 in 3 h (318 VPH), Kuba/Berlin uHOOCUlu3xY 1.248 in 4 h (312 VPH).
+- Schlechtestes (Tempo): Nato/Atomwaffen im All cYnDhbd0gKw YT 1.332 in 17 h (78 VPH) / FB 257.
+- YT-Analytics 28. Dez: 10.852 Views / 4.968 engaged (46 %) / Ø 63 % / +6 Abos / 11 Shares (Bestwert). Traffic 23.–30. Dez: Shorts-Feed 16.115 (78 %), Suche 4.211 (20 %).
+- vidIQ-Watch sbIc65bZdsU: „ACHT TOTE“ + Trümmer Sek. 0, Stimme sofort, Schnitt alle 1–2 s, 4 Bilder im Loop, Deutsch fehlerfrei, nichts abgeschnitten; keine Karte.
+- vidIQ-Watch cYnDhbd0gKw: „ATOMWAFFEN IM ALL?“ Sek. 0, Deutsch fehlerfrei; nur 2 Bilder (Rakete, Rutte), keine Grafik/Karte; Tafel abgeschnitten „SATELLITEN IN G“, „WARNUNG DER (“.
+- Kein Hebel geändert: Inhaber-Grafik 31. Dez läuft, zweite Änderung würde Messung vermischen. Kuba-Sperre-Kandidat geschwächt (Kuba/Berlin 312 VPH); abgeschnittene Tafel wieder aufgetaucht (2. Fall nach 28.-Dez-Fix?).

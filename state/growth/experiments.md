@@ -14,6 +14,7 @@
 | 2026-12-29 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Bildregie 29. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 28. Dez YT Ø 1.010 (6, 3–18 h) / FB Ø 303 (3 reife) | Bewertung 31. Dez | – |
 | 2026-12-30 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik 30. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 29. Dez YT Ø 1.646 je Slot (6 Slots/7 Uploads, 5–18 h) / FB Ø 363 (3 reife) | Bewertung 1. Jan | – |
 | 2026-12-31 | Grafik (Inhaber-Auftrag 27. Dez 2026): neue Karten-Einstellung (`map`): Kamerafahrt zum genannten Ort statt des immer gleichen Porträts | eilblick/maps.py, render.py, docs/EDITOR_GUIDE.md | YT Ø + FB Ø je Upload-Tag; Haltequote Sek. 5–25 der Shorts mit Karte gegen ohne | FOKUS-Shorts 27.–30. Dez | Bewertung ab 3. Jan | läuft |
+| 2026-12-30 | Nacht-Analyse 31. Dez: kein zusätzlicher Hebel (Inhaber-Karten-Einstellung 31. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 30. Dez YT Ø 1.224 (6, 3–18 h) / FB Ø 211 (3 reife) | Bewertung 2. Jan | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.
@@ -23,5 +24,7 @@
   Erst prüfen, ob es ein Render-/Längenproblem ist (1 Fall, noch kein Muster ≥ 3).
 - **Themen-Sperre 24 h auch für Land/Konflikt:** Kuba 27. Dez 1.225 → Kuba-Folge 28. Dez 38 YT (FB 229); Gegenbeispiel Putin/Finnland-Folge 967 in 3 h (großer neuer Fakt). Erst ≥ 3 Fälle sammeln.
   Stand 30. Dez: 3. Kuba-Video in 3 Tagen 1.276 → 51 → 606 YT; Folgen mit neuem Fakt tragen (Leverkusen „Vorsatz?“ 1.833). 2 Fälle Kuba, weiter sammeln.
+  Stand 31. Dez: 4. Kuba-Video (Berlin rückt ab) 1.248 in 4 h (312 VPH) – Sperre eher nicht nötig, wenn neuer Akteur/Fakt; Leverkusen 3× in 3 Tagen trägt (4.749 → 2.478 → 1.439).
 - **Bild zeigt die genannte Person:** Kuba/Merz 29. Dez – Text „Merz schweigt“, Porträt laut vidIQ ein britischer Politiker. Erst Plan/Bildquelle prüfen; Regelverstoß „nicht irreführend“, nicht nur Wachstum.
 - **Duplikat-Sperre beim Upload:** Kretschmer 29. Dez zweimal hochgeladen (28 s Abstand) – Abos/Kommentare verteilen sich auf 2 Videos.
+- **Tafel-Text abgeschnitten (erneut):** Nato 30. Dez „SATELLITEN IN G“, „WARNUNG DER (“ (vidIQ-Watch) trotz Fix 28. Dez. Erst prüfen, ob Video vor/nach Fix gerendert; Fälle sammeln.
