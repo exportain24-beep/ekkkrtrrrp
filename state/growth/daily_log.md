@@ -179,3 +179,4 @@
 - vidIQ-Watch Xgkyjh37zhs: „MERZ SCHWEIGT“ Sek. 0, Deutsch fehlerfrei; laut vidIQ zeigt das Porträt einen britischen Politiker, nicht Merz – Bild–Text-Zuordnung von Hand prüfen (Irreführungs-Risiko); nur 3 Bilder im Loop.
 - Kein Hebel geändert: Inhaber-Grafik 30. Dez läuft, zweite Änderung würde Messung vermischen. Kandidaten neu: Bild muss die im Text genannte Person zeigen; Duplikat-Sperre beim Upload.
 - 30.12.2026 05:41 Berlin · Growth-Brief · vidIQ 30 Credits, Rest 5.710 · 59 Abos · 108.093 Views · 138 Videos
+- 30.12.2026 13:41 Berlin · Growth-Brief · vidIQ 25 Credits, Rest 5.685 · 60 Abos · 117.996 Views · 139 Videos
