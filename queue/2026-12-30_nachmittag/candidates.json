@@ -1,0 +1,1740 @@
+{
+ "slot": {
+  "id": "nachmittag",
+  "format": "single",
+  "time": "14:30",
+  "label": "am Nachmittag",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Der eine größte Aufreger des Tages bis jetzt – bevorzugt Sicherheit, Bundeswehr, Skandale, Entscheidungen mit Folgen für den Alltag.",
+  "pillars": [
+   "POLITIK",
+   "WIRTSCHAFT",
+   "WELT",
+   "TECHNOLOGIE"
+  ],
+  "notify_subscribers": false
+ },
+ "slot_time": "2026-12-30T14:30:00+01:00",
+ "date_text": "Mittwoch, 30. Dezember 2026",
+ "already_published": [
+  "Trump greift Kuba an",
+  "Rüstungsexporte erreichen Rekord",
+  "Kugelbomben-Lager in Berlin entdeckt",
+  "Putin räumt Raketen-Fehler ein",
+  "Kretschmer will Gas aus Russland",
+  "Leverkusen: Polizei prüft auch Vorsatz",
+  "BSW schickt Ex-General Kujat ins Rennen",
+  "Merz schweigt zu Trumps Kuba-Angriff",
+  "SPD will geheime Kanzlerwahl abschaffen",
+  "Feijóo soll Spanien regieren",
+  "Nato rüstet sich gegen Atom-Satellit",
+  "Russland greift vor Feuerpause an"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 17.24,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Süddeutsche",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:25:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "summary": "Die Bundesanwaltschaft ermittelt in Baden-Württemberg wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "image": "https://images.tagesschau.de/image/2d873e64-4b4e-46b1-bb36-2d367af2d57e/AAABohdVFtY/AAABnSSvrFg/16x9-big/generalbundesanwalt-115.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T10:37:48+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
+     "summary": "Die Bundesanwaltschaft ermittelt in Baden-Württemberg wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "image": "https://images.tagesschau.de/image/2d873e64-4b4e-46b1-bb36-2d367af2d57e/AAABohdVFtY/AAABnSSvrFg/16x9-big/generalbundesanwalt-115.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T10:37:48+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Anschlagsplan in Südbaden? Bundesanwaltschaft ermittelt",
+     "summary": "Wegen eines mutmaßlichen Anschlagsplans gegen einen Hersteller von Drohnenbauteilen in Südbaden ermittelt nun die Bundesanwaltschaft. Die Behörden vermuten Moskau hinter dem Plan.",
+     "link": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html",
+     "image": "https://www.zdfheute.de/assets/baden-wuerttemberg-karlsruhe-bundesanwaltschaft-gebaeude-100~384x216?cb=1798625811898",
+     "aggregator": false,
+     "published": "2026-12-30T11:25:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Zwei Verdächtige - Bundesanwaltschaft übernimmt Ermittlungen zu mutmaßlichem Anschlagsplan in Südbaden",
+     "summary": "Die Bundesanwaltschaft hat die Ermittlungen gegen zwei Männer wegen eines mutmaßlich geplanten Brandanschlags auf ein Unternehmen in Südbaden übernommen.",
+     "link": "https://www.deutschlandfunk.de/bundesanwaltschaft-uebernimmt-ermittlungen-zu-mutmasslichem-anschlagsplan-in-suedbaden-100.html",
+     "image": "https://bilder.deutschlandfunk.de/86/b7/c8/1e/86b7c81e-2a78-455c-a1b0-bb29cdd261fc/bundesanwaltschaft-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Anschlagsplänen in Baden-Württemberg: Bundesanwaltschaft übernimmt Ermittlungen",
+     "summary": "Wegen der »besonderen Bedeutung des Falls« ermittelt Karlsruhe gegen zwei Männer, die einen Anschlag auf einen Drohnenzulieferer vorbereitet haben sollen. Die Bundesanwaltschaft vermutet Russland hinter den Plänen.",
+     "link": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/ecca7397-baea-4c1f-ae16-732fa100b9ad_w520_r2.08_fpx69.08_fpy55.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T09:48:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Terrorverdacht: Bundesanwaltschaft ermittelt nach Anschlagsplänen in Südbaden",
+     "summary": "Die Behörde wirft den Verdächtigen vor, als Agenten einen Brandanschlag auf ein Unternehmen vorbereitet zu haben, das Bauteile für Drohnen herstellt. Als Drahtzieher vermuten die Ermittler Russland.",
+     "link": "https://www.sueddeutsche.de/politik/bundesanwaltschaft-terrorverdacht-suedbaden-anschlagsplaene-russland-li.3602894",
+     "image": "https://www.sueddeutsche.de/2026/12/30/e00b74d7-7ef2-4158-a982-c1f34b23737b.jpg?rect=1006%2C246%2C2993%2C2245&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-30T10:01:18+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Geplanter Anschlag auf Drohnen-Zulieferer: Bundesanwaltschaft übernimmt Ermittlungen",
+     "summary": "Zwei Letten sollen im russischen Auftrag einen Brandanschlag auf einen Drohnen-Zulieferer geplant haben. Ermittler entdeckten das Material rechtzeitig",
+     "link": "https://www.derstandard.at/story/3000000356374/geplanter-anschlag-auf-drohnen-zulieferer-bundesanwaltschaft-252bernimmt-ermittlungen?ref=rss",
+     "image": "https://i.ds.at/GNmKoA/rs:fill:150:0/plain/lido-images/2026/12/30/0eb73efc-b147-41ee-876b-2807004ade3f.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:33:24+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Russische Drahtzieher?: Bundesanwaltschaft ermittelt wegen Anschlagsplan auf Drohnenfirma",
+     "summary": "Die Bundesanwaltschaft wirft zwei Letten vor, einen Brandanschlag auf ein Unternehmen in Südbaden geplant zu haben. Die Ermittler vermuten, dass die beiden Verdächtigen von russischen Stellen angeleitet wurden.",
+     "link": "https://www.n-tv.de/politik/Bundesanwaltschaft-ermittelt-wegen-Anschlagsplan-auf-Drohnenfirma-id31689231.html",
+     "image": "https://www.n-tv.de/img/31672440/1797951708/Img_4_3/250/636800047.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:20:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 17.04,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "SRF News",
+    "Süddeutsche",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "UN-Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+     "summary": "UN-Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+     "link": "https://www.tagesschau.de/video/video-1708514.html",
+     "image": "https://images.tagesschau.de/image/14652aa4-59f0-44bf-873a-8a0e2a698e8b/AAABosVPlyc/AAABnSSvrFg/16x9-big/sendungsbild-1849830.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T04:57:46+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "summary": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "image": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:24:21+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "summary": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "image": "https://images.tagesschau.de/image/d05bb890-0c1d-40ae-b105-fb9a13e9dfa3/AAABosNhdNI/AAABnSSvrFg/16x9-big/usa-angriff-kuba-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:24:21+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
+     "summary": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+     "image": "https://images.tagesschau.de/image/17454261-6764-4c0f-aa09-ef8f342a2c0d/AAABosDZVPA/AAABnSSvrFg/16x9-big/trump-5530.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T06:23:56+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Experten zerlegen Trumps Begründung für Angriff auf Kuba",
+     "summary": "Trump rechtfertigt Angriffe auf Kuba mit einem gegen die USA gerichteten Drohnenprogramm. Doch Experten sehen auf den veröffentlichten Bildern keine ernsthafte Bedrohung.",
+     "link": "https://www.zdfheute.de/politik/ausland/faktencheck-trump-kuba-drohnen-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-hafen-100~384x216?cb=1798543301116",
+     "aggregator": false,
+     "published": "2026-12-29T14:05:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+     "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+     "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80218074_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba bricht nach Angriff diplomatische Beziehungen zu USA ab",
+     "summary": "Nach dem US-Angriff auf Kuba bricht der Karibikstaat seine diplomatischen Beziehungen zu den USA ab. Das gab Außenminister Rodríguez Parrilla in Havanna bekannt.",
+     "link": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80307126_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T13:20:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
+     "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und das Gebiet der Vereinigten Staaten vor einer wachsenden militärischen Bedrohung geschützt.",
+     "link": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
+     "image": "https://bilder.deutschlandfunk.de/35/f8/65/55/35f86555-6fcd-4ab2-a6e1-cabe469a7b37/uno-sicherheitsrat-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 16.54,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Süddeutsche",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Russland droht zwei Nato-Ländern mit Angriffen auf Radaranlagen"
+   ],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "image": "https://images.tagesschau.de/image/3ad88f8b-f4d6-4975-ba23-42d39c35f034/AAABosXhSIw/AAABnSSvrFg/16x9-big/u-bahn-station-kiew-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T03:59:08+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "summary": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "image": "https://images.tagesschau.de/image/3ad88f8b-f4d6-4975-ba23-42d39c35f034/AAABosXhSIw/AAABnSSvrFg/16x9-big/u-bahn-station-kiew-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T03:59:08+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:15:12+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "image": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T09:18:59+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Angriffskrieg - Ukraine und Russland melden kurz vor geplanter Feuerpause Angriffe: Tote und Verletzte",
+     "summary": "Kurz vor einer weiteren Waffenruhe zum Jahreswechsel hat Russland erneut Ziele in der Ukraine angegriffen.",
+     "link": "https://www.deutschlandfunk.de/ukraine-und-russland-melden-kurz-vor-geplanter-feuerpause-angriffe-tote-und-verletzte-100.html",
+     "image": "https://bilder.deutschlandfunk.de/82/04/15/ef/820415ef-13d6-4f43-bcec-57445e6e9a99/russischer-angriff-ukraine-kiew-feuerwehr-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet",
+     "summary": "Kurz vor der geplanten Waffenruhe zu Neujahr hat Russland die Ukraine erneut angegriffen. In vielen Orten ist der Strom ausgefallen. Nahe der Front sitzen 223 Bergleute unter Tage fest.",
+     "link": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/dcf043f2-3ba8-438d-8fad-432c1c1802f0_w520_r2.08_fpx33.34_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T06:59:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krieg in der Ukraine: Kurz vor Feuerpause: Toter und Verletzte bei Angriffen auf die Ukraine",
+     "summary": "Die nächste kurze Waffenruhe ist vereinbart – vorher attackiert Russland die Ukraine erneut. Der ukrainische Präsident Selenskij hatte vor einem russischen Großangriff gewarnt.",
+     "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+     "image": "https://www.sueddeutsche.de/2026/12/30/fd40e51e-3042-43a6-b507-2a7b8ece9991.jpg?rect=407%2C659%2C1728%2C1296&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-30T08:06:21+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kurz vor Feuerpause: Russland meldet Tote und Verletzte nach Drohnenangriffen",
+     "summary": "Vor einer geplanten neuen 48-stündigen Waffenruhe überziehen sich Moskau und Kiew gegenseitig mit Angriffen. Beide Seiten berichten über Schäden und Opfer.",
+     "link": "https://www.handelsblatt.com/politik/international/kurz-vor-feuerpause-russland-meldet-tote-und-verletzte-nach-drohnenangriffen/100280974.html",
+     "image": "https://images.handelsblatt.com/u7fkwHnPP-a2/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-ukrainische-drohnen.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:02:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 13.16,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:45:51+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA führen offenbar Gespräche mit Kuba",
+     "summary": "USA führen offenbar Gespräche mit Kuba",
+     "link": "https://www.tagesschau.de/video/video-1708584.html",
+     "image": "https://images.tagesschau.de/image/01ca32c2-5fe9-48c9-8136-0386ef340515/AAABosYA6Aw/AAABnSSvrFg/16x9-big/sendungsbild-1849928.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T08:11:24+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog zu US-Angriff: ++ Papst ruft zu Gesprächen zwischen USA und Kuba auf ++",
+     "summary": "Papst Leo XIV. hat nach den US-Angriffen auf Kuba Gespräche zwischen beiden Ländern angemahnt. Bei einem Treffen mit Staatschefs aus Lateinamerika und der Karibik begründete Trump den Angriff nun auch mit dem Kampf gegen den Kommunismus.",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/624a2938-ac1d-49c2-984e-c3ff18b8a778/AAABosZxpVw/AAABnSSvrFg/16x9-big/papst-leo-xiv-140.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T11:45:51+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Rubio: \"Wollen keine Herrschaft\" über Kuba",
+     "summary": "Die USA wollen nach Worten von Außenminister Rubio nicht die Kontrolle über Kuba übernehmen. Washington zufolge laufen Gespräche - Havanna will indes nicht unter Druck verhandeln.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html",
+     "image": "https://www.zdfheute.de/assets/marco-rubio-136~384x216?cb=1798612386258",
+     "aggregator": false,
+     "published": "2026-12-30T07:02:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Konflikt in der Karibik: Trump: USA führen nach Militärschlag Gespräche mit Kuba",
+     "summary": "Trump hat deutlich gemacht, dass er den Sturz der kubanischen Führung anstrebt. Nun versichert sein Außenminister Rubio, man strebe keine Vorherrschaft an. Laut Trump laufen Gespräche mit Havanna.",
+     "link": "https://www.handelsblatt.com/politik/international/konflikt-in-der-karibik-trump-usa-fuehren-nach-militaerschlag-gespraeche-mit-kuba/100280947.html",
+     "image": "https://images.handelsblatt.com/ZUVguv9HOh0M/cover/900/506/0/0/107/107/0.5/0.5/us-praesident-trump.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T06:17:22+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "US-Angriff auf Kuba: USA führen nach Militärschlag Gespräche mit Kuba",
+     "summary": "Trump schickt Außenminister Marco Rubio mit Bedingungen nach Havanna. Währenddessen schließt Washington eine Kontrolle Kubas aus.",
+     "link": "https://www.wiwo.de/politik/ausland/us-angriff-auf-kuba-un-sicherheitsrat-tagt-nach-militaerschlag/100280552.html",
+     "image": "https://images.wiwo.de/jTj2lYlryzF5/cover/900/506/0/0/510/0/0.5/0.5/sec.-of-state-marco-rubio-left-standing-behind-president-donald-trump-right-at-a-news-conference.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T08:58:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "USA führen nach Angriff Gespräche mit Kuba",
+     "summary": "Trump deutet iranische Herkunft kubanischer Waffen an. Havanna lehnt Gespräche unter Druck ab",
+     "link": "https://www.derstandard.at/story/3000000356323/trump-rubio-f252hrt-228u223erst-gute-gespr228che-mit-kuba?ref=rss",
+     "image": "https://i.ds.at/jfAulQ/rs:fill:150:0/plain/lido-images/2026/12/30/4675b885-98ab-4fac-992b-de7fd88efcea.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T05:10:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 12.64,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "heise online",
+    "DER STANDARD",
+    "Golem"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Raumfahrt - Astronauten reparieren defektes Kühlsystem an der ISS",
+     "summary": "Bei einem Außeneinsatz an der Internationalen Raumstation haben zwei Astronauten im dritten Anlauf erfolgreich eine defekte Kühlpumpe ausgetauscht. Die Missionskontrolle in Houston teilte mit, die Pumpe sei wieder in Betrieb.",
+     "link": "https://www.deutschlandfunk.de/astronauten-reparieren-defektes-kuehlsystem-an-der-iss-106.html",
+     "image": "https://bilder.deutschlandfunk.de/25/d7/ae/6a/25d7ae6a-7d97-468b-981a-e6e0121c9b29/roboterarm-iss-nasa-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+     "summary": "Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.",
+     "link": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T09:54:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Kühlkreislauf der ISS nach drei Außeneinsätzen wieder repariert",
+     "summary": "Kühlpumpe nach mehrtägiger Reparaturmission erfolgreich ausgetauscht. Der defekte Kreislauf war kurz vor Weihnachten ausgefallen",
+     "link": "https://www.derstandard.at/story/3000000356329/k252hlkreislauf-der-iss-nach-drei-au223eneins228tzen-wieder-repariert?ref=rss",
+     "image": "https://i.ds.at/OUHd5Q/rs:fill:150:0/plain/lido-images/2026/12/30/7ee6519d-ea66-4856-a80b-eb12f7680fd4.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T05:31:46+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "Dritter Außeneinsatz: Kühlsystem der ISS repariert",
+     "summary": "Kurz vor Weihnachten ist eine Pumpe ausgefallen, die die Wärme der Elektronik ableiten soll. Die Reparatur ist nicht wie geplant verlaufen. ( ISS , Nasa )",
+     "link": "https://www.golem.de/news/dritter-ausseneinsatz-kuehlsystem-der-iss-repariert-2612-216824.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216824&amp;page=1&amp;ts=1798618802",
+     "aggregator": false,
+     "published": "2026-12-30T08:20:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 11.98,
+   "outlets": [
+    "Deutsche Welle",
+    "ORF",
+    "SRF News",
+    "T-Online"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "INT"
+   ],
+   "trend": [
+    "Russland droht zwei Nato-Ländern mit Angriffen auf Radaranlagen"
+   ],
+   "newest": "2026-12-30T11:31:00+00:00",
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Ukraine: Bergleute nach russischen Angriffen eingeschlossen",
+     "summary": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80319565_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:31:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Angriff auf Krywyj Rih: Über 220 Bergleute eingeschlossen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452362/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T06:21:46+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg in der Ukraine – Kurz vor Waffenruhe: Russische Angriffe auf Kiew und Umland",
+     "summary": "Bei den russischen Angriffen wurde eine Person getötet, weitere wurden verletzt, so die Behörden.",
+     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kurz-vor-waffenruhe-russische-angriffe-auf-kiew-und-umland",
+     "image": "https://www.srf.ch/static/cms/images//320ws/cbc18d.webp",
+     "aggregator": false,
+     "published": "2026-12-30T05:09:20+00:00"
+    },
+    {
+     "source": "T-Online",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Russische Angriffe sorgen für großflächige Stromausfälle I Ukraine-Krieg",
+     "summary": "Russische Angriffe sorgen für großflächige Stromausfälle I Ukraine-Krieg T-Online Ukrainekrieg: Mehr als 220 eingeschlossene Bergleute nach russischem Angriff gemeldet Spiegel Wie Russland vor den Feiertags-Kampfpausen erfolglos Fakten schaffen wollte derStandard.de Erneut Tote bei russischen Angriffen in der Ukraine tagesschau.de Nato rüstet sich gegen mögliche russische Atomwaffen im All I Ukraine-Krieg T-Online",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORlNOYzBpU1llQnptQmtYcTA2MkNZV1NJNmxYcVFGUjBDRWhkQVdPa0ZfdGZwclZzMGRId3drTTNKTlR0Nko3RGxLV0JhNFVEaTRRS1BtWXlERXFiS3ZILU1yN3JPSU0xdUlQMkY3ZWd4cjdCMmp5Y3N6aEd3cGRwLTE2ZlZqUHhGSUtRbnFHSkZLajE0QTYxMHJ0ZDlYRlNNcWJQUEhXbjZjM3dpbjJncGEyQ1c5eVMzNFNWc0VSSENULU1hMnVyR1dsVlVHWFI3RVRQbw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T07:47:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 11.24,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Gesetzliche Krankenkassen lehnen mögliche Strafgebühren zur Vergabe von Facharztterminen ab",
+     "summary": "Gesetzliche Krankenkassen lehnen mögliche Strafgebühren zur Vergabe von Facharztterminen ab",
+     "link": "https://www.tagesschau.de/video/video-1708568.html",
+     "image": "https://images.tagesschau.de/image/76202ba4-0202-4216-9387-e05cfaab810f/AAABosXo-io/AAABnSSvrFg/16x9-big/sendungsbild-1849918.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:45:15+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+     "summary": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+     "image": "https://images.tagesschau.de/image/a500a895-36ff-4d0b-a555-cb6dd348e6cc/AAABog1DNug/AAABnSSvrFg/16x9-big/sprechzimmer-arztpraxis-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:05:29+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Reformvorhaben - Kassen gegen Patienten-Steuerung mit Strafzahlungen",
+     "summary": "Der Spitzenverband der gesetzlichen Krankenkassen lehnt mögliche Strafzahlungen bei der geplanten stärkeren Steuerung von Patienten zu Facharztterminen ab.",
+     "link": "https://www.deutschlandfunk.de/kassen-gegen-patienten-steuerung-mit-strafzahlungen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/18/5d/df/6f/185ddf6f-aec4-41bf-b5ea-e7cb5968f985/hausarzt-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gesundheit: Krankenkassen lehnen „Strafgebühren“ für Patienten ab",
+     "summary": "Die Politik plant ein System, in dem Patienten verlässlicher zu Behandlungen bei Spezialisten kommen. Kassenpatienten sollen demnach für Facharzttermine immer erst eine Überweisung holen.",
+     "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/gesundheit-krankenkassen-lehnen-strafgebuehren-fuer-patienten-ab/100281046.html",
+     "image": "https://images.handelsblatt.com/XAKeC35umCpV/cover/900/506/252/0/144/211/0.5/0.5/ein-hausarzt-sitzt-im-sprechzimmer-seiner-hausarztpraxis.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T09:06:33+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Facharzttermine: Krankenkassen lehnen Strafgebühr für Patienten ab",
+     "summary": "Die Politik plant ein neues System, damit Patienten verlässlicher zu Behandlungen bei Spezialisten kommen. Die Krankenkassen halten nichts von finanziellen Sanktionen.",
+     "link": "https://www.wiwo.de/unternehmen/versicherer/krankenkasse-kassen-gegen-strafgebuehr-fuer-patienten-steuerung-zum-facharzt/100281027.html",
+     "image": "https://images.wiwo.de/wrTytKt6VF50/cover/900/506/0/0/625/0/0.5/0.5/die-apotheken-gaben-im-jahr-2025-rund-750-millionen-arzneimittelpackungen-an-die-versicherten-der-gk.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:02:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 10.14,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T04:10:26+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T04:10:26+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+     "summary": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht. Diesel und Benzin könnten ab dem 1. Januar je nach Sorte 20 bis 30 Cent teurer werden, sagte Verbandssprecher Rabl der \"Rheinischen Post\".",
+     "link": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+     "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Tankstellen: Bis zu 25 Cent: Deutlicher Preissprung bei Benzin und Diesel erwartet",
+     "summary": "Der Tankrabatt läuft aus, die 12-Uhr-Regel wird abgeschafft – Autofahrer werden das zeitnah merken. Parallel dämpft die Politik die Erwartungen an den Spritpreisdeckel.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/tankstellen-deutlicher-preissprung-bei-benzin-und-diesel-erwartet/100281028.html",
+     "image": "https://images.handelsblatt.com/62EFNL-afgHr/cover/900/506/0/0/163/280/0.5/0.5/wie-ist-die-weitere-entwicklung-der-spritpreise-seit-dem-01.10.2026-gilt-der-sogenannte-tankrabatt..jpg",
+     "aggregator": false,
+     "published": "2026-12-30T06:46:33+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Energiepreise: Reiche dämpft Erwartungen an Spritpreisdeckel",
+     "summary": "Energiepreise: Reiche dämpft Erwartungen an Spritpreisdeckel DIE ZEIT Tanken vor Silvester: Warum Diesel und Benzin teurer werden – und was der neue Preisdeckel bringt tagesschau.de Sprit wird deutlich teurer: Tankstellenverband erwartet drastischen Preissprung für Autofahrer n-tv.de Deutscher Mineralölverband: Sprit könnte ab Neujahr 30 Cent teurer werden RND.de Katherina Reiche zum Spritpreisdeckel: Er senkt keine Preise BILD",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdlJKUktQWC1QeF9lckdYelM4aENSNlhDdWJ5dmY3c01fZVJWX3dXZi1QWk1VaHJSeWlMWEVPd2djM3daSENjb3EtWG5oY0JxdlktT3ZKeXRmekFBeFF5NkVIeWpuTjEyaWR0STFvRHY4blREZURmbmN2WllaaFV0UVNOeXNndHVXOEZsanFzb3UwWEVwemdsaGg0SHJJMl9EV1F5bUNB?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T07:24:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 9.54,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "image": "https://images.tagesschau.de/image/77d54f79-a945-45b4-bc34-ae1648aca861/AAABosaR76E/AAABnSSvrFg/16x9-big/tuerkei-s400-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T11:08:00+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+     "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht.",
+     "link": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+     "image": "https://images.tagesschau.de/image/77d54f79-a945-45b4-bc34-ae1648aca861/AAABosaR76E/AAABnSSvrFg/16x9-big/tuerkei-s400-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T11:08:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Militär - Russische Raketenabwehr aus der Türkei abgezogen",
+     "summary": "Die Türkei hat ihre russischen Raketenabwehrsysteme vom Typ S-400 ‌aufgegeben.",
+     "link": "https://www.deutschlandfunk.de/russische-raketenabwehr-aus-der-tuerkei-abgezogen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/ae/c5/25/ca/aec525ca-9826-4789-99ae-5a34cff84ef4/kampfjet-f-35-usa-jet-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Türkei: Ankara bringt russisches S-400-Luftabwehrsystem außer Landes",
+     "summary": "Der Besitz des russischen Raketenabwehrsystems S-400 belastete das Verhältnis zwischen Ankara und Washington. Nun soll sich die Technik nicht mehr im Land befinden. Das ebnet den Weg für den Kauf von F-35-Jets aus den USA.",
+     "link": "https://www.spiegel.de/ausland/tuerkei-ankara-bringt-russisches-s-400-luftabwehrsystem-ausser-landes-a-c9e820f5-d172-4153-8ac7-dedf8cf1c066#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/a8e0369f-9eda-4466-beb4-d68e520b5769_w520_r2.08_fpx43.72_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 9.54,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+     "summary": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+     "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+     "image": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosWqER4/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T23:05:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+     "summary": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche.",
+     "link": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+     "image": "https://bilder.deutschlandfunk.de/c1/69/ce/dc/c169cedc-bf07-4e1a-bd88-405f6a14fbe2/katharina-reiche-106-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "„Dinosaurier des Jahres“: Nabu verleiht Negativpreis an Bundesregierung",
+     "summary": "Seit 1993 vergibt der Naturschutzbund die Negativauszeichnung „Dinosaurier des Jahres“. Diesmal kritisiert er damit unter anderem das Vorgehen der Regierung zum Bau neuer Gaskraftwerke.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/klimapolitik-nabu-verleiht-negativpreis-an-bundesregierung/100281041.html",
+     "image": "https://images.handelsblatt.com/2zHC0sQdvtE8/cover/900/506/0/0/160/161/0.5/0.5/10.12.2026-berlin-katherina-reiche-cdu-bundesministerin-fuer-wirtschaft-und-energie-sitzt-im-bu.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T08:32:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.4,
+   "outlets": [
+    "tagesschau",
+    "SRF News",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:00:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+     "summary": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+     "image": "https://images.tagesschau.de/image/8625536e-1e98-41d1-a5fc-06292f2b0981/AAABosWoWHQ/AAABnSSvrFg/16x9-big/rubio-trump-108.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T06:34:34+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+     "summary": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+     "image": "https://images.tagesschau.de/image/8625536e-1e98-41d1-a5fc-06292f2b0981/AAABosWoWHQ/AAABnSSvrFg/16x9-big/rubio-trump-108.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T06:34:34+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "US-Angriff auf Kuba – Rubios Moment",
+     "summary": "US-Aussenminister Rubio ist der Sohn kubanischer Einwanderer. Für ihn ist ein Machtwechsel in Havanna ein Lebenstraum.",
+     "link": "https://www.srf.ch/news/international/usa/us-angriff-auf-kuba-rubios-moment",
+     "image": "https://www.srf.ch/static/cms/images//320ws/d3ce06.webp",
+     "aggregator": false,
+     "published": "2026-12-29T05:32:46+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "KOMMENTAR - Ein Sturz des kubanischen Regimes trüge Trump einen Platz in den Geschichtsbüchern ein. Aber die Amerikaner wollen keinen weiteren «forever war»",
+     "summary": "US-Präsident Donald Trump verspricht ein «freies Kuba», ohne die eigene Bevölkerung auf die Risiken einer langwierigen Militäraktion vorzubereiten. Er hat aus den Fehlern in Iran nichts gelernt.",
+     "link": "https://www.nzz.ch/meinung/ein-sturz-des-kubanischen-regimes-truege-trump-einen-platz-in-den-geschichtsbuechern-ein-aber-die-amerikaner-wollen-dafuer-keinen-weiteren-forever-war-in-kauf-nehmen-ld.10103972",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/29/863c2fdd-7842-46fc-8667-d70b051e743e.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1077,1077,x1543,y964",
+     "aggregator": false,
+     "published": "2026-12-30T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.34,
+   "outlets": [
+    "Deutschlandfunk",
+    "ZEIT ONLINE",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:42:16+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Österreich - Feuer in SPÖ-Zentrale: Polizei ermittelt wegen Brandstiftung",
+     "summary": "Nach einem Feuer in der Parteizentrale der österreichischen Sozialdemokraten in Wien ermitteln die Behörden wegen Brandstiftung.",
+     "link": "https://www.deutschlandfunk.de/feuer-in-spoe-zentrale-polizei-ermittelt-wegen-brandstiftung-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a1/7e/ed/44/a17eed44-b40c-49fc-92e5-dfed76b83378/spoe-zentrale-wien-oesterreich-brandstiftung-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wien: Polizei ermittelt nach Feuer in SPÖ-Zentrale",
+     "summary": "Nach einem Feuer in der Parteizentrale der SPÖ befasst sich das Wiener LKA mit dem Fall. Wegen eines brennenden Kanisters gehen die Ermittler von Brandstiftung aus.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/brand-spoe-parteizentrale-wien-brandstiftung-polizei-gxe",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/brand-spoe-parteizentrale-wien-brandstiftung-polizei-gxe-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-30T11:42:16+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Brandstiftung in SPÖ-Zentrale in Wien: Polizei löschte brennenden Kanister",
+     "summary": "In der Nacht auf Mittwoch haben unbekannte Täter ein Fenster im Erdgeschoss eingeschlagen. Ermittler gehen von Brandstiftung aus, auch der Staatsschutz ermittelt",
+     "link": "https://www.derstandard.at/story/3000000356347/brandstiftung?ref=rss",
+     "image": "https://i.ds.at/npUcPQ/rs:fill:150:0/plain/lido-images/2026/12/30/b5fb20b9-2d41-4498-87dd-af9648924d0f.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T08:11:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.21,
+   "outlets": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T10:24:14+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz mit Merz und Klingbeil",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) und Vizekanzler Lars Klingbeil (SPD) zum Abschluss des G20-Gipfels",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-mit-merz-und-klingbeil-5255262-100~384x216?cb=1797376705210",
+     "aggregator": false,
+     "published": "2026-12-15T21:40:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+     "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80301288_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nordkorea: Kim Jong Un hegt „positive Gefühle“ gegenüber Donald Trump",
+     "summary": "Nordkoreas Machthaber Kim bekräftigt das gute Verhältnis zum US-Präsidenten Trump – nicht aber zu dessen Regierung. Den US-Schlag auf Kuba verurteilt Kim.",
+     "link": "https://www.handelsblatt.com/politik/international/nordkorea-kim-jong-un-hegt-positive-gefuehle-gegenueber-donald-trump/100281045.html",
+     "image": "https://images.handelsblatt.com/d2RRgYFBMjIQ/cover/900/506/0/0/65/150/0.5/0.5/donald-trump-und-kim-jong-un.jpeg",
+     "aggregator": false,
+     "published": "2026-12-30T10:24:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.2,
+   "outlets": [
+    "ZDFheute",
+    "DER STANDARD",
+    "n-tv",
+    "Spiegel"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T09:48:00+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Darts-WM: Wieder Aus in Runde drei für Max Hopp",
+     "summary": "Max Hopp hat bei der Darts-WM das Achtelfinale verpasst. Überraschend ausgeschieden ist auch Michael van Gerwen. Einziger Deutscher im Turnier ist Martin Schindler.",
+     "link": "https://www.zdfheute.de/sport/darts-wm-dritte-runde-max-hopp-dave-chisnall-100.html",
+     "image": "https://www.zdfheute.de/assets/darts-weltmeisterschaft-max-hopp-100~384x216?cb=1798558384598",
+     "aggregator": false,
+     "published": "2026-12-29T20:53:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Darts-WM: Greaves' Märchen endet im Achtelfinale, auch van Gerwen out",
+     "summary": "Der Erfolgslauf der Engländerin endete gegen ihren Landsmann Cross. MvG verlor überraschend in der dritten Runde. Titelverteidiger Littler ist weiter",
+     "link": "https://www.derstandard.at/story/3000000356320/greaves-maerchen-endet-im-wm-achtelfinale-auch-van-gerwen-out?ref=rss",
+     "image": "https://i.ds.at/xHTe7A/rs:fill:150:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T22:26:09+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Besorgniserregend\": Van Gerwens \"Blamage\" lässt sogar Freunde und Gegner ratlos zurück",
+     "summary": "Es ist eine der großen Sensationen der Darts-WM: Superstar Michael van Gerwen kollabiert sportlich in seinem Drittrundenmatch und sorgt für Verwunderung. Auch sein Gegner kann sich seinen Sensationssieg nicht so recht erklären.",
+     "link": "https://www.n-tv.de/sport/darts/Van-Gerwens-Blamage-laesst-sogar-Freunde-und-Gegner-ratlos-zurueck-id31689020.html",
+     "image": "https://www.n-tv.de/img/31689144/1798626915/Img_4_3/250/641575693.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T09:39:05+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+     "summary": "Nächste Riesen-Sensation bei der Darts-WM: Der dreifache Champion Michael van Gerwen scheitert bereits in Runde drei. Der englische Außenseiter Ryan Joyce besiegt \"MvG\" mit 4:2.",
+     "link": "https://www.n-tv.de/sport/darts/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
+     "image": "https://www.n-tv.de/img/31687885/1798578119/Img_4_3/250/imago1087597932h.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T20:45:02+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nur noch ein Deutscher dabei: Max Hopp kracht nach Nervenschlacht aus der Darts-WM",
+     "summary": "Max Hopp kann seine starke Jubiläums-Weltmeisterschaft nicht krönen. In der dritten Runde der Darts-WM 2027 scheitert der \"Maximiser\" am ausgebufften Engländer Dave Chisnall. Somit bleibt es bei einem Deutschen im Achtelfinale.",
+     "link": "https://www.n-tv.de/sport/Max-Hopp-kracht-nach-Nervenschlacht-aus-der-Darts-WM-id31687159.html",
+     "image": "https://www.n-tv.de/img/31687421/1798561945/Img_4_3/250/TL_2027WCR3_Hopp5.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T16:00:16+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Darts-WM: Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel",
+     "summary": "Darts-WM: Der historische Lauf von Beau Greaves ist beendet – Michael van Gerwen erlebt Debakel Spiegel Weitere Schlagzeilen und Meinungen in Google News",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSjN4XzZuR3dmdFpaSzNpaEdrN0NaSXRRRHBLQ0txcmh5UG83MGY5YXBwRzhjLVBhRDVUbXpTci1UVlpIZ3JneVd3a01NVjdKV0tiMUd2R2c4N2tmTWc0TnE5N0xjZS1EMmh1dnNyUnhobWMxTkJCekk1QVUzejNhM09QTzNKbFNuMzQ4aVNYampSWnlmRnlmOXRISFhTN1BJZFotRThzcXNCOW5yMnA5TUxXeVBvalJDVzJzUlUzY2lzN1hJVzdOazFTeFVTTDhnTGpzaTJvc2JwZ2t5TFBFdWNtTQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T09:48:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.75,
+   "outlets": [
+    "tagesschau Inland",
+    "WirtschaftsWoche",
+    "heise online"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T09:57:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Noch schnell tanken vor dem Jahreswechsel?",
+     "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T14:45:22+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Tankrabatt entfällt: Spritpreisdeckel greift erst ab 6. Januar – so sparen Sie beim Tanken",
+     "summary": "Ende Dezember entfällt der Tankrabatt. Und ab 2027 dürfen Tankstellen ihre Preise wieder den ganzen Tag erhöhen. Welche Strategien helfen, zu sparen?",
+     "link": "https://www.wiwo.de/unternehmen/auto/tipps-fuer-sparfuechse-tankrabatt-und-12-uhr-regel-enden-so-sparen-sie-beim-tanken/100279650.html",
+     "image": "https://images.wiwo.de/t0tbrSV7WBUY/cover/900/506/0/0/0/625/0.5/0.5/archiv-01.10.2026-bremen-ein-auto-wird-an-einer-tankstelle-getankt.-vom-1.-oktober-bis-ende-deze.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T09:57:00+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Spritpreisdeckel greift erstmals am 6. Januar",
+     "summary": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel. Doch schon zum Jahreswechsel rechnet das Bundeskartellamt mit steigenden Spritpreisen.",
+     "link": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T18:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.74,
+   "outlets": [
+    "tagesschau",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T09:36:38+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Harry Potter kehrt zurück - diesmal als Serie",
+     "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+     "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+     "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T07:17:33+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "MELDUNGEN KULTUR - Neue «Harry Potter»-Serie bricht Zuschauerrekord von HBO",
+     "summary": "Die neuesten Meldungen aus dem Feuilleton.",
+     "link": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/17/1d246aa6-4aee-4b84-9fa3-1c2578af2ae6.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2667,2667,x667,y0",
+     "aggregator": false,
+     "published": "2026-12-30T09:36:38+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hat Harry Potter mein Leben zerstört?",
+     "summary": "Harry Potter schürte in den 2000er-Jahren die Hoffnung, zu etwas Besonderem bestimmt zu sein. Nun kehrt die Geschichte als Serie zurück. Paul Buschnegg fragt, was davon geblieben ist",
+     "link": "https://www.derstandard.at/story/3000000356249/hat-harry-potter-mein-leben-zerstoert?ref=rss",
+     "image": "https://i.ds.at/azCLUA/rs:fill:150:0/plain/lido-images/2026/12/29/2f1c1108-9062-476b-8b3a-f5269761a557.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T04:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.68,
+   "outlets": [
+    "SPIEGEL",
+    "WELT",
+    "Golem"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:13:02+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "»d-you«: Amtliche Ausweis-App kann zum Start keine Konten eröffnen",
+     "summary": "Das Digitalministerium will am Samstag die amtliche digitale Brieftasche d-you starten. Anders als geplant lässt sich damit jedoch kein Konto eröffnen, offensichtlich wegen Sicherheitsbedenken.",
+     "link": "https://www.spiegel.de/netzwelt/netzpolitik/d-you-amtliche-ausweis-app-kann-zum-start-keine-konten-eroeffnen-a-43b30a21-2167-4511-a9ad-453ba988452c#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/66e4504b-e936-4cfc-9b05-516f4165b338_w520_r2.08_fpx48.02_fpy54.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T07:43:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Neue Ausweis-App soll am 2. Januar starten – doch ein Konto eröffnen können Sie damit nicht",
+     "summary": "Mit „d-you“ sollen sich Bürger ab dem 2. Januar digital ausweisen können. Doch nach Warnungen von IT-Experten schränkt das Digitalministerium die Nutzung ein. Bankkonten lassen sich mit der App vorerst nicht eröffnen.",
+     "link": "https://www.welt.de/wirtschaft/article6b34c747a11b8fcd3184e9c2/d-you-neue-ausweis-app-soll-am-2-januar-starten-doch-ein-konto-eroeffnen-koennen-sie-damit-nicht.html",
+     "image": "https://images.welt.de/6b34c747a11b8fcd3184e9c2/eeb2ade2f0409fe30febe03ec0dd7e8e-master/ci23x11-w1200/634083298-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:01:36+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "Digitale Brieftasche: Warum ich die EUDI-Wallet D-You nicht nutzen werde",
+     "summary": "Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis ( EUDI-Wallet , Datenschutz )",
+     "link": "https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216831&amp;page=1&amp;ts=1798629182",
+     "aggregator": false,
+     "published": "2026-12-30T11:13:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 8.02,
+   "outlets": [
+    "ORF",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T08:21:00+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Pentagon: China für Taiwan-Invasion zunehmend gerüstet",
+     "summary": "",
+     "link": "https://orf.at/stories/3452360/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T05:49:32+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
+     "summary": "Pentagon warnt vor Chinas wachsenden Invasionsfähigkeiten gegen Taiwan. Die chinesische Armee macht laut Jahresbericht erhebliche Fortschritte",
+     "link": "https://www.derstandard.at/story/3000000356333/pentagon-sieht-china-f252r-taiwan-invasion-zunehmend-ger252stet?ref=rss",
+     "image": "https://i.ds.at/mfoBDw/rs:fill:150:0/plain/lido-images/2026/12/30/793c568b-576f-4841-9f2a-1d8331bf6e9e.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T06:06:21+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Weitere Fortschritte\": Pentagon: China rüstet für mögliche Taiwan-Invasion auf",
+     "summary": "Peking beansprucht das demokratisch regierte Taiwan als Teil der Volksrepublik. Laut eines Berichts des Pentagon kommt China bei den militärischen Vorbereitungen für eine mögliche Invasion voran. Die Pläne sollen auch weitreichende Schritte vorsehen, um andere Staaten von einem Eingreifen abzuhalten.",
+     "link": "https://www.n-tv.de/politik/Pentagon-China-ruestet-fuer-moegliche-Taiwan-Invasion-auf-id31688561.html",
+     "image": "https://www.n-tv.de/img/31688662/1798618561/Img_4_3/250/313965368.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T08:21:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 7.94,
+   "outlets": [
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "n-tv.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:58+00:00",
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Autobauer: Stellantis verkauft Anteil an US-Batterie Joint-Venture",
+     "summary": "Stellantis trennt sich von seinem Anteil an StarPlus Energy. Das Geld soll den Umbau finanzieren, mit dem der Konzern unter anderem seine teure Elektrifizierungsstrategie zurückfährt.",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-stellantis-verkauft-anteil-an-us-batterie-joint-venture/100281084.html",
+     "image": "https://images.handelsblatt.com/Jv6UguiA4C-h/cover/900/506/0/0/107/107/0.5/0.5/stellantis.jpeg",
+     "aggregator": false,
+     "published": "2026-12-30T11:01:09+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Stellantis: Stellantis verkauft Anteil an US-Batterie-Joint-Venture für 812 Millionen Dollar",
+     "summary": "Der Autobauer trennt sich von seiner 49-Prozent-Beteiligung an StarPlus Energy. Samsung SDI übernimmt das Joint Venture 2027 vollständig.",
+     "link": "https://www.wiwo.de/unternehmen/auto/stellantis-stellantis-verkauft-anteil-an-us-batterie-joint-venture-fuer-812-millionen-dollar/100281083.html",
+     "image": "https://images.wiwo.de/fG-Bcgl55Tt4/cover/900/506/0/0/287/287/0.5/0.5/file-photo-the-logo-of-stellantis-sits-on-the-companyaposs-building-in-poissy-near-paris-france.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:49:42+00:00"
+    },
+    {
+     "source": "n-tv.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "12:30 Stellantis verkauft Anteil an US-Batterie-Joint-Venture",
+     "summary": "12:30 Stellantis verkauft Anteil an US-Batterie-Joint-Venture n-tv.de Asien im Newsticker +++ Stellantis steigt aus US-Batterie-Gemeinschaftsunternehmen mit Samsung SDI aus +++ Comdirect Der Börsen-Tag: Stellantis verkauft Anteil an US-Batterie-Joint-Venture n-tv.de Stellantis-Aktie im Plus: US-Batterie-Partnerschaft mit Samsung SDI beendet Finanzen.net Stellantis verkauft Anteil an US-Batterie-Joint-Venture für 812 Millionen Dollar WirtschaftsWoche",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTzUwN3c2UWxCaGkycFlIc3NOZURJMFJqOXBwVWRtdjg1dG5kQndxVlBvTjhwcnhKejVSbmpOZGcxSmVyTkotZEc5YkNhSmNyOHlWNVU0SkwtU1F4blpBMmJ4X05PbDVxZUJCMFhlQ0JXRHV3WFBtX2I1MDBoQ0VxQnRndlVGRGVaSTMtMUVxRm83ZzVhaEJGUzBDWDRKclFOMkRnTFdlVQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T11:23:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 7.74,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Kritik von Verbraucherzentrale an höheren Zuzahlungen für Medikamente",
+     "summary": "Kritik von Verbraucherzentrale an höheren Zuzahlungen für Medikamente",
+     "link": "https://www.tagesschau.de/video/video-1708582.html",
+     "image": "https://images.tagesschau.de/image/8b7d452a-1a5c-418d-9a8c-26269fcab48f/AAABosYM0qg/AAABnSSvrFg/16x9-big/sendungsbild-1849942.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T08:24:33+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Gesundheitswesen - Verbraucherzentralen kritisieren höhere Zuzahlungen für Arzneimittel und Krankenhausaufenthalte",
+     "summary": "Die Verbraucherzentralen kritisieren die steigenden Zuzahlungen für gesetzlich Versicherte.",
+     "link": "https://www.deutschlandfunk.de/verbraucherzentralen-kritisieren-hoehere-zuzahlungen-fuer-arzneimittel-und-krankenhausaufenthalte-102.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_1/a2/FILE_1a2997bf1dc03bcba88736e7a5159925/gesundheitskosten-jpg-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 7.74,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Rückendeckung für Andreas Mitter: Skispringer bremsen Trainerdiskussion",
+     "summary": "Trotz des schwachen Auftakts der Deutschen bei der Vierschanzentournee bekommt Bundestrainer Mitter Rückendeckung von seinen Springern. Für den weiteren Tournee-Verlauf zeigte er sich zuversichtlich.",
+     "link": "https://www.sportschau.de/nicht-im-fussball-skispringer-bremsen-trainerdiskussion,mitter-108.html",
+     "image": "https://images.sportschau.de/image/0e4836fa-0856-4a7c-b00d-c0a82019b901/AAABosXUje0/AAABnSSvrFg/16x9-big/mitter-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T07:50:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Oberstdorf - Marius Lindvik gewinnt Auftakt der Vierschanzentournee der Männer",
+     "summary": "Der norwegische Skispringer Marius Lindvik hat den Auftakt der 75. Vierschanzentournee der Männer gewonnen.",
+     "link": "https://www.deutschlandfunk.de/marius-lindvik-gewinnt-auftakt-der-vierschanzentournee-der-maenner-106.html",
+     "image": "https://bilder.deutschlandfunk.de/25/59/a0/58/2559a058-28fb-4205-9d20-92f8c24bb826/skispringen-lindvik-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.74,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "summary": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+     "image": "https://images.tagesschau.de/image/79e16c97-c5c4-4131-be3f-d73d2af1dc96/AAABosGrUsk/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-152.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T11:59:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
+     "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, heute und morgen sollten insgesamt 700 Kriegsgefangene je Seite freikommen.",
+     "link": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
+     "image": "https://bilder.deutschlandfunk.de/95/8b/f6/29/958bf629-73fd-4dc0-a18c-a91ff7e260bb/gefangenenaustausch-ukraine-russland-108-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.65,
+   "outlets": [
+    "tagesschau Ausland",
+    "ORF"
+   ],
+   "regions": [
+    "AT",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:07:55+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+     "summary": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+     "image": "https://images.tagesschau.de/image/a827c0b1-6158-4ef5-ae0d-fc9c0335d9f6/AAABoqiWGhs/AAABnSSvrFg/16x9-big/ukraine-russland-waffenruhe-verstoesse-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-24T16:31:03+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Bergleute in Ukraine eingeschlossen",
+     "summary": "Kurz vor dem Inkrafttreten einer geplanten Waffenruhe im Ukraine-Krieg haben Russland und die Ukraine gegenseitige Angriffe gemeldet. Bei einem ukrainischen Angriff in der russischen Grenzregion Kursk wurden russischen Angaben zufolge am Mittwoch zehn Menschen getötet. In der zentralukrainischen Stadt Krywyj Rih fiel Behördenangabe zufolge nach einem russischen Angriff der Strom aus. Mehr als 220 Bergleute seien unter Tage eingeschlossen worden, erklärte der Leiter der örtlichen Militärverwaltung am Mittwoch.",
+     "link": "https://orf.at/stories/3452379/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T11:07:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.64,
+   "outlets": [
+    "tagesschau Ausland",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:25:13+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "summary": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+     "image": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-22T08:09:53+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "LIVE-TICKER - Iran-Krieg: Autotransporter nahe der Strasse von Hormuz angegriffen +++ Huthi melden Angriffe auf saudische Energieanlagen",
+     "summary": "Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.",
+     "link": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/27/8c8f31c5-765d-4131-bed5-618fe89430d7.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5504,5504,x1376,y0",
+     "aggregator": false,
+     "published": "2026-12-30T11:25:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.63,
+   "outlets": [
+    "SPIEGEL",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T10:28:00+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Elon Musk und seine Firma SpaceX planen Satelliteninternet für den Mond",
+     "summary": "Der Techmilliardär möchte auch den Mond mit Internet versorgen – als Vorbereitung für künftige Missionen. Hunderte Satelliten sind dafür vorgesehen. Die Europäer wollen eine eigene Konstellation aufbauen.",
+     "link": "https://www.spiegel.de/wissenschaft/technik/elon-musk-und-seine-firma-spacex-planen-satelliteninternet-fuer-den-mond-a-eff2a034-4a76-4072-8fbb-08187412ac26#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/bcb7fd94-5109-4f1f-b0cc-5fe219ca5b5c_w520_r2.08_fpx52.67_fpy54.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:28:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Lunarlink: Musks SpaceX plant Satelliten-Internet für Mond",
+     "summary": "Netzwerk soll mehr als 600 Satelliten umfassen",
+     "link": "https://www.derstandard.at/story/3000000356342/lunarlink-musks-spacex-plant-satelliten-internet-fuer-mond?ref=rss",
+     "image": "https://i.ds.at/vVav6Q/rs:fill:150:0/plain/lido-images/2026/12/30/d533c129-69f9-472f-84b8-21f337ae7937.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T07:46:41+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Elon Musk und seine Firma SpaceX planen Satelliteninternet für den Mond",
+     "summary": "Elon Musk und seine Firma SpaceX planen Satelliteninternet für den Mond Spiegel Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz um den Mond installieren n-tv.de NASDAQ-Wert SpaceX-Aktie zieht an: Lunarlink soll Mond mit Satelliten-Internet versorgen Finanzen.net Nach dem Vorbild Starlinks Musks SpaceX plant Satelliten-Netzwerk Lunarlink für den Mond Tagesspiegel Lunarlink: SpaceX plant Satelliteninternet für den Mond DIE ZEIT",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNFJCLXltQ2NVUVB1TUhNZ0xGbS1nNzhaWFFLb21DSXdoZUw5bnBFTUFOZ2w4M1p3bG5Va1hMMDNOckxCY2VqS1h6OEc5ZzNrRFU3VURRamJYcGU3WXFjMEhLVVNTYkZGeEk4TWpjVlZ5RDh6ZmZtSGVBbmI1UzdyN2djUHZPa1hqNGlDa0NOQVJBSHdycVh6ZlNydDZQTnpOSHQwOGZPSDVDZjdBMXlqbEI2Wl9kSERrTVE2eFJGaUJvQUlrZTlJTEpHb2tRbVY5dWI3SWNwamJWeG5QNUxiOEFucUZRSHlPT2Fj?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T10:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.57,
+   "outlets": [
+    "heise online",
+    "DER STANDARD",
+    "Golem"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T07:53:01+00:00",
+   "articles": [
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+     "summary": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+     "link": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T07:19:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Google: Hacker stiehlt Code von zwei KI-Modellen",
+     "summary": "Dieb nutzte Sicherheitslücke im Zusammenhang mit Mitarbeiter-Zugangsdaten",
+     "link": "https://www.derstandard.at/story/3000000356301/google-hacker-stiehlt-code-von-zwei-ki-modellen?ref=rss",
+     "image": "https://i.ds.at/Sg9AkQ/rs:fill:150:0/plain/lido-images/2026/12/29/09e91d2c-72ef-4d75-a155-f5afc18a1af8.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:26:10+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "Gemini-Code gestohlen: Google lässt nach Hack die wichtigste Frage offen",
+     "summary": "Unbekannte haben Code zweier KI-Modelle kopiert. Ob sie auch die besonders wertvollen Modellgewichte haben, sagt Google aber nicht. ( Gemini , Google )",
+     "link": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216822&amp;page=1&amp;ts=1798617181",
+     "aggregator": false,
+     "published": "2026-12-30T07:53:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.54,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Beschleunigte Grenzverfahren - Bundesverfassungsgericht gibt Beschwerden von asylsuchenden Frauen aus Somalia statt",
+     "summary": "Das Bundesverfassungsgericht hat den Beschwerden von zwei Frauen stattgegeben, deren Asylanträge im Sommer in beschleunigten Grenzverfahren am Frankfurter Flughafen abgelehnt wurden. Die beiden Frauen seien in ihrem Grundrecht auf effektiven Rechtsschutz verletzt worden, heißt es in der Entscheidung. Sie befinden sich derzeit in einer Erstaufnahmeeinrichtung.",
+     "link": "https://www.deutschlandfunk.de/bundesverfassungsgericht-gibt-beschwerden-von-asylsuchenden-frauen-aus-somalia-statt-100.html",
+     "image": "https://bilder.deutschlandfunk.de/4a/ad/f8/50/4aadf850-21bf-4f81-b164-9623457d0f51/frankfurter-flughafen-stacheldraht-flugzeug-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundesverfassungsgericht: Asylverfahren im Flughafen - Karlsruhe gibt Klagen statt",
+     "summary": "In beschleunigten Grenzverfahren am Frankfurter Flughafen wurden die Asylanträge von zwei genitalverstümmelten Frauen abgelehnt. Jetzt hat das Bundesverfassungsgericht über ihre Klagen entschieden.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-asylverfahren-im-flughafen-karlsruhe-gibt-klagen-statt/100281076.html",
+     "image": "https://images.handelsblatt.com/WNhiBMU4ZqZT/cover/900/506/0/0/108/108/0.5/0.5/einreisekontrolle-am-flughafen.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T10:28:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.54,
+   "outlets": [
+    "Deutschlandfunk",
+    "Süddeutsche"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T11:23:46+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Bundestag - Widerstand aus der Union gegen SPD-Vorstoß zur Abschaffung der geheimen Kanzlerwahl",
+     "summary": "In der Union ist der Vorstoß aus der SPD, die Geheimhaltung bei der Kanzlerwahl im Bundestag abzuschaffen, auf Widerstand gestoßen. Unionsfraktionsvize Krings sagte dem \"Spiegel\", die geheime Wahl sei Ausdruck des verfassungsrechtlich garantierten freien Mandats.",
+     "link": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-106.html",
+     "image": "https://bilder.deutschlandfunk.de/a7/8a/25/50/a78a2550-ebbe-47e4-a987-ed02cbc96e17/bundestag-kanzlerwahl-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:23:46+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
+     "summary": "Der stellvertretende Vorsitzende der Unionsfraktion lehnt einen Vorstoß aus der SPD-Fraktion ab, den Kanzler im Bundestag künftig in namentlicher Abstimmung zu wählen.",
+     "link": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890",
+     "image": "https://www.sueddeutsche.de/2026/12/29/36af5969-b940-43b7-aaf8-099a9aa36d1d.jpg?rect=458%2C207%2C2752%2C2064&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-29T15:54:00+00:00"
+    }
+   ]
+  }
+ ]
+}
