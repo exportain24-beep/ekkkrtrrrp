@@ -1,0 +1,1694 @@
+{
+ "slot": {
+  "id": "fokus-frueh",
+  "format": "single",
+  "time": "06:15",
+  "label": "Fokus am Morgen",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die wichtigste Eilmeldung der Nacht, die die Menschen in Deutschland, Österreich und der Schweiz heute betrifft.",
+  "notify_subscribers": false
+ },
+ "slot_time": "2026-12-30T06:15:00+01:00",
+ "date_text": "Mittwoch, 30. Dezember 2026",
+ "already_published": [
+  "Serbien wählt Saičić zum Präsidenten",
+  "Wohnhaus in Leverkusen eingestürzt",
+  "Trump greift Kuba an",
+  "Rüstungsexporte erreichen Rekord",
+  "Kugelbomben-Lager in Berlin entdeckt",
+  "Putin räumt Raketen-Fehler ein",
+  "Kretschmer will Gas aus Russland",
+  "Leverkusen: Polizei prüft auch Vorsatz",
+  "BSW schickt Ex-General Kujat ins Rennen",
+  "Merz schweigt zu Trumps Kuba-Angriff",
+  "SPD will geheime Kanzlerwahl abschaffen",
+  "Feijóo soll Spanien regieren"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 16.67,
+   "outlets": [
+    "ORF",
+    "SRF News",
+    "SPIEGEL",
+    "Handelsblatt",
+    "NZZ",
+    "WirtschaftsWoche",
+    "DER STANDARD",
+    "n-tv",
+    "Finanzen.net"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T21:15:05+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Google: Hacker stiehlt Code von zwei KI-Modellen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452328/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T14:57:27+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Cyberangriffe und Datenlecks – Google meldet: Hacker klaut Codes von KI-Modellen",
+     "summary": "Der Angreifer sei in eine Cloud-Testumgebung für die Gemini-Modelle eingedrungen.",
+     "link": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-google-meldet-hacker-klaut-codes-von-ki-modellen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/9456465.webp",
+     "aggregator": false,
+     "published": "2026-12-29T15:49:05+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon",
+     "summary": "Ein Angreifer ist in eine Testumgebung von Google eingedrungen und hat Kopien des Codes der Modelle Gemini 4 Hydrogen und Gemini 4 Carbon erbeutet. Wie schwer der Schaden ist, bleibt unklar. US-Behörden ermitteln.",
+     "link": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/eb107f43-4a10-49ed-aaa5-ceb9c53747bb_w520_r2.08_fpx61.33_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:01:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Google: Hacker erbeuten Softwarecode von zwei Google-KI-Modellen",
+     "summary": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, KI-Technologie zu stehlen.",
+     "link": "https://www.handelsblatt.com/technik/ki/google-hacker-erbeuten-softwarecode-von-zwei-google-ki-modellen/100280926.html",
+     "image": "https://images.handelsblatt.com/mDBcAOw516nt/cover/900/506/0/0/106/105/0.5/0.5/google.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:50:12+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Künstliche Intelligenz: Google: Hacker erbeuten Softwarecode von zwei KI-Modellen",
+     "summary": "Angriff über Weihnachten: Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, Technologie hinter Künstlicher Intelligenz zu stehlen.",
+     "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-google-hacker-erbeuten-softwarecode-von-zwei-ki-modellen/100280927.html",
+     "image": "https://images.handelsblatt.com/mDBcAOw516nt/cover/900/506/0/0/106/105/0.5/0.5/google.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:39:07+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "MELDUNGEN WIRTSCHAFT - Hacker stehlen Softwarecode von Googles KI-Modellen",
+     "summary": "Die neuesten Meldungen aus der Wirtschaft.",
+     "link": "https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736",
+     "image": "https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+     "aggregator": false,
+     "published": "2026-12-29T19:12:57+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Gemini 4: Hacker erbeuten Code von zwei Google-KI-Modellen",
+     "summary": "Unbekannte Hacker konnten Softwarecode von zwei KI-Modellen von Google kopieren. Es ist nicht der erste Versuch, Technologie hinter Künstlicher Intelligenz zu stehlen.",
+     "link": "https://www.wiwo.de/unternehmen/it/hackerangriff-auf-google-code-von-gemini-modellen-gestohlen/100280915.html",
+     "image": "https://images.wiwo.de/B1RRJfuU5ELn/cover/900/506/0/0/516/515/0.5/0.5/file-photo-google-logo-is-displayed-at-googleaposs-headquarters-in-new-york-city-u.s.-july-1-2.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T16:42:24+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Google: Hacker stiehlt Code von zwei KI-Modellen",
+     "summary": "Dieb nutzte Sicherheitslücke im Zusammenhang mit Mitarbeiter-Zugangsdaten",
+     "link": "https://www.derstandard.at/story/3000000356301/google-hacker-stiehlt-code-von-zwei-ki-modellen?ref=rss",
+     "image": "https://i.ds.at/Sg9AkQ/rs:fill:150:0/plain/lido-images/2026/12/29/09e91d2c-72ef-4d75-a155-f5afc18a1af8.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:26:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 13.62,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "nato",
+    "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
+    "Ukraine: Nato rüstet sich gegen mögliche russische Atomwaffen im All"
+   ],
+   "newest": "2026-12-30T03:23:09+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/30/nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all",
+     "image": "https://img.zeit.de/news/2026-12/30/nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-30T03:07:06+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wettrüsten im Orbit: Nato rüstet sich gegen mögliche russische Atomwaffen im All",
+     "summary": "Schon einmal haben Atomexplosionen im All einen Satelliten beschädigt. Nun sorgen Berichte über russische Pläne für Unruhe.",
+     "link": "https://www.handelsblatt.com/politik/international/wettruesten-im-orbit-nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all/100280973.html",
+     "image": "https://images.handelsblatt.com/2qgdol57NASm/cover/900/506/0/0/0/0/0.5/0.5/kosmodrom-plessezk-in-russland.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T03:07:06+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
+     "summary": "Man werde auch im Weltraum tun, was nötig ist, sagt Nato-Generalsekretär Rutte zu möglichen russischen Plänen, Atomwaffen im Weltraum zu stationieren. Russland weist die Vorwürfe zurück.",
+     "link": "https://www.welt.de/politik/ausland/article6b347514a11b8fcd3184e4d4/mark-rutte-immer-einen-schritt-voraus-bleiben-nato-ruestet-sich-gegen-russische-atomwaffen-im-weltraum.html",
+     "image": "https://images.welt.de/6b347514a11b8fcd3184e4d4/a8d7323166d13b0ece788529b0a6fce0/ci23x11-w1200/2026-12-02t161758z-856702976-rc2szoakrvet-rtrmadp-3-nato-diplomacy-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T03:23:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 13.22,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
+     "summary": "Marius Lindvik hat das Auftaktspringen der 75. Vierschanzentournee in Oberstdorf gewonnen. Karl Geiger landete auf Platz 16. Erstmals in 75 Tournee-Jahren blieb das DSV-Herren-Team damit zum Auftakt ohne einen Platz unter den besten 15.",
+     "link": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
+     "image": "https://images.sportschau.de/image/25fe60ed-0a4b-42ef-bc67-e5219585b5c1/AAABosMBsKI/AAABnSSvrFg/16x9-big/lindvik-114.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T18:42:05+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Oberstdorf - Marius Lindvik gewinnt Auftakt der Vierschanzentournee der Männer",
+     "summary": "Der norwegische Skispringer Marius Lindvik hat den Auftakt der 75. Vierschanzentournee der Männer gewonnen.",
+     "link": "https://www.deutschlandfunk.de/marius-lindvik-gewinnt-auftakt-der-vierschanzentournee-der-maenner-106.html",
+     "image": "https://bilder.deutschlandfunk.de/25/59/a0/58/2559a058-28fb-4205-9d20-92f8c24bb826/skispringen-lindvik-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee in Oberstdorf: Marius Lindvik siegt vor Domen Prevc, DSV-Adler historisch schlecht",
+     "summary": "Dreiklassengesellschaft in Oberstdorf: Erst enteilt Domen Prevc der Konkurrenz als slowenischer Skisprung-Phönix, dann legt Marius Lindvik noch mal einen drauf. Die Deutschen sind weiter abgeschlagen als je zuvor.",
+     "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-in-oberstdorf-marius-lindvik-siegt-vor-domen-prevc-dsv-adler-historisch-schlecht-a-4c0bf4e5-ec57-434c-a7b0-23a6e4250fba#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/258bf1ab-0e88-4d85-aa1f-2e8f9cc3b7b3_w520_r2.08_fpx51.34_fpy49.83.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:51:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Enttäuschend“ – So schwach waren die Deutschen zum Tournee-Start noch nie",
+     "summary": "Bei der ersten Station der Vierschanzentournee in Oberstdorf siegt ein Topfavorit vor einem Wiedererstarkten. Den krisengebeutelten Deutschen gelingt der erhoffte Aufschwung nicht. Nur einer schafft es in die Top 20.",
+     "link": "https://www.welt.de/sport/wintersport/article6b33955b5a25007e0a36fc0a/vierschanzentournee-enttaeuschend-so-schwach-waren-die-deutschen-noch-nie.html",
+     "image": "https://images.welt.de/6b33955b5a25007e0a36fc0a/2d242234c24621bf56b74f7cab6b30b0-master/ci23x11-w1200/apdpa-a99557e16bec4510b682475f3df3c2d4-jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:08:08+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+     "summary": "Marius Lindvik wird seiner Favoritenrolle zum Start der Vierschanzentournee gerecht. In Oberstdorf liegt er am Ende klar vor Domen Prevc. Die deutschen Adler hingegen sind abgeschlagen.",
+     "link": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html",
+     "image": "https://www.n-tv.de/img/31687726/1798570886/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:06:42+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Vierschanzentournee in Oberstdorf: Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie",
+     "summary": "Vierschanzentournee in Oberstdorf: Lindvik reißt Lücke zum Rest der Skisprungwelt – DSV-Adler so schlecht wie nie Spiegel Auftakt zur 75. Vierschanzentournee in Oberstdorf: Historisches deutsches Skisprung-Debakel BILD Vierschanzentournee 2026/27: So verfolgst du alle TV-Übertragungen WEB.DE Vierschanzentournee 2026/27: Marius Lindvik siegt in Oberstdorf - Karl Geiger als bester Deutscher sportschau.de \"Ziiiieh!\": Wie der Fanclub aus Isny mit Skispringerin Agnes Reisch mitfiebert tagesschau.de",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbVFrU1pBZDdZTnFFVzFDNkFmTW5uNzVOLVZsUFFXRk9NVVZaY093UEJIWDFmOGtuUl9wa05rYVZUU2JPX2VfdTdWZVl2UHc5Z3g3Ukp2WGdVbUxPM2F6WFUwWlhiLXgyWHFITEF6NXdoWkdoampCU2RWNDBzMkRveGJRLTVGLWgxZWV4ZTRRd3NRS2JleGdsTExZQ1JhZEhrVUVfcE5sVk51T1k3UzlJeE1pNzJMcW5Fc2ZiZ01VYVgxemY5UlZPTVRxUVlGUUNUWjlVSGNMSlh4VXVicFpyQXRfQnpPdktlTjJxamY5UzNIelVBNm9LRFB3QlNodU1VS0VVdVh0YVpPd0hH?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-29T18:51:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 12.06,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "Deutsche Welle",
+    "ORF",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T23:00:28+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Jedes zwölfte Kind benötigt laut UNICEF humanitäre Hilfe",
+     "summary": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
+     "link": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
+     "image": "https://images.tagesschau.de/image/bbacbaa5-28c0-4a7d-b213-0ac35a688b15/AAABor-7Txg/AAABnSSvrFg/16x9-big/sudan-fluechtlinge-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T03:12:51+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Millionen hungernde Kinder: \"Es muss nicht so sein\"",
+     "summary": "Hunger, Krankheiten, Hitzestress: Auch 2027 sind laut Unicef weltweit Millionen Kinder auf Hilfe angewiesen. Wo es besonders schlimm ist - und wie Hilfe ein Leben verändern kann.",
+     "link": "https://www.zdfheute.de/panorama/unicef-kinder-armut-klima-duerre-hitze-hunger-afghanistan-sudan-100.html",
+     "image": "https://www.zdfheute.de/assets/unicef-kinder-104~384x216?cb=1798536241196",
+     "aggregator": false,
+     "published": "2026-12-29T10:32:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "UNICEF: Mehr als 200 Millionen Kinder brauchen 2027 Hilfe",
+     "summary": "Etwa jedes zwölfte Kind weltweit wird nach einer Schätzung von UNICEF Deutschland im kommenden Jahr humanitäre Hilfe benötigen. Zu den Hauptgründen zählt das Hilfswerk Hunger, Kriege und die Folgen des Klimawandels.",
+     "link": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/78069461_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T11:15:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Mehr als 200 Millionen Kinder brauchen Hilfe",
+     "summary": "Im Jahr 2027 werden nach UNICEF-Angaben schätzungsweise 203 Millionen Kinder humanitäre Hilfe brauchen. Das entspreche rund jedem zwölften Mädchen oder Jungen unter 18 Jahren, teilte das UNO-Kinderhilfswerk in Köln mit. Gleichzeitig setzen Kürzungen von internationalen Geldern die Hilfe für Kinder stark unter Druck. Weltweit seien mehr als zehn Millionen Kinder unter fünf Jahren lebensbedrohlich mangelernährt. Die Hauptursache dafür seien Kriege und Konflikte, aber auch klimabedingte Gefahren wie Dürren.",
+     "link": "https://orf.at/stories/3452316/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T23:00:28+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
+     "summary": "Weltweit sind aktuell mehr als zehn Millionen Kinder unter fünf Jahren lebensbedrohlich mangelernährt. Zu den vielen Konflikten kommen auch Hitzewellen, Dürren und Überschwemmungen als Gefahren hinzu.",
+     "link": "https://www.spiegel.de/ausland/unicef-2027-werden-rund-200-millionen-kinder-humanitaere-hilfe-brauchen-a-0dd010f2-e9e5-4ba4-a578-1a312ff631ff#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/03bdf983-3ce4-4967-977d-e30129a5a198_w520_r2.08_fpx44.67_fpy55.01.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T19:53:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 10.8,
+   "outlets": [
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T03:01:22+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Marco Rubio verhandelt – und will Kuba wählen lassen",
+     "summary": "Donald Trump hatte zuletzt mit der Übernahme Kubas gedroht. Nun verkündet Außenminister Marco Rubio einen überraschenden Richtungswechsel. Das kubanische Volk solle selbst über seine Regierung bestimmen.",
+     "link": "https://www.spiegel.de/ausland/marco-rubio-verhandelt-und-will-kuba-waehlen-lassen-a-ee768e34-3b82-4db3-b412-79b39de933e7#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/be98079e-0645-4944-9eea-6051509e3315_w520_r2.08_fpx55.99_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:44:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA und Kuba: Rubio streitet Führungsanspruch der USA über Kuba ab",
+     "summary": "Laut Außenminister Marco Rubio wollen die USA »keine Vorherrschaft« über Kuba. Nordkoreas Machthaber Kim will nach Angriff auf Kuba weiter nuklear aufrüsten. Das Liveblog",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/usa-kuba-militaer-uebung-us-regierung-eskalation",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/president-trump-speaks-to-the-press-after-military-strike-on-cuba-bild/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-30T03:01:22+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krise zwischen USA und Kuba: Rubio nach Schlag gegen Kuba: „Wir wollen keine Herrschaft“",
+     "summary": "Trump hatte zuletzt mit der Übernahme Kubas gedroht. Nun nimmt Außenminister Rubio einen überraschenden Richtungswechsel vor.",
+     "link": "https://www.handelsblatt.com/politik/international/krise-zwischen-usa-und-kuba-rubio-nach-schlag-gegen-kuba-wir-wollen-keine-herrschaft/100280947.html",
+     "image": "https://images.handelsblatt.com/qz8vzP6uljdo/cover/900/506/0/0/107/106/0.5/0.5/us-aussenminister-marco-rubio.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:04:45+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
+     "summary": "Welche Ziele verfolgt die US-Regierung in Kuba? Präsident Trump hatte in den letzten Monaten des Öfteren mit der Übernahme des Inselstaats gedroht. Laut Außenminister Rubio ist das aber nicht der Plan.",
+     "link": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+     "image": "https://www.n-tv.de/img/31688113/1798600419/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:20:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 10.18,
+   "outlets": [
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [
+    "Ukraine: Nato rüstet sich gegen mögliche russische Atomwaffen im All"
+   ],
+   "newest": "2026-12-29T23:57:59+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
+     "summary": "Das Neujahrskonzert der Wiener Philharmoniker ist weltbekannt. Nun gibt es Ärger. Der Grund: die Nationalität von Tugan Sokhiev.",
+     "link": "https://www.spiegel.de/kultur/tugan-sokhiev-wiener-philharmoniker-verteidigen-wahl-von-russischem-dirigenten-fuer-neujahrskonzert-a-53e4c15d-4769-44fc-a577-058afbe0c2ee#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/44f712f9-209a-422a-8ee5-0a7e0242f7c0_w520_r2.08_fpx52.66_fpy45.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T19:11:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen russischen Dirigenten gegen Kritik",
+     "summary": "Die Ukraine will das weltberühmte Neujahrskonzert der Wiener Philharmoniker aus Protest gegen Dirigent Tugan Sokhiev nicht übertragen. Das Orchester wehrt sich.",
+     "link": "https://www.zeit.de/feuilleton/musik/2026-12/tugan-sokhiev-wiener-philharmoniker-neujahrskonzert-kritik-ukraine",
+     "image": "https://img.zeit.de/feuilleton/musik/2026-12/tugan-sokhiev-wiener-philharmoniker-neujahrskonzert-ukraine-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-29T23:57:59+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Nur vage Antworten auf politische Kritik bei Pressekonferenz zum Neujahrskonzert",
+     "summary": "Die Wiener Philharmoniker und ihr Neujahrsdirigent Tugan Sokhiev stellten sich Fragen der Presse, nachdem der ukrainische Botschafter Sokhiev kritisiert hatte",
+     "link": "https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert?ref=rss",
+     "image": "https://i.ds.at/gmuNtA/rs:fill:150:0/plain/lido-images/2026/12/29/ffd3a6fe-c9f8-46a2-9816-f8cd950dcdfd.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:28:25+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Neujahrskonzert: Ukrainischer Botschafter befürchtet Signalwirkung",
+     "summary": "Wunsch nach expliziter Positionierung des Dirigenten Tugan Sokhiev - Kritik an Philharmonikern für Schweigen zum Tod von Kiewer Kontrabassist",
+     "link": "https://www.derstandard.at/story/3000000356240/neujahrskonzert-ukrainischer-botschafter-befuerchtet-signalwirkung?ref=rss",
+     "image": "https://i.ds.at/iWCjfA/rs:fill:150:0/plain/lido-images/2026/12/28/5fbfbf05-b0a1-4d6b-9ce8-e3bfdcde1abd.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T10:24:15+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert",
+     "summary": "Tugan Sokhiev: Wiener Philharmoniker verteidigen Wahl von russischem Dirigenten für Neujahrskonzert Spiegel Nur vage Antworten auf politische Kritik bei Pressekonferenz zum Neujahrskonzert derStandard.de Tugan Sokhiev: Wiener Philharmoniker verteidigen russischen Dirigenten gegen Kritik DIE ZEIT Wiener Neujahrskonzert 2027: Dirigent Tugan Sokhiev sorgt für Kontroversen FAZ Walzer und Polka: Ukrainischer Boykott: Wiener Neujahrskonzert mit Dissonanzen Tagesspiegel",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbjZ3VzRrbktuNFpPMll5YVFtUDViS2NxOTM1RXhyc3JfeWVLMkZIVVVGNkxjdUhzSjllTGdtTDR4VHdvRFJ1Qi15OU9NeDhtMXRtNVVGZUNIYklUcGJSOGRWN3Z5MTJqUjZiWTUxQnZtTzV2Z191Zkh4RzlNWVVoQ0psVUdKQWVkT1dXR3pVMDA1cGNDdjhuS3lpZEwzemU2OFJiV1NLZ2prMG11cWMzUEFwVWN0N09hU2V6VENyalVIWmlYdUc0MlhqY2ZPcy12TlBWUkV6OHhSbHNYQmlMUEtac1RPcG9PazhNRXNjVl9sLWZBcUxuT09tYmI?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-29T19:11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 9.64,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T03:28:15+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T03:28:15+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+     "link": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T03:28:15+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+     "summary": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht.",
+     "link": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+     "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Preissprung bei Benzin und Diesel um 20 bis 25 Cent pro Liter möglich",
+     "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte spätestens bis zum Mittag des 31. Dezember noch einmal volltanken, rät der Tankstellen-Interessenverband.",
+     "link": "https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/c6a7ba4d-71ba-4573-b6f9-3d02a655fe57_w520_r2.08_fpx66.67_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T23:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 9.53,
+   "outlets": [
+    "tagesschau Ausland",
+    "ORF",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T03:08:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "image": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T09:18:59+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Explosionen in Kiew vor Waffenruhe",
+     "summary": "",
+     "link": "https://orf.at/stories/3452355/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T00:05:18+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kurz vor Feuerpause: Toter und Verletzte bei Angriffen auf Ukraine",
+     "summary": "Ab morgen soll erneut eine kurze Waffenruhe gelten im Ukraine-Krieg. Kurz davor registriert Kiew erneut heftige russische Angriffe. Es gibt Opfer.",
+     "link": "https://www.handelsblatt.com/politik/international/kurz-vor-feuerpause-toter-und-verletzte-bei-angriffen-auf-ukraine/100280974.html",
+     "image": "https://images.handelsblatt.com/myEp0guX0EO7/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-kiew.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T03:08:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 9.52,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SRF News"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
+     "summary": "Mitte Dezember hatten Russland und die Ukraine jeweils 1.000 Kriegsgefangene freigelassen, nun sollen weitere folgen. Jeweils 1.400 Soldaten sollen bis Neujahr nach Hause können. Vermittelt hatten den Austausch die USA.",
+     "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+     "image": "https://images.tagesschau.de/image/79e16c97-c5c4-4131-be3f-d73d2af1dc96/AAABosGrUsk/AAABnSSvrFg/16x9-big/ukraine-gefangenenaustausch-152.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T11:59:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
+     "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, Mittwoch und Donnerstag sollten je Seite 700 Kriegsgefangene freikommen.",
+     "link": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
+     "image": "https://bilder.deutschlandfunk.de/95/8b/f6/29/958bf629-73fd-4dc0-a18c-a91ff7e260bb/gefangenenaustausch-ukraine-russland-108-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg in der Ukraine – Russland und die Ukraine tauschen 1400 Kriegsgefangene aus",
+     "summary": "Je rund 700 Gefangene sollen in den kommenden Tagen freigelassen werden. Der US-Präsident lobte die Einigung.",
+     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-und-die-ukraine-tauschen-1400-kriegsgefangene-aus",
+     "image": "https://www.srf.ch/static/cms/images//320ws/f68317.webp",
+     "aggregator": false,
+     "published": "2026-12-29T15:11:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 9.32,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "heise online"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+     "summary": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+     "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+     "image": "https://images.tagesschau.de/image/0fa02842-02d8-4480-85f7-028baa951d41/AAABosNwMFw/AAABnSSvrFg/16x9-big/raumfahrt-iss-reparatur-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T20:35:10+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Raumfahrt - Astronauten reparieren defektes Kühlsystem an der ISS",
+     "summary": "Bei einem Außeneinsatz an der Internationalen Raumstation haben zwei Astronauten im dritten Anlauf erfolgreich eine defekte Kühlpumpe ausgetauscht. Die Missionskontrolle in Houston teilte mit, die Pumpe sei wieder in Betrieb.",
+     "link": "https://www.deutschlandfunk.de/astronauten-reparieren-defektes-kuehlsystem-an-der-iss-106.html",
+     "image": "https://bilder.deutschlandfunk.de/25/d7/ae/6a/25d7ae6a-7d97-468b-981a-e6e0121c9b29/roboterarm-iss-nasa-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
+     "summary": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
+     "link": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-23T05:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.22,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+     "summary": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+     "link": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+     "image": "https://images.tagesschau.de/image/f3ed964e-7e1e-4f5b-ba87-ca9d7f209869/AAABosQNEfg/AAABnSSvrFg/16x9-big/reiche-266.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T23:05:20+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
+     "summary": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche.",
+     "link": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
+     "image": "https://bilder.deutschlandfunk.de/c1/69/ce/dc/c169cedc-bf07-4e1a-bd88-405f6a14fbe2/katharina-reiche-106-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Naturschutzbund verleiht „Dinosaurier des Jahres“ an Bundesregierung",
+     "summary": "Der Nabu kürt die Energiepolitik der Bundesregierung zum „Dinosaurier des Jahres“. Wirtschaftsministerin Katherina Reiche erhält den Negativpreis stellvertretend.",
+     "link": "https://www.welt.de/wissenschaft/article6b33ee132e7f6136c9ba8459/negativpreis-naturschutzbund-verleiht-dinosaurier-des-jahres-an-bundesregierung.html",
+     "image": "https://images.welt.de/6b33ee132e7f6136c9ba8459/8d2efd487d2d6e3d8cff6742c4c8469b-master/ci23x11-w1200/gyi-2308676939-jpg",
+     "aggregator": false,
+     "published": "2026-12-29T23:14:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.17,
+   "outlets": [
+    "ZDFheute",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T22:26:09+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Darts-WM: Wieder Aus in Runde drei für Max Hopp",
+     "summary": "Max Hopp hat bei der Darts-WM das Achtelfinale verpasst. Überraschend ausgeschieden ist auch Michael van Gerwen. Einziger Deutscher im Turnier ist Martin Schindler.",
+     "link": "https://www.zdfheute.de/sport/darts-wm-dritte-runde-max-hopp-dave-chisnall-100.html",
+     "image": "https://www.zdfheute.de/assets/darts-weltmeisterschaft-max-hopp-100~384x216?cb=1798558384598",
+     "aggregator": false,
+     "published": "2026-12-29T20:53:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Darts-WM: Greaves' Märchen endet im Achtelfinale, auch van Gerwen out",
+     "summary": "Der Erfolgslauf der Engländerin endete gegen ihren Landsmann Cross. MvG verlor überraschend in der dritten Runde. Titelverteidiger Littler ist weiter",
+     "link": "https://www.derstandard.at/story/3000000356320/greaves-maerchen-endet-im-wm-achtelfinale-auch-van-gerwen-out?ref=rss",
+     "image": "https://i.ds.at/xHTe7A/rs:fill:150:0/plain/lido-images/2026/12/29/edd493bb-165a-43bb-9e41-391b4eb263d6.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T22:26:09+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Besorgniserregend“ – Diese Niederlage besiegelt van Gerwens dramatischen Absturz",
+     "summary": "Die Darts-WM erlebt die nächste Sensation. Michael van Gerwen scheitert an Außenseiter Ryan Joyce. Es ist der nächste Tiefschlag für den Superstar nach zwei turbulenten Jahren. In der Weltrangliste hat das Aus heftige Folgen.",
+     "link": "https://www.welt.de/sport/darts/article6b340cee5a25007e0a37081a/darts-wm-diese-bittere-niederlage-besiegelt-michael-van-gerwens-dramatischen-absturz.html",
+     "image": "https://images.welt.de/6b340cee5a25007e0a37081a/a8c6ab27e518eb7f3967684e9e8514f6-master/ci23x11-w1200/apdpa-3e5d55295f1e464c8c7bf70fa6b7682c-jpg",
+     "aggregator": false,
+     "published": "2026-12-29T20:43:26+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+     "summary": "Nächste Riesen-Sensation bei der Darts-WM: Der dreifache Champion Michael van Gerwen scheitert bereits in Runde drei. Der englische Außenseiter Ryan Joyce besiegt \"MvG\" mit 4:2.",
+     "link": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
+     "image": "https://www.n-tv.de/img/31687885/1798578119/Img_4_3/250/imago1087597932h.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T20:45:02+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nur noch ein Deutscher dabei: Max Hopp kracht nach Nervenschlacht aus der Darts-WM",
+     "summary": "Max Hopp kann seine starke Jubiläums-Weltmeisterschaft nicht krönen. In der dritten Runde der Darts-WM 2027 scheitert der \"Maximiser\" am ausgebufften Engländer Dave Chisnall. Somit bleibt es bei einem Deutschen im Achtelfinale.",
+     "link": "https://www.n-tv.de/sport/Max-Hopp-kracht-nach-Nervenschlacht-aus-der-Darts-WM-id31687159.html",
+     "image": "https://www.n-tv.de/img/31687421/1798561945/Img_4_3/250/TL_2027WCR3_Hopp5.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T16:00:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.1,
+   "outlets": [
+    "Süddeutsche",
+    "DER STANDARD",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [
+    "Krieg der Sterne: USA, China und Russland kämpfen ums Weltall – die Panik ist groß",
+    "Ukraine: Nato rüstet sich gegen mögliche russische Atomwaffen im All"
+   ],
+   "newest": "2026-12-29T15:15:26+00:00",
+   "articles": [
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krieg in der Ukraine: Polen: Ermittler identifizieren abgestürzte Drohne als russisch",
+     "summary": "Er werde dem Kreml Beweise dafür übermitteln, erklärt Ministerpräsident Tusk. Russlands Präsident Putin hatte bestritten, dass die Drohne nach Polen geflogen sei.",
+     "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-drohne-russland-putin-tusk-li.3597521",
+     "image": "https://www.sueddeutsche.de/2026/12/29/3a05de5a-53e2-4b3a-89a5-10cf1d976e0e.jpg?rect=582%2C347%2C1983%2C1487&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-29T12:25:58+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Moskau und Kyjiw kündigen Austausch von 1400 Gefangenen zum Jahresende an",
+     "summary": "Eine in Polen abgestürzte Drohne stammt laut Ministerpräsident Tusk aus Russland. Moskau kritisiert Kanzler Stockers Aussagen zu einem möglichen drohenden Krieg",
+     "link": "https://www.derstandard.at/jetzt/livebericht/3000000356170/ukraine-stromausfaelle-in-neun-regionen-nach-russischen-angriffen?ref=rss",
+     "image": "https://i.ds.at/zOocqw/rs:fill:150:0/plain/lido-images/2026/12/29/e2ff5c28-f7f1-4690-a21f-bcd754715708.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T09:17:17+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nach Telefonat mit Stubb – Tusk sieht bei Putin Strategie zur Spaltung der Nato",
+     "summary": "Eine russische Geran-5-Kampfdrohne stürzte in Polen ab. Ministerpräsident Donald Tusk sieht Moskaus Ziel in der Spaltung der Nato – und will die Bündnispartner darüber informieren.",
+     "link": "https://www.welt.de/politik/ausland/article6b33c2232e7f6136c9ba800e/russland-nach-telefonat-mit-stubb-tusk-sieht-bei-putin-strategie-zur-spaltung-der-nato.html",
+     "image": "https://images.welt.de/6b33c2232e7f6136c9ba800e/32927b93c72c9ebde3b18b3fb496ca62-master/ci23x11-w1200/dpa-com-261229-99-690355-jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:15:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.02,
+   "outlets": [
+    "Deutsche Welle",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Krieg der Sterne: USA, China und Russland kämpfen ums Weltall – die Panik ist groß"
+   ],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+     "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+     "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80218074_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba bricht nach Angriff diplomatische Beziehungen zu USA ab",
+     "summary": "Nach dem US-Angriff auf Kuba bricht der Karibikstaat seine diplomatischen Beziehungen zu den USA ab. Das gab Außenminister Rodríguez Parrilla in Havanna bekannt.",
+     "link": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80307126_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T13:20:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
+     "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und das Gebiet der Vereinigten Staaten vor einer wachsenden militärischen Bedrohung geschützt.",
+     "link": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
+     "image": "https://bilder.deutschlandfunk.de/35/f8/65/55/35f86555-6fcd-4ab2-a6e1-cabe469a7b37/uno-sicherheitsrat-116-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 9.02,
+   "outlets": [
+    "Deutschlandfunk",
+    "Süddeutsche",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Bundestag - Widerstand aus der Union gegen SPD-Vorstoß zur Abschaffung der geheimen Kanzlerwahl",
+     "summary": "In der Union ist der Vorstoß aus der SPD, die Geheimhaltung bei der Kanzlerwahl im Bundestag abzuschaffen, auf Widerstand gestoßen. Unionsfraktionsvize Krings sagte dem \"Spiegel\", die geheime Wahl sei Ausdruck des verfassungsrechtlich garantierten freien Mandats.",
+     "link": "https://www.deutschlandfunk.de/widerstand-aus-der-union-gegen-spd-vorstoss-zur-abschaffung-der-geheimen-kanzlerwahl-106.html",
+     "image": "https://bilder.deutschlandfunk.de/a7/8a/25/50/a78a2550-ebbe-47e4-a987-ed02cbc96e17/bundestag-kanzlerwahl-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundespolitik: SPD stellt geheime Kanzlerwahl infrage, CDU widerspricht",
+     "summary": "Der stellvertretende Vorsitzende der Unionsfraktion lehnt einen Vorstoß aus der SPD-Fraktion ab, den Kanzler im Bundestag künftig in namentlicher Abstimmung zu wählen.",
+     "link": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890",
+     "image": "https://www.sueddeutsche.de/2026/12/29/36af5969-b940-43b7-aaf8-099a9aa36d1d.jpg?rect=458%2C207%2C2752%2C2064&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-29T15:54:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
+     "summary": "SPD-Politiker Dirk Wiese will das Abstimmungsverhalten der Abgeordneten bei der Kanzlerwahl offenlegen. Die Union stellt sich klar dagegen und verweist auf das freie Mandat. Auch die Linke verteidigt das bisherige Verfahren.",
+     "link": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html",
+     "image": "https://www.n-tv.de/img/31687368/1798561034/Img_4_3/250/443908459.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T16:21:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 9.02,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Erhaltungszucht - Seltener Prinz-Alfred-Hirsch im Kölner Zoo geboren",
+     "summary": "Im Kölner Zoo ist ein Prinz-Alfred-Hirsch geboren worden,",
+     "link": "https://www.deutschlandfunk.de/seltener-prinz-alfred-hirsch-im-koelner-zoo-geboren-110.html",
+     "image": "https://bilder.deutschlandfunk.de/fb/df/aa/bc/fbdfaabc-6306-409e-b223-7a4d7caecf5f/hirsch-zoo-koeln-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Köln: Seltener Prinz-Alfred-Hirsch in Kölner Zoo geboren",
+     "summary": "Weiße Flecken, große Ohren, staksige Beine: Das Kalb Amara gehört zur seltensten Hirschart der Welt. Bereits in den Achtzigerjahren galt ihre Population als ausgestorben.",
+     "link": "https://www.spiegel.de/panorama/koeln-seltener-prinz-alfred-hirsch-in-koelner-zoo-geboren-a-ad89c7b7-c16a-45f7-b91f-a9031e88c857#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/705a5a74-c429-4f9e-8e42-6296fc6ab156_w520_r2.08_fpx50_fpy70.88.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:53:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Seltenster Hirsch der Erde: Weiblicher Prinz-Alfred-Hirsch in Kölner Zoo geboren",
+     "summary": "Prinz Alfred-Hirsche sind in vielen Regionen ausgerottet, im Freiland leben nur noch rund 1400 Tiere. Umso erfreulicher ist die Geburt der kleinen Amara im Kölner Zoo. Die Hirschart ist nach dem Sohn einer früheren britischen Königin benannt.",
+     "link": "https://www.n-tv.de/panorama/Weiblicher-Prinz-Alfred-Hirsch-in-Koelner-Zoo-geboren-id31687302.html",
+     "image": "https://www.n-tv.de/img/31687298/1798560126/Img_4_3/250/641530618.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:27:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.62,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "SPIEGEL",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T18:41:00+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
+     "summary": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
+     "link": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "image": "https://images.tagesschau.de/image/11a1b6f0-fcb5-4554-86d8-21aac4f69d63/AAABor4D5b8/AAABnSSvrFg/16x9-big/putin-1632.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-28T18:57:36+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+     "summary": "Nach Angaben des finnischen Grenzschutzes handelt es sich bei dem abgeschossenen Flugobjekt um einen russischen Marschflugkörper. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von C. Stichler.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+     "image": "https://images.tagesschau.de/image/2555e630-6155-40bf-8eca-be4169d5e541/AAABoq4okKY/AAABnSSvrFg/16x9-big/finnland-marschflugkoerper-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T18:09:04+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Finnland meldet Luftraumverletzung durch Russland",
+     "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+     "link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+     "image": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T02:51:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Putin entschuldigt sich nach Raketen-Vorfall in Finnland",
+     "summary": "Russlands Präsident Putin bestätigt das Eindringen einer russischen Rakete in den Luftraum Finnlands - und entschuldigt sich. Hintergrund sei ein technischer Defekt gewesen.",
+     "link": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html",
+     "image": "https://www.zdfheute.de/assets/putin-260~384x216?cb=1798524837082",
+     "aggregator": false,
+     "published": "2026-12-29T08:06:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
+     "summary": "Der Kremlchef hat nach dem Abschuss eines russischen Marschflugkörpers persönlich beim finnischen Präsidenten Stubb angerufen und sich entschuldigt. Die Russlandexpertin Margarita Zavadskaya warnt vor falschen Hoffnungen.",
+     "link": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/6dc08129-6c00-4047-9227-ea76d2bb99c8_w520_r2.08_fpx61.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:41:00+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Putin gesteht einen Fehler ein. Der Marschflugkörper sei versehentlich nach Finnland gelangt",
+     "summary": "Der russische Präsident hat von sich aus den finnischen Präsidenten Alexander Stubb angerufen – und einen Fehler seiner Armee eingestanden. Der Vorfall ist damit aber noch nicht geklärt.",
+     "link": "https://www.nzz.ch/international/russlands-praesident-putin-gibt-zwischenfall-mit-russischem-marschflugkoerper-ueber-finnland-zu-ld.10103642",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/29/58fb9ff6-ec8b-48e8-9475-c683daa80d3f.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3399,3399,x811,y0",
+     "aggregator": false,
+     "published": "2026-12-29T15:41:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 8.56,
+   "outlets": [
+    "Deutsche Welle",
+    "ORF",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Krieg der Sterne: USA, China und Russland kämpfen ums Weltall – die Panik ist groß"
+   ],
+   "newest": "2026-12-29T20:00:16+00:00",
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "News kompakt: UN-Sicherheitsrat berät zu US-Angriff auf Kuba",
+     "summary": "Russland und China haben wegen des US-Angriffs gegen Kuba eine Sondersitzung des UN-Sicherheitsrats beantragt. Weltweit wird 2027 voraussichtlich jedes zwölfte Kind humanitäre Hilfe brauchen. Der DW-Nachrichtenüberblick.",
+     "link": "https://www.dw.com/de/news-kompakt-un-sicherheitsrat-berät-zu-us-angriff-auf-kuba/a-80311441?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80133311_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T08:00:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Kaum Handhabe gegen Trumps Kuba-Angriff",
+     "summary": "Anlässlich des US-Angriffs auf Kuba ist am Dienstag der UNO-Sicherheitsrat zusammengekommen. China und Russland hatten dazu aufgerufen. Doch schon vorab war klar: Bei den Vereinten Nationen kann man gegen den Präventivschlag von US-Präsident Donald Trump wenig ausrichten. Die schärfsten Instrumente gegen Trumps Außenpolitik hat der US-Kongress, doch auch hier muss das Weiße Haus kurzfristig kaum Sanktionen befürchten.",
+     "link": "https://orf.at/stories/3452309/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T20:00:16+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nach US-Angriff: Kuba: Internationaler Rückhalt und Zweifel an US-Begründung",
+     "summary": "Nach dem US-Angriff teilt Kubas Regierung Solidaritätsbekundungen aus mehreren Ländern. Der UN-Sicherheitsrat berät. Derweil werden Zweifel an der Begründung für den Angriff lauter.",
+     "link": "https://www.handelsblatt.com/politik/international/nach-us-angriff-kuba-internationaler-rueckhalt-und-zweifel-an-us-begruendung/100280756.html",
+     "image": "https://images.handelsblatt.com/EDKLNJc2ZMt0/cover/900/506/0/0/107/106/0.5/0.5/un-sicherheitsrat.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T17:23:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 8.31,
+   "outlets": [
+    "SRF News",
+    "Süddeutsche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T00:22:10+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Nordrhein-Westfalen – Nach Hauseinsturz in Leverkusen: Ermittlungen gegen Bewohner",
+     "summary": "Der Beschuldigte ist laut Staatsanwaltschaft schwer verletzt und befindet sich im Spital.",
+     "link": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-ermittlungen-gegen-bewohner",
+     "image": "https://www.srf.ch/static/cms/images//320ws/25577d.webp",
+     "aggregator": false,
+     "published": "2026-12-30T00:22:10+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Hauseinsturz: Ermittlungen gegen 56-jährigen Bewohner in Leverkusen",
+     "summary": "Gegen den Mann wird wegen des Anfangsverdachts des Herbeiführens einer Sprengstoffexplosion mit Todesfolge ermittelt. Die Polizei hält einen Femizid für möglich. Ein fünftes Todesopfer wurde geborgen.",
+     "link": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
+     "image": "https://www.sueddeutsche.de/2026/12/29/c4b1fba7-158a-4370-b4f1-27754cabb410.jpg?rect=872%2C801%2C2129%2C1597&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-29T19:19:17+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Polizei ermittelt nach Hauseinsturz in Leverkusen gegen Bewohner",
+     "summary": "Ein 56-Jähriger, der bei dem Einsturz des Wohnhauses selbst schwer verletzt wurde, steht unter Verdacht. Vier Todesopfer wurden mittlerweile aus den Trümmern geborgen",
+     "link": "https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss",
+     "image": "https://i.ds.at/ZpcMdw/rs:fill:150:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:29:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 8.23,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:49:12+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+     "summary": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+     "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/3d1f9330-a838-4721-9577-357df9475312/AAABosTaBEA/AAABnSSvrFg/16x9-big/un-sicherheitsrat-386.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T02:49:12+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+     "summary": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+     "link": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/3d1f9330-a838-4721-9577-357df9475312/AAABosTaBEA/AAABnSSvrFg/16x9-big/un-sicherheitsrat-386.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T02:49:12+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Trump nach US-Militärschlag gegen Kuba unter Druck",
+     "summary": "China und Russland trommeln wegen der Luftschläge in Havanna den UN-Sicherheitsrat zusammen. Experten haben Zweifel an den Angaben von US-Präsident Trump. Und auch die Opposition in den USA geht auf Konfrontationskurs.",
+     "link": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80309268_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T09:48:00+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+     "summary": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein tagesschau.de UN-Sicherheitsrat streitet über US-Militärschlag auf Kuba – Trump-Regierung bleibt unbeeindruckt tagesschau.de Marco Rubio verhandelt – und will Kuba wählen lassen Spiegel US-Angriff auf Kuba: Demokratischer Senator lädt Marco Rubio vor Senatsausschuss DIE ZEIT „Das ist daneben gegangen” – Regime in Havanna könnte den US-Präsidenten nun auflaufen lassen Tagesspiegel",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HMmI3WE1Mb3FrRURWZWJySDVyQkxiV29acDNLY2RRWnVjMHNDd055eEdPS3Z6QTBUMGJzMHdXaWQxNWtzTmJULTFVay0xdEFCcXFkb25ZV3drX2Rpdmx4Slc1d2VVYks1RzBmV1VmaVRhbmI4aEE?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-29T20:24:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 8.1,
+   "outlets": [
+    "ORF",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T17:06:37+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Führende KI-Chefs im Februar zu Anhörung in US-Kongress",
+     "summary": "",
+     "link": "https://orf.at/stories/3452341/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-29T16:56:46+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
+     "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten, die von Trumps Republikanern die Mehrheit übernehmen, wollen über Regeln für Künstliche Intelligenz reden.",
+     "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280920.html",
+     "image": "https://images.handelsblatt.com/gjt4uHK0gT-k/cover/900/506/0/0/107/106/0.5/0.5/kapitol-der-vereinigten-staaten.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T16:40:48+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Künstliche Intelligenz: Führende KI-Chefs zu Anhörung im US-Kongress",
+     "summary": "Im US-Kongress steht im Februar eine Anhörung mit KI-Bossen an. Die Demokraten, die von Trumps Republikanern die Mehrheit übernehmen, wollen über Regeln für Künstliche Intelligenz reden.",
+     "link": "https://www.wiwo.de/technologie/digitale-welt/kuenstliche-intelligenz-fuehrende-ki-chefs-zu-anhoerung-im-us-kongress/100280921.html",
+     "image": "https://images.wiwo.de/LIK39eZbPQxF/cover/900/506/0/0/107/106/0.5/0.5/kapitol-der-vereinigten-staaten.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T17:03:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Führende KI-Chefs im Februar zu Anhörung im US-Kongress",
+     "summary": "Unter anderem sollen Musk, Altman, Amodei und Zuckerberg zu Regeln für Künstliche Intelligenz befragt werden, hieß es von Demokraten im Ausschuss für Energie und Handel",
+     "link": "https://www.derstandard.at/story/3000000356311/f252hrende-ki-chefs-im-februar-zu-anh246rung-im-us-kongress?ref=rss",
+     "image": "https://i.ds.at/-ucHog/rs:fill:150:0/plain/lido-images/2026/12/29/ac005f19-2000-43f9-b699-8d08c9acca2c.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T17:06:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.4,
+   "outlets": [
+    "Handelsblatt",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T03:21:05+00:00",
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gute Vorsätze: Gesünder essen: Starten wir mit diesen Mini-Schritten!",
+     "summary": "Ciao, Kakao? Verbote und strikte Regeln lassen Ernährungsumstellungen gern mal scheitern. Eine Expertin rät: Gehen Sie es behutsamer an. Auch zwei Löffel Haferflocken im Knuspermüsli sind ein Anfang.",
+     "link": "https://www.handelsblatt.com/technik/medizin/gute-vorsaetze-gesuender-essen-starten-wir-mit-diesen-mini-schritten/100280978.html",
+     "image": "https://images.handelsblatt.com/WQb7nBZA-SWc/cover/900/506/0/0/107/106/0.5/0.5/ein-mann-und-eine-frau-packen-obst-und-gemuese-aus.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T03:21:05+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Neues Jahr – Neue Ziele?",
+     "summary": "Warum gute Vorsätze oft scheitern und wie aus kleinen Schritten echte Routinen werden",
+     "link": "https://www.derstandard.at/story/3000000353681/neues-jahr-neue-ziele?ref=rss",
+     "image": "https://i.ds.at/hCSR0w/rs:fill:150:0/plain/lido-images/2026/12/11/6e060ce6-d301-44ea-b27d-1871e5e6c1ea.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T11:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.36,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T03:31:17+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Israel: Benjamin Netanyahu will Staatsresidenz für Nachfolger Gadi Eisenkot vorerst nicht räumen",
+     "summary": "Die Möbelpacker kommen wohl nicht so schnell zu den Netanyahus: Israels Langzeitpremier verlangt vor seinem Auszug sicherheitsrelevante Nachbesserungen an seinen Privathäusern. Kritiker sagen, es geht um Schönheitsreparaturen.",
+     "link": "https://www.spiegel.de/ausland/israel-benjamin-netanjahu-will-staatsresidenz-fuer-nachfolger-gadi-eisenkot-vorerst-nicht-raeumen-a-8b03e257-b613-4a0c-bdcb-d05db1633457#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/f08cbcdf-5422-4660-bc86-0ad62aafe51a_w520_r2.08_fpx39.32_fpy44.96.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T18:24:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Eisenkot hat andere Unterkunft: Netanjahu räumt Staatsresidenz vorerst nicht",
+     "summary": "Israels neuer Ministerpräsident Eisenkot kann nicht in seine vorübergehende Dienstwohnung einziehen. Die wird noch von seinem Vorgänger Netanjahu blockiert - allerdings nicht ganz freiwillig.",
+     "link": "https://www.n-tv.de/politik/Netanjahu-raeumt-Staatsresidenz-vorerst-nicht-id31688126.html",
+     "image": "https://www.n-tv.de/img/31688202/1798604838/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T03:31:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.32,
+   "outlets": [
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T02:47:19+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Schlag gegen Kuba - US-Senatoren verlangen von Trump, von weiteren Angriffen abzusehen",
+     "summary": "Nach dem Militärschlag gegen Kuba haben 18 US-Senatoren Präsident Trump aufgefordert, keine weiteren Angriffe ohne Zustimmung des Kongresses zu starten.",
+     "link": "https://www.deutschlandfunk.de/us-senatoren-verlangen-von-trump-von-weiteren-angriffen-abzusehen-106.html",
+     "image": "https://bilder.deutschlandfunk.de/46/b3/fa/7f/46b3fa7f-454b-4374-8263-e3e1db96add2/us-kongress-gebaeude-sonnenaufgang-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T02:47:19+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Für China ist Trumps Kuba-Abenteuer der nächste Schlag gegen die eigenen Ambitionen",
+     "summary": "Das Muster ist ähnlich wie nach den Angriffen auf Venezuela und den Iran: Peking verurteilt den Militärschlag, verhält sich aber ruhig und setzt auf strategischen Pragmatismus",
+     "link": "https://www.derstandard.at/story/3000000356226/wie-china-auf-den-us-angriff-auf-kuba-reagiert?ref=rss",
+     "image": "https://i.ds.at/jcS5Vw/rs:fill:150:0/plain/lido-images/2026/12/29/1ece6527-5a49-4454-b5dd-743ed1add4e7.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:40:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.2,
+   "outlets": [
+    "tagesschau",
+    "SRF News",
+    "DER STANDARD",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T18:16:41+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+     "summary": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
+     "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+     "image": "https://images.tagesschau.de/image/26ab9456-f87e-4da7-8055-e128077f53b2/AAABosMV0AQ/AAABnSSvrFg/16x9-big/feijoo-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T15:38:52+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung",
+     "summary": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
+     "link": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+     "image": "https://images.tagesschau.de/image/26ab9456-f87e-4da7-8055-e128077f53b2/AAABosMV0AQ/AAABnSSvrFg/16x9-big/feijoo-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T15:38:52+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Ende der Regierung Sánchez – Spanien: Felipe VI. beauftragt Núñez Feijóo mit Regierungsbildung",
+     "summary": "Der konservative Politiker hat die Nominierung durch den König angenommen.",
+     "link": "https://www.srf.ch/news/international/ende-der-regierung-sanchez-spanien-felipe-vi-beauftragt-nunez-feijoo-mit-regierungsbildung",
+     "image": "https://www.srf.ch/static/cms/images//320ws/81cc35.webp",
+     "aggregator": false,
+     "published": "2026-12-29T15:19:43+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Spanien: Rechte Vox macht Weg für Feijóo als neuen Premier frei",
+     "summary": "Die Rechtsextremen ebnen dem Konservativen Feijóo nach dem Wahldebakel der Sozialisten den Weg zur Macht. König Felipe VI. hat den PP-Vorsitzenden mit der Regierungsbildung beauftragt",
+     "link": "https://www.derstandard.at/story/3000000356275/spanien-rechte-vox-macht-weg-f252r-feij243o-frei?ref=rss",
+     "image": "https://i.ds.at/4oYLpw/rs:fill:150:0/plain/lido-images/2026/12/29/9d0be4f5-067d-4e2b-b0b2-7cbd63c069ce.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T12:54:33+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Spanien: Spanischer Oppositionsführer Feijóo mit Regierungsbildung beauftragt",
+     "summary": "Spanien: Spanischer Oppositionsführer Feijóo mit Regierungsbildung beauftragt DIE ZEIT Spaniens König beauftragt Chef der konservativen Volkspartei mit Regierungsbildung tagesschau.de Spanien: König Felipe beauftragt PP-Chef Feijóo mit Regierungsbildung FAZ Wahlen: Spaniens Rechtspopulisten machen Weg für Feijóo frei Handelsblatt Spaniens Rechte kurz vor Machtübernahme WELT",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE5FVWNuZmNPQlRoTXh1NmFialFDTmRleC1IdHVPOHlLdGpLa1pXRUhLeGUwaUJzQ0pyNmtkSVFVR19vdG5mWmo1SDVQNG5meEZwa09Sc2UyVUlmOHNwYkVmdWRxLUZqbTJsclMzVGgzUzk5cjBud2JMVF9SNk94UTJUTUlFWldNR1dTb01sZ3VWUGdVSTFSck5JS05EUmNpeTVsMUgtaDNHVnl0X3RmektCUVBHY00xaVlv?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-29T18:16:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 6.9,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "SRF News"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-29T16:57:36+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem Bürgerkrieg.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "image": "https://images.tagesschau.de/image/16625c07-7f01-4079-a301-4656c43ad25f/AAABorLGZvg/AAABnSSvrFg/16x9-big/tel-aviv-polizei-nacht-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T16:43:58+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Proteste in Tel Aviv: Mehr als 120 Verletzte",
+     "summary": "Bei Protesten in Tel Aviv kam es am Samstagabend zu Ausschreitungen. Mehr als 120 Menschen wurden verletzt, darunter mehr als 30 Polizisten.",
+     "link": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html",
+     "image": "https://www.zdfheute.de/assets/feuer-bei-demos-israel-100~384x216?cb=1798391786746",
+     "aggregator": false,
+     "published": "2026-12-27T16:42:32+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg im Nahen Osten – Israels Sicherheitsminister: Proteste sind «Terror»",
+     "summary": "Jair Golan hat die Gewalt bei den Demonstrationen von Regierungsgegnern in Tel Aviv verurteilt.",
+     "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-sicherheitsminister-proteste-sind-terror",
+     "image": "https://www.srf.ch/static/cms/images//320ws/13286b.webp",
+     "aggregator": false,
+     "published": "2026-12-29T16:57:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 6.86,
+   "outlets": [
+    "DER STANDARD",
+    "n-tv",
+    "n-tv.de"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T00:30:29+00:00",
+   "articles": [
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Ermittler zerschlagen internationalen Prostitutionsring",
+     "summary": "14 Menschen seien in Spanien, Frankreich und Kolumbien festgenommen worden. Mindestens 50 Frauen sexuell ausgebeutet",
+     "link": "https://www.derstandard.at/story/3000000356316/ermittler-zerschlagen-internationalen-prostitutionsring?ref=rss",
+     "image": "https://i.ds.at/QCfKnw/rs:fill:150:0/plain/lido-images/2026/10/11/cba74cb8-4125-4d44-bb66-2b88fbfd26e1.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T21:05:54+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Mehr als 50 Opfer: Ermittler zerschlagen internationalen Prostitutionsring",
+     "summary": "Nach zweijährigen Ermittlungen gelingt Fahndern ein Schlag gegen den internationalen Menschenhandel. 14 Verdächtige kommen in Haft. Sie sollen über 50 Frauen in Frankreich die Prostitution gezwungen haben. Die Drahtzieher kommen aus Südamerika.",
+     "link": "https://www.n-tv.de/panorama/Ermittler-zerschlagen-internationalen-Prostitutionsring-id31687991.html",
+     "image": "https://www.n-tv.de/img/31687992/1798592964/Img_4_3/250/483893797.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T00:30:29+00:00"
+    },
+    {
+     "source": "n-tv.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Mehr als 50 Opfer: Ermittler zerschlagen internationalen Prostitutionsring",
+     "summary": "Mehr als 50 Opfer: Ermittler zerschlagen internationalen Prostitutionsring n-tv.de Fünf Telefonzentralen in Spanien sollen sexuelle Ausbeutung in Frankreich organisiert haben Nachrichten.fr",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkZ6SjNsemJ4SFQyUVUwSXF1V2hURC1TWXNXN3FNNDc2LUI5Y21ieEZybEVkYkVib1RKaHpYRGxTMmo1bTV5WG1GYld2dTFMMXBteXBRSHlwbnNZaF9MOXNURUxNZnNZcTZZRkhNbzV3ZTl5ZnMzNFpJb19RQ3NaeWlCTDBTV0l3QzljWW42Y19qYWRHQUd3SXFmTVpGU0JHT0E?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T00:30:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 6.85,
+   "outlets": [
+    "tagesschau",
+    "n-tv"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T01:23:57+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+     "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+     "image": "https://images.tagesschau.de/image/6a28bc44-c668-4f98-88dd-da6c760f598c/AAABosN4vmI/AAABnSSvrFg/16x9-big/kuba-flagge-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T01:23:57+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T14:47:17+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Auch London distanziert sich von US-Angriffen auf Kuba",
+     "summary": "Zunächst war die britische Regierung zurückhaltend - jetzt hat sie erklärt, den US-Militäreinsatz auf Kuba nicht zu unterstützen. Und die Bundesregierung? Ein Statement von Kanzler Merz gibt es noch nicht - was ihm Kritik einbringt.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html",
+     "image": "https://images.tagesschau.de/image/d0addc9e-ba9f-46d5-afd6-77d0198c2066/AAABosItXRU/AAABnSSvrFg/16x9-big/miliband-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T14:47:17+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Weggefährten sind besorgt: Kuba setzt offenbar führenden Oppositionellen fest",
+     "summary": "Im Karibikstaat Kuba ist jede Form der Opposition verboten. Nach dem US-Angriff geht das Regime Aktivisten zufolge rigoros gegen einen führenden Kopf der Opposition vor. Sein Aufenthaltsort ist unklar.",
+     "link": "https://www.n-tv.de/politik/Kuba-setzt-offenbar-fuehrenden-Oppositionellen-fest-id31687277.html",
+     "image": "https://www.n-tv.de/img/31687280/1798559040/Img_4_3/250/imago0065727423h.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:46:46+00:00"
+    }
+   ]
+  }
+ ]
+}
