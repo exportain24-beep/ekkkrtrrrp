@@ -1,31 +1,31 @@
-# Performance (best first) – 2026-12-30 03:39 UTC
+# Performance (best first) – 2026-12-30 09:24 UTC
 
 | YT views | YT likes | YT comments | FB plays | FB likes | FB comments | slot | title | story 1 |
 |---|---|---|---|---|---|---|---|---|
-| 14089 | 61 | 26 | 83222 | 1255 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
-| 4534 | 8 | 7 | 1003 | 3 | 2 | 2026-12-28 mittag | Hauseinsturz in Leverkusen: War eine Explosion die Ursache? | Wohnhaus in Leverkusen eingestürzt |
-| 3514 | 88 | 23 | 497 | 6 | 15 | 2026-11-14 fokus-politik | Weltmeister Berthold: Querdenker als AfD-Bundespräsident? | AfD schickt Berthold ins Rennen |
-| 3021 | 138 | 44 | 894 | 34 | 21 | 2026-12-29 fokus-frueh | Kretschmer will wieder Gas aus Russland: Richtig oder gefährlich? | Kretschmer will Gas aus Russland |
-| 2631 | 54 | 24 | 495 | 4 | 1 | 2026-12-29 nachmittag | Kujat als Bundespräsident? Warum Wagenknecht den Ex-General schickt | BSW schickt Ex-General Kujat ins Rennen |
-| 2194 | 12 | 2 | 1571 | 2 | 4 | 2026-12-29 mittag | Hauseinsturz Leverkusen: Unglück, Fahrlässigkeit oder Vorsatz? | Leverkusen: Polizei prüft auch Vorsatz |
+| 14089 | 61 | 26 | 83224 | 1255 | 327 | 2026-11-17 mittag | Ukraine-Krieg: Krim-Brücke eingestürzt – reagiert Moskau jetzt? | Krim-Brücke teilweise eingestürzt |
+| 4583 | 8 | 7 | 1014 | 3 | 2 | 2026-12-28 mittag | Hauseinsturz in Leverkusen: War eine Explosion die Ursache? | Wohnhaus in Leverkusen eingestürzt |
+| 3312 | 155 | 59 | 943 | 39 | 21 | 2026-12-29 fokus-frueh | Kretschmer will wieder Gas aus Russland: Richtig oder gefährlich? | Kretschmer will Gas aus Russland |
+| 2800 | 58 | 27 | 521 | 6 | 1 | 2026-12-29 nachmittag | Kujat als Bundespräsident? Warum Wagenknecht den Ex-General schickt | BSW schickt Ex-General Kujat ins Rennen |
+| 2258 | 12 | 2 | 1989 | 4 | 4 | 2026-12-29 mittag | Hauseinsturz Leverkusen: Unglück, Fahrlässigkeit oder Vorsatz? | Leverkusen: Polizei prüft auch Vorsatz |
 | 2031 | 15 | 7 | 3245 | 128 | 90 | 2026-11-14 fokus-prime | Orbáns Ex-Minister: 17 Millionen im Wald vergraben – woher? | Millionen bei Orbáns Ex-Minister |
-| 1872 | 6 | 12 | 1898 | 93 | 20 | 2026-12-27 fokus-prime | Selenskyj trifft Russlands Raketenwerk: Wie antwortet Moskau jetzt? | Ukraine trifft Russland mit eigenen Raketen |
-| 1841 | 10 | 4 | 1123 | 2 | 4 | 2026-12-28 fokus-prime | Putin gibt zu: Rakete über Finnland – nur ein technischer Fehler? | Putin räumt Raketen-Fehler ein |
+| 1873 | 6 | 12 | 1912 | 95 | 20 | 2026-12-27 fokus-prime | Selenskyj trifft Russlands Raketenwerk: Wie antwortet Moskau jetzt? | Ukraine trifft Russland mit eigenen Raketen |
+| 1847 | 10 | 4 | 1128 | 2 | 4 | 2026-12-28 fokus-prime | Putin gibt zu: Rakete über Finnland – nur ein technischer Fehler? | Putin räumt Raketen-Fehler ein |
 | 1630 | 3 | 1 | 3 | 0 | 1 | 2026-11-15 fokus-frueh | SpaceX Starship aus dem All gefangen: Was lief trotzdem schief? | SpaceX fängt Starship aus dem All |
 | 1538 | 11 | 5 | 749 | 5 | 6 | 2026-12-27 fokus-frueh | Rakete über Finnland abgeschossen: Testet Russland die Nato? | Rakete über Finnland abgeschossen |
-| 1403 | 6 | 4 | 310 | 1 | 1 | 2026-12-28 fokus-frueh | Serbien wählt Studenten-Kandidat: Ist Vučićs Ära jetzt vorbei? | Serbien wählt Saičić zum Präsidenten |
+| 1403 | 6 | 4 | 312 | 1 | 1 | 2026-12-28 fokus-frueh | Serbien wählt Studenten-Kandidat: Ist Vučićs Ära jetzt vorbei? | Serbien wählt Saičić zum Präsidenten |
 | 1381 | 1 | 1 | 640 | 2 | 3 | 2026-11-15 mittag | Sabalenka-Eklat: Galt ihr Wutausbruch wirklich nicht Switolina? | Sabalenka entschuldigt sich |
-| 1288 | 14 | 12 | 10 | 1 | 1 | 2026-12-27 fokus-politik | Israel tötet Hisbollah-General: Droht jetzt der nächste Krieg? | Israel tötet Hisbollah-General |
+| 1289 | 14 | 12 | 10 | 1 | 1 | 2026-12-27 fokus-politik | Israel tötet Hisbollah-General: Droht jetzt der nächste Krieg? | Israel tötet Hisbollah-General |
 | 1277 | 3 | 7 | 421 | 4 | 6 | 2026-12-27 nachmittag | Trump droht Kuba: Greifen die USA jetzt wirklich an? | Trump erhöht den Druck auf Kuba |
-| 1243 | 3 | 10 | 442 | 5 | 6 | 2026-12-27 abend | AfD-Verbot: Grüne planen Gewissensabstimmung – macht die Union mit? | Grüne planen AfD-Abstimmung |
+| 1243 | 3 | 10 | 444 | 6 | 6 | 2026-12-27 abend | AfD-Verbot: Grüne planen Gewissensabstimmung – macht die Union mit? | Grüne planen AfD-Abstimmung |
 | 1227 | 5 | 17 | 306 | 2 | 3 | 2026-12-27 mittag | Netanjahu gegen Eisenkot: Droht Israel jetzt ein Bürgerkrieg? | Netanjahu mobilisiert gegen Eisenkot |
-| 1148 | 8 | 3 | 1684 | 34 | 32 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
+| 1149 | 8 | 3 | 1684 | 34 | 32 | 2026-12-26 fokus-prime | Selenskyj warnt: Großangriff vor Silvester – hält Kiew durch? | Selenskyj warnt vor Großangriff |
+| 1135 | 16 | 1 | 245 | 1 | 1 | 2026-12-29 fokus-politik | Geheime Kanzlerwahl vor dem Aus? Streit nach Merz-Debakel | SPD will geheime Kanzlerwahl abschaffen |
 | 1120 | 15 | 8 | 263 | 2 | 1 | 2026-11-16 nachmittag | Merz unter Druck: Kommt die Stromsteuer-Senkung jetzt doch? | Merz: Stromsteuer-Senkung doch? |
-| 1113 | 15 | 0 | 225 | 1 | 0 | 2026-12-29 fokus-politik | Geheime Kanzlerwahl vor dem Aus? Streit nach Merz-Debakel | SPD will geheime Kanzlerwahl abschaffen |
-| 938 | 5 | 2 | 517 | 4 | 2 | 2026-12-28 fokus-politik | Kugelbomben in Berlin: 132 Kilo Sprengstoff neben Baby – wofür? | Kugelbomben-Lager in Berlin entdeckt |
-| 765 | 7 | 1 | 314 | 3 | 1 | 2026-12-28 abend | Rüstungsexporte auf Rekord: 20,7 Milliarden – gefährlicher Fehler? | Rüstungsexporte erreichen Rekord |
-| 727 | 7 | 1 | 233 | 1 | 0 | 2026-12-29 fokus-prime | Spanien: Aus für Sánchez – regiert Vox jetzt mit? | Feijóo soll Spanien regieren |
-| 650 | 2 | 2 | 346 | 1 | 1 | 2026-12-29 abend | Trumps Kuba-Angriff: London rückt ab – warum schweigt Merz? | Merz schweigt zu Trumps Kuba-Angriff |
+| 984 | 6 | 1 | 212 | 0 | 0 | 2026-12-30 fokus-frueh | Nato gegen Russland: Kommen jetzt Atomwaffen ins All? | Nato rüstet sich gegen Atom-Satellit |
+| 952 | 6 | 2 | 519 | 4 | 2 | 2026-12-28 fokus-politik | Kugelbomben in Berlin: 132 Kilo Sprengstoff neben Baby – wofür? | Kugelbomben-Lager in Berlin entdeckt |
+| 798 | 7 | 1 | 314 | 3 | 1 | 2026-12-28 abend | Rüstungsexporte auf Rekord: 20,7 Milliarden – gefährlicher Fehler? | Rüstungsexporte erreichen Rekord |
+| 768 | 9 | 3 | 261 | 3 | 1 | 2026-12-29 fokus-prime | Spanien: Aus für Sánchez – regiert Vox jetzt mit? | Feijóo soll Spanien regieren |
+| 675 | 2 | 3 | 415 | 2 | 1 | 2026-12-29 abend | Trumps Kuba-Angriff: London rückt ab – warum schweigt Merz? | Merz schweigt zu Trumps Kuba-Angriff |
 | 627 | 0 | 1 | 160 | 0 | 1 | 2026-11-15 nachmittag | Microsoft-Störung: 15 Verletzte im Phantasialand – wie geht das? | Microsoft-Störung: Chlor-Panne im Park |
 | 379 | 1 | 1 | 199 | 0 | 1 | 2026-11-16 mittag | Amazon verliert 40 Satelliten: Kann Bezos Musk noch einholen? | Amazon verliert 40 Satelliten |
 | 364 | 4 | 5 | 395 | 0 | 1 | 2026-11-15 fokus-politik | Reichelt-Anschlag: Bekennerschreiben aufgetaucht – ist es echt? | Reichelt-Anschlag: Bekennerschreiben |
@@ -40,5 +40,5 @@
 | 97 | 0 | 3 | 350 | 0 | 1 | 2026-11-16 abend | Commerzbank-Übernahme: Brüssel winkt Unicredit durch – war es das? | Commerzbank-Übernahme genehmigt |
 | 82 | 0 | 1 | 5 | 0 | 1 | 2026-11-15 vormittag | Handwerk-Krise: 80.000 Jobs pro Jahr weg – wer stoppt den Absturz? | Handwerk droht massiver Jobverlust |
 | 68 | 0 | 1 | 281 | 0 | 1 | 2026-11-15 abend | Solarförderung bleibt: Setzt sich Reiche noch durch? ☀️ | Solarförderung für Hausdächer bleibt |
-| 51 | 1 | 3 | 373 | 2 | 1 | 2026-12-28 nachmittag | Trump greift Kuba an: Hat jetzt ein Krieg begonnen? | Trump greift Kuba an |
+| 52 | 1 | 3 | 375 | 2 | 1 | 2026-12-28 nachmittag | Trump greift Kuba an: Hat jetzt ein Krieg begonnen? | Trump greift Kuba an |
 | 41 | 0 | 1 | 8 | 0 | 1 | 2026-11-14 nacht | Nvidia-Skandal erreicht Trump: Was wusste der Präsident? | Nvidia-Skandal erreicht Trumps Kabinett |
