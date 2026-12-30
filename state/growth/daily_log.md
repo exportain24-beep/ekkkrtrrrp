@@ -178,3 +178,4 @@
 - vidIQ-Watch _oRsAKcNROM: „GAS AUS RUSSLAND?“ Sek. 0, Stimme sofort, Schnitt alle 2–3 s, Deutsch + Umlaute fehlerfrei, nichts abgeschnitten; nur 2 Porträts, TTS flach.
 - vidIQ-Watch Xgkyjh37zhs: „MERZ SCHWEIGT“ Sek. 0, Deutsch fehlerfrei; laut vidIQ zeigt das Porträt einen britischen Politiker, nicht Merz – Bild–Text-Zuordnung von Hand prüfen (Irreführungs-Risiko); nur 3 Bilder im Loop.
 - Kein Hebel geändert: Inhaber-Grafik 30. Dez läuft, zweite Änderung würde Messung vermischen. Kandidaten neu: Bild muss die im Text genannte Person zeigen; Duplikat-Sperre beim Upload.
+- 30.12.2026 05:41 Berlin · Growth-Brief · vidIQ 30 Credits, Rest 5.710 · 59 Abos · 108.093 Views · 138 Videos
