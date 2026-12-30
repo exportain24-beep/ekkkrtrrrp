@@ -1,5 +1,18 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2026-12-31 Map shot: the camera flies to the place the voice names (FOKUS)
+- Safety check: all six Shorts of 30 Dec rendered and posted, heads are whole now; the runs are red only because X/Twitter is disconnected in Buffer. No plan had a
+  comparison number, so `chart` is not used yet.
+- Research: newsroom map tools animate a location map with zoom-and-fly moves to the marker, everviz.com/blog/animated-location-maps-now-available/; data: @cublya/world-atlas (Natural Earth 5.1.2, public domain, UN view), GeoNames (CC BY 4.0, credited on the map)
+- Weakness (seen in the published 30 Dec videos): 2-3 photos alternated for 35 s; at "Havanna", "Kiew" and "Ramstein" the picture was one more portrait or meeting table.
+- Change: optional beat field `map` (1-3 places): dark news map, country in red, flight from the continent to the place in 1.9 s, name plate on the spoken word, German names of
+  neighbours and cities, then the photos come back on the next cut. validate-plan checks spelling, country and coordinates. Old plans render as before.
+- Files: eilblick/maps.py (new), assets/map/*.json.gz (new, 1.5 MB), tools/build_map_data.py (new, not used by the runs), render.py, main.py, editor.py, docs/EDITOR_GUIDE.md,
+  state/growth/experiments.md
+- Test: py_compile, demo video, 16 maps on two sheets, three full FOKUS renders with stand-in photos; same plan without `map` = same picture; 38 s of video 42 s -> 44 s with a map.
+- Result: kept. Watch: does the desk use `map` once where it helps, and never for a government city? Revert commit: none.
+- Next idea: show the photo of the person who is named at that moment (needs photo captions); more than 3 photos per story.
+
 ## 2026-12-30 Whole heads under the logo bar, data shot for numbers (FOKUS)
 - Safety check: all videos of 29 Dec rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. The 29 Dec shots.py cut heads
   (Merz at 11 s and 20 s, Kujat, Kretschmer behind the logo): fixed below. Not graphics: fokus-frueh of 29 Dec was built by two overlapping runs

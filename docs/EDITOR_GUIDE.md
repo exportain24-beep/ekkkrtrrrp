@@ -308,6 +308,13 @@ Structure:
 
   First row = what the sentence is about (red). Third value of a row = a word of this beat's `voice`: the row appears exactly on it. Every number must stand
   in the sources of the story; nothing calculated, rounded or guessed. No `chart` when one of the numbers is missing there.
+  **Map shot (31 Dec 2026):** when a beat is about a place abroad or a place many viewers cannot find on a map (Havanna, Pokrowsk, Ramstein, Südbaden), give that
+  beat a `map`: the camera flies from the continent down to the place, then the photos come back. At most 1 per video, never in the hook, not for a city that only stands
+  for its government („Berlin fordert …“), and only where the thing really happened. Best with only 1–3 photos.
+  - `"map": {"places": [{"name": "Havanna", "country": "CU"}]}` German name, ISO code; the point appears when the voice says the name, else on the word in `"on"`
+  - small place or region: add `"lat": 48.0, "lon": 7.9` (looked up, never guessed; validate-plan checks that it lies in the country)
+  - whole country: `{"country": "GL", "on": "Grönland"}`; two places in one map only when the sentence is about both (max. about 3,000 km apart), the first country is red
+  Start the beat's `voice` with the place or say it in the first sentence. `chart` and `map` never in the same beat.
 - **0:22–0:30 Loop line:** `loop_line` (max 16 words) – an open question or a turn that makes the viewer
   rewatch and leads back into the hook (e.g. "… und genau deshalb sollten Sie jetzt eines wissen:").
 - Total spoken words 62–84.

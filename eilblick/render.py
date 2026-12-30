@@ -29,7 +29,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from . import charts, shots
+from . import charts, maps, shots
 from .config import ASSETS, FONTS, settings
 
 W, H = 1080, 1920
@@ -759,6 +759,7 @@ class Beat:
     big: str = ""
     label: str = ""
     chart: dict | None = None    # data shot (charts.py), None = photo
+    map: dict | None = None      # map shot (maps.py), None = photo
 
 
 @dataclass
@@ -809,6 +810,16 @@ class SingleRenderer:
                     self.charts[id(b)] = charts.Chart(b.chart, b.start, b.words, font, bottom)
                 except Exception as e:                       # the photo stays, the video never fails because of a chart
                     print(f"  data shot skipped: {e}")
+        self.maps = []                                       # (start, end, map): the map opens the beat, then the photos come back
+        for b in tl.beats:
+            if b.map and id(b) not in self.charts and not maps.errors(b.map):
+                try:
+                    shot = maps.Map(b.map, b.start, b.words, font)
+                    ready = max(maps.SHOW, max(q["at"] for q in shot.spots) - b.start + 1.6)
+                    cut = next((c.start for c in self.cuts if b.start + ready <= c.start <= b.end - 1.2), b.end)
+                    self.maps.append((b.start, cut, shot))
+                except Exception as e:                       # the photo stays, the video never fails because of a map
+                    print(f"  map shot skipped: {e}")
         self.logo = logo_image(70)
         self.hook_img = self.hook_plate(tl.hook_screen.upper())
         shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -865,6 +876,17 @@ class SingleRenderer:
         return Image.blend(img, blur, min(1.0, smoother(k * 1.8)))
 
     def background(self, fr, t):
+        m = next((m for a, z, m in self.maps if a <= t < z), None)
+        if m is not None:
+            try:
+                fr.paste(m.picture(t), (0, 0))
+                fr.alpha_composite(self.shade)
+                m.names(fr, t)
+                self.credit(fr, maps.CREDIT, "")
+                return
+            except Exception as e:
+                print(f"  map shot stopped: {e}")
+                self.maps = [q for q in self.maps if q[2] is not m]
         ph, cut, loc = self.photo_at(t)
         if ph is None:
             fr.paste(C["bg"][:3], (0, 0, W, H))
@@ -896,10 +918,10 @@ class SingleRenderer:
         self.credit(fr, ph.credit)
 
     @staticmethod
-    def credit(fr, name):
+    def credit(fr, name, kind="Bild: "):
         d = ImageDraw.Draw(fr)
         f = font("med", 24)
-        cr = f"Bild: {name}"[:60]
+        cr = f"{kind}{name}"[:60]
         d.rounded_rectangle([40, 1506, 64 + f.getlength(cr), 1542], radius=8, fill=(0, 0, 0, 150))
         d.text((52, 1510), cr, font=f, fill=(235, 235, 240, 255))
 

@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from . import charts
+from . import charts, maps
 from .config import settings
 
 PILLARS = {"POLITIK", "WIRTSCHAFT", "WELT", "TECHNOLOGIE"}
@@ -63,6 +63,10 @@ def validate_single(plan: dict, n_candidates: int) -> list[str]:
             errs.append(f"beat {i+1}: label >42 chars")
         if b.get("chart") is not None:
             errs += [f"beat {i+1}: {e}" for e in charts.errors(b["chart"], b.get("voice", ""))]
+        if b.get("map") is not None:
+            errs += [f"beat {i+1}: {e}" for e in maps.errors(b["map"], b.get("voice", ""))]
+            if b.get("chart") is not None:
+                errs.append(f"beat {i+1}: chart or map, not both")
     ll = plan.get("loop_line", "")
     if not ll or len(ll.split()) > 16:
         errs.append("loop_line: max 16 words, must lead back into the hook")
