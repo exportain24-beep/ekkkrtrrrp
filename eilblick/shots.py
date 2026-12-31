@@ -8,7 +8,7 @@ framed by picture detail alone and nothing else changes.
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
 import numpy as np
 from PIL import Image, ImageFilter
@@ -25,8 +25,9 @@ class Shot:
     start: float
     end: float
     photo: int           # index in the photo list
-    kind: str            # main | wide | travel | close
+    kind: str            # main | wide | travel | close | duo
     turn: int            # running number, changes the camera direction
+    other: int = -1      # duo: the second photo
 
 
 def _smooth(x: float) -> float:
@@ -179,6 +180,10 @@ def plan_shots(beats: list, total: float, n_photos: int, per: float) -> list[Sho
             p = i % max(1, n_photos)
             out.append(Shot(a + (b - a) * q / k, a + (b - a) * (q + 1) / k, p, order[seen[p] % len(order)], i))
             seen[p] += 1
+    # the closing question has no lower third: two pictures of the story fill the frame instead of one with a black field below it.
+    # The first photo stands on top, so the loop back to frame 0 is a match.
+    if n_photos > 1 and out and len(beats) > 1 and out[-1].start >= beats[-1].start - 0.01 and out[-1].end - out[-1].start >= 1.6:
+        out[-1] = replace(out[-1], kind="duo", photo=0, other=next((c.photo for c in reversed(out[:-1]) if c.photo), 1))
     return out
 
 
@@ -300,4 +305,30 @@ class Director:
         y = 226
         out.paste((236, 236, 240), (0, y - 5, w, y + ph + 5))
         out.paste(self.window(img, i["x"], 0.45, 1 - 0.05 * k, w, ph), (0, y))
+        return out
+
+    PANES = ((206, 522), (740, 522))       # y and height of the two pictures of a duo: below the logo bar, above the captions
+
+    def duo(self, a, b, h: int, loc: float, k: float) -> Image.Image:
+        """Two photos of the story, one above the other, drifting against each other. a, b = (key, image); h = height of the frame."""
+        key = ("duo", a[0], b[0])
+        if key not in self.soft:
+            i = self.look(*a)
+            bg = self.window(a[1], i["x"], 0.45, 0.9, self.w // 12, h // 12).filter(ImageFilter.GaussianBlur(6)).resize((self.w, h), Image.BILINEAR)
+            self.soft[key] = Image.blend(bg, Image.new("RGB", (self.w, h), (10, 11, 15)), 0.6)
+        out = self.soft[key].copy()
+        for n, ((key, img), (y, ph)) in enumerate(zip((a, b), self.PANES)):
+            i = self.look(key, img)
+            size = 0.90 + 0.06 * (k if n else 1 - k)
+            s = min(img.width / self.w, img.height / ph) * size
+            sh = ph * s / img.height                          # share of the photo's height that the pane shows
+            cy = 0.46
+            if i["head"]:                                     # hair inside, eyes in the upper half
+                hair = i["head"][1] - 0.78 * i["head"][2]
+                cy = min(i["head"][1] + 0.12 * sh, hair - 0.03 + sh / 2)
+            drift = 0.02 * (loc - 0.5) * (1 if n else -1)
+            enter = 0 if not n else int((1 - _smooth(min(1.0, 0.12 + loc * 5))) * self.w)      # the second one slides in
+            pic = self.window(img, i["x"] + drift, cy, size, self.w, ph)
+            out.paste((236, 236, 240), (enter, y - 5, self.w, y + ph + 5))
+            out.paste(pic, (enter, y))
         return out

@@ -387,6 +387,8 @@ Structure:
   Start the beat's `voice` with the place or say it in the first sentence. `chart` and `map` never in the same beat.
 - **0:22–0:30 Loop line:** `loop_line` (max 16 words) – an open question or a turn that makes the viewer
   rewatch and leads back into the hook (e.g. "… und genau deshalb sollten Sie jetzt eines wissen:").
+  **Two pictures at the end (1 Jan 2027):** the loop line has no lower third, so its last seconds show two photos of the story, one above the other
+  (the first photo on top). Best when the line sets two sides against each other; needs photos from ≥ 2 outlets. Nothing to write in the plan.
 - Total spoken words 62–84.
 
 FOKUS plan.json schema:

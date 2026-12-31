@@ -1,5 +1,19 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-01 Two pictures for the closing question, no blurred strips beside a photo (FOKUS)
+- Safety check: all six Shorts of 31 Dec rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. `map` was used twice (Belarus, Havanna),
+  both at the right word. `chart` is still not used.
+- Research: vertical news: fill the frame, show more than one view, cnnnewsource.com vertical video guide 2026
+- Weakness (seen in the published 31 Dec videos): the prisoner video opened (frame 0 = thumbnail) on a tagesschau video still with a blurred strip over 20 % of the width;
+  every video ended on one picture above a black field, because the closing question has no lower third.
+- Change: 1) `trim_blurred_sides()` cuts soft filler beside an upright phone video, only at one straight line over the full height. 2) shot kind `duo`: the last shot of
+  the loop line shows two photos of the story, the hook photo on top; both credits. Plan format unchanged; one photo = as before.
+- Files: eilblick/render.py, eilblick/shots.py, docs/EDITOR_GUIDE.md, state/growth/experiments.md
+- Test: py_compile, demo video, full FOKUS renders before/after with 1, 2 and 3 photos (stand-ins: frames of published videos), 38 s -> 38 s; strips: 17 pictures, only
+  the 2 with a strip were cut (a portrait before a soft wall first was too, now not), 3 of 4 built ones found.
+- Result: kept. Watch: do the two pictures of a duo fit together? Revert commit: none.
+- Next idea: photo of the person who is named at that moment (needs captions); JSON-LD `@graph` images for more than 3 photos per story.
+
 ## 2026-12-31 Map shot: the camera flies to the place the voice names (FOKUS)
 - Safety check: all six Shorts of 30 Dec rendered and posted, heads are whole now; the runs are red only because X/Twitter is disconnected in Buffer. No plan had a
   comparison number, so `chart` is not used yet.

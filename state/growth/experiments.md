@@ -15,6 +15,7 @@
 | 2026-12-30 | Nacht-Analyse: kein zusätzlicher Hebel (Inhaber-Grafik 30. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 29. Dez YT Ø 1.646 je Slot (6 Slots/7 Uploads, 5–18 h) / FB Ø 363 (3 reife) | Bewertung 1. Jan | – |
 | 2026-12-31 | Grafik (Inhaber-Auftrag 27. Dez 2026): neue Karten-Einstellung (`map`): Kamerafahrt zum genannten Ort statt des immer gleichen Porträts | eilblick/maps.py, render.py, docs/EDITOR_GUIDE.md | YT Ø + FB Ø je Upload-Tag; Haltequote Sek. 5–25 der Shorts mit Karte gegen ohne | FOKUS-Shorts 27.–30. Dez | Bewertung ab 3. Jan | läuft |
 | 2026-12-30 | Nacht-Analyse 31. Dez: kein zusätzlicher Hebel (Inhaber-Karten-Einstellung 31. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 30. Dez YT Ø 1.224 (6, 3–18 h) / FB Ø 211 (3 reife) | Bewertung 2. Jan | – |
+| 2027-01-01 | Grafik (Inhaber-Auftrag 27. Dez 2026): Schlussfrage mit zwei Bildern der Geschichte statt eines Bildes über schwarzer Fläche; unscharfe Seitenstreifen der Agentur-Videobilder abgeschnitten (Titelbild) | eilblick/shots.py, eilblick/render.py | Haltequote letzte 5 s + Wiederholungen (Ø Wiedergabedauer in %), YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts 28.–31. Dez | Bewertung ab 4. Jan | läuft |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.

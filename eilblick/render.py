@@ -297,6 +297,42 @@ def trim_bars(img: Image.Image) -> Image.Image:
     return img.crop((int(w * l), int(h * t), int(math.ceil(w * (1 - r))), int(math.ceil(h * (1 - b)))))
 
 
+def trim_blurred_sides(img: Image.Image) -> Image.Image:
+    """Cuts the soft filler an outlet has put beside an upright phone video (its own picture, blurred). Such a side is far softer than
+    the picture, over its full height, and meets it at one straight, hard line. A photo with a soft background has no such line."""
+    w, h = img.size
+    n, m = 480, 270
+    g = np.asarray(img.convert("L").resize((n, m), Image.BOX), dtype=np.float32)
+    fine = np.abs(g[2:, 1:-1] + g[:-2, 1:-1] + g[1:-1, 2:] + g[1:-1, :-2] - 4 * g[1:-1, 1:-1])      # detail, columns 1..n-2
+    # share of rows with detail per column; a small station logo in the filler stays a small share
+    busy = (fine > 5.0).mean(axis=0)
+    step = np.abs(np.diff(g, axis=1))[1:-1]                  # change from column c to c+1
+
+    def side(busy, step):
+        limit, base = int(n * 0.45), float(np.median(np.sort(busy)[-n // 3:]))
+        if base < 0.12:
+            return 0
+        best = 0
+        for c in range(int(n * 0.06), limit):                # c = first column of the sharp picture
+            soft, sharp = busy[:c - 3], busy[c + 3:c + 43]
+            if np.mean(soft) > 0.16 * base or np.percentile(soft, 92) > 0.3 * base:
+                break
+            if np.median(sharp) < 0.45 * base:
+                continue
+            # one straight line from top to bottom; the outline of a head before a soft wall is never that
+            edge = np.maximum(step[:, c - 1], step[:, c])
+            calm = np.minimum(np.median(step[:, c - 8:c - 2], axis=1), np.median(step[:, c + 3:c + 9], axis=1))
+            if (edge > 5 + 2 * calm).mean() > 0.82:
+                best = c + 2
+        return best
+
+    left, right = side(busy, step), side(busy[::-1], step[:, ::-1])
+    if not (left or right) or n - left - right < n * 0.28:
+        return img
+    print(f"  blurred side strips of the outlet cut off ({left * 100 // n} % left, {right * 100 // n} % right)")
+    return img.crop((int(w * left / n), 0, int(math.ceil(w * (1 - right / n))), h))
+
+
 class PhotoCache:
     def __init__(self):
         self.full = {}
@@ -309,7 +345,7 @@ class PhotoCache:
             if im.width > 2000:
                 im = im.resize((2000, int(im.height * 2000 / im.width)), Image.LANCZOS)
             try:
-                im = grade(shots.denoise(trim_bars(im)))
+                im = grade(shots.denoise(trim_blurred_sides(trim_bars(im))))
             except Exception as e:                           # polish is optional, the photo is not
                 print(f"  photo grade skipped: {e}")
             self.full[k] = im
@@ -834,6 +870,11 @@ class SingleRenderer:
         vg = Image.new("RGBA", (W, H), (4, 4, 8, 0))
         vg.putalpha(vig)
         self.shade = Image.alpha_composite(shade, vg)
+        shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))      # two pictures: light down to the captions
+        sd = ImageDraw.Draw(shade)
+        for y in range(H):
+            sd.line([(0, y), (W, y)], fill=(8, 8, 10, int(12 + 170 * (1 - smoother(y / 300)) + 214 * smoother((y - 1190) / 130))))
+        self.shade_duo = shade
 
     def photo_at(self, t):
         if not self.tl.photos or not self.cuts:
@@ -848,6 +889,13 @@ class SingleRenderer:
     def shot(self, ph, cut, loc):
         """Ken Burns with the feel of a real camera: starts moving at once, then glides (never a constant crawl)."""
         k = 0.62 * loc + 0.38 * ease(loc)
+        if cut.kind == "duo":
+            try:
+                a, b = (self.tl.photos[q] for q in (cut.photo, cut.other))
+                return self.director.duo((str(a.path), self.pc.get(a)), (str(b.path), self.pc.get(b)), H, loc, k)
+            except Exception as e:
+                print(f"  double picture fallback: {e}")
+                cut.kind = "main"
         try:
             img = self.director.picture(str(ph.path), self.pc.get(ph), cut, loc, k)
         except Exception as e:                               # a plain centre crop is better than no photo
@@ -914,8 +962,10 @@ class SingleRenderer:
             k = 1 - since / (half * 1.6)
             img = self.whip(img, 0.12 * k * k, k)
         fr.paste(img, (0, 0))
-        fr.alpha_composite(self.shade)
-        self.credit(fr, ph.credit)
+        duo = cut.kind == "duo"
+        fr.alpha_composite(self.shade_duo if duo else self.shade)
+        names = [ph.credit] + ([self.tl.photos[cut.other].credit] if duo else [])
+        self.credit(fr, " / ".join(dict.fromkeys(names)))
 
     @staticmethod
     def credit(fr, name, kind="Bild: "):
