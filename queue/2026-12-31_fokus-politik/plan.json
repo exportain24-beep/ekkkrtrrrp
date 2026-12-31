@@ -1,0 +1,45 @@
+{
+  "format": "single",
+  "candidate_id": 5,
+  "new_development": "CIA-Bericht laut US-Medien: Von Kubas Drohnen ging keine unmittelbare Gefahr aus – das widerspricht Trumps Begründung für den Angriff (neu seit 31. Dezember).",
+  "pillar": "WELT",
+  "region": "INT",
+  "kicker": "WASHINGTON",
+  "hook_screen": "CIA GEGEN TRUMP!",
+  "hook_text": "CIA widerspricht Trump",
+  "hook_voice": "Trump unter Druck: Die CIA widerspricht seinem Grund für den Kuba-Angriff.",
+  "beats": [
+    {
+      "voice": "Die CIA kommt laut US-Medien zu dem Schluss: Von Kubas Drohnen ging keine unmittelbare Gefahr aus.",
+      "big": "CIA",
+      "label": "keine unmittelbare Gefahr"
+    },
+    {
+      "voice": "Die Drohnen hätten die USA kaum erreicht. Genau mit dieser Bedrohung hatte Trump den Angriff begründet.",
+      "big": "DROHNEN",
+      "label": "hätten die USA kaum erreicht"
+    },
+    {
+      "voice": "In Havanna hatte das US-Militär Ziele im Hafen angegriffen, in der Nacht zu Montag.",
+      "big": "HAVANNA",
+      "label": "Angriff auf Ziele im Hafen",
+      "map": {"places": [{"name": "Havanna", "country": "CU"}]}
+    },
+    {
+      "voice": "Die Bundesregierung geht inzwischen deutlich auf Distanz zu Washington. Und Kuba bestreitet jeden formellen Dialog mit den USA.",
+      "big": "DISTANZ",
+      "label": "Berlin rückt von Washington ab"
+    }
+  ],
+  "loop_line": "Wenn nicht die Drohnen – warum hat Trump Kuba dann wirklich angegriffen?",
+  "headline": "CIA widerspricht Trump bei Kuba",
+  "highlight": ["CIA"],
+  "entities": ["Donald Trump", "CIA", "Havanna"],
+  "youtube_title": "CIA widerspricht Trump: Warum griff er Kuba wirklich an?",
+  "description_lead": "Ein Bericht der CIA widerspricht laut US-Medien der Begründung von US-Präsident Donald Trump für den Angriff auf Kuba: Von kubanischen Drohnen ging demnach keine unmittelbare Gefahr aus. Die Bundesregierung geht auf Distanz zu Washington, Kuba bestreitet einen formellen Dialog mit den USA.",
+  "tags": ["Trump", "Donald Trump", "Kuba", "CIA", "USA", "Kuba-Angriff", "Havanna", "Drohnen", "CIA-Bericht", "Bundesregierung", "Völkerrecht", "Geheimdienst", "Weltpolitik"],
+  "hashtags": ["#trump", "#kuba", "#cia"],
+  "facebook_caption_line1": "CIA widerspricht Trump: Kubas Drohnen waren laut Bericht keine unmittelbare Gefahr für die USA",
+  "facebook_question": "War der US-Angriff auf Kuba aus Ihrer Sicht gerechtfertigt?",
+  "comment_question": "Glauben Sie Trumps Begründung für den Kuba-Angriff – ja oder nein?"
+}
