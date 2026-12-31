@@ -28,6 +28,13 @@ feeds:
   - {name: "heise online",      url: "https://www.heise.de/rss/heise-atom.xml",              region: DE, weight: 0.85}
   - {name: "Golem",             url: "https://rss.golem.de/rss.php?feed=RSS2.0",             region: DE, weight: 0.75}
 
+  # --- Editorial upgrade 31 Dec 2026: more science, statistics and sport for category diversity ---
+  #     (still ≥ 2 outlets per story; a feed that does not answer is skipped automatically)
+  - {name: "tagesschau Wissen", url: "https://www.tagesschau.de/wissen/index~rss2.xml",     region: DE, weight: 1.0}
+  - {name: "Spektrum",          url: "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406", region: DE, weight: 0.85}
+  - {name: "Destatis",          url: "https://www.destatis.de/SiteGlobals/Functions/RSSFeed/DE/RSSNewsfeed/Aktuell.xml", region: DE, weight: 1.0}
+  - {name: "sportschau",        url: "https://www.sportschau.de/index~rss2.xml",             region: DE, weight: 0.9}
+
   # --- Austria ---
   - {name: "ORF",               url: "https://rss.orf.at/news.xml",                          region: AT, weight: 0.95}
   - {name: "DER STANDARD",      url: "https://www.derstandard.at/rss",                       region: AT, weight: 0.85}

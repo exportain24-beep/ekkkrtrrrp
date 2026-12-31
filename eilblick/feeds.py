@@ -60,6 +60,7 @@ class Story:
     articles: list[Article]
     score: float = 0.0
     trend_hits: list[str] = field(default_factory=list)
+    editorial: dict | None = None      # editorial upgrade 31 Dec 2026 (eilblick/taxonomy.py)
 
     @property
     def outlets(self) -> list[str]:
@@ -337,7 +338,28 @@ def rank(stories: list[Story], trends: list[str], max_age_h: float, blocked: lis
         )
         ranked.append(s)
     ranked.sort(key=lambda s: -s.score)
+    _editorial(ranked[:60], now)          # only the stories that can reach the desk's list
+    ranked.sort(key=lambda s: -s.score)
     return ranked
+
+
+def _editorial(stories: list[Story], now: datetime) -> None:
+    """Editorial upgrade (31 Dec 2026): category, format, source quality, editorial score and diversity
+    for every story. Refines the popularity score by at most a few points – never crashes the ranking."""
+    try:
+        from . import state, taxonomy
+        mix = taxonomy.recent_mix(now=now)
+        recent = [r.get("title", "") for r in state.load()["runs"]
+                  if r.get("created", "") >= (now - __import__("datetime").timedelta(hours=48)).isoformat()]
+    except Exception as e:
+        print("  editorial context unavailable:", str(e)[:120])
+        return
+    for i, s in enumerate(stories):
+        try:
+            s.editorial = taxonomy.annotate(story_to_dict(s, i), mix, recent, now)
+            s.score += s.editorial["score_adjustment"]
+        except Exception as e:
+            print("  editorial skipped for one story:", str(e)[:120])
 
 
 def outlet_count(s: Story) -> int:
@@ -362,6 +384,7 @@ def story_to_dict(s: Story, idx: int) -> dict:
     return {
         "id": idx, "score": round(s.score, 2), "outlets": s.outlets, "regions": sorted(s.regions),
         "trend": s.trend_hits, "newest": s.newest.isoformat() if s.newest else None,
+        **({"editorial": s.editorial} if s.editorial else {}),
         "articles": [{
             "source": a.source, "region": a.region, "weight": a.weight, "title": a.title,
             "summary": a.summary, "link": a.link, "image": a.image, "aggregator": a.aggregator,
@@ -378,5 +401,5 @@ def story_from_dict(d: dict) -> Story:
                       a.get("image"), a.get("aggregator", False))
         art.tokens = tokenize(art.title + " " + art.summary[:200])
         arts.append(art)
-    s = Story(arts, d.get("score", 0), d.get("trend", []))
+    s = Story(arts, d.get("score", 0), d.get("trend", []), d.get("editorial"))
     return s

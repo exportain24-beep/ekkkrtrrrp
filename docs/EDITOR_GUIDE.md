@@ -193,6 +193,76 @@ Selenskyj/Merz and a sharp quote, (4) a known politician threatening/accusing/re
 (only if the number is big and personal). Dry economy, sports officials, EU regulation and US domestic politics without a
 DACH angle only if nothing else is big.
 
+## Editorial system – categories, formats, sources, balance (editorial upgrade 31 Dec 2026)
+Eilblick becomes an all-round information channel: politics and economy stay, but science, technology, environment,
+society, work, health, mobility, sport, history, real estate … get their place. **What does not change:** the slots,
+the FOKUS Short (hook · beats · optional chart/map · loop), real news only (≥ 2 outlets), popularity first (rule 8).
+Config: `config/taxonomy.yaml` · code: `eilblick/taxonomy.py` · tests: `python -m unittest discover -s tests`.
+
+**1. What candidates.json now tells you.** Every candidate has an `editorial` block (pre-classification, not a decision):
+`primary`/`secondary` category, `subcategory`, `content_type`, suggested `format`, `geo` (DACH/EU/INT + countries),
+`evergreen`, `confidence`, `newsworthiness`, `source_quality`, `editorial_score` (0–100 from 10 criteria: public interest,
+importance, relevance, originality, statistical value, educational value, timeliness, source reliability, audience
+relevance, visual potential), `flags` (klatsch / reißerisch / unbestätigt) and `diversity`. Its `score_adjustment`
+(at most a few points) is already inside `score`. `editorial_balance.note` says which categories dominated the last 72 h.
+
+**2. 22 categories** (exact names): WELT · WIRTSCHAFT · UNTERNEHMEN · FINANZEN · POLITIK · TECHNOLOGIE · WISSENSCHAFT ·
+UMWELT · GESELLSCHAFT · ARBEIT · BILDUNG · GESUNDHEIT · REISEN · GEOGRAFIE · AUTOMOBIL · MOBILITÄT · SPORT · UNTERHALTUNG ·
+GESCHICHTE · INFRASTRUKTUR · IMMOBILIEN · WISSEN. Subcategories: `config/taxonomy.yaml`. Crime, courts and police =
+GESELLSCHAFT / `sicherheit_justiz`; accidents = GESELLSCHAFT / `ungluecke`. The old pillars POLITIK, WIRTSCHAFT, WELT,
+TECHNOLOGIE are categories too; `pillar` (the small label on screen) may now be any category – normally = `primary`.
+**Classify by the subject, not by a word:** what is the story ABOUT? Tesla's quarterly revenue = UNTERNEHMEN (secondary
+AUTOMOBIL); European inflation = WIRTSCHAFT (FINANZEN); an AI breakthrough = TECHNOLOGIE (WISSENSCHAFT); world population =
+GESELLSCHAFT (GEOGRAFIE); a minister's plan for an AfD government takeover = POLITIK, not a company takeover. If the
+pre-classification is wrong or `confidence` is "niedrig", decide yourself.
+
+**3. Formats** (use the existing FOKUS fields – no new layout): NACHRICHT (default) · STATISTIK_DES_TAGES (dominant number
+in `hook_screen`/beat 1 `big`, short headline, explanation, photo, date, source) · WELT_IM_UEBERBLICK (+ `why_it_matters`) ·
+UNTERNEHMEN_IM_FOKUS (+ `company`, business figure as `big`) · ZAHLEN_UND_FAKTEN (≥ 2 numbers as `big`) · LAENDERVERGLEICH
+(`chart` bar with ≥ 2 countries, same unit/period/source) · TECHNOLOGIE_UPDATE · WISSENSCHAFT_ENTDECKT (institute/journal
+as source) · GESCHICHTE_IN_ZAHLEN (year + number, only with a current reason: anniversary, find, memorial) · WELTREKORDE ·
+WIRTSCHAFT_KURZ_ERKLAERT (+ `why_it_matters`: what it means for your money) · GESELLSCHAFT_IM_WANDEL · BRANCHEN_UPDATE.
+validate-plan checks each format's requirements. The `kicker` may carry the format name if it fits (≤ 20 chars, e.g.
+„STATISTIK DES TAGES“). Evergreen formats still need a fresh news hook – Eilblick never posts timeless filler.
+
+**4. Choosing (after rule 8, popularity first).** Between stories of similar `score`: (a) the one with more substance
+(higher `editorial_score`, real numbers, a clear "why it matters"), (b) a category that is under-represented in
+`editorial_balance` – POLITIK/WIRTSCHAFT/WELT must not take every slot, (c) never the same company, person or country as
+main subject twice in a row without a hard new fact. Breaking news (≥ 6 outlets) overrides the balance. Never force a weak
+story into an empty category to fill a quota. Avoid: trivial celebrity gossip, unverified social-media claims, duplicate
+coverage, artificially sensational headlines, low-value local news.
+
+**5. Facts and sources.** Prefer Destatis, Eurostat, Bundesbank, EU-Kommission, Weltbank, IWF, OECD, UN, ministries,
+official company reports, peer-reviewed research, then reputable media. Never invent data. Keep estimates, forecasts and
+confirmed results apart (the status must also be said: „laut Prognose“, „geschätzt“, „vorläufig“). Old figures always
+with their period („2023“), never as today's statistic. Social media is never a source on its own.
+
+**6. German.** Natural, professional German for ordinary readers: clear headlines, short sentences, economic terms
+explained, no unnecessary English, no unsupported superlatives („aller Zeiten“, „beispiellos“ only with a source).
+Numbers German style: 1.000 · 2,5 % · 31. Dezember 2026 – validate-plan rejects 1,000 / 2.5 % / 12/31/2026 and
+„Breaking“ on screen and in titles.
+
+**7. Pictures** (images pipeline unchanged): the picture must show the story's real subject – economy: the company,
+plant, trading floor or institution named; technology: the product/lab; science: the research object, mission,
+institute; geography: the actual place; sport: the event/athlete; history: authentic historical photos (labelled).
+No unrelated generic image, never a picture that suggests an event that did not happen. Put the right names/places in
+`entities` – they decide which photos are found.
+
+**8. The `editorial` block in plan.json** (recommended in every plan; what you leave out is filled automatically from the
+pre-classification and the candidate's articles, and stored with the published video in `state/runs/` for auditing):
+```json
+"editorial": {
+  "primary": "WIRTSCHAFT", "secondary": "FINANZEN", "subcategory": "inflation",
+  "format": "STATISTIK_DES_TAGES", "content_type": "ECONOMIC_STATISTICS",
+  "why_it_matters": "Sinkende Inflation entlastet Sparer und Mieter in Deutschland.",
+  "company": "", "subjects": ["Destatis", "EZB"],
+  "sources": [{"org": "Destatis", "url": "https://www.destatis.de/…", "published": "2026-12-30",
+               "reference_period": "November 2026", "statistic": "Inflationsrate 2,1 %", "status": "offiziell"}]
+}
+```
+`status`: offiziell | bestätigt | vorläufig | prognose | schätzung. validate-plan prints the classification it will store
+(„editorial: …“) and hints („Hinweis: …“) – hints never block, errors do.
+
 ## Thumbnail = first impression (the system renders it from your fields)
 - Story 1 must be the strongest story **with good photos** (it provides the thumbnail photo and the hook).
 - `hook_text`: 2–4 words, the keyword first, a concrete fact that creates curiosity but is true
@@ -249,7 +319,7 @@ Re-read your draft as the final editor ("Schlussredakteur"):
   "stories": [
     {
       "candidate_id": 0,
-      "pillar": "POLITIK | WIRTSCHAFT | WELT | TECHNOLOGIE",
+      "pillar": "POLITIK | WIRTSCHAFT | WELT | TECHNOLOGIE | … (any of the 22 categories)",
       "region": "DE | AT | CH | EU | INT",
       "kicker": "BERLIN",
       "headline": "Bundestag beschließt Rentenpaket",
@@ -336,8 +406,10 @@ FOKUS plan.json schema:
   "headline": "Heizkosten steigen um Hunderte Euro", "highlight": ["Heizkosten"],
   "entities": ["Gasspeicher"],
   "youtube_title": "…", "description_lead": "…", "tags": ["…"], "hashtags": ["#…"],
-  "facebook_caption_line1": "…", "facebook_question": "…", "comment_question": "…"
+  "facebook_caption_line1": "…", "facebook_question": "…", "comment_question": "…",
+  "editorial": {"primary": "WIRTSCHAFT", "subcategory": "inflation", "format": "NACHRICHT", "sources": ["…"]}
 }
 ```
+`pillar` = any of the 22 categories (see "Editorial system"); `editorial` as described there.
 The workflow commands are the same as for headline editions (prepare with inputs[slot]=fokus-…, then
 validate-plan, push, news-shorts with the queue folder). The first frame (hook) is also the thumbnail.

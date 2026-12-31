@@ -9,7 +9,19 @@ from pathlib import Path
 from . import charts, maps
 from .config import settings
 
-PILLARS = {"POLITIK", "WIRTSCHAFT", "WELT", "TECHNOLOGIE"}
+LEGACY_PILLARS = {"POLITIK", "WIRTSCHAFT", "WELT", "TECHNOLOGIE"}
+
+
+def _pillars() -> set:
+    """Valid on-screen pillar labels: the four legacy pillars + every category of config/taxonomy.yaml."""
+    try:
+        from . import taxonomy
+        return LEGACY_PILLARS | set(taxonomy.categories())
+    except Exception:
+        return set(LEGACY_PILLARS)
+
+
+PILLARS = _pillars()
 REGIONS = {"DE", "AT", "CH", "EU", "INT"}
 REQUIRED = ["youtube_title", "description_lead", "tags", "hashtags", "facebook_caption_line1",
             "facebook_question", "comment_question", "hook_text"]
@@ -115,7 +127,7 @@ def validate(plan: dict, n_candidates: int) -> list[str]:
         errs = validate_single(plan, n_candidates)
         if len(plan.get("youtube_title", "")) > 70:
             errs.append("youtube_title too long: max 70 characters, keyword within the first 40 (Shorts truncate ~40)")
-        return errs + repeat_errors(plan)
+        return errs + repeat_errors(plan) + editorial_errors(plan)
     cfg = settings()["editorial"]
     wmin, wmax = cfg["words_per_story"]
     errs = []
@@ -172,7 +184,7 @@ def validate(plan: dict, n_candidates: int) -> list[str]:
     if st and hv and len(_tokens(hv) & _tokens(st[0].get("voice", ""))) >= 3:
         errs.append("story 1 voice repeats the hook – its first sentence must bring the most surprising NEW fact")
     errs += style_errors([plan.get("hook_voice", "")] + [x.get("voice", "") for x in st])
-    return errs + repeat_errors(plan)
+    return errs + repeat_errors(plan) + editorial_errors(plan)
 
 
 # ---- growth 11 Nov 2026: repetition guard -------------------------------------------------
@@ -224,6 +236,216 @@ def repeat_errors(plan: dict, hours: int = 24) -> list[str]:
                         f"– pick a different story (max once per 24 h) or, only for a hard new fact, set "
                         f"\"new_development\" to that fact")
     return errs[:2]
+
+
+# ==================================================================================================
+# Editorial system (upgrade 31 Dec 2026) – categories, formats, sources, German formatting.
+# The `editorial` block in plan.json is optional for old plans: whatever the desk leaves out is
+# filled from the candidate's pre-classification (ensure_editorial). What the desk DOES write must be
+# valid. Nothing here changes rendering or publishing.
+# ==================================================================================================
+SOURCE_STATUS = {"offiziell", "bestätigt", "vorläufig", "prognose", "schätzung"}
+QUALIFIERS = {"vorläufig": ("vorläufig", "ersten schätzung", "erste zahlen", "schnellschätzung", "nach ersten"),
+              "prognose": ("prognose", "erwartet", "rechnet", "voraussichtlich", "soll", "dürfte", "könnte", "bis 20"),
+              "schätzung": ("geschätzt", "schätzung", "rund", "etwa", "ungefähr", "laut schätz")}
+COMPANY_CUES = ("ag", "se", "gmbh", "konzern", "inc", "group")
+_NUM = re.compile(r"\d|null|eins|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|zwanzig|hundert|tausend|"
+                  r"million|milliard|prozent", re.I)
+
+
+def _plan_text(plan: dict) -> str:
+    parts = [plan.get("hook_voice", ""), plan.get("loop_line", ""), plan.get("headline", "")]
+    for b in plan.get("beats") or []:
+        parts += [b.get("voice", ""), b.get("big", ""), b.get("label", "")]
+    for st in plan.get("stories") or []:
+        parts += [st.get("voice", ""), st.get("headline", ""), st.get("subline", "")]
+    return " ".join(p for p in parts if p)
+
+
+def _bigs(plan: dict) -> list[str]:
+    if plan.get("beats"):
+        return [b.get("big", "") for b in plan["beats"]]
+    return [st.get("headline", "") for st in plan.get("stories") or []]
+
+
+def format_errors(plan: dict) -> list[str]:
+    """German number/date formatting and English words in everything shown on screen or in titles."""
+    errs = []
+    fields = [plan.get(k, "") for k in ("hook_screen", "headline", "kicker", "youtube_title", "facebook_caption_line1",
+                                        "hook_text")]
+    fields += [b.get("big", "") for b in plan.get("beats") or []] + [b.get("label", "") for b in plan.get("beats") or []]
+    for st in plan.get("stories") or []:
+        fields += [st.get("headline", ""), st.get("subline", ""), st.get("kicker", "")]
+    txt = " | ".join(f for f in fields if f)
+    m = re.search(r"(?<![\d.,])\d{1,3},\d{3}(?![\d,])", txt)
+    if m:
+        errs.append(f"Zahlenformat: '{m.group(0)}' ist englisch – deutsch: Tausenderpunkt (1.000), Komma für Dezimalen (2,5)")
+    m = re.search(r"(?<![\d.])\d+\.\d{1,2}\s?(%|prozent|mio|mrd|millionen|milliarden|euro|€)", txt, re.I)
+    if m:
+        errs.append(f"Zahlenformat: '{m.group(0)}' – im Deutschen Dezimalkomma (2,5 %)")
+    m = re.search(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b", txt)
+    if m:
+        errs.append(f"Datumsformat: '{m.group(0)}' – deutsch: 31.12.2026 oder 31. Dezember 2026")
+    m = re.search(r"\b(breaking|shocking|insane|must see|game changer|exclusive|update:)\b", txt, re.I)
+    if m:
+        errs.append(f"Englisch vermeiden: '{m.group(0)}' – deutsche Wörter verwenden (Eilmeldung, exklusiv …)")
+    return errs
+
+
+def editorial_warnings(plan: dict) -> list[str]:
+    """Hints that never block a plan."""
+    warns = []
+    ed = plan.get("editorial") or {}
+    title = (plan.get("youtube_title", "") + " " + plan.get("hook_screen", "")).lower()
+    has_stat = any((s or {}).get("statistic") for s in ed.get("sources") or [])
+    for sup in ("aller zeiten", "beispiellos", "historisch", "größte der welt", "der welt größte", "noch nie", "erstmals"):
+        if sup in title and not has_stat:
+            warns.append(f"Superlativ „{sup}“ im Titel: nur mit Beleg – nennen Sie die Quelle in editorial.sources (statistic)")
+            break
+    pillar = plan.get("pillar") or ((plan.get("stories") or [{}])[0].get("pillar"))
+    if ed.get("primary") and pillar and pillar not in (ed.get("primary"), ed.get("secondary")):
+        warns.append(f"pillar „{pillar}“ (Bildschirm) passt nicht zu editorial.primary „{ed['primary']}“ – meist gleich wählen")
+    return warns
+
+
+def editorial_errors(plan: dict) -> list[str]:
+    from datetime import datetime
+    from . import taxonomy
+    errs = format_errors(plan)
+    ed = plan.get("editorial")
+    if ed is None:
+        return errs
+    if not isinstance(ed, dict):
+        return errs + ["editorial: must be an object (see docs/EDITOR_GUIDE.md → Editorial system)"]
+    cats, fmts, types = taxonomy.categories(), taxonomy.formats(), taxonomy.content_types()
+    prim = ed.get("primary")
+    if prim is not None and prim not in cats:
+        errs.append(f"editorial.primary must be one of {cats}")
+    if ed.get("secondary") not in (None, "") and ed.get("secondary") not in cats:
+        errs.append("editorial.secondary must be a category of config/taxonomy.yaml (or leave it out)")
+    if prim and ed.get("secondary") == prim:
+        errs.append("editorial.secondary must differ from primary")
+    sub = ed.get("subcategory")
+    if prim in cats and sub and sub not in (taxonomy.tax()["categories"][prim].get("subcategories") or {}):
+        errs.append(f"editorial.subcategory '{sub}' is not a subcategory of {prim} "
+                    f"({', '.join(taxonomy.tax()['categories'][prim].get('subcategories') or {})})")
+    if ed.get("content_type") and ed["content_type"] not in types:
+        errs.append(f"editorial.content_type must be one of {types}")
+    fmt = ed.get("format")
+    if fmt and fmt not in fmts:
+        errs.append(f"editorial.format must be one of {fmts}")
+    srcs = ed.get("sources") or []
+    if not isinstance(srcs, list):
+        return errs + ["editorial.sources must be a list"]
+    for i, s in enumerate(srcs):
+        if not isinstance(s, dict) or not s.get("org") or not s.get("url"):
+            errs.append(f"editorial.sources[{i}]: org and url are required")
+            continue
+        if s.get("status") and s["status"] not in SOURCE_STATUS:
+            errs.append(f"editorial.sources[{i}].status must be one of {sorted(SOURCE_STATUS)}")
+        if taxonomy.source_tier(s["url"]) == "unverified" or taxonomy.source_tier(s["org"]) == "unverified":
+            errs.append(f"editorial.sources[{i}]: social media is never a source on its own ({s['org']})")
+    text = _plan_text(plan).lower()
+    for s in srcs:
+        st = (s or {}).get("status")
+        if st in QUALIFIERS and not any(q in text for q in QUALIFIERS[st]):
+            errs.append(f"Quelle {s.get('org')}: Status „{st}“ – das muss auch gesagt werden "
+                        f"(z. B. „{QUALIFIERS[st][0]}“); Prognosen/Schätzungen nie als feste Tatsache")
+        years = [int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", str((s or {}).get("reference_period", "")))]
+        if years and max(years) <= datetime.now().year - 2 and str(max(years)) not in text:
+            errs.append(f"Quelle {s.get('org')}: Daten von {max(years)} – den Zeitraum im Text nennen, "
+                        f"alte Zahlen nie als aktuelle Statistik zeigen")
+    if fmt and fmt in fmts:
+        need = taxonomy.tax()["formats"][fmt].get("requires") or []
+        bigs = _bigs(plan)
+        stat_srcs = [s for s in srcs if isinstance(s, dict) and s.get("statistic") and s.get("reference_period")]
+        label = taxonomy.tax()["formats"][fmt]["label"]
+        if "number_first" in need and not (_NUM.search(plan.get("hook_screen", "")) or (bigs and _NUM.search(bigs[0] or ""))):
+            errs.append(f"{label}: die dominante Zahl gehört in hook_screen oder big von Beat 1")
+        if "number" in need and not any(re.search(r"\d", b or "") for b in bigs):
+            errs.append(f"{label}: mindestens eine Zahl als big")
+        if "two_numbers" in need and sum(1 for b in bigs if re.search(r"\d", b or "")) < 2:
+            errs.append(f"{label}: mindestens zwei Zahlen als big")
+        if "statistic_source" in need and not stat_srcs:
+            errs.append(f"{label}: editorial.sources braucht einen Eintrag mit statistic + reference_period (+ org, url)")
+        if "research_source" in need and not any(taxonomy.source_tier(s.get("url")) in ("academic", "official") or
+                                                 re.search(r"studie|journal|institut|universit", str(s.get("org", "")), re.I)
+                                                 for s in srcs if isinstance(s, dict)):
+            errs.append(f"{label}: eine Forschungsquelle (Institut, Fachjournal, Studie) in editorial.sources")
+        if "why_it_matters" in need and len(str(ed.get("why_it_matters", "")).split()) < 4:
+            errs.append(f"{label}: editorial.why_it_matters – ein Satz, warum das für DACH wichtig ist")
+        if "company_entity" in need and not ed.get("company"):
+            errs.append(f"{label}: editorial.company = Name des Unternehmens")
+        if "country_chart" in need:
+            ok = any((b.get("chart") or {}).get("type") == "bar" and len((b.get("chart") or {}).get("rows") or []) >= 2
+                     for b in plan.get("beats") or [])
+            if not ok:
+                errs.append(f"{label}: ein chart vom Typ bar mit mindestens zwei Ländern (gleiche Einheit, gleicher Zeitraum)")
+        if "year" in need and not re.search(r"\b(1\d{3}|20\d{2})\b", text):
+            errs.append(f"{label}: die Jahreszahl gehört in voice oder big")
+    return errs
+
+
+def ensure_editorial(plan: dict, cdata: dict) -> dict:
+    """Complete plan['editorial'] from the candidate's pre-classification and its articles (never overwrites
+    what the desk wrote). Returns the compact record stored in state/runs for auditing and diversity."""
+    from . import taxonomy
+    ed = dict(plan.get("editorial") or {})
+    cid = plan.get("candidate_id")
+    if cid is None and plan.get("stories"):
+        cid = plan["stories"][0].get("candidate_id")
+    cands = cdata.get("candidates") or []
+    cand = cands[cid] if isinstance(cid, int) and 0 <= cid < len(cands) else {}
+    auto = cand.get("editorial")
+    if not auto:
+        arts = cand.get("articles") or []
+        lead = arts[0] if arts else {}
+        auto = taxonomy.classify(lead.get("title", "") or plan.get("headline", ""),
+                                 " ".join(a.get("summary", "") for a in arts[:5]) + " " + _plan_text(plan),
+                                 cand.get("regions"), [a.get("link", "") for a in arts])
+    filled = []
+    pillar = taxonomy.normalize_category(plan.get("pillar") or ((plan.get("stories") or [{}])[0].get("pillar")))
+    defaults = {"primary": auto.get("primary") or pillar, "geo": auto.get("geo"), "evergreen": auto.get("evergreen", False)}
+    desk_primary = ed.get("primary")
+    if not desk_primary or desk_primary == defaults["primary"]:
+        defaults.update(secondary=auto.get("secondary"), subcategory=auto.get("subcategory"),
+                        content_type=auto.get("content_type"))
+    elif desk_primary in taxonomy.categories():   # the desk decided differently: derive the rest from ITS category
+        lead = ((cand.get("articles") or [{}])[0]).get("title", "") or plan.get("headline", "")
+        defaults.update(subcategory=taxonomy.best_subcategory(desk_primary, lead, _plan_text(plan)),
+                        content_type=taxonomy.DEFAULT_TYPE.get(desk_primary),
+                        secondary=auto.get("primary") if auto.get("primary") != desk_primary else None)
+    for k, v in defaults.items():
+        if ed.get(k) in (None, "") and v not in (None, ""):
+            ed[k] = v
+            filled.append(k)
+    if not ed.get("format"):
+        ed["format"] = "NACHRICHT"
+        ed["format_suggested"] = auto.get("format")
+        filled.append("format")
+    if ed.get("primary") and ed.get("secondary") == ed["primary"]:
+        ed["secondary"] = None
+    if not ed.get("subjects"):
+        ed["subjects"] = (plan.get("entities") or (plan.get("stories") or [{}])[0].get("entities") or [])[:4]
+    cover = []
+    for a in cand.get("articles") or []:
+        if a.get("aggregator"):
+            continue
+        cover.append({"org": a.get("source"), "url": a.get("link"), "published": a.get("published"),
+                      "tier": taxonomy.source_tier(a.get("link"))})
+    ed["coverage"] = cover[:8]
+    if not ed.get("sources"):
+        ed["sources"] = [{"org": c["org"], "url": c["url"], "published": c["published"],
+                          "status": "bestätigt" if len(cover) >= 2 else "vorläufig"} for c in cover[:3]]
+        filled.append("sources")
+    ed["verification"] = (f"{len({c['org'].split(' ')[0].lower() for c in cover if c.get('org')})} unabhängige Medien"
+                          if cover else "keine Quellenliste")
+    ed["auto_filled"] = filled
+    for k in ("newsworthiness", "source_quality", "editorial_score", "flags"):
+        if auto.get(k) is not None:
+            ed.setdefault(k, auto.get(k))
+    plan["editorial"] = ed
+    return ed
 
 
 def load_plan(path: Path) -> dict:

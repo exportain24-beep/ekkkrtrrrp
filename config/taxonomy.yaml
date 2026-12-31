@@ -1,0 +1,683 @@
+# ============================================================
+#  Eilblick editorial taxonomy (editorial upgrade, 31 Dec 2026)
+#
+#  Used by eilblick/taxonomy.py (classification, source quality, editorial score,
+#  diversity) and by the news desk (docs/EDITOR_GUIDE.md → "Editorial system").
+#  This file only describes CONTENT. It changes nothing about slots, schedules,
+#  uploads or publishing.
+#
+#  Signal syntax (all lowercase):
+#    "wort"     matches every word that STARTS with it   (bahn → Bahn, Bahnstreik, but not Autobahn)
+#    "=wort"    matches the exact word only               (=ki → KI, but not Kiel)
+#    "<wort"    word start only, never inside a compound (<übernahme ≠ Regierungsübernahme)
+#    long words (≥ 7 letters) without a marker also match as the END of a compound (minister → Arbeitsministerin)
+#    "a b"      phrase, the last word as prefix            ("künstliche intell")
+#  strong: weight 3 · terms: weight 1 · headline hits count double.
+#  A category needs ≥ 3 points to be assigned at all; the classifier also uses
+#  "frames" (below) that look at the SUBJECT of the story, not just single words.
+# ============================================================
+
+categories:
+  WELT:
+    label: "Welt"
+    strong: [diplomat, gipfel, "vereinte nationen", =uno, un-, =nato, sicherheitsrat, waffenruhe, waffenstillstand,
+             friedensgespräch, friedensplan, völkerrecht, botschafter, außenminister, staatsbesuch]
+    terms: [krieg, angriff, rakete, drohne, front, invasion, sanktion, konflikt, abkommen, vertrag, weltweit, international,
+            ukraine, russland, kreml, moskau, kiew, israel, gaza, iran, china, peking, usa, washington, weißes haus, nahost,
+            g7, g20, brics, welthandelsorganisation, =wto, flüchtling, geisel]
+    subcategories:
+      internationale_entwicklungen: {label: "Internationale Entwicklungen", terms: [international, weltweit, ausland]}
+      globale_ereignisse: {label: "Globale Ereignisse", terms: [weltweit, global, erstmals]}
+      internationale_organisationen: {label: "Internationale Organisationen", terms: [=uno, "vereinte nationen", =nato, =who, =wto, =iwf, weltbank, =oecd, sicherheitsrat]}
+      diplomatie: {label: "Diplomatie", terms: [diplomat, gipfel, botschafter, außenminister, staatsbesuch, treffen, gespräch]}
+      globaler_handel: {label: "Globaler Handel", terms: [zoll, zölle, handelsstreit, handelskrieg, export, import]}
+      internationale_abkommen: {label: "Internationale Abkommen", terms: [abkommen, vertrag, unterzeichn, vereinbarung]}
+      globale_konflikte: {label: "Globale Konflikte", terms: [krieg, angriff, rakete, drohne, front, waffenruhe, konflikt, militär]}
+      internationale_entscheidungen: {label: "Wichtige internationale Entscheidungen", terms: [beschluss, resolution, entscheid, sanktion]}
+
+  WIRTSCHAFT:
+    label: "Wirtschaft"
+    strong: [inflation, teuerung, bruttoinlandsprodukt, =bip, konjunktur, rezession, leitzins, =ezb, zentralbank,
+             staatsverschuldung, schuldenbremse, haushaltsdefizit, wirtschaftswachstum, verbraucherpreis, wirtschaftsprognose,
+             ifo-index, ifo-geschäftsklima, außenhandel, handelsbilanz]
+    terms: [wirtschaft, preise, teurer, zins, wachstum, prognose, export, import, konsum, haushalt, staatsausgaben, schulden,
+            sondervermögen, subvention, steuereinnahmen, destatis, statistisches bundesamt, eurostat, bundesbank, =iwf, =imf,
+            zoll, zölle, energiepreis, strompreis, gaspreis, kaufkraft, mittelstand, standort, deindustrialisierung]
+    subcategories:
+      bip: {label: "Bruttoinlandsprodukt", terms: [bruttoinlandsprodukt, =bip, wirtschaftsleistung]}
+      inflation: {label: "Inflation", terms: [inflation, teuerung, verbraucherpreis, preise, teurer]}
+      zinsen: {label: "Zinsen", terms: [leitzins, zins, =ezb, zentralbank, =fed]}
+      volkswirtschaften: {label: "Volkswirtschaften", terms: [volkswirtschaft, standort, wirtschaftsmacht]}
+      wirtschaftswachstum: {label: "Wirtschaftswachstum", terms: [wachstum, rezession, konjunktur, schrumpf]}
+      staatsausgaben: {label: "Staatsausgaben", terms: [staatsausgaben, haushalt, sondervermögen, subvention, ausgaben]}
+      staatsverschuldung: {label: "Staatsverschuldung", terms: [schulden, staatsverschuldung, schuldenbremse, defizit]}
+      internationaler_handel: {label: "Internationaler Handel", terms: [export, import, zoll, zölle, außenhandel, handelsbilanz]}
+      wirtschaftsprognosen: {label: "Wirtschaftsprognosen", terms: [prognose, erwart, ausblick, ifo]}
+      konsum: {label: "Konsumausgaben", terms: [konsum, kaufkraft, einzelhandel, verbraucher, weihnachtsgeschäft]}
+
+  UNTERNEHMEN:
+    label: "Unternehmen"
+    strong: [quartalszahlen, quartalsbilanz, jahresbilanz, umsatz, gewinnwarnung, <übernahme, =fusion, börsengang, =ipo,
+             firmenwert, unternehmenswert, konzernchef, vorstandschef, geschäftsmodell, start-up, startup, insolvenz]
+    terms: [konzern, unternehmen, firma, =ag, =gmbh, =se, =gewinn, =gewinne, verlust, quartal, bilanz, aktionär, vorstand, aufsichtsrat,
+            stellenabbau, werk, standort, marke, marktführer, investor, bewertung, milliardenschwer, gründer, mitarbeiter,
+            apple, microsoft, google, alphabet, amazon, =meta, nvidia, siemens, =sap, bosch, basf, =bayer, lufthansa, telekom,
+            allianz, commerzbank, thyssenkrupp, rheinmetall, aldi, lidl, zalando, tesla, volkswagen, =vw, =bmw, mercedes, porsche]
+    subcategories:
+      grosskonzerne: {label: "Großkonzerne", terms: [konzern, weltmarktführer, dax-konzern, multinational]}
+      startups: {label: "Start-ups", terms: [start-up, startup, gründer, finanzierungsrunde, einhorn, unicorn]}
+      umsaetze: {label: "Unternehmensumsätze", terms: [umsatz, quartal, bilanz, =gewinn, =gewinne, verlust, gewinnwarnung]}
+      uebernahmen: {label: "Übernahmen", terms: [<übernahme, =fusion, kauf, zusammenschluss, übernehm]}
+      bewertungen: {label: "Unternehmensbewertungen", terms: [bewertung, firmenwert, börsenwert, marktwert, börsengang]}
+      geschaeftsmodelle: {label: "Geschäftsmodelle", terms: [geschäftsmodell, abo, plattform, strategie]}
+      markenentwicklung: {label: "Markenentwicklung", terms: [marke, rebranding, image]}
+      erfolgsgeschichten: {label: "Erfolgsgeschichten", terms: [erfolg, rekordumsatz, aufstieg, gegründet]}
+      branchenentwicklung: {label: "Branchenentwicklung", terms: [branche, industrie, sektor, stellenabbau, werk]}
+
+  FINANZEN:
+    label: "Finanzen"
+    strong: [=dax, börse, aktienkurs, anleger, sparer, bitcoin, kryptowährung, dividende, finanzaufsicht, =bafin,
+             tagesgeld, festgeld, bankenkrise, kurssturz, kursrutsch, rekordhoch, depot]
+    terms: [aktie, bank, sparkasse, volksbank, währung, =euro, dollar, franken, wechselkurs, investition, geldanlage, vermögen,
+            erbschaft, erben, kredit, hypothek, zinsen, rendite, fonds, =etf, gold, finanzmarkt, wall street, =dow, nasdaq,
+            krypto, regulierung, geldanlage, altersvorsorge, =ezb, leitzins, euroraum]
+    subcategories:
+      banken: {label: "Banken", terms: [bank, sparkasse, volksbank, bankenkrise, filiale]}
+      finanzmaerkte: {label: "Finanzmärkte", terms: [finanzmarkt, wall street, =dow, nasdaq, anleihe]}
+      waehrung: {label: "Währung", terms: [währung, wechselkurs, dollar, franken, =euro, bitcoin, krypto]}
+      investitionen: {label: "Investitionen", terms: [investition, fonds, =etf, rendite, gold]}
+      persoenliche_finanzen: {label: "Persönliche Finanzen", terms: [sparer, tagesgeld, festgeld, kredit, altersvorsorge, girokonto]}
+      vermoegen: {label: "Vermögen", terms: [vermögen, reichste, milliardär, erbschaft, erben]}
+      finanzinstitute: {label: "Finanzinstitute", terms: [bank, versicherer, =bafin, bundesbank, =ezb]}
+      finanzregulierung: {label: "Finanzregulierung", terms: [regulierung, finanzaufsicht, =bafin, auflagen]}
+      boerse: {label: "Börsenentwicklung", terms: [=dax, börse, aktie, kurs, rekordhoch, kurssturz]}
+
+  POLITIK:
+    label: "Politik"
+    strong: [bundestag, bundesrat, bundesregierung, koalition, kabinett, kanzler, bundeskanzler, ministerpräsident,
+             landtag, gesetzentwurf, gesetz, misstrauensvotum, neuwahl, wahlkampf, bundestagswahl, landtagswahl, nationalrat,
+             bundesrat, parlament, regierungserklärung]
+    terms: [politik, minister, partei, =cdu, =csu, =spd, =afd, grüne, =fdp, =linke, =bsw, =övp, =spö, =fpö, =svp, =sp,
+            regierung, opposition, wahl, abstimmung, reform, steuer, abgabe, verbot, beschluss, merz, klingbeil, söder,
+            weidel, pistorius, dobrindt, steinmeier, =bas, rentenreform, rentenpaket, verfassung, verfassungsgericht, karlsruhe, bürgergeld, rente,
+            wehrpflicht, migration, asyl, abschiebung, grenze]
+    subcategories:
+      regierungsentscheidungen: {label: "Regierungsentscheidungen", terms: [kabinett, bundesregierung, beschließt, beschluss, regierung]}
+      wahlen: {label: "Wahlen", terms: [wahl, umfrage, wahlkampf, neuwahl, stimmen]}
+      politische_entwicklungen: {label: "Politische Entwicklungen", terms: [koalition, partei, streit, rücktritt, opposition]}
+      oeffentliche_politik: {label: "Öffentliche Politik", terms: [bürgergeld, rente, pflege, migration, asyl, wehrpflicht]}
+      steuern: {label: "Steuern", terms: [steuer, abgabe, steuerreform, mehrwertsteuer]}
+      reformen: {label: "Regierungsreformen", terms: [reform, neuregelung, umbau]}
+      parlament: {label: "Parlamentarische Entscheidungen", terms: [bundestag, bundesrat, landtag, nationalrat, abstimmung, gesetz]}
+      internationale_beziehungen: {label: "Internationale politische Beziehungen", terms: [außenpolitik, außenminister, beziehungen, besuch]}
+
+  TECHNOLOGIE:
+    label: "Technologie"
+    strong: ["künstliche intell", =ki, =ai, chatbot, chatgpt, openai, sprachmodell, robot, cyberangriff, hacker,
+             datenleck, cybersicherheit, smartphone, iphone, halbleiter, chip, quantencomputer, software, app-, =app,
+             digitalisierung, rechenzentrum]
+    terms: [technik, technologie, digital, internet, online, computer, laptop, prozessor, algorithmus, update, betriebssystem,
+            =android, =ios, =5g, glasfaser, cloud, daten, datenschutz, =dsgvo, erfindung, innovation, nvidia, apple, google,
+            microsoft, =meta, tiktok, plattform, social media, x-chef]
+    subcategories:
+      kuenstliche_intelligenz: {label: "Künstliche Intelligenz", terms: ["künstliche intell", =ki, =ai, chatbot, chatgpt, openai, sprachmodell]}
+      robotik: {label: "Robotik", terms: [robot, humanoid, automatisier]}
+      smartphones: {label: "Smartphones", terms: [smartphone, iphone, handy, =android]}
+      computer: {label: "Computer", terms: [computer, laptop, prozessor, chip, halbleiter, quantencomputer]}
+      software: {label: "Software", terms: [software, app, update, betriebssystem, programm]}
+      cybersicherheit: {label: "Cybersicherheit", terms: [cyberangriff, hacker, datenleck, cybersicherheit, sicherheitslücke, ransomware]}
+      technologieunternehmen: {label: "Technologieunternehmen", terms: [nvidia, apple, google, microsoft, =meta, openai, =sap, tiktok]}
+      erfindungen: {label: "Neue Erfindungen", terms: [erfindung, erfunden, patent, prototyp]}
+      zukunftstechnologien: {label: "Zukunftstechnologien", terms: [quantencomputer, fusion, wasserstoff, zukunft]}
+      digitale_transformation: {label: "Digitale Transformation", terms: [digitalisierung, digital, verwaltung, e-akte, glasfaser]}
+
+  WISSENSCHAFT:
+    label: "Wissenschaft"
+    strong: [forscher, forscherin, wissenschaftler, studie, entdeckung, raumfahrt, =esa, =nasa, astronom, teleskop,
+             physik, chemie, biologie, archäolog, ausgrabung, fossil, max-planck, fraunhofer, helmholtz, fachjournal, =nature,
+             =science, nobelpreis, meeresforschung]
+    terms: [forschung, wissenschaft, labor, experiment, universität, raumschiff, rakete, starship, spacex, mond, mars, planet,
+            entdeckt, asteroid, komet, galaxie, sonne, weltall, =all, sterne, teilchen, =gen, =gene, genetik, genom, zelle, evolution, dinosaurier, ozean,
+            tiefsee, molekül, nachgewiesen, durchbruch, astronaut, =iss, raumstation]
+    subcategories:
+      raumfahrt: {label: "Raumfahrt", terms: [raumfahrt, rakete, starship, spacex, =esa, =nasa, astronaut, iss, satellit, mond]}
+      astronomie: {label: "Astronomie", terms: [astronom, teleskop, galaxie, planet, stern, asteroid, komet, schwarzes loch]}
+      physik: {label: "Physik", terms: [physik, teilchen, quanten, laser]}
+      chemie: {label: "Chemie", terms: [chemie, molekül, element, reaktion]}
+      biologie: {label: "Biologie", terms: [biologie, tierart, =gen, =gene, genetik, zelle, evolution]}
+      medizinische_forschung: {label: "Medizinische Forschung", terms: [therapie, impfstoff, krebs, studie, medikament, klinisch]}
+      archaeologie: {label: "Archäologie", terms: [archäolog, ausgrabung, fund, grab, antik, fossil]}
+      meeresforschung: {label: "Meeresforschung", terms: [ozean, tiefsee, meer, meeresforschung, koralle]}
+      entdeckungen: {label: "Wissenschaftliche Entdeckungen", terms: [entdeckung, entdeckt, erstmals, nachgewiesen]}
+      durchbrueche: {label: "Forschungsdurchbrüche", terms: [durchbruch, erstmals, gelungen, meilenstein]}
+
+  UMWELT:
+    label: "Umwelt"
+    strong: [klimawandel, klimaschutz, erderwärmung, treibhausgas, =co2, emission, windkraft, windenergie, windrad, solarenergie,
+             photovoltaik, solaranlage, erneuerbare, artenschutz, artensterben, naturkatastrophe, unwetter, hochwasser,
+             überschwemmung, waldbrand, dürre, erdbeben, sturmflut, klimakonferenz, =cop, lawine]
+    terms: [klima, umwelt, energie, energiewende, kohle, atomkraft, wasserstoff, natur, wald, wildtier, =wolf, wölfe, =bär, =bären,
+            plastik, müll, verschmutzung, meer, gletscher, hitze, hitzewelle, sturm, orkan, tornado, schnee, glätte, wetter,
+            dwd, wetterdienst, pegel, vulkan, tsunami, =zoo, =tiere, tierschutz, stromverbrauch, gasverbrauch]
+    subcategories:
+      klimawandel: {label: "Klimawandel", terms: [klimawandel, erderwärmung, klima, gletscher, hitze]}
+      erneuerbare_energie: {label: "Erneuerbare Energie", terms: [erneuerbare, energiewende, ökostrom, wasserstoff]}
+      windenergie: {label: "Windenergie", terms: [windkraft, windenergie, windrad, offshore]}
+      solarenergie: {label: "Solarenergie", terms: [solar, photovoltaik, solaranlage, balkonkraftwerk]}
+      emissionen: {label: "CO₂-Emissionen", terms: [=co2, emission, treibhausgas, ausstoß]}
+      umweltschutz: {label: "Umweltschutz", terms: [umweltschutz, naturschutz, plastik, müll, recycling]}
+      wildtiere: {label: "Wildtiere", terms: [wildtier, =wolf, wölfe, =bär, =bären, artenschutz, artensterben, luchs, tierart]}
+      meeresverschmutzung: {label: "Meeresverschmutzung", terms: [meeresverschmutzung, ölpest, plastik im meer, mikroplastik]}
+      naturkatastrophen: {label: "Naturkatastrophen", terms: [unwetter, hochwasser, überschwemmung, waldbrand, dürre, erdbeben, sturm, orkan, vulkan, tsunami, lawine]}
+      umweltpolitik: {label: "Umweltpolitik", terms: [klimaschutzgesetz, heizungsgesetz, klimaziel, klimakonferenz, =cop, verbrenner-aus]}
+
+  GESELLSCHAFT:
+    label: "Gesellschaft"
+    strong: [bevölkerung, geburtenrate, demografie, demografisch, einwohnerzahl, zuwanderung, einwanderung, armut,
+             armutsquote, ungleichheit, lebenserwartung, lebensstandard, volkszählung, zensus]
+    terms: [gesellschaft, migration, migrant, familie, kinder, eltern, senioren, jugend, generation, verbraucher, umfrage,
+            mehrheit, alltag, wohnungslos, obdachlos, tafel, einsamkeit, religion, kirche, ehrenamt,
+            integration, staatsbürgerschaft, einbürgerung, gleichberechtigung, frauen, asyl, flüchtling, geflüchtete,
+            polizei, einsatzkräfte, ermittl, festgenommen, festnahme, haftbefehl, staatsanwalt, anklage, prozess, gericht,
+            urteil, verurteilt, mord, totschlag, razzia, kriminalität, straftat, täter, verdächtig, bundesanwaltschaft,
+            unglück, explosion, einsturz, eingestürzt, brand, feuerwehr, rettungskräfte, böller, silvesternacht]
+    subcategories:
+      bevoelkerung: {label: "Bevölkerung", terms: [bevölkerung, einwohner, zensus, volkszählung]}
+      demografie: {label: "Demografie", terms: [demografi, geburtenrate, lebenserwartung, alterung, geburten]}
+      migration: {label: "Migration", terms: [migration, zuwanderung, einwanderung, einbürgerung, asyl, flucht]}
+      lebensstandard: {label: "Lebensstandard", terms: [lebensstandard, wohlstand, lebensqualität, kaufkraft]}
+      soziale_ungleichheit: {label: "Soziale Ungleichheit", terms: [armut, ungleichheit, reich, tafel, obdachlos]}
+      familientrends: {label: "Familientrends", terms: [familie, eltern, kinder, ehe, scheidung, kita]}
+      verbraucherverhalten: {label: "Verbraucherverhalten", terms: [verbraucher, kunden, kaufverhalten, umfrage, trend]}
+      soziale_entwicklungen: {label: "Soziale Entwicklungen", terms: [gesellschaft, generation, jugend, einsamkeit, religion, kirche]}
+      menschen_in_zahlen: {label: "Menschen in Zahlen", terms: [prozent, jeder, millionen menschen, mehrheit]}
+      # added for Eilblick's core news (not in the brief's list, no category of its own): crime, courts, police
+      sicherheit_justiz: {label: "Sicherheit und Justiz", terms: [polizei, ermittl, festgenommen, festnahme, haftbefehl, staatsanwalt, anklage, prozess, gericht, urteil, verurteilt, mord, razzia, kriminalität, bundesanwaltschaft, einsatzkräfte]}
+      ungluecke: {label: "Unglücke", terms: [unglück, explosion, einsturz, eingestürzt, brand, feuerwehr, rettungskräfte, tote]}
+
+  ARBEIT:
+    label: "Arbeit"
+    strong: [arbeitsmarkt, arbeitslos, arbeitslosenquote, erwerbstätig, fachkräftemangel, fachkräfte, mindestlohn, tarif,
+             tarifverhandlung, warnstreik, streik, gewerkschaft, =verdi, =ig metall, bundesagentur für arbeit, kurzarbeit,
+             stellenabbau, jobabbau, homeoffice, viertagewoche]
+    terms: [arbeit, job, beschäftigt, gehalt, löhne, lohn, einkommen, beruf, ausbildung, azubi, arbeitgeber, arbeitnehmer,
+            kündigung, entlassung, personal, arbeitszeit, überstunden, krankenstand, rente mit, renteneintritt]
+    subcategories:
+      beschaeftigung: {label: "Beschäftigungsstatistik", terms: [erwerbstätig, beschäftigt, bundesagentur]}
+      arbeitslosigkeit: {label: "Arbeitslosigkeit", terms: [arbeitslos, arbeitslosenquote, kurzarbeit]}
+      gehaelter: {label: "Gehälter", terms: [gehalt, lohn, löhne, mindestlohn, einkommen, tarif]}
+      fachkraeftemangel: {label: "Fachkräftemangel", terms: [fachkräftemangel, fachkräfte, personalmangel, unbesetzt]}
+      arbeitsbedingungen: {label: "Arbeitsbedingungen", terms: [arbeitszeit, homeoffice, viertagewoche, überstunden, krankenstand, streik, warnstreik]}
+      jobmarkt: {label: "Entwicklungen am Arbeitsmarkt", terms: [arbeitsmarkt, stellenabbau, jobabbau, entlassung, neue stellen]}
+      zukunftsberufe: {label: "Berufe der Zukunft", terms: [beruf, ausbildung, zukunftsberuf, umschulung]}
+      arbeitsrecht: {label: "Arbeitsrecht", terms: [arbeitsrecht, kündigungsschutz, arbeitszeitgesetz, mindestlohn]}
+
+  BILDUNG:
+    label: "Bildung"
+    strong: [schule, schüler, lehrer, universität, hochschule, studierende, studium, =pisa, bildungssystem, abitur, kita,
+             lehrkräfte, lehrermangel, bafög, berufsausbildung]
+    terms: [bildung, unterricht, klasse, zeugnis, =uni, campus, studiengang, forschung, weiterbildung, qualifikation,
+            lernen, digitalpakt, kultusminister]
+    subcategories:
+      universitaeten: {label: "Universitäten", terms: [universität, =uni, campus, exzellenz]}
+      bildungssysteme: {label: "Bildungssysteme", terms: [bildungssystem, kultusminister, digitalpakt, schulpflicht]}
+      schulstatistik: {label: "Schulstatistik", terms: [schüler, lehrer, lehrermangel, lehrkräfte, schulabbrecher]}
+      hochschulbildung: {label: "Hochschulbildung", terms: [hochschule, studium, studierende, bafög, studiengang]}
+      bildungsvergleiche: {label: "Internationale Bildungsvergleiche", terms: [=pisa, ranking, vergleich, oecd]}
+      qualifikationen: {label: "Berufliche Qualifikationen", terms: [ausbildung, qualifikation, weiterbildung, meister]}
+      lerntrends: {label: "Lerntrends", terms: [lernen, nachhilfe, lernmethode]}
+      bildungstechnologie: {label: "Bildungstechnologie", terms: [tablet, digitalpakt, lernplattform, =ki im unterricht]}
+
+  GESUNDHEIT:
+    label: "Gesundheit"
+    strong: [krankenhaus, klinik, krankenkasse, gesundheitssystem, gesundheitsminister, ärzte, arzt, pflege, patient,
+             medikament, impf, virus, pandemie, epidemie, grippewelle, krebs, organspende, =who, robert koch, =rki, masern]
+    terms: [gesundheit, krankheit, erkrankt, infektion, therapie, behandlung, apotheke, ernährung, übergewicht,
+            diabetes, demenz, herzinfarkt, herzkrank, psychisch, krankenversicherung, beitrag, notaufnahme, rettungsdienst, lauterbach, warken]
+    subcategories:
+      gesundheitssysteme: {label: "Gesundheitssysteme", terms: [gesundheitssystem, krankenkasse, krankenversicherung, beitrag]}
+      medizinische_forschung: {label: "Medizinische Forschung", terms: [studie, therapie, impfstoff, medikament, forscher]}
+      gesundheitsausgaben: {label: "Gesundheitsausgaben", terms: [kosten, ausgaben, beitrag, defizit]}
+      gesundheitsstatistik: {label: "Statistik zur öffentlichen Gesundheit", terms: [fälle, infektion, todesfälle, rki, lebenserwartung]}
+      medizintechnik: {label: "Medizintechnik", terms: [medizintechnik, gerät, implantat, roboter-op]}
+      ernaehrungsforschung: {label: "Ernährungsforschung", terms: [ernährung, zucker, übergewicht, lebensmittel]}
+      gesundheitsentwicklungen: {label: "Entwicklungen im Gesundheitswesen", terms: [reform, apotheke, pflege, arzt]}
+      krankenhaeuser: {label: "Krankenhaussysteme", terms: [krankenhaus, klinik, notaufnahme, krankenhausreform]}
+
+  REISEN:
+    label: "Reisen"
+    strong: [tourismus, tourist, urlaub, reiseziel, reisewarnung, übernachtung, hotel, kreuzfahrt, pauschalreise,
+             reisende, ferien, reisebüro, buchungen]
+    terms: [reise, urlauber, strand, insel, skigebiet, wintersport, sommerferien, osterferien, flugpreis, ferienflieger,
+            =tui, airbnb, sehenswürdigkeit, einreise, visum, reisepass]
+    subcategories:
+      tourismusstatistik: {label: "Tourismusstatistik", terms: [übernachtung, gäste, besucher, tourismus]}
+      reiseziele: {label: "Internationale Reiseziele", terms: [reiseziel, insel, strand, stadt]}
+      reisetrends: {label: "Reisetrends", terms: [trend, buchungen, beliebt]}
+      flugreisen: {label: "Flugtourismus", terms: [flugpreis, ferienflieger, flug, airline]}
+      reiseausgaben: {label: "Reiseausgaben", terms: [kosten, preise, teurer, ausgaben]}
+      tourismusbranche: {label: "Tourismusbranche", terms: [hotel, =tui, reisebüro, kreuzfahrt, gastgewerbe]}
+      interessante_orte: {label: "Interessante Reiseziele", terms: [sehenswürdigkeit, geheimtipp, welterbe]}
+      reiseentwicklungen: {label: "Internationale Reiseentwicklungen", terms: [einreise, visum, reisewarnung, grenze]}
+
+  GEOGRAFIE:
+    label: "Geografie"
+    strong: [höchster berg, längster fluss, größte insel, hauptstadt, kontinent, landesfläche, geografi, vermessung,
+             unesco-welterbe, naturwunder]
+    terms: [=berg, =berge, fluss, insel, wüste, gebirge, alpen, landschaft, küste, grenzverlauf, landesfläche, quadratkilometer,
+            bevölkerungsreich, =erde, länder der welt, land der welt, kontinent]
+    subcategories:
+      laender: {label: "Länder", terms: [=staat, =staaten, =länder, ländervergleich]}
+      hauptstaedte: {label: "Hauptstädte", terms: [hauptstadt]}
+      bevoelkerungsvergleiche: {label: "Bevölkerungsvergleiche", terms: [einwohner, bevölkerung, bevölkerungsreich]}
+      geografische_rekorde: {label: "Geografische Rekorde", terms: [höchst, längst, größt, tiefst]}
+      naturdenkmaeler: {label: "Naturdenkmäler", terms: [naturwunder, welterbe, wasserfall, schlucht]}
+      inseln: {label: "Inseln", terms: [insel]}
+      berge: {label: "Berge", terms: [=berg, =berge, gebirge, alpen, zugspitze, matterhorn]}
+      fluesse: {label: "Flüsse", terms: [fluss, rhein, donau, elbe, pegel]}
+      geografische_entdeckungen: {label: "Geografische Entdeckungen", terms: [entdeckt, vermessung, neue insel]}
+
+  AUTOMOBIL:
+    label: "Automobil"
+    strong: [autoindustrie, autobauer, autohersteller, elektroauto, e-auto, verbrenner, neuzulassung, autonomes fahren,
+             selbstfahrend, robotaxi, kraftfahrt-bundesamt, =kba, ladesäule, autokonzern]
+    terms: [=auto, fahrzeug, =pkw, =autos, autofahrer, volkswagen, =vw, =bmw, mercedes, porsche, audi, opel, tesla, =byd, stellantis, toyota,
+            elektromobilität, batterie, akku, zulassung, rückruf, autofahrer, tankstelle, spritpreis, benzin, diesel,
+            mobilität, führerschein, =tanken]
+    subcategories:
+      hersteller: {label: "Autohersteller", terms: [volkswagen, =vw, =bmw, mercedes, porsche, audi, opel, tesla, =byd, stellantis, toyota, autobauer]}
+      elektroautos: {label: "Elektroautos", terms: [elektroauto, e-auto, ladesäule, batterie, akku, elektromobilität]}
+      autotechnologie: {label: "Fahrzeugtechnik", terms: [technik, software, assistenz, motor]}
+      verkaufszahlen: {label: "Fahrzeugverkäufe", terms: [neuzulassung, absatz, verkauf, zulassung, =kba]}
+      branchenstatistik: {label: "Statistik der Autoindustrie", terms: [produktion, autoindustrie, beschäftigte]}
+      autonomes_fahren: {label: "Autonomes Fahren", terms: [autonomes fahren, selbstfahrend, robotaxi, fahrerlos]}
+      zukunft_mobilitaet: {label: "Mobilität der Zukunft", terms: [zukunft, wasserstoff, verbrenner-aus]}
+      autobusiness: {label: "Autogeschäft", terms: [=gewinn, umsatz, stellenabbau, werk, zölle]}
+
+  MOBILITÄT:
+    label: "Mobilität"
+    strong: [deutsche bahn, =db, bahnstreik, zugausfall, fernverkehr, nahverkehr, deutschlandticket, flughafen, airline,
+             fluggesellschaft, luftfahrt, reederei, containerschiff, hafen, schifffahrt, logistik, lieferkette, =öpnv,
+             schienennetz, verspätung]
+    terms: [bahn, =zug, =züge, =ice, s-bahn, u-bahn, =bus, =busse, flug, flugzeug, lufthansa, ryanair, condor, schiff, fähre,
+            spedition, paket, =lkw, verkehr, autobahn, brücke, maut, pendler, ticket, gesperrt, sperrung, =stau, =sbb, =öbb, rhein-schifffahrt]
+    subcategories:
+      luftfahrt: {label: "Luftfahrt", terms: [flug, flugzeug, airline, fluggesellschaft, luftfahrt, lufthansa, ryanair, condor]}
+      schifffahrt: {label: "Schifffahrt", terms: [schiff, reederei, containerschiff, schifffahrt, fähre]}
+      bahn: {label: "Bahn", terms: [bahn, =zug, =züge, =ice, =db, =sbb, =öbb, schienennetz, zugausfall, verspätung]}
+      oepnv: {label: "Öffentlicher Verkehr", terms: [nahverkehr, =öpnv, deutschlandticket, s-bahn, u-bahn, =bus, =busse]}
+      logistik: {label: "Globale Logistik", terms: [logistik, lieferkette, spedition, paket, =lkw]}
+      haefen: {label: "Häfen", terms: [hafen]}
+      flughaefen: {label: "Flughäfen", terms: [flughafen]}
+      verkehrsinfrastruktur: {label: "Verkehrsinfrastruktur", terms: [autobahn, brücke, sanierung, maut]}
+      verkehrsstatistik: {label: "Verkehrsstatistik", terms: [passagiere, fahrgäste, pünktlichkeit, statistik]}
+
+  SPORT:
+    label: "Sport"
+    strong: [fußball, bundesliga, champions league, nationalmannschaft, weltmeisterschaft, europameisterschaft, =wm, =em,
+             olympia, olympische, formel 1, =f1, grand prix, tennis, wimbledon, basketball, =nba, cricket, handball,
+             biathlon, skispringen, weltcup, =dfb, =fifa, =uefa, trainer, torjäger]
+    terms: [sport, spiel, =tor, =tore, sieg, niederlage, meister, meisterschaft, titel, finale, turnier, verein, =fc, fc bayern, bvb, kader, transfer, athlet, sportler, medaille, rekord, verstappen, rennen, ski, eishockey,
+            leichtathletik, boxen]
+    subcategories:
+      fussball: {label: "Fußball", terms: [fußball, bundesliga, champions league, =dfb, =fifa, =uefa, =fc, fc bayern, bvb, =tor, =tore]}
+      cricket: {label: "Cricket", terms: [cricket]}
+      basketball: {label: "Basketball", terms: [basketball, =nba]}
+      tennis: {label: "Tennis", terms: [tennis, wimbledon, australian open, =us open, french open]}
+      formel1: {label: "Formel 1", terms: [formel 1, =f1, grand prix, verstappen]}
+      olympische_sportarten: {label: "Olympische Sportarten", terms: [olympia, olympische, biathlon, skispringen, leichtathletik, ski, eishockey, handball]}
+      sportbusiness: {label: "Sportbusiness", terms: [transfer, ablöse, gehalt, sponsor, tv-rechte, milliarden]}
+      turniere: {label: "Internationale Turniere", terms: [weltmeisterschaft, europameisterschaft, =wm, =em, turnier, weltcup]}
+      leistungen: {label: "Sportliche Leistungen", terms: [sieg, titel, medaille, meister, triumph]}
+      sportrekorde: {label: "Sportrekorde", terms: [rekord, weltrekord, bestmarke]}
+
+  UNTERHALTUNG:
+    label: "Unterhaltung"
+    strong: [kinofilm, kino, film, serie, netflix, streaming, streamingdienst, musiker, sänger, sängerin, album, konzert,
+             tournee, oscar, grammy, eurovision, =esc, schauspieler, schauspielerin, fernsehen, =tv-sender, moderator]
+    terms: [musik, =song, =songs, charts, band, regisseur, premiere, festival, kultur, theater, show, spotify, disney, amazon prime,
+            quote, =star, =stars, auszeichnung, berlinale, =buch, roman, ausstellung, museum]
+    subcategories:
+      filme: {label: "Filme", terms: [film, kino, kinofilm, regisseur, oscar, berlinale]}
+      musik: {label: "Musik", terms: [musik, song, album, konzert, tournee, charts, grammy, eurovision, =esc]}
+      streaming: {label: "Streaming-Plattformen", terms: [netflix, streaming, spotify, disney, amazon prime]}
+      prominente: {label: "Prominente", terms: [=star, =stars, schauspieler, sänger, moderator]}
+      filmindustrie: {label: "Filmindustrie", terms: [studio, produktion, einspiel, kinokasse]}
+      unterhaltungskonzerne: {label: "Unterhaltungsunternehmen", terms: [disney, netflix, warner, sender]}
+      kultur: {label: "Kulturelle Entwicklungen", terms: [kultur, theater, ausstellung, museum, buch, festival]}
+      fernsehen: {label: "Fernsehen", terms: [fernsehen, sender, quote, show, moderator]}
+
+  GESCHICHTE:
+    label: "Geschichte"
+    strong: [historiker, jahrestag, jubiläum, vor 100 jahren, vor 50 jahren, mittelalter, antike, römer,
+             weltkrieg, zweiter weltkrieg, erster weltkrieg, mauerfall, ddr, kaiserreich, pharao, pyramide, zeitzeuge,
+             gedenken, gedenktag]
+    terms: [historisch, geschichte, damals, jahrhundert, epoche, archiv, denkmal, gedenk, erinnerung, ära, dynastie, kaiser, könig,
+            revolution, gründung, gegründet]
+    subcategories:
+      historische_ereignisse: {label: "Historische Ereignisse", terms: [jahrestag, jubiläum, mauerfall, revolution, gedenktag]}
+      antike_zivilisationen: {label: "Antike Zivilisationen", terms: [antike, römer, pharao, pyramide, maya, griechen]}
+      weltgeschichte: {label: "Weltgeschichte", terms: [weltkrieg, epoche, jahrhundert, kolonial]}
+      persoenlichkeiten: {label: "Historische Persönlichkeiten", terms: [kaiser, könig, kanzler a. d., gestorben, zeitzeuge]}
+      archaeologische_funde: {label: "Archäologische Entdeckungen", terms: [archäolog, ausgrabung, fund, grab]}
+      historische_statistik: {label: "Historische Statistik", terms: [damals, vor 100 jahren, vor 50 jahren, seit 1950]}
+      historische_vergleiche: {label: "Historische Vergleiche", terms: [vergleich, damals, heute, seit]}
+
+  INFRASTRUKTUR:
+    label: "Infrastruktur"
+    strong: [megaprojekt, großprojekt, wolkenkratzer, hochhaus, brückensanierung, marode brücke, baustelle, bauprojekt,
+             stuttgart 21, tunnel, smart city, stadtentwicklung, sanierungsstau, infrastruktur, stromnetz, netzausbau,
+             stromtrasse, glasfaserausbau]
+    terms: [=bau, bauarbeiten, brücke, sanierung, ausbau, neubau, hafen, flughafen, schiene, schienennetz, autobahn, kraftwerk, staudamm,
+            kanal, wasserstoffnetz, investitionen, sondervermögen, stadt, quartier]
+    subcategories:
+      megaprojekte: {label: "Megaprojekte", terms: [megaprojekt, großprojekt, stuttgart 21, staudamm, kanal]}
+      wolkenkratzer: {label: "Wolkenkratzer", terms: [wolkenkratzer, hochhaus, turm]}
+      bruecken: {label: "Brücken", terms: [brücke, brückensanierung]}
+      flughaefen: {label: "Flughäfen", terms: [flughafen, terminal, start- und landebahn]}
+      haefen: {label: "Häfen", terms: [hafen, terminal, kai]}
+      schieneninfrastruktur: {label: "Schieneninfrastruktur", terms: [schiene, schienennetz, bahnstrecke, generalsanierung]}
+      stadtentwicklung: {label: "Stadtentwicklung", terms: [stadtentwicklung, quartier, innenstadt]}
+      bauprojekte: {label: "Große Bauprojekte", terms: [baustelle, bauprojekt, neubau, sanierung]}
+      smart_cities: {label: "Smart Cities", terms: [smart city, vernetzt, digitale stadt]}
+
+  IMMOBILIEN:
+    label: "Immobilien"
+    strong: [immobilie, immobilienpreis, wohnungsmarkt, mietpreis, mieten, mieter, vermieter, mietpreisbremse, wohnungsbau,
+             baugenehmigung, wohnungsnot, eigenheim, baufinanzierung, bauzinsen, gewerbeimmobilie, grundsteuer]
+    terms: [wohnung, wohnen, =haus, häuser, kaufpreis, quadratmeter, neubau, bauträger, makler, wohnraum, sozialwohnung,
+            nebenkosten, heizkosten, bauen, bauministerin, büro, leerstand]
+    subcategories:
+      wohnungsmarkt: {label: "Wohnungsmärkte", terms: [wohnungsmarkt, wohnungsnot, wohnraum, leerstand]}
+      immobilienpreise: {label: "Immobilienpreise", terms: [immobilienpreis, kaufpreis, quadratmeter, eigenheim]}
+      mietmarkt: {label: "Mietmärkte", terms: [miete, mieter, vermieter, mietpreisbremse, mietpreis]}
+      bezahlbarkeit: {label: "Bezahlbares Wohnen", terms: [bezahlbar, sozialwohnung, wohngeld, nebenkosten]}
+      gewerbeimmobilien: {label: "Gewerbeimmobilien", terms: [gewerbeimmobilie, büro, einzelhandelsfläche]}
+      immobilieninvestments: {label: "Immobilieninvestments", terms: [investor, rendite, fonds, immobilienkonzern, vonovia]}
+      baumarkt: {label: "Baumärkte", terms: [wohnungsbau, baugenehmigung, bauzinsen, baukosten, bauträger]}
+
+  WISSEN:
+    label: "Wissen"
+    strong: [weltrekord, guinness, kurios, erstaunlich, wussten sie, rekordhalter, im vergleich, so viel wie]
+    terms: [rekord, fakt, vergleich, statistik, durchschnitt, jeder dritte, jeder zweite, physik im alltag, phänomen]
+    subcategories:
+      ueberraschende_statistik: {label: "Überraschende Statistiken", terms: [statistik, jeder dritte, jeder zweite, durchschnitt]}
+      weltrekorde: {label: "Weltrekorde", terms: [weltrekord, guinness, rekordhalter]}
+      menschliche_leistungen: {label: "Menschliche Leistungen", terms: [geschafft, leistung, erstmals]}
+      interessante_entdeckungen: {label: "Interessante Entdeckungen", terms: [entdeckt, überraschend]}
+      kuriose_fakten: {label: "Ungewöhnliche Fakten", terms: [kurios, ungewöhnlich, erstaunlich]}
+      globale_vergleiche: {label: "Globale Vergleiche", terms: [im vergleich, weltweit, länder]}
+      alltagswissenschaft: {label: "Wissenschaft im Alltag", terms: [physik im alltag, phänomen]}
+      bildungsfakten: {label: "Wissenswertes", terms: [wussten sie, fakt]}
+
+# ------------------------------------------------------------------------------------------
+# Frames: what a story is ABOUT, independent of the industry it happens in. They decide the
+# primary category when the subject is clear ("Tesla's quarterly revenue" is a company story
+# that happens in the car industry → UNTERNEHMEN primary, AUTOMOBIL secondary).
+# need: every group must hit at least once.  boost: points added to `primary`.
+# ------------------------------------------------------------------------------------------
+frames:
+  - id: company_results
+    need: [[umsatz, quartal, bilanz, =gewinn, =gewinne, verlust, gewinnwarnung, jahreszahlen, auslieferung, rekordumsatz],
+           [konzern, unternehmen, hersteller, =ag, firma, tesla, apple, microsoft, nvidia, amazon, siemens, volkswagen,
+            =vw, =bmw, mercedes, porsche, =sap, lufthansa, bosch, basf, =bayer, telekom, =meta, google, alphabet, aldi]]
+    primary: UNTERNEHMEN
+    content_type: BUSINESS_STATISTICS
+    boost: 6
+  - id: takeover
+    need: [[<übernahme, übernimmt, =fusion, kauft, börsengang, =ipo, finanzierungsrunde],
+           [konzern, unternehmen, firma, =ag, =se, aktionär, investor, =bank, banken, milliarden, kaufpreis, angebot]]
+    primary: UNTERNEHMEN
+    content_type: CORPORATE_DEVELOPMENT
+    boost: 4
+  - id: macro_statistic
+    need: [[inflation, teuerung, verbraucherpreis, bruttoinlandsprodukt, =bip, wirtschaftsleistung, konjunktur, rezession,
+            leitzins, staatsverschuldung, wachstum]]
+    primary: WIRTSCHAFT
+    content_type: ECONOMIC_STATISTICS
+    boost: 5
+  - id: labour_statistic
+    need: [[arbeitslos, arbeitslosenquote, erwerbstätig, beschäftigung, mindestlohn, fachkräftemangel]]
+    primary: ARBEIT
+    content_type: LABOUR_STATISTICS
+    boost: 4
+  - id: population_statistic
+    need: [[bevölkerung, weltbevölkerung, einwohnerzahl, geburtenrate, lebenserwartung, zensus, demografi]]
+    primary: GESELLSCHAFT
+    content_type: POPULATION_STATISTICS
+    boost: 5
+  - id: research_finding
+    need: [[forscher, wissenschaftler, studie, fachjournal, =nature, =science, institut, universität, archäolog, astronom],
+           [entdeckt, entdeckung, nachgewiesen, zeigt, fanden, gefunden, belegt, ergebnis, erstmals, beobachtet]]
+    primary: WISSENSCHAFT
+    content_type: SCIENTIFIC_DISCOVERY
+    boost: 3
+  - id: tech_breakthrough
+    need: [["künstliche intell", =ki, =ai, sprachmodell, chatbot, robot, quantencomputer, chip],
+           [durchbruch, neu, entwickelt, vorgestellt, erstmals, kann jetzt, leistung, modell]]
+    primary: TECHNOLOGIE
+    content_type: TECHNOLOGY_DISCOVERY
+    boost: 4
+  - id: law_or_vote
+    need: [[bundestag, bundesrat, kabinett, landtag, nationalrat, parlament, regierung, koalition],
+           [beschließt, beschlossen, gesetz, abstimmung, verabschiedet, reform, einigung, streit, plant]]
+    primary: POLITIK
+    content_type: POLITICAL_DECISION
+    boost: 4
+  - id: war_diplomacy
+    need: [[krieg, angriff, waffenruhe, gipfel, verhandlung, sanktion, rakete, drohne, militär, friedensplan]]
+    primary: WELT
+    content_type: INTERNATIONAL_DEVELOPMENT
+    boost: 3
+  - id: disaster
+    need: [[unwetter, hochwasser, überschwemmung, waldbrand, erdbeben, sturm, orkan, lawine, tsunami, vulkan, dürre]]
+    primary: UMWELT
+    content_type: ENVIRONMENT_EVENT
+    boost: 6
+  - id: crime_justice
+    need: [[festgenommen, festnahme, haftbefehl, anklage, angeklagt, verurteilt, urteil, prozess, mordverdacht, mord,
+            ermittl, razzia, staatsanwalt, bundesanwaltschaft, polizei]]
+    primary: GESELLSCHAFT
+    content_type: CRIME_AND_JUSTICE
+    boost: 3
+  - id: accident
+    need: [[unglück, explosion, einsturz, eingestürzt, busunglück, zugunglück, absturz, abgestürzt, stürzt, verunglückt]]
+    primary: GESELLSCHAFT
+    content_type: ACCIDENT
+    boost: 3
+  - id: consumer_prices
+    need: [[preis, teuer, teurer, kosten, preissprung, preisanstieg], [tankstelle, sprit, benzin, diesel, strompreis, gaspreis,
+            lebensmittel, heizkosten, energiepreis]]
+    primary: WIRTSCHAFT
+    content_type: ECONOMIC_STATISTICS
+    boost: 7
+  - id: sport_result
+    need: [[sieg, niederlage, gewinnt, verliert, finale, titel, meister, medaille, tor, transfer, trainer]]
+    primary: SPORT
+    content_type: SPORTS_RESULT
+    boost: 2
+  - id: anniversary
+    need: [[jahrestag, jubiläum, "vor 100 jahren", "vor 50 jahren", "vor 80 jahren", gedenken]]
+    primary: GESCHICHTE
+    content_type: HISTORICAL_DATA
+    boost: 4
+  - id: record
+    need: [[weltrekord, guinness, rekordhalter]]
+    primary: WISSEN
+    content_type: RECORD
+    boost: 4
+
+# Pairs that often belong together: used to pick the secondary category when its own score is close.
+related:
+  UNTERNEHMEN: [AUTOMOBIL, TECHNOLOGIE, FINANZEN, MOBILITÄT, WIRTSCHAFT]
+  WIRTSCHAFT: [FINANZEN, POLITIK, ARBEIT, UNTERNEHMEN]
+  TECHNOLOGIE: [WISSENSCHAFT, UNTERNEHMEN]
+  GESELLSCHAFT: [GEOGRAFIE, ARBEIT, POLITIK]
+  POLITIK: [WIRTSCHAFT, GESELLSCHAFT, WELT]
+  WELT: [POLITIK, WIRTSCHAFT]
+  WISSENSCHAFT: [TECHNOLOGIE, GESUNDHEIT, UMWELT]
+  AUTOMOBIL: [UNTERNEHMEN, MOBILITÄT, TECHNOLOGIE]
+  MOBILITÄT: [INFRASTRUKTUR, UNTERNEHMEN]
+  IMMOBILIEN: [WIRTSCHAFT, FINANZEN, GESELLSCHAFT]
+
+# Content types (what kind of information the post carries)
+content_types: [BREAKING_NEWS, POLITICAL_DECISION, INTERNATIONAL_DEVELOPMENT, ECONOMIC_STATISTICS, BUSINESS_STATISTICS,
+                CORPORATE_DEVELOPMENT, FINANCIAL_MARKETS, LABOUR_STATISTICS, POPULATION_STATISTICS, SOCIAL_TREND,
+                TECHNOLOGY_DISCOVERY, SCIENTIFIC_DISCOVERY, HEALTH_DEVELOPMENT, ENVIRONMENT_EVENT, COUNTRY_COMPARISON,
+                HISTORICAL_DATA, RECORD, SPORTS_RESULT, CULTURE_NEWS, INDUSTRY_UPDATE, EXPLAINER, CRIME_AND_JUSTICE,
+                ACCIDENT, GENERAL_NEWS]
+
+# Legacy categories (plans before 31 Dec 2026 used `pillar` with four values; the default label in code is NACHRICHTEN).
+# They are all still valid – nothing is renamed or deleted.
+legacy_map:
+  POLITIK: POLITIK
+  WIRTSCHAFT: WIRTSCHAFT
+  WELT: WELT
+  TECHNOLOGIE: TECHNOLOGIE
+  NACHRICHTEN: null        # unknown → the classifier decides from the headline
+
+# ------------------------------------------------------------------------------------------
+# Editorial formats. They use the EXISTING FOKUS Short (hook · beats with `big` · optional
+# chart/map · loop line). `requires` is checked by validate-plan.
+# ------------------------------------------------------------------------------------------
+formats:
+  STATISTIK_DES_TAGES:
+    label: "Statistik des Tages"
+    use: "Eine wichtige, geprüfte Zahl steht im Mittelpunkt (Destatis, Eurostat, Bundesbank …)."
+    structure: "Dominante Zahl (hook_screen / big von Beat 1) · kurze Schlagzeile · Erklärung · passendes Foto · Datum · Quelle"
+    requires: [number_first, statistic_source]
+    content_types: [ECONOMIC_STATISTICS, LABOUR_STATISTICS, POPULATION_STATISTICS, BUSINESS_STATISTICS, SOCIAL_TREND]
+  WELT_IM_UEBERBLICK:
+    label: "Welt im Überblick"
+    use: "Wichtige internationale Entwicklung."
+    structure: "Schlagzeile · passendes Bild · kurze Erklärung · Warum das wichtig ist (für DACH) · Quelle"
+    requires: [why_it_matters]
+    content_types: [INTERNATIONAL_DEVELOPMENT, POLITICAL_DECISION, BREAKING_NEWS]
+  UNTERNEHMEN_IM_FOKUS:
+    label: "Unternehmen im Fokus"
+    use: "Ein Unternehmen und seine wichtigste Entwicklung."
+    structure: "Firmenname · Entwicklung · wichtige Geschäftszahlen · Branchenkontext · Bild"
+    requires: [company_entity, number]
+    content_types: [BUSINESS_STATISTICS, CORPORATE_DEVELOPMENT, INDUSTRY_UPDATE]
+  ZAHLEN_UND_FAKTEN:
+    label: "Zahlen und Fakten"
+    use: "Interessante, geprüfte Zahlen über Länder, Menschen, Unternehmen, Technik, Gesellschaft."
+    structure: "Mindestens zwei Zahlen als big · jede mit Quelle"
+    requires: [two_numbers, statistic_source]
+    content_types: [ECONOMIC_STATISTICS, POPULATION_STATISTICS, SOCIAL_TREND, BUSINESS_STATISTICS, EXPLAINER]
+  LAENDERVERGLEICH:
+    label: "Ländervergleich"
+    use: "Länder mit vergleichbaren, geprüften Daten vergleichen (BIP, Bevölkerung, Löhne, Energie, Bildung, Tourismus …)."
+    structure: "chart bar mit ≥ 2 Ländern, gleiche Einheit, gleicher Zeitraum, gleiche Quelle"
+    requires: [country_chart, statistic_source]
+    content_types: [COUNTRY_COMPARISON]
+  TECHNOLOGIE_UPDATE:
+    label: "Technologie-Update"
+    use: "Neue technische Entwicklung verständlich erklärt."
+    structure: "Was ist neu · was kann es · was bedeutet es für Nutzer"
+    requires: []
+    content_types: [TECHNOLOGY_DISCOVERY, CORPORATE_DEVELOPMENT]
+  WISSENSCHAFT_ENTDECKT:
+    label: "Wissenschaft entdeckt"
+    use: "Forschungsergebnis oder Entdeckung."
+    structure: "Entdeckung · wer hat es gefunden (Institut) · wo veröffentlicht · Bedeutung"
+    requires: [research_source]
+    content_types: [SCIENTIFIC_DISCOVERY, HEALTH_DEVELOPMENT]
+  GESCHICHTE_IN_ZAHLEN:
+    label: "Geschichte in Zahlen"
+    use: "Historisches Ereignis mit Zahlen und Daten – nur mit aktuellem Anlass (Jahrestag, Fund, Gedenken)."
+    structure: "Jahreszahl/Zahl · damals → heute · Quelle"
+    requires: [year, number]
+    content_types: [HISTORICAL_DATA]
+  WELTREKORDE:
+    label: "Weltrekorde"
+    use: "Geprüfter Rekord oder eine Leistung."
+    structure: "Rekordzahl · wer/was · Vergleich · Quelle"
+    requires: [number, statistic_source]
+    content_types: [RECORD, SPORTS_RESULT]
+  WIRTSCHAFT_KURZ_ERKLAERT:
+    label: "Wirtschaft kurz erklärt"
+    use: "Komplizierte Wirtschaftsentwicklung in verständlichem Deutsch."
+    structure: "Was passiert · warum · was heißt das für Ihr Geld"
+    requires: [why_it_matters]
+    content_types: [ECONOMIC_STATISTICS, FINANCIAL_MARKETS, EXPLAINER]
+  GESELLSCHAFT_IM_WANDEL:
+    label: "Gesellschaft im Wandel"
+    use: "Soziale, demografische und Arbeitsmarkt-Trends."
+    structure: "Trendzahl · früher → heute · Folgen"
+    requires: [number]
+    content_types: [SOCIAL_TREND, POPULATION_STATISTICS, LABOUR_STATISTICS]
+  BRANCHEN_UPDATE:
+    label: "Branchen-Update"
+    use: "Entwicklung einer Branche (Auto, Luftfahrt, Schifffahrt, Energie, Bau, Banken, Technik, Tourismus)."
+    structure: "Branche · Entwicklung · Zahl · Folgen für Beschäftigte/Kunden"
+    requires: [number]
+    content_types: [INDUSTRY_UPDATE, BUSINESS_STATISTICS]
+  NACHRICHT:
+    label: "Nachricht"
+    use: "Die klassische Eilblick-Meldung (Standard, wenn kein anderes Format besser passt)."
+    structure: "wie bisher – Hook · Beats · Loop"
+    requires: []
+    content_types: [BREAKING_NEWS, POLITICAL_DECISION, INTERNATIONAL_DEVELOPMENT, GENERAL_NEWS, SPORTS_RESULT, CULTURE_NEWS,
+                    ENVIRONMENT_EVENT, HEALTH_DEVELOPMENT, CRIME_AND_JUSTICE, ACCIDENT]
+
+# ------------------------------------------------------------------------------------------
+# Source quality. Matched against article links / outlet names / source `org` in the plan.
+# ------------------------------------------------------------------------------------------
+source_tiers:
+  official:   # tier 1 – official statistics, central banks, governments, international organisations, company reports
+    domains: [destatis.de, ec.europa.eu, eurostat, bundesbank.de, ecb.europa.eu, worldbank.org, imf.org, oecd.org, un.org,
+              who.int, bund.de, bundesregierung.de, bundestag.de, bundesrat.de, arbeitsagentur.de, rki.de, kba.de, dwd.de,
+              statistik.at, oenb.at, parlament.gv.at, bundeskanzleramt.gv.at, admin.ch, bfs.admin.ch, snb.ch, europarl.europa.eu,
+              consilium.europa.eu, nato.int, investor, ir., /investor-relations]
+    names: [Destatis, Statistisches Bundesamt, Eurostat, Bundesbank, EZB, Europäische Kommission, EU-Kommission, Weltbank,
+            IWF, IMF, OECD, Vereinte Nationen, UN, WHO, Bundesregierung, Bundesagentur für Arbeit, Robert Koch-Institut,
+            Kraftfahrt-Bundesamt, Deutscher Wetterdienst, Statistik Austria, Bundesamt für Statistik, Schweizerische Nationalbank,
+            Geschäftsbericht, Quartalsbericht, Unternehmensangaben, Pressemitteilung des Unternehmens]
+  academic:   # tier 2 – peer-reviewed research and research institutes
+    domains: [nature.com, science.org, cell.com, thelancet.com, nejm.org, pnas.org, mpg.de, fraunhofer.de, helmholtz.de,
+              dlr.de, esa.int, nasa.gov, arxiv.org, ifo.de, diw.de, iwkoeln.de, zew.de, iab.de, uni-, tu-, ethz.ch, epfl.ch]
+    names: [Max-Planck, Fraunhofer, Helmholtz, Nature, Science, Lancet, ESA, NASA, DLR, ifo, DIW, ZEW, IW, IAB, ETH]
+  media:      # tier 3 – reputable media (all feeds in config/sources.yaml count as tier 3)
+    domains: [tagesschau.de, zdf.de, zdfheute.de, dw.com, deutschlandfunk.de, spiegel.de, zeit.de, faz.net, sueddeutsche.de,
+              welt.de, n-tv.de, handelsblatt.com, wiwo.de, heise.de, golem.de, orf.at, derstandard.at, srf.ch, nzz.ch,
+              reuters.com, apnews.com, bbc.com, ft.com, sportschau.de, kicker.de, spektrum.de, tagesspiegel.de, dpa]
+  unverified: # never a source on its own
+    domains: [x.com, twitter.com, tiktok.com, facebook.com, instagram.com, t.me, telegram, youtube.com, reddit.com]
+    phrases: [in sozialen netzwerken, auf x, auf tiktok, auf telegram, gerücht, angeblich, unbestätigt, soll laut,
+              kursiert, viral]
+
+# ------------------------------------------------------------------------------------------
+# Editorial selection (0–100). It refines the existing popularity score; it does NOT replace it
+# (owner rule: popularity decides). editorial_weight = how strongly it moves the ranking.
+# ------------------------------------------------------------------------------------------
+selection:
+  weights:   # sum = 100
+    public_interest: 16
+    importance: 12
+    relevance: 12
+    originality: 10
+    statistical_value: 8
+    educational_value: 7
+    timeliness: 10
+    source_reliability: 10
+    audience_relevance: 9
+    visual_potential: 6
+  editorial_weight: 0.05        # score += 0.05 × (editorial − 50)  → at most ±2.5 points
+  low_value_penalty: 2.0        # gossip / unverified social claim / sensational without numbers
+  low_value:
+    gossip: [promi, liebes-aus, trennung, beziehungs, hochzeit von, nackt, dschungel, reality, influencer streit, botox]
+    sensational: [unfassbar, schock-video, irre, wahnsinn, krass, ausraster, eskaliert völlig]
+
+# ------------------------------------------------------------------------------------------
+# Diversity (category balance). Soft: it lowers the score of a category that already dominated
+# the last days, never forces a weak story. Breaking news (≥ breaking_outlets outlets) is exempt.
+# ------------------------------------------------------------------------------------------
+diversity:
+  window_hours: 72
+  max_share: 0.35               # a category above 35 % of the last 72 h gets the penalty
+  penalty: 1.2                  # score points per step above max_share (max 2 steps)
+  same_subject_hours: 48        # the same company / person / country as main subject → small penalty
+  same_subject_penalty: 0.8
+  breaking_outlets: 6
+  dominant: [POLITIK, WIRTSCHAFT, WELT]   # watched most closely (owner brief: must not take every slot)

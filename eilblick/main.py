@@ -259,10 +259,18 @@ def cmd_candidates(args) -> int:
     data = {"slot": slot, "slot_time": slot_time.isoformat(), "date_text": german_date(slot_time),
             "already_published": already[-40:],
             "candidates": [story_to_dict(s, i) for i, s in enumerate(stories[:28])]}
+    try:   # editorial upgrade 31 Dec 2026: what the last days looked like (category balance for the desk)
+        from . import taxonomy
+        mix = taxonomy.recent_mix()
+        data["editorial_balance"] = {"note": taxonomy.balance_note(mix), **mix}
+    except Exception as e:
+        log(f"  (editorial balance skipped: {e})")
     (d / "candidates.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"  {len(data['candidates'])} candidates → {d.relative_to(ROOT)}/candidates.json")
     for c in data["candidates"][:12]:
-        log(f"  #{c['id']:2d} {c['score']:5.1f} [{','.join(c['regions'])}] ({len(c['outlets'])}) {c['articles'][0]['title'][:90]}")
+        ed = c.get("editorial") or {}
+        log(f"  #{c['id']:2d} {c['score']:5.1f} [{','.join(c['regions'])}] ({len(c['outlets'])}) "
+            f"{(ed.get('primary') or '–')[:12]:12s} {c['articles'][0]['title'][:80]}")
     # tidy: drop queue folders older than 3 days
     for old in sorted(QUEUE.glob("*_*")):
         if old.name[:10] < f"{(slot_time - __import__('datetime').timedelta(days=3)):%Y-%m-%d}":
@@ -331,6 +339,16 @@ def cmd_validate(args) -> int:
     cands = json.loads((d / "candidates.json").read_text(encoding="utf-8"))["candidates"]
     plan = editor.load_plan(d / "plan.json")
     errs = editor.validate(plan, len(cands))
+    try:   # editorial upgrade 31 Dec 2026: show the classification the run will store (never blocks)
+        ed = editor.ensure_editorial(json.loads(json.dumps(plan)), json.loads((d / "candidates.json").read_text(encoding="utf-8")))
+        log(f"  editorial: {ed.get('primary')} / {ed.get('secondary') or '–'} · {ed.get('subcategory') or '–'} · "
+            f"{ed.get('format')}{' (Vorschlag ' + ed['format_suggested'] + ')' if ed.get('format_suggested') else ''} · "
+            f"{ed.get('content_type')} · {(ed.get('geo') or {}).get('scope', '–')} · Quellen: {ed.get('verification')}"
+            + (f" · automatisch ergänzt: {', '.join(ed['auto_filled'])}" if ed.get("auto_filled") else ""))
+        for w in editor.editorial_warnings(plan):
+            log(f"  Hinweis: {w}")
+    except Exception as e:
+        log(f"  (editorial info skipped: {e})")
     if errs:
         log("PLAN INVALID:\n- " + "\n- ".join(errs))
         return 1
@@ -370,6 +388,11 @@ def _cmd_run(args) -> int:
     errs = editor.validate(plan, len(cdata["candidates"]))
     if errs:
         raise RuntimeError("plan invalid: " + "; ".join(errs))
+    try:   # editorial upgrade 31 Dec 2026: category/format/sources kept with the run (audit + diversity)
+        editorial = editor.ensure_editorial(plan, cdata)
+    except Exception as e:
+        log(f"  (editorial record skipped: {e})")
+        editorial = None
 
     images.reset_tmp()
     if not args.no_upload:
@@ -408,6 +431,8 @@ def _cmd_run(args) -> int:
              "stories": [{"headline": s["headline"], "region": s["region"], "pillar": s["pillar"]}
                          for s in plan["stories"]],
              "comment": {"text": plan.get("comment_question", ""), "done": not plan.get("comment_question")}}
+    if editorial:
+        entry["editorial"] = editorial
     errors, notes = [], []
     if not args.no_upload:
         from . import upload_facebook as FB
