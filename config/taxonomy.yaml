@@ -481,10 +481,11 @@ frames:
     content_type: CRIME_AND_JUSTICE
     boost: 3
   - id: accident
-    need: [[unglück, explosion, einsturz, eingestürzt, busunglück, zugunglück, absturz, abgestürzt, stürzt, verunglückt]]
+    need: [[unglück, explosion, einsturz, eingestürzt, busunglück, zugunglück, absturz, abgestürzt, stürzt, verunglückt,
+            =unfall, unfälle, massenkarambolage]]
     primary: GESELLSCHAFT
     content_type: ACCIDENT
-    boost: 3
+    boost: 9
   - id: consumer_prices
     need: [[preis, teuer, teurer, kosten, preissprung, preisanstieg], [tankstelle, sprit, benzin, diesel, strompreis, gaspreis,
             lebensmittel, heizkosten, energiepreis]]

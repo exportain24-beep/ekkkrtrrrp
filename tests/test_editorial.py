@@ -130,6 +130,13 @@ class Classification(unittest.TestCase):
             with self.subTest(t):
                 self.assertEqual(classify(t, b)["primary"], want, (t, classify(t, b)["scores"]))
 
+    def test_accidents_are_not_travel_or_industry(self):
+        for t, b in [("Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote", "Die Urlauber waren auf dem Weg zum Hotel."),
+                     ("Hagel verursacht sieben schwere Unfälle auf Autobahn", "Mindestens 20 Verletzte, die A7 ist gesperrt.")]:
+            c = classify(t, b)
+            self.assertEqual(c["primary"], "GESELLSCHAFT", (t, c["scores"]))
+            self.assertNotEqual(c["format"], "BRANCHEN_UPDATE")
+
     def test_no_guess_without_subject(self):
         c = classify("Was jetzt kommt", "Ein kurzer Text ohne klares Thema.")
         self.assertIsNone(c["primary"])

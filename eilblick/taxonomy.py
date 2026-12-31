@@ -198,9 +198,13 @@ def suggest_format(primary: str | None, ctype: str, t: str, geo: dict, official:
         return "WELTREKORDE"
     if ctype in ("ECONOMIC_STATISTICS", "FINANCIAL_MARKETS"):
         return "WIRTSCHAFT_KURZ_ERKLAERT"
+    trend = any(_hit(w, t) for w in ("steigt", "sinkt", "wächst", "schrumpft", "immer mehr", "immer weniger",
+                                         "verdoppelt", "rückgang", "anstieg", "zunahme", "höchststand", "tiefststand"))
     if ctype in ("SOCIAL_TREND", "POPULATION_STATISTICS", "LABOUR_STATISTICS"):
-        return "GESELLSCHAFT_IM_WANDEL" if nums else "NACHRICHT"
-    if ctype == "INDUSTRY_UPDATE" and nums:
+        return "GESELLSCHAFT_IM_WANDEL" if nums and trend else "NACHRICHT"
+    industry = any(_hit(w, t) for w in ("branche", "umsatz", "absatz", "produktion", "beschäftigte", "auftragseingang",
+                                        "neuzulassung", "passagiere", "buchungen", "marktanteil"))
+    if ctype == "INDUSTRY_UPDATE" and nums and industry:
         return "BRANCHEN_UPDATE"
     if primary == "WELT" and geo["scope"] == "INT":
         return "WELT_IM_UEBERBLICK"
