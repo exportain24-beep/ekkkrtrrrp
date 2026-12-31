@@ -193,3 +193,14 @@
 - Kein Hebel geändert: Inhaber-Grafik 31. Dez läuft, zweite Änderung würde Messung vermischen. Kuba-Sperre-Kandidat geschwächt (Kuba/Berlin 312 VPH); abgeschnittene Tafel wieder aufgetaucht (2. Fall nach 28.-Dez-Fix?).
 - 31.12.2026 05:41 Berlin · Growth-Brief · vidIQ 30 Credits, Rest 5.615 · 63 Abos · 121.789 Views · 144 Videos
 - 31.12.2026 13:41 Berlin · Growth-Brief · vidIQ 25 Credits, Rest 5.590 · 64 Abos · 131.904 Views · 145 Videos
+
+## 2026-12-31 (Lauf 31. Dez 23:20 Berlin · vidIQ: 6 Calls + 3 Polls, 40 Credits, Rest ≈ 5.550) – kein zusätzlicher Hebel (Inhaber-Grafik 1. Jan „Schlussfrage mit 2 Bildern“ in shots.py/render.py ist der Hebel des Tages)
+- 31. Dez (Silvester): 6 Uploads, alle FOKUS (05:15–18:30 UTC). YT (öffentlich ≈22:20 UTC): 3.346 Views, Ø 558 nach 4–17 h (30. Dez zur gleichen Zeit Ø 1.224). 30. Dez jetzt 8.639, Ø 1.440 · 29. Dez 20.068, Ø 3.345 je Slot · 28. Dez 10.404, Ø 1.734 · 27. Dez 8.480, Ø 1.413.
+- FB 31. Dez (performance.md 16:54 UTC): Trump/Putin 508 · Leverkusen 354 · Merz 212 · Tankrabatt 48 (1,4 h) → Ø 358 (3 reife); fokus-politik/-prime noch nicht gemessen. FB 30. Dez: 4.042, Ø 674 (Pistorius 2.427) · 29. Dez: 5.109, Ø 852 · 28. Dez: 3.745, Ø 624 · 27. Dez: 3.864, Ø 644.
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 31. Dez: YT Ø 558 / FB Ø 358 (jung).
+- Bestes: Merz-Neujahrsansprache jTSPO0Vd0aE YT 1.312 in 9 h (164 VPH, 18 Komm., Breakout 1,1) / FB 212. Tempo: Gefangenentausch ij_l7cgmZD0 541 in 3 h (180 VPH).
+- Schlechtestes: CIA widerspricht Trump/Kuba ZdF_LtTXYi0 YT 22 in 5 h (5,5 VPH) / FB – (noch nicht gemessen) – 5. Kuba-Video in 5 Tagen. Tankrabatt FtefepIjn-s 58 in 7 h / FB 48.
+- YT-Analytics 29. Dez: 13.590 Views / 6.110 engaged (45 %) / Ø 63 % / +9 Abos / 6 Shares (Rekordtag). Traffic 24.–31. Dez: Shorts-Feed 26.742 (79 %), Suche 6.743 (20 %).
+- vidIQ-Watch jTSPO0Vd0aE: „MERZ-APPELL“ Sek. 0, Stimme sofort, Deutsch fehlerfrei; nur 2 Merz-Fotos; bei Siegmund (AfD) weiter Merz im Bild; Tafel im Übergang kurz „REN“ → „RENTE“.
+- vidIQ-Watch ZdF_LtTXYi0: „CIA GEGEN TRUMP!“ Sek. 0, Schnitt 1–2 s, 5 Bilder inkl. Kuba-Karte, Deutsch fehlerfrei, nichts abgeschnitten → Absturz = Themen-Ermüdung, nicht Machart.
+- Kein Hebel geändert: Inhaber-Grafik 1. Jan läuft, zweite Änderung würde Messung vermischen. Themen-Sperre-Kandidat wieder gestärkt (Kuba 5. Folge 22, Leverkusen 4. Folge 382).

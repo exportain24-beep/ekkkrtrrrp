@@ -16,6 +16,7 @@
 | 2026-12-31 | Grafik (Inhaber-Auftrag 27. Dez 2026): neue Karten-Einstellung (`map`): Kamerafahrt zum genannten Ort statt des immer gleichen Porträts | eilblick/maps.py, render.py, docs/EDITOR_GUIDE.md | YT Ø + FB Ø je Upload-Tag; Haltequote Sek. 5–25 der Shorts mit Karte gegen ohne | FOKUS-Shorts 27.–30. Dez | Bewertung ab 3. Jan | läuft |
 | 2026-12-30 | Nacht-Analyse 31. Dez: kein zusätzlicher Hebel (Inhaber-Karten-Einstellung 31. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 30. Dez YT Ø 1.224 (6, 3–18 h) / FB Ø 211 (3 reife) | Bewertung 2. Jan | – |
 | 2027-01-01 | Grafik (Inhaber-Auftrag 27. Dez 2026): Schlussfrage mit zwei Bildern der Geschichte statt eines Bildes über schwarzer Fläche; unscharfe Seitenstreifen der Agentur-Videobilder abgeschnitten (Titelbild) | eilblick/shots.py, eilblick/render.py | Haltequote letzte 5 s + Wiederholungen (Ø Wiedergabedauer in %), YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts 28.–31. Dez | Bewertung ab 4. Jan | läuft |
+| 2026-12-31 | Nacht-Analyse 31. Dez 23:20: kein zusätzlicher Hebel (Inhaber-Grafik 1. Jan läuft) | – | YT Ø + FB Ø je Upload-Tag | 31. Dez YT Ø 558 (6, 4–17 h) / FB Ø 358 (3 reife) | Bewertung 2. Jan | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.
@@ -26,6 +27,8 @@
 - **Themen-Sperre 24 h auch für Land/Konflikt:** Kuba 27. Dez 1.225 → Kuba-Folge 28. Dez 38 YT (FB 229); Gegenbeispiel Putin/Finnland-Folge 967 in 3 h (großer neuer Fakt). Erst ≥ 3 Fälle sammeln.
   Stand 30. Dez: 3. Kuba-Video in 3 Tagen 1.276 → 51 → 606 YT; Folgen mit neuem Fakt tragen (Leverkusen „Vorsatz?“ 1.833). 2 Fälle Kuba, weiter sammeln.
   Stand 31. Dez: 4. Kuba-Video (Berlin rückt ab) 1.248 in 4 h (312 VPH) – Sperre eher nicht nötig, wenn neuer Akteur/Fakt; Leverkusen 3× in 3 Tagen trägt (4.749 → 2.478 → 1.439).
-- **Bild zeigt die genannte Person:** Kuba/Merz 29. Dez – Text „Merz schweigt“, Porträt laut vidIQ ein britischer Politiker. Erst Plan/Bildquelle prüfen; Regelverstoß „nicht irreführend“, nicht nur Wachstum.
+  Stand 31. Dez 23:20: 5. Kuba-Video (CIA) 22 in 5 h trotz guter Machart; 4. Leverkusen (Mordverdacht) 382 in 17 h → Kandidat: max. 3 Videos je Thema in 5 Tagen (≥ 3 Fälle erreicht).
+- **Bild zeigt die genannte Person:** (31. Dez 2. Fall: Merz-Short nennt Siegmund, zeigt Merz) Kuba/Merz 29. Dez – Text „Merz schweigt“, Porträt laut vidIQ ein britischer Politiker. Erst Plan/Bildquelle prüfen; Regelverstoß „nicht irreführend“, nicht nur Wachstum.
 - **Duplikat-Sperre beim Upload:** Kretschmer 29. Dez zweimal hochgeladen (28 s Abstand) – Abos/Kommentare verteilen sich auf 2 Videos.
 - **Tafel-Text abgeschnitten (erneut):** Nato 30. Dez „SATELLITEN IN G“, „WARNUNG DER (“ (vidIQ-Watch) trotz Fix 28. Dez. Erst prüfen, ob Video vor/nach Fix gerendert; Fälle sammeln.
+  Stand 31. Dez: Merz-Neujahrsansprache kurz „REN“ → „RENTE“ im Übergang (3. Fall).
