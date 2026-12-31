@@ -1,0 +1,59 @@
+{
+  "format": "single",
+  "candidate_id": 1,
+  "pillar": "WELT",
+  "region": "EU",
+  "kicker": "UKRAINE-KRIEG",
+  "hook_screen": "1.400 FREI",
+  "hook_text": "Ukraine-Krieg: 1.400 frei",
+  "hook_voice": "Ukraine-Krieg: Russland und die Ukraine tauschen eintausendvierhundert Gefangene aus.",
+  "beats": [
+    {
+      "voice": "Es ist der größte Gefangenenaustausch seit Kriegsbeginn. Seit gestern ließ jede Seite siebenhundert Menschen frei.",
+      "big": "REKORD",
+      "label": "größter Austausch seit Kriegsbeginn"
+    },
+    {
+      "voice": "In Belarus, an der Grenze zur Ukraine, wurden heute erneut dreihundertfünfzig Gefangene je Seite übergeben.",
+      "big": "350",
+      "label": "Gefangene je Seite – heute",
+      "map": {"places": [{"country": "BY", "on": "Belarus"}]}
+    },
+    {
+      "voice": "Allein im Dezember kamen mehr als dreitausendvierhundert Menschen frei. Vermittelt haben die USA.",
+      "big": "3.400",
+      "label": "Freigelassene im Dezember"
+    },
+    {
+      "voice": "Über Silvester gilt eine Waffenruhe. Doch Russland wirft der Ukraine schon vierhundertzwanzig Verstöße vor.",
+      "big": "420",
+      "label": "Verstöße – Vorwurf Moskaus"
+    }
+  ],
+  "loop_line": "Bringt 2027 endlich das Ende der Kämpfe – oder nur eine Pause im Ukraine-Krieg?",
+  "headline": "Ukraine-Krieg: 1.400 Gefangene frei",
+  "highlight": ["Ukraine-Krieg"],
+  "entities": ["Wolodymyr Selenskyj", "Belarus", "Kiew"],
+  "youtube_title": "Ukraine-Krieg: Größter Gefangenentausch – kommt 2027 der Frieden?",
+  "description_lead": "Ukraine-Krieg: Russland und die Ukraine haben in Belarus den größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen – 1.400 Menschen sind seit gestern frei, im Dezember mehr als 3.400. Die USA haben vermittelt; über Silvester gilt eine Waffenruhe, doch Russland wirft der Ukraine 420 Verstöße vor.",
+  "tags": [
+    "Ukraine-Krieg",
+    "ukraine krieg",
+    "russland ukraine krieg",
+    "Gefangenenaustausch",
+    "Kiew",
+    "Russland",
+    "Ukraine",
+    "Belarus",
+    "Waffenruhe",
+    "Kriegsgefangene",
+    "friedensverhandlungen",
+    "USA",
+    "Silvester",
+    "2027"
+  ],
+  "hashtags": ["#ukrainekrieg", "#gefangenenaustausch", "#waffenruhe"],
+  "facebook_caption_line1": "Ukraine-Krieg: Größter Gefangenenaustausch seit Kriegsbeginn – 1.400 Menschen seit gestern frei, Waffenruhe über Silvester",
+  "facebook_question": "Ist der große Gefangenenaustausch ein echter Schritt Richtung Frieden?",
+  "comment_question": "Glauben Sie, dass der Ukraine-Krieg 2027 endet – ja oder nein?"
+}
