@@ -191,3 +191,4 @@
 - vidIQ-Watch sbIc65bZdsU: „ACHT TOTE“ + Trümmer Sek. 0, Stimme sofort, Schnitt alle 1–2 s, 4 Bilder im Loop, Deutsch fehlerfrei, nichts abgeschnitten; keine Karte.
 - vidIQ-Watch cYnDhbd0gKw: „ATOMWAFFEN IM ALL?“ Sek. 0, Deutsch fehlerfrei; nur 2 Bilder (Rakete, Rutte), keine Grafik/Karte; Tafel abgeschnitten „SATELLITEN IN G“, „WARNUNG DER (“.
 - Kein Hebel geändert: Inhaber-Grafik 31. Dez läuft, zweite Änderung würde Messung vermischen. Kuba-Sperre-Kandidat geschwächt (Kuba/Berlin 312 VPH); abgeschnittene Tafel wieder aufgetaucht (2. Fall nach 28.-Dez-Fix?).
+- 31.12.2026 05:41 Berlin · Growth-Brief · vidIQ 30 Credits, Rest 5.615 · 63 Abos · 121.789 Views · 144 Videos

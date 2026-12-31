@@ -1,41 +1,41 @@
-# Growth-Brief – 30. Dez 2026, 13:41 Berlin (vidIQ, 25 Credits, Rest 5.685)
+# Growth-Brief – 31. Dez 2026, 05:41 Berlin (vidIQ, 30 Credits, Rest 5.615)
 
 ## Kanal
-- **60 Abos (+1 seit gestern, +16 in 7 Tagen) · 117.996 Views (+9.903 seit gestern, +31.030 in 7 Tagen) · 139 Videos.**
-- Abo-Quote weiter ~0,1 pro 1.000 neue Views (Ziel 2) → Abo-Hebel bleibt Hauptaufgabe.
+- **63 Abos (+4 seit 29. Dez, +19 in 7 Tagen) · 121.789 Views (+13.696 seit 29. Dez, +34.743 in 7 Tagen) · 144 Videos.** (vidIQ-Tageswert 31. Dez noch = 30. Dez)
+- Abo-Quote ~0,3 pro 1.000 neue Views (Ziel 2) → Abo-Hebel bleibt Hauptaufgabe.
 
-## Eigene letzte Uploads (öffentliche Zähler, 13:41)
-- Ukraine/Feuerpause (11:00, heute) 814 in ~2 h (vidIQ-VPH 814 – jung, noch nicht vergleichbar).
-- Nato/Atomwaffen im All (05:15) 1.232 · 176 VPH – stärkster Wert der letzten 24 h.
-- **Bestes:** Kretschmer/Gas 3.517 · 113 VPH · 171 Likes · 68 Komm. (+ Duplikat 2.216) · Kujat/Wagenknecht 2.972 · 129 VPH · 27 Komm.
-- Leverkusen-Folge „Vorsatz?“ 2.284 · 91 VPH · Kanzlerwahl 1.140 · 60 VPH.
-- **Schwächstes:** Kuba/Merz schweigt 677 · 32 VPH · Spanien/Sánchez 791 · 44 VPH · Kuba-Angriff 28. Dez 52.
-- Lektion: Innenpolitik mit Gesicht + Ja/Nein-Streitfrage holt Kommentare (Kretschmer, Kujat); Auslands-Politik ohne DACH-Bezug (Kuba-Folgen, Spanien) fällt ab.
+## Eigene Uploads 30. Dez (öffentliche Zähler, 05:41)
+- **Bestes Tempo:** Pistorius gegen AfD 1.481 · 148 VPH · 16 Komm. · Leverkusen „8 Tote – Rolle eines Bewohners?“ 1.716 · 132 VPH · Kuba/Berlin rückt ab 1.322 · 120 VPH.
+- Mittel: Anschlagsplan Südbaden 1.209 · 81 VPH · Ukraine-Feuerpause 1.204 · 71 VPH.
+- **Schwächstes:** Nato/Atomwaffen im All 1.344 · 58 VPH (ohne Gesicht/DACH-Bezug).
+- Dauerläufer: Kretschmer/Gas 4.824 (+ Duplikat 2.901) · Leverkusen 28. Dez 4.826 · Kujat 3.641 · 86 Likes.
+- Lektion: Abend-Slots mit Person + Konflikt + Deutschland-Bezug laufen 2–2,5× schneller als Militär/Weltlage ohne Gesicht.
 
-## Heißeste DACH-Themen in Shorts (seit 29. Dez)
-1. **USA-Angriff auf Kuba** – tagesschau „USA haben Kuba angegriffen“ 675,6K (11x) · Díaz-Canel ruft zu Widerstand auf 557,2K / 7,7K VPH ·
-   OE24 42x · DACHschaden „Deutschland warnt … vor Kuba-Reisen“ 10,5K / 477 VPH. Bei uns 3× schwach → nur mit DE-Bezug (Reisewarnung).
-2. **Hauseinsturz Leverkusen** – ZDFheute 252,6K · RTL Aktuell 148K · RTL WEST 124,2K / 2,7K VPH · WELT Netzreporter „Neue Entwicklung … Polizei und Staatsanwaltschaft“ 80,4K / 6,9K VPH (8,6x).
-3. **Silvester/Böller** – OOPS „Böller verbot“ 44,9K / 3,4K VPH · Deu Fakten Checker 15,6K / 708 VPH · ntv „Erste Böller schon vor Silvester: Berlin rüstet sich“ 1,6K VPH · HellWach Lidl-Andrang 9,3K / 612 VPH.
-4. **Ulrich Siegmund (AfD, Sachsen-Anhalt) zu Familien-/Haushaltsgeld** – Siegmund „Geld und Alleinerziehende“ 154,3K / 6,2K VPH · Demos Deutschland 66,9K / 2,9K VPH · OOPS 18,4K / 4,7K VPH. Neutral berichten, Gegenpositionen nennen.
-5. **Beamte vs. Rente/Pension** – OOPS „Beamte vs Arbeiter“ 193,4K / 9,0K VPH · Nebenakte „Beamte zahlen doch auch Steuern!“ 27,4K / 1,9K VPH.
-6. **Was sich ab 1. Januar ändert** – watson „Das ändert sich ab dem 1. Januar in der Schweiz“ 61,6K (28x) · „Diese 5 Dinge ändern sich 2027 bei deinem Geld“ 15,7K / 989 VPH · Rente-Zuschuss 1,6K VPH.
-7. **Österreich: Stocker vs. Putin-Botschaft** – OE24 „Stockers Kriegs-Sager: So kontert Putin-Botschaft“ 43,2K · **102x** · 2,8K VPH.
-8. **Corona-Zahlen Europa** – eineminutenachrichten „Corona-Alarm in Europa! Neuinfektionen fast verdoppelt!“ 199,3K / 2,4K VPH (nur mit verifizierten Zahlen).
-- Blaulicht läuft stark (Gronau Juwelier 130,4K / 18,8K VPH, 12x; Reizgas Baden-Baden 25,9K / 2,1K VPH) – nur sachlich, keine Gewaltbilder.
+## Heißeste DACH-Themen in Shorts (seit 30. Dez)
+1. **Silvester/Böller** – eineminutenachrichten „Böller-Chaoten … in Berlin“ 203,6K / 13,1K VPH · ostfriesen.tv Böllerverbot Bunde 58,4K / 7,6K VPH (15x) ·
+   OOPS „Feuerwerk verbieten“ 70,1K / 5,7K VPH · Jungwoo „Böllerverbot, ja oder nein?“ 36,7K / 3,8K VPH · WDR illegale Böller 24,7K / 2,6K VPH. → Top-Thema heute.
+2. **Ulrich Siegmund (AfD, Sachsen-Anhalt)** – OOPS 260,3K / 12,6K VPH · Streetvoices 87,1K / 5,6K VPH · Politisch Korrekt „Wir können nicht alle subventionieren“ 84,6K / 4,3K VPH ·
+   „Proteste im Landtag Sachsen-Anhalt“ 29,6K / 2,5K VPH. Nur neutral, mit Gegenstimme, belegte Aussagen.
+3. **Hauseinsturz Leverkusen – Verdächtiger** – impuls politico „8 Tote, und der Verdächtige wohnte im Haus“ 66,4K / 4,2K VPH · WELT Netzreporter „Neue Entwicklung …“ 102,6K / 6,9K VPH (8,6x) · ZDFheute 254,5K.
+4. **Geld/Rente zum Jahreswechsel** – watson „Das ändert sich ab dem 1. Januar in der Schweiz“ 68,2K (28x) · rentenbescheid24 „1.500 Euro Rente: Zuschuss“ 29,5K / 1,8K VPH ·
+   Finanztip „Was 2027 bei Geld und Alltag in ist“ 9,6K / 993 VPH · ZDFheute Finanztipps 8,4K / 716 VPH.
+5. **Wirtschaftsbilanz 2026/Steuergeld** – Klartext Wirtschaft „Dein Geld, ihre JOBS“ 18,4K / 1,8K VPH · Apollo „Gruseljahr für die Wirtschaft“ 9,0K / 889 VPH (12 % Engagement) · DACH Medien „Wohin verschwinden die Milliarden?“ 1,6K / 497 VPH.
+6. **Blaulicht/Verkehr** – Hochzeitskorso A27 864,9K / 22K VPH (13x) · Gronau Juwelier 145,6K / 18,8K VPH (12x) · Therme Bad Saarow 255,8K (108x). Nur sachlich, keine Gewaltbilder.
+7. **USA-Angriff auf Kuba** – tagesschau 689,2K (11x) · Díaz-Canel 596,3K · ZEIT 133,4K (9,7x) – Tempo fällt (tagesschau 812 VPH, ZEIT 0) → nur mit neuem DE-Fakt.
+8. **Österreich: Stocker vs. Putin-Botschaft** – OE24 52,3K · 102x · 2,8K VPH. · Corona Europa: eineminutenachrichten 207,2K / 2,4K VPH (nur verifizierte Zahlen).
 - Wettbewerber-Outliers (7 Kanäle, diese Woche): keine Treffer.
 
 ## Gewinner-Titelmuster
-- „Neue Entwicklung nach dem verheerenden Hauseinsturz in Leverkusen: Polizei und Staatsanwaltschaft“ – Folge + neuer Akteur.
-- „Stockers Kriegs-Sager: So kontert Putin-Botschaft“ – Person + Konflikt + Doppelpunkt.
-- „Das ändert sich ab dem 1. Januar in der Schweiz“ – Datum + Nutzwert.
-- Muster: Person/Ort zuerst, konkretes Verb, Zahl oder Datum; Nutzwert-Titel zum Jahreswechsel tragen.
+- „Schon vor dem Jahreswechsel beschießen Böller-Chaoten Autos und Geschäfte in Berlin!“ – Aussagesatz, Ort, Zeitbezug.
+- „Leverkusen: 8 Tote, und der Verdächtige wohnte im Haus“ – Ort + Zahl + neuer Fakt.
+- „1.500 Euro Rente: Hast du diesen Zuschuss beantragt?“ – Betrag zuerst + Du-Ansprache.
+- Muster: Ort/Person/Zahl vorn, konkreter neuer Fakt; Ja/Nein-Frage („Böllerverbot, ja oder nein?“) holt Kommentare (222 Komm.).
 
-## Keywords (vidIQ, YouTube-Suche DE, Monat – Stand 05:41-Lauf, kein Keyword-Call um 13:41)
-- nachrichten 168.941 · nachrichten live 39.877 · nachrichten aktuell 28.401 · welt nachrichten 25.374 · nachrichten heute 18.397.
-- Suche = ~10 % unseres Traffics → Keywords in Tags/Hashtags, Titel bleibt Hook-first.
+## Keywords (vidIQ, YouTube-Suche DE, Monat)
+- nachrichten 173.422 · nachrichten live 42.749 · nachrichten aktuell 31.362 · welt nachrichten 28.117 · nachrichten heute 18.494 (alle leicht steigend ggü. 30. Dez).
+- Saison: Silvester, Böllerverbot, Feuerwerk, 1. Januar, Rente 2027 als Tags/Hashtags, wenn inhaltlich zutreffend.
 
-## Für heute Nachmittag/Abend (30. Dez)
-- Ein Thema pro Short; Gesicht im ersten Bild, das die genannte Person zeigt.
-- Kandidaten: Silvester-/Böller-Regeln · Was ändert sich 1. Januar (Geld, Rente) · Leverkusen nur mit neuem Fakt (Ermittlungen) · Stocker/Putin-Botschaft (AT) · Siegmund-Debatte neutral mit Gegenstimme.
-- Kuba nur mit DE-Bezug, keine weitere reine Kuba-Folge.
+## Für heute (31. Dez)
+- Ein Thema pro Short; Gesicht/Ort im ersten Bild. Kandidaten: Böller/Silvester-Lage (Polizei, Verbotszonen, Fakten) · Was ändert sich 1. Januar (Geld, Rente) ·
+  Leverkusen nur mit neuem Ermittlungsfakt · Wirtschaftsbilanz 2026 mit Zahl · Siegmund-Debatte neutral mit Gegenstimme.
+- Keine Herkunfts-Zuspitzung, keine Gerüchte, keine Gewaltbilder; Kuba nur mit DE-Bezug.
