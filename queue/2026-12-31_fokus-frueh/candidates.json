@@ -1,0 +1,1470 @@
+{
+ "slot": {
+  "id": "fokus-frueh",
+  "format": "single",
+  "time": "06:15",
+  "label": "Fokus am Morgen",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die wichtigste Eilmeldung der Nacht, die die Menschen in Deutschland, Österreich und der Schweiz heute betrifft.",
+  "notify_subscribers": false
+ },
+ "slot_time": "2026-12-31T06:15:00+01:00",
+ "date_text": "Donnerstag, 31. Dezember 2026",
+ "already_published": [
+  "Kretschmer will Gas aus Russland",
+  "Leverkusen: Polizei prüft auch Vorsatz",
+  "BSW schickt Ex-General Kujat ins Rennen",
+  "Merz schweigt zu Trumps Kuba-Angriff",
+  "SPD will geheime Kanzlerwahl abschaffen",
+  "Feijóo soll Spanien regieren",
+  "Nato rüstet sich gegen Atom-Satellit",
+  "Russland greift vor Feuerpause an",
+  "Anschlagsplan auf Drohnenfirma",
+  "Leverkusen: Ermittlungen gegen Bewohner",
+  "Berlin rückt von Trumps Kuba-Angriff ab",
+  "Pistorius sichert Geheimplan vor AfD"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 19.86,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "ORF",
+    "NZZ",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "18-Jähriger nach A8-Unfall verhaftet: Jetzt wird wegen Mordverdacht gegen ihn ermittelt"
+   ],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen Mordverdachts gegen 56-Jährigen",
+     "summary": "Nach dem Hauseinsturz in Leverkusen ermittelt die Staatsanwaltschaft wegen des dringenden Tatverdachts auf achtfachen Mord gegen einen 56-jährigen Hausbewohner. Die Rettungsarbeiten wurden beendet. Acht Tote wurden geborgen.",
+     "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
+     "image": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABoshpNJw/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T18:09:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Leverkusen: Haftbefehl gegen Bewohner wegen Mordes",
+     "summary": "Nach dem Hauseinsturz in Leverkusen ermittelt die Polizei nun wegen Mordes. Gegen einen Bewohner wurde Haftbefehl erlassen. Die letzte vermisste Person wurde tot geborgen.",
+     "link": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
+     "image": "https://www.zdfheute.de/assets/hauseinsturz-leverkusen-114~384x216?cb=1798645834441",
+     "aggregator": false,
+     "published": "2026-12-30T16:50:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen",
+     "summary": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer Sprengstoffexplosion, teilten Polizei und Staatsanwaltschaft in Köln mit.",
+     "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-bewohner-erlassen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/22/01/05/5a/2201055a-d7e6-47bd-833e-76e1f8e138b0/leverkusen-hauseinsturz-tote-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Hauseinsturz in Leverkusen: Haftbefehl erlassen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452427/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T16:05:14+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Mehrfamilienhaus in Leverkusen eingestürzt – die Feuerwehr beendet nach 50 Stunden Einsatz die Suche nach Überlebenden, Staatsanwaltschaft ermittelt wegen achtfachen Mordes",
+     "summary": "In der westdeutschen Stadt ist am frühen Montagmorgen ein Mehrfamilienhaus eingestürzt. Acht Personen sind ums Leben gekommen, darunter ein siebenjähriges Mädchen.",
+     "link": "https://www.nzz.ch/panorama/mehrfamilienhauses-in-leverkusen-eingestuerzt-zwei-tote-aus-den-truemmern-geborgen-zehn-personen-vermisst-ld.10102505",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/28/8f84ac08-5a23-49f5-a777-b0310572221d.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5464,5464,x1364,y0",
+     "aggregator": false,
+     "published": "2026-12-30T16:58:21+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Polizei ermittelt nach Hauseinsturz in Leverkusen gegen Bewohner",
+     "summary": "Ein 56-Jähriger, der bei dem Einsturz des Wohnhauses selbst schwer verletzt wurde, steht unter Verdacht. Vier Todesopfer wurden mittlerweile aus den Trümmern geborgen",
+     "link": "https://www.derstandard.at/story/3000000356303/polizei-ermittelt-nach-hausexplosion-in-leverkusen-gegen-bewohner?ref=rss",
+     "image": "https://i.ds.at/ZpcMdw/rs:fill:150:0/plain/lido-images/2026/12/29/3837afd3-e1f3-4e51-a16e-2b95e6362bf1.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T15:29:42+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Das erscheint auf den ersten Blick fast unglaublich“",
+     "summary": "Nach der Explosion mit acht Toten in Leverkusen liegt jetzt ein Haftbefehl gegen einen 56-jährigen Hausbewohner wegen Mordverdachts vor. Doch der Mann ist derzeit nicht vernehmungsfähig. Kriminalist Christian Matzdorf erklärt, wie es weitergeht.",
+     "link": "https://www.welt.de/vermischtes/video6b35310fc30273e51803ec2d/nach-hauseinsturz-in-leverkusen-mit-acht-toten-haftbefehl-gegen-56-jaehrigen-wegen-mordverdachts.html",
+     "image": "https://images.welt.de/6b35310fc30273e51803ec2d/b31024546eb32d16487f2ae71ec3ca80-master/ci16x9-w1200/dpa-com-261230-936-183982-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T17:08:37+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Tatverdächtiger in Koma: Haftbefehl wegen achtfachen Mordes nach Hauseinsturz in Leverkusen",
+     "summary": "Acht Menschen sind tot, nur vier überleben den Hauseinsturz in Leverkusen. Unter den Überlebenden ist der mutmaßliche Täter - ein 56-Jähriger, der ein Feuer gelegt und die Explosion herbeigeführt haben soll. Gegen ihn wird nun Haftbefehl wegen achtfachen Mordes erlassen. Verkündet werden kann dieser jedoch nicht.",
+     "link": "https://www.n-tv.de/panorama/Haftbefehl-wegen-achtfachen-Mordes-nach-Hauseinsturz-in-Leverkusen-id31690557.html",
+     "image": "https://www.n-tv.de/img/31690561/1798651695/Img_4_3/250/641593639.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T17:05:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 19.45,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "ORF",
+    "SRF News",
+    "SPIEGEL",
+    "NZZ",
+    "WirtschaftsWoche",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T19:22:49+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+     "summary": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html",
+     "image": "https://images.tagesschau.de/image/b0c3f5ca-0c96-4395-97e9-f1a1670eda1f/AAABoshnjzY/AAABnSSvrFg/16x9-big/sendungsbild-1850210.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T19:22:49+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Was Trump mit dem Kuba-Angriff erreichen will",
+     "summary": "Die USA haben in der Nacht zu Montag Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele, erklärt ZDF-Korrespondentin Katharina Schuster.",
+     "link": "https://www.zdfheute.de/video/politik-trump-kuba-ziele-einordnung-video-100.html",
+     "image": "https://www.zdfheute.de/assets/donal-trump-pressekonferenz-kuba-angriff-100~384x216?cb=1798489590289",
+     "aggregator": false,
+     "published": "2026-12-28T20:43:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump meldet Angriffe des US-Militärs auf Kuba",
+     "summary": "Das US-Militär hat nach Angaben von US-Präsident Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm.",
+     "link": "https://www.zdfheute.de/video/kuba-angriffe-usa-video-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-usa-angriff-100~384x216?cb=1798450896507",
+     "aggregator": false,
+     "published": "2026-12-28T08:25:59+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Donald Trump zum US-Angriff auf Kuba",
+     "summary": "Nachdem die USA Kuba militärisch angegriffen hat, äußert sich der US-Präsident Donald Trump zu den aktuellen Geschehnissen.",
+     "link": "https://www.phoenix.de/angriff-auf-kuba-a-5257519.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-donald-trump-zum-us-angriff-auf-kuba-5257692-100~384x216?cb=1798473007699",
+     "aggregator": false,
+     "published": "2026-12-28T15:36:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Von Sanktionen zu Bomben: Was bezweckt Trump mit dem Angriff auf Kuba?",
+     "summary": "Der US-Militärschlag gegen Kuba eröffnet eine neue Phase im Konflikt zwischen Washington und Havanna. Eine Analyse über die Ziele von Donald Trump und über die Chancen auf eine Verhandlungslösung.",
+     "link": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80309420_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T19:29:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+     "summary": "US-Präsident Donald Trump will in den kommenden Wochen über ein militärisches Eingreifen in Kuba entscheiden. Unterdessen haben die US-Streitkräfte zahlreiche Tankflugzeuge in die Nähe des Inselstaates verlegt.",
+     "link": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80301288_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "US-Attacke Störfaktor für Kuba-Gespräche",
+     "summary": "Die US-Regierung setzt nach dem Militärschlag in Kuba laut US-Präsident Donald Trump auf Gespräche mit der dortigen kommunistischen Führung. Trump verwies am Dienstag auf Außenminister Marco Rubio, der mit Gesprächen mit kubanischen Vertretern in Kuba betraut sei. Das „Wall Street Journal“ („WSJ“) berichtete indes unter Berufung auf informierte Kreise, dass der US-Angriff jene Verhandlungen erschwert haben könnte, bei denen es zuvor bereits Fortschritte gegeben habe. Trump habe die Gespräche mit dem Militärschlag vorantreiben wollen, hieß es weiter.",
+     "link": "https://orf.at/stories/3452363/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T12:09:43+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Beziehungen USA-Schweiz – Trump stichelt gegen die Schweiz – diesmal wegen des Leitzinses",
+     "summary": "SRF-Wirtschaftsredaktorin Lucia Theiler sagt, warum der US-Präsident mit seiner Kritik daneben liegt.",
+     "link": "https://www.srf.ch/news/international/beziehungen-usa-schweiz-trump-stichelt-gegen-die-schweiz-diesmal-wegen-des-leitzinses",
+     "image": "https://www.srf.ch/static/cms/images//320ws/e7e9c1.webp",
+     "aggregator": false,
+     "published": "2026-12-28T10:23:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 12.76,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk",
+    "NZZ",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump hat das \"Gefühl, dass Putin Frieden sehen möchte\"",
+     "summary": "Der US-Präsident und Russlands Staatschef haben zum Ukraine-Krieg gesprochen. Dabei kündigte Trump noch weiteren Gefangenenaustausch an.",
+     "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html",
+     "image": "https://www.zdfheute.de/assets/trump-telefon-100~384x216?cb=1798644896988",
+     "aggregator": false,
+     "published": "2026-12-30T17:50:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+     "summary": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+     "link": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-102.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_8/03/NOVA_8030bbc3d71c396a7abac5c1aad3898d/craft-13589668-asset-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "LIVE-TICKER - Krieg in der Ukraine: Grosse Teile von Kiew nach russischen Angriffen ohne Strom +++ Trump: Habe das Gefühl, Putin will Frieden",
+     "summary": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
+     "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/27/cfaf8eb2-6438-4dfa-8b14-19794a618194.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3847,3847,x962,y0",
+     "aggregator": false,
+     "published": "2026-12-30T19:39:25+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Habe starken Eindruck, dass Putin Frieden möchte“, sagt Trump – Kreml kündigt neue Verhandlungen an",
+     "summary": "Der Krieg geht mit russischen Raketen- und Drohnenangriffen weiter, doch Donald Trump sieht Friedenswillen bei Wladimir Putin. Am Donnerstag steht ein Austausch von je 700 Gefangenen bevor.",
+     "link": "https://www.welt.de/politik/article6b35233c05caf6f0d91261fd/ukraine-krieg-kreml-kuendigt-neue-verhandlungen-an-habe-starken-eindruck-dass-putin-frieden-moechte-sagt-trump.html",
+     "image": "https://images.welt.de/6b35233c05caf6f0d91261fd/a31bade3af6c7a373ef7ec8e0a4e5cf4-master/ci23x11-w1200/641607148-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T19:10:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Kremlchef ruft US-Präsidenten an: Trump sieht Friedenswillen bei Putin - dessen Taten sprechen dagegen",
+     "summary": "Wladimir Putin greift zum Hörer, und Donald Trump hat danach das Gefühl, dass der Kremlchef Frieden will. Zur selben Zeit fliegen russische Raketen und Drohnen auf ukrainische Städte. Diplomatisch könnte das Gespräch dennoch ein kleiner Schritt nach vorn sein.",
+     "link": "https://www.n-tv.de/politik/Trump-sieht-Friedenswillen-bei-Putin-dessen-Taten-sprechen-dagegen-id31690810.html",
+     "image": "https://www.n-tv.de/img/31690815/1798658577/Img_4_3/250/633869101.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T18:57:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 11.96,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "WELT",
+    "SPORT1"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Deutsche Darts-Party endet: Schindler verpasst Viertelfinale",
+     "summary": "Martin Schindler hat sich im Achtelfinale der Darts-WM ein spannendes Match mit dem Briten Andrew Gilding geliefert. Am Ende musste er im Ally Pally als letzter Deutscher die Segel streichen.",
+     "link": "https://www.sportschau.de/regional/hr/hr-darts-martin-schindlers-wm-traum-platzt-im-achtelfinale-100.html",
+     "image": "https://images.sportschau.de/image/983cc272-b64c-4d96-a3df-05f77a1d508e/AAABose798o/AAABnSSvrFg/16x9-big/hr-martin-schindler-bei-der-darts-wm-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T16:22:48+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Darts-WM: Schindler scheitert an Angstgegner Gilding",
+     "summary": "Martin Schindler verpasst bei der Darts-WM sein erstes Viertelfinale. Der letzte verbliebene Deutsche verliert im Achtelfinale mit 3:4 gegen Andrew Gilding.",
+     "link": "https://www.zdfheute.de/sport/darts-wm-achtelfinale-martin-schindler-andrew-gilding-100.html",
+     "image": "https://www.zdfheute.de/assets/martin-schindler-112~384x216?cb=1798648527295",
+     "aggregator": false,
+     "published": "2026-12-30T15:50:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "\"Ally Pally\" - Darts-WM: Schindler scheitert im Achtelfinale am Briten Gilding",
+     "summary": "Bei der Darts-Weltmeisterschaft in London hat Martin Schindler den erstmaligen Einzug ins Viertelfinale verpasst.",
+     "link": "https://www.deutschlandfunk.de/darts-wm-schindler-scheitert-im-achtelfinale-am-briten-gilding-106.html",
+     "image": "https://bilder.deutschlandfunk.de/a2/ce/1a/f3/a2ce1af3-b056-42e2-85c8-cadbfe7da225/darts-martin-schindler-london-alexandra-palace-wm-niederlage-achtelfinale-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Martin Schindlers WM-Traum endet im Achtelfinale",
+     "summary": "Bei der Darts-WM in London ist der letzte Deutsche ausgeschieden. Martin Schindler verlor in sieben Sätzen gegen Andrew Gilding. Ein anderer krasser Außenseiter wird ins Halbfinale einziehen.",
+     "link": "https://www.welt.de/sport/darts/article6b3529455a25007e0a371b61/darts-weltmeisterschaft-martin-schindlers-wm-traum-endet-im-achtelfinale.html",
+     "image": "https://images.welt.de/6b3529455a25007e0a371b61/198a15856e2176690043d9cbd4992c26/ci23x11-w1200/dpa-com-261230-99-698648-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T16:29:33+00:00"
+    },
+    {
+     "source": "SPORT1",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Darts-WM: Premier League? Legende adelt Martin Schindler",
+     "summary": "Darts-WM: Premier League? Legende adelt Martin Schindler SPORT1 Deutsche Darts-Party endet: Schindler verpasst Viertelfinale sportschau.de Darts-WM: Martin Schindler ist raus! BILD Darts-WM 2027: Martin Schindlers Weg ins Finale – erst Luke Humphries und dann Luke Littler? Joyn Deutsches WM-Wunder bleibt aus: Martin Schindler scheidet nach unfassbarem Darts-Drama im Achtelfinale aus n-tv.de",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMm9yZ1A3c091eXlYbFczSDlXd2ljUnBkTHk2bGhaajVKMjQtbVBqY0JrS3RTR012ZHpPQlM3UWpjbXNkVnVUZDh2UnRUQWNMSE9oNHhIX1BtbjVDUTh6XzNRYWI3X0R6UDc3U3hCeEd6dEdGU2t5VHlnNmtQNHQzSkdfWnh6blBJY0NBVEozbzE4dGRYaHcycE52NHdILUFpNDBNV3dXbmVKcVI3VkFFclpjSl8?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T22:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 11.4,
+   "outlets": [
+    "ZDFheute",
+    "SRF News",
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:21:00+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "US-Angriff auf Kuba: \"Alles völkerrechtswidrig\"",
+     "summary": "US-Streitkräfte haben laut Trump Ziele im Hafen von Kubas Hauptstadt Havanna angegriffen. Lateinamerika-Experte Prof. Bert Hoffmann ordnet die Lage ein. Die Begründung der USA sei \"hanebüchen\".",
+     "link": "https://www.zdfheute.de/video/politik-usa-kuba-voelkerrecht-video-100.html",
+     "image": "https://www.zdfheute.de/assets/kuba-182~384x216?cb=1798456440968",
+     "aggregator": false,
+     "published": "2026-12-28T10:44:39+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "US-Angriff auf Kuba – Trumps Plan ohne Ziel",
+     "summary": "Die USA erhöhen mit dem Militärschlag den Druck auf Kubas Regierung. Wo diese Aktion hinführt, ist unklar.",
+     "link": "https://www.srf.ch/news/international/us-angriff-auf-kuba-trumps-plan-ohne-ziel",
+     "image": "https://www.srf.ch/static/cms/images//320ws/a105766.webp",
+     "aggregator": false,
+     "published": "2026-12-28T18:46:53+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Laut Kubas Regierung gibt es keinen formellen Dialog mit Washington",
+     "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna sprach Donald Trump von »äußerst guten Gesprächen« mit Kuba. Die Regierung in Havanna hat eine andere Sicht.",
+     "link": "https://www.spiegel.de/ausland/laut-kubas-regierung-gibt-es-keinen-formellen-dialog-mit-washington-a-edacd388-a515-4bc7-adaf-220931fa8d22#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/34206332-b96b-4cf7-96c4-db8a7f63efa0_w520_r2.08_fpx66.17_fpy44.86.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:21:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+     "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht.",
+     "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
+     "image": "https://images.handelsblatt.com/w1YFiKMQj87e/cover/900/506/0/0/170/170/0.5/0.5/carlos-fernandez-de-cossio.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T00:14:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 9.26,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Israel - Präsident Herzog bezeichnet Angriffe auf Bürger der arabischen Minderheit als abstoßend",
+     "summary": "Israels Präsident Herzog hat Gewalt gegen die arabische Minderheit im Land als abstoßend verurteilt.",
+     "link": "https://www.deutschlandfunk.de/praesident-herzog-bezeichnet-angriffe-auf-buerger-der-arabischen-minderheit-als-abstossend-106.html",
+     "image": "https://bilder.deutschlandfunk.de/d2/c0/05/ff/d2c005ff-4106-4d32-ba67-7679f4b94213/israel-herzog-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Israels Präsident: Gewalt gegen Araber im Land „abstoßend“",
+     "summary": "",
+     "link": "https://orf.at/stories/3452435/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T19:53:21+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Abstoßende Gewalt\": Israels Präsident geißelt Angriffe gegen arabische Minderheit",
+     "summary": "Seit Wochen gehen in Israel rechte Netanjahu-Anhänger auf die Straße, um Stimmung zu machen gegen die neue Regierung. Ihre Aggression richtet sich auch gegen arabischstämmige Israelis, immer wieder gibt es Übergriffe. Präsident Herzog gibt den Betroffenen Rückhalt.",
+     "link": "https://www.n-tv.de/politik/Israels-Praesident-geisselt-Angriffe-gegen-arabische-Minderheit-id31691119.html",
+     "image": "https://www.n-tv.de/img/31691126/1798686812/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T02:19:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 9.16,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+     "summary": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen ‌Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte in diesem Zusammenhang Reformen in den Sektoren Gesundheit, Pflege und Rente an sowie Erleichterungen für die Wirtschaft.",
+     "link": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bundesregierung: Merz wirbt für Zuversicht - und Zutrauen in die Koalition",
+     "summary": "Der Kanzler nutzt seine zweite Neujahrsansprache, um die Bürgerinnen und Bürger in angespannten Zeiten zu ermutigen und Gemeinsamkeiten zu stärken. Gilt das auch gleich mit für die eigene Koalition?",
+     "link": "https://www.handelsblatt.com/politik/deutschland/bundesregierung-merz-wirbt-fuer-zuversicht-und-zutrauen-in-die-koalition/100281179.html",
+     "image": "https://images.handelsblatt.com/wRJfbG7HQQ7X/cover/900/506/0/0/107/107/0.5/0.5/neujahrsansprache-von-bundeskanzler-merz.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T23:01:06+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Lassen wir nicht zu, dass die Spaltung unser Land prägt“, appelliert Merz an die Deutschen",
+     "summary": "Zum neuen Jahr wirbt Kanzler Merz für Zuversicht und Geduld mit der Koalition. Die „vielleicht wichtigste Nachricht“ sieht er beim Thema Sicherheit.",
+     "link": "https://www.welt.de/politik/article6b3517f2a11b8fcd3184f3d9/friedrich-merz-lassen-wir-nicht-zu-dass-die-spaltung-unser-land-praegt-appelliert-der-kanzler-an-die-deutschen.html",
+     "image": "https://images.welt.de/6b3517f2a11b8fcd3184f3d9/4a087237015c851358e280952c9543af-master/ci23x11-w1200/dpa-com-261229-936-183713-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T23:02:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 9.16,
+   "outlets": [
+    "Deutschlandfunk",
+    "heise online",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Berufung zurückgezogen - Meta zahlt in Italien 25 Millionen Euro Bußgeld wegen Datenschutzverstößen",
+     "summary": "Der US-Technologiekonzern Meta hat seine Berufung gegen ein Bußgeld von 25 Millionen Euro in Italien zurückgezogen.",
+     "link": "https://www.deutschlandfunk.de/meta-zahlt-in-italien-25-millionen-euro-bussgeld-wegen-datenschutzverstoessen-106.html",
+     "image": "https://bilder.deutschlandfunk.de/fe/df/5a/09/fedf5a09-7960-47ba-8ec1-40c6dbf8655c/meta-facebook-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+     "summary": "Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.",
+     "link": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T12:50:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+     "summary": "Der Konzern hatte auf seinen Plattformen Facebook und Instagram Wählerdaten von Nutzern erhoben, gespeichert und zusammengeführt",
+     "link": "https://www.derstandard.at/story/3000000356404/meta-muss-italien-25-millionen-euro-strafe-zahlen?ref=rss",
+     "image": "https://i.ds.at/THcIvw/rs:fill:150:0/plain/lido-images/2026/12/30/e1abcdc4-b26d-47dd-9fa1-0d323e1e6d89.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:37:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 9.11,
+   "outlets": [
+    "SRF News",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:04:32+00:00",
+   "articles": [
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Kulturnews in Kurzform – «Wallace und Gromit»-Erfinder, Nick Park, bekommt Ritterschlag",
+     "summary": "Der 68-jährige Oscar-Gewinner wird für seine Verdienste ausgezeichnet und darf fortan den Titel «Sir» tragen.",
+     "link": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-wallace-und-gromit-erfinder-nick-park-bekommt-ritterschlag",
+     "image": "https://www.srf.ch/static/cms/images//320ws/42906b.webp",
+     "aggregator": false,
+     "published": "2026-12-30T23:10:17+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nick Park: Macher von »Wallace und Gromit« wird zum Ritter geschlagen",
+     "summary": "Seit Jahrzehnten erfreut Nick Park die Zuschauer mit seinen Knet-Animationen. Nun wird er für seine Verdienste mit dem Ritterschlag ausgezeichnet. Gerechnet hatte er damit nach eigenen Angaben nicht.",
+     "link": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/ee1d979a-7d50-4253-9c85-6a10d5ff7c3a_w520_r2.08_fpx43_fpy54.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T00:06:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nick Park darf sich Sir nennen: \"Wallace & Gromit\"-Schöpfer wird zum Ritter geschlagen",
+     "summary": "Seine aufwendig von Hand animierten Knetfiguren kennt jedes Kind: \"Wallace und Gromit\" oder \"Shaun das Schaf\" prägten Generationen. Jetzt wird der britische Filmemacher Nick Park für sein jahrzehntelanges Wirken vom Britischen Königsaus geehrt.",
+     "link": "https://www.n-tv.de/leute/Wallace-Gromit-Schoepfer-wird-zum-Ritter-geschlagen-id31691150.html",
+     "image": "https://www.n-tv.de/img/31691157/1798689639/Img_4_3/250/532957745 (1).jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:04:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 9.06,
+   "outlets": [
+    "Deutschlandfunk",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Fußball - Trauer: Brasilianischer Torhüter Diógenes bei Bootsunglück ums Leben gekommen",
+     "summary": "Die brasilianische Fußballwelt trauert um den Torwart Diógenes Vinícius da Silva vom Erstligisten FC Santos. Der 25-jährige ertrank bei einem Bootsunglück vor der Küste von Rio de Janeiro, wie die Behörden mitteilten.",
+     "link": "https://www.deutschlandfunk.de/trauer-brasilianischer-torhueter-di-genes-bei-bootsunglueck-ums-leben-gekommen-106.html",
+     "image": "https://bilder.deutschlandfunk.de/d0/18/69/2b/d018692b-c2de-4e4c-99a2-1349740ebaa6/fussball-brasilien-torwart-torhueter-diogenes-da-silva-tot-tod-bootsunglueck-santos-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Torhüter von brasilianischem Topklub Santos bei Bootsunglück verstorben",
+     "summary": "Der 25-jährige Diógenes kam beim Untergang eines Motorboots ebenso ums Leben wie sein kleiner Sohn, seine Mutter und das Kindermädchen",
+     "link": "https://www.derstandard.at/story/3000000356415/torhueter-von-brasilianischem-topklub-santos-bei-bootsunglueck-verstorben?ref=rss",
+     "image": "https://i.ds.at/TPbvOg/rs:fill:150:0/plain/lido-images/2026/12/30/f6756e90-5feb-44f5-b29d-99348cd77623.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T13:23:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Auch Mutter und Sohn sind tot: Santos-Torhüter stirbt bei schrecklichem Bootsunglück",
+     "summary": "Der brasilianische Fußball trauert um Diógenes. Der Torwart des FC Santos wird nach einem Bootsunfall mit mehreren Toten zunächst vermisst, wenig später verkündet die Polizei den Tod des Profis. Auch seine Mutter und sein Sohn kommen ums Leben.",
+     "link": "https://www.n-tv.de/sport/fussball/Santos-Torhueter-Diogenes-stirbt-bei-schrecklichem-Bootsunglueck-id31689447.html",
+     "image": "https://www.n-tv.de/img/31689159/1798627318/Img_4_3/250/634865680.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T12:58:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 9.01,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:03:05+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/31/zweite-feuerpause-im-ukraine-krieg-laeuft",
+     "image": "https://img.zeit.de/news/2026-12/31/zweite-feuerpause-im-ukraine-krieg-laeuft-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-31T03:03:05+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft",
+     "summary": "Die erste Feuerpause rund um Weihnachten hatte dem Hinterland Ruhe gebracht. Für zwei Tage sollen im Ukraine-Krieg nun erneut die Waffen schweigen.",
+     "link": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-zweite-feuerpause-im-ukraine-krieg-laeuft/100281194.html",
+     "image": "https://images.handelsblatt.com/BEVcBn4o0Ovw/cover/900/506/0/0/107/106/0.5/0.5/ukraine-krieg-kiew.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:03:05+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft – nach heftigen gegenseitigen Angriffen",
+     "summary": "Die zweite Waffenruhe im Ukraine-Krieg ist in Kraft getreten. Zunächst gab es keine Berichte über Luftangriffe. Vor dem Start jedoch kam es zu tödlichen Angriffen auf beiden Seiten.",
+     "link": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html",
+     "image": "https://images.welt.de/6b35922ea11b8fcd3184fbf7/4adc8815b117e7843ca0c2716ef5b729-master/ci23x11-w1200/dpa-com-261228-935-1832550-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T23:51:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 8.51,
+   "outlets": [
+    "tagesschau",
+    "ORF",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T00:03:17+00:00",
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+     "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+     "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+     "image": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T00:03:17+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+     "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
+     "link": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+     "image": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T00:03:17+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "UNO: Flucht über Meer forderte heuer Tausende Leben",
+     "summary": "",
+     "link": "https://orf.at/stories/3452442/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T22:04:21+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Uno: Mehr als 4400 Tote und Vermisste bei Bootsfluchten",
+     "summary": "Mindestens 4400 Menschen sind in diesem Jahr auf den wichtigsten Fluchtrouten weltweit gestorben oder werden vermisst. Ein aktuelles Schiffsunglück vor der Küste Tunesiens zeigt die dramatische Lage im Mittelmeer.",
+     "link": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/49d52604-9c7d-4571-8f56-738a29d315d1_w520_r2.08_fpx71.89_fpy46.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T21:16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 7.96,
+   "outlets": [
+    "Deutschlandfunk",
+    "n-tv",
+    "n-tv.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+     "summary": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+     "link": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-100.html",
+     "image": "https://bilder.deutschlandfunk.de/1b/72/1c/75/1b721c75-cf6a-435c-adec-5a826499724c/tugan-sokhiev-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert",
+     "summary": "Das Wiener Neujahrskonzert erfreut sich in Estland, Lettland und Litauen großer Beliebtheit. In diesem Jahr übertragen die baltischen Rundfunkanstalten das Konzert jedoch nicht. Stein des Anstoßes ist der russische Dirigent.",
+     "link": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html",
+     "image": "https://www.n-tv.de/img/31690850/1798660363/Img_4_3/250/641646961.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T20:48:44+00:00"
+    },
+    {
+     "source": "n-tv.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert",
+     "summary": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert n-tv.de Tugan Sokhiev: Wiener Philharmoniker verteidigen russischen Dirigenten gegen Kritik DIE ZEIT Debatte um Neujahrskonzert in Österreich: Von Putin ausgezeichnet, von Wien engagiert taz.de Während Kontroverse spricht sich Strauss-Nachfahre für Dirigentin bei Neujahrskonzerten aus Deutschlandfunk Kultur Tugan Sokhiev und das Wiener Neujahrskonzert: Nicht einmal Johann Strauss war unpolitisch FAZ",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkh6azAyZVdSZGlpZWVYN3plbzkzN1dvWXJBXzJQZ3Y0ZVJ0SDFMNlRvN2FrR0RocGphNENEdWZQX1d3Y1FjSVlEbkhjYUdqYWtPdEFKem44Mzk4RWJjZTJPWGp4c0RXLTRpeFZXM2pfZ2NGQjZvU3VzRXc1OFFULXFKX2dkYVN0Wm15dEdiZ2tWY3BucDlweDVQVjA?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-30T20:48:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 7.88,
+   "outlets": [
+    "ZDFheute",
+    "ORF",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T22:11:12+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Crans-Montana: Agata überlebte mit schweren Verbrennungen",
+     "summary": "Agata ist 16 Jahre alt, als sie die Brandkatastrophe nur knapp überlebt. Ihr Freund zieht sie aus dem Untergeschoss, dann kommt der Flashover. Nun kämpft sie sich zurück ins Leben.",
+     "link": "https://www.zdfheute.de/video/crans-montana-agata-katastrophe-ueberlebt-video-100.html",
+     "image": "https://www.zdfheute.de/assets/crans-montana-ueberlebende-100~384x216?cb=1797439083544",
+     "aggregator": false,
+     "published": "2026-12-30T07:32:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Gedenken an Brandkatastrophe in Crans-Montana",
+     "summary": "",
+     "link": "https://orf.at/stories/3452443/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T22:11:12+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Brandkatastrophe Crans-Montana: »Ich sehe wieder ein wenig Licht«",
+     "summary": "Fünfzig Prozent seiner Haut sind verbrannt. Leonardo überlebte die Brandkatastrophe von Crans-Montana nur knapp, 41 Menschen starben in der Silvesternacht. Im Video spricht er über seinen Weg zurück ins Leben.",
+     "link": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/cdda39d2-46de-4d0c-a592-71e5f81321b2_w520_r2.08_fpx50_fpy30.37.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T19:59:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 7.76,
+   "outlets": [
+    "tagesschau Ausland",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Starker Schneefall - 28 Tote in Nordindien durch Lawinen und Erdrutsche",
+     "summary": "Im Norden Indiens sind aufgrund tagelanger starker Schneefälle mindestens 28 Menschen ums Leben gekommen.",
+     "link": "https://www.deutschlandfunk.de/28-tote-in-nordindien-durch-lawinen-und-erdrutsche-102.html",
+     "image": "https://bilder.deutschlandfunk.de/60/b3/0c/3f/60b30c3f-cff1-4618-83a8-2565f0710602/indien-schnee-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 7.76,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Illegale Böller: Polizeikontrollen an der Grenze",
+     "summary": "Zu Silvester suchen manche im Ausland nach stärkeren Böllern. Wieso diese hierzulande oft illegal sind, wie die Polizei kontrolliert und was sich in Tschechien geändert hat.",
+     "link": "https://www.zdfheute.de/politik/deutschland/feuerwerk-silvester-boeller-polen-tschechien-polizeikontrolle-illegal-100.html",
+     "image": "https://www.zdfheute.de/assets/gefahren-nutzung-illegale-pyrotechnik-100~384x216?cb=1798549359448",
+     "aggregator": false,
+     "published": "2026-12-30T07:23:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
+     "summary": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.",
+     "link": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-110.html",
+     "image": "https://bilder.deutschlandfunk.de/46/87/b0/e3/4687b0e3-de06-4506-aa33-f842d3d5c91e/hessen-siegbach-illegales-feuerwerk-beschlagnahme-beschlagnahmung-polizei-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 7.76,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+     "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+     "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+     "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248",
+     "aggregator": false,
+     "published": "2026-12-31T00:11:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Nahost - Israelische Armee greift Bus im Libanon an",
+     "summary": "Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.",
+     "link": "https://www.deutschlandfunk.de/israelische-armee-greift-bus-im-libanon-an-104.html",
+     "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 7.59,
+   "outlets": [
+    "tagesschau Inland",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:00:35+00:00",
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
+     "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
+     "image": "https://images.tagesschau.de/image/e943151a-9642-4a15-8362-6e8a53cc113c/AAABojuTsWY/AAABnSSvrFg/16x9-big/facharzt-120.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T16:33:47+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Jahreswechsel: Medikamente, Zahnersatz, Klinik – wo es 2027 teurer wird",
+     "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/jahreswechsel-medikamente-zahnersatz-klinik-wo-es-2027-teurer-wird/100281195.html",
+     "image": "https://images.handelsblatt.com/fzOVDUIVslWI/cover/900/506/0/0/125/124/0.5/0.5/was-sich-2027-fuer-gesetzlich-versicherte-aendert.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:00:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 7.56,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
+     "summary": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
+     "link": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
+     "image": "https://bilder.deutschlandfunk.de/84/00/2d/0c/84002d0c-d355-421c-b5b1-12d16c341db2/elektroauto-102-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Elektromobilität: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
+     "summary": "Bundesverkehrsminister Steffen Bilger spricht von einem Zulassungsrekord bei neuen Elektroautos. Auch die Ladeinfrastruktur soll weiter wachsen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/elektromobilitaet-bilger-mehr-als-800000-neue-elektroautos-2026-zugelassen/100281182.html",
+     "image": "https://images.handelsblatt.com/m9vEwsTWFkNy/cover/900/506/0/0/107/106/0.5/0.5/e-auto.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T00:01:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 7.56,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Ostafrika - Sudan und Äthiopien werfen sich gegenseitig Unterstützung von Milizen vor",
+     "summary": "Der Sudan und Äthiopien haben sich gegenseitig die Unterstützzung von Milizen vorgeworfen.",
+     "link": "https://www.deutschlandfunk.de/sudan-und-aethiopien-werfen-sich-gegenseitig-unterstuetzung-von-milizen-vor-102.html",
+     "image": "https://bilder.deutschlandfunk.de/1c/35/84/7b/1c35847b-e58d-47f5-b30e-15aedb674c10/sudan-suedsudan-angriff-drohnen-gefechte-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Sudan wirft Äthiopien Unterstützung der »Reitenden Teufel« (RSF) vor",
+     "summary": "Die Beziehungen zwischen Khartum und Addis Abeba sind maximal angespannt: Beide Seiten werfen einander Einmischung in Konflikte vor. Nun kam es zum Showdown beim Uno-Sicherheitsrat – hinter verschlossenen Türen.",
+     "link": "https://www.spiegel.de/ausland/sudan-wirft-aethiopien-unterstuetzung-der-reitenden-teufel-rsf-vor-a-83da2e11-85cc-4164-b21a-1c179f19a7f8#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/1c589f18-6432-4562-974b-02cb07a1e507_w520_r2.08_fpx58.66_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T19:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 7.46,
+   "outlets": [
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
+     "summary": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
+     "link": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
+     "image": "https://bilder.deutschlandfunk.de/53/5f/6f/3a/535f6f3a-d8a5-4ae3-995c-71f67856c677/wang-meta-ki-ai-chef-unternehmer-alexandr-connnect-conference-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Metas KI-Chef: Menschen sind \"Spasten\", die künftig von KI ersetzt werden",
+     "summary": "Alexandr Wang trat mit markigen Worten vor Start-up-Gründern auf. Er entschuldigte sich mittlerweile, sieht seine Aussagen aber aus dem Kontext gerissen",
+     "link": "https://www.derstandard.at/story/3000000356346/metas-ki-chef-menschen-sind-spasten-die-kuenftig-von-ki-ersetzt-werden?ref=rss",
+     "image": "https://i.ds.at/K9ExoQ/rs:fill:150:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T11:03:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 7.44,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:10:04+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nahverkehr: 3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/31/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer",
+     "image": "https://img.zeit.de/news/2026-12/31/3-80-euro-mehr-deutschlandticket-ab-morgen-teurer-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-31T03:10:04+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nahverkehr: 3,80 Euro mehr: Deutschlandticket ab morgen teurer",
+     "summary": "Ab morgen kostet das Deutschlandticket 66,80 Euro. Für Pendler dürfte es sich trotzdem lohnen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/nahverkehr-380-euro-mehr-deutschlandticket-ab-morgen-teurer/100281203.html",
+     "image": "https://images.handelsblatt.com/kWC7To9vCGcW/cover/900/506/0/0/126/125/0.5/0.5/deutschlandticket.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:10:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.41,
+   "outlets": [
+    "ORF",
+    "SRF News",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T21:21:45+00:00",
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Aktie stürzt auf Zehnjahrestief",
+     "summary": "Sie seien „Verrückte“, die „wie Kühe gemolken“ würden: So hat Konzernchef Luca de Meo über die wohlhabenden Kunden und Kundinnen der Luxusmarke Gucci gesprochen. Ein Video mit de Meos Aussagen wurde geleakt – und es ist nicht das einzige. Auch abfällige Bemerkungen von Markenchefin Francesca Bellettini wurden publik. Dabei verriet sie: „Wir haben die Kunden abgezockt.“ Die Aktien von Kering, Eigentümer der italienischen Traditionsmarke, fielen am Mittwoch um mehrere Prozent. Nun schritt auch Italiens Verbraucherverband ein.",
+     "link": "https://orf.at/stories/3452420/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-30T15:44:47+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
+     "summary": "Luca de Meo hatte sich in einem Video über Premium-Kunden ausgelassen. Man «melke diese wie Kühe», sagte er.",
+     "link": "https://www.srf.ch/news/gesellschaft/aktienkurs-sinkt-wegen-aussage-kunden-als-verrueckte-bezeichnet-gucci-boss-entschuldigt-sich",
+     "image": "https://www.srf.ch/static/cms/images//320ws/3204359.webp",
+     "aggregator": false,
+     "published": "2026-12-30T21:21:45+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "„Melken wie Kühe“: Gucci-Chef Luca de Meo beleidigt seine besten Kunden – und verärgert Anleger",
+     "summary": "Nach abfälligen Äußerungen von Konzernchef Luca de Meo über Gucci-Kunden gerät die Kering-Aktie unter Druck. Jetzt entschuldigt sich de Meo.",
+     "link": "https://www.wiwo.de/unternehmen/dienstleister/kering-aktie-unter-druck-eklat-um-gucci-kunden-belastet-kurs/100281159.html",
+     "image": "https://images.wiwo.de/eDjWKZCWjLVI/cover/900/506/0/0/563/562/0.5/0.5/vivatech-day-1-paris-vivatech-2025.-luca-de-meo-ceo-renault.-paris-france-on-june-11-2025.-pho.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T19:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.39,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:00:36+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/31/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert",
+     "image": "https://img.zeit.de/news/2026-12/31/rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-31T03:00:36+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+     "summary": "Mit dem Jahreswechsel sollen Entlastungen für viele Bürger kommen. Rentner können sich über mehr Geld auf dem Konto freuen – manche Genussmittel könnten aber teurer werden.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/jahreswechsel-rente-mindestlohn-und-was-sich-2027-im-geldbeutel-aendert/100281196.html",
+     "image": "https://images.handelsblatt.com/ctVr65IOYrqd/cover/900/506/0/0/93/93/0.5/0.5/steuern-rente-mindestlohn-was-sich-2027-im-geldbeutel-aendert.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:00:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.36,
+   "outlets": [
+    "Deutschlandfunk",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:13:10+00:00",
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden",
+     "summary": "Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.",
+     "link": "https://www.deutschlandfunk.de/nato-general-russland-will-bis-zu-4-000-weitere-soldaten-nach-kaliningrad-entsenden-104.html",
+     "image": "https://bilder.deutschlandfunk.de/07/01/21/2f/0701212f-74cf-4f08-98c3-9b9c1fc4a6b5/polen-russland-grenze-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:13:10+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Russland will laut Nato-General bis zu 4000 zusätzliche Soldaten nach Kaliningrad entsenden",
+     "summary": "Die Aufstockung in Kaliningrad gehört laut Nato-General Remigijus Baltrenas zur „strategischen Kommunikation“ des Kreml. Er rechnet mit bis zu 4000 zusätzlichen Soldaten.",
+     "link": "https://www.welt.de/politik/article6b352d3c5a25007e0a371bc8/russland-will-laut-nato-general-bis-zu-4000-zusaetzliche-soldaten-nach-kaliningrad-entsenden.html",
+     "image": "https://images.welt.de/6b352d3c5a25007e0a371bc8/2f6203050117987369d7a6cbe38af80f-master/ci23x11-w1200/605629994-jpg",
+     "aggregator": false,
+     "published": "2026-12-30T16:31:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.36,
+   "outlets": [
+    "ZEIT ONLINE",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T03:31:00+00:00",
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester 2026: GdP warnt vor gezielten Angriffen auf Einsatzkräfte",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2026-12/31/gdp-warnt-vor-gezielten-angriffen-auf-einsatzkraefte",
+     "image": "https://img.zeit.de/news/2026-12/31/gdp-warnt-vor-gezielten-angriffen-auf-einsatzkraefte-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-31T03:15:04+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Nacht der Gewalt gegen unsere Polizei“ – GdP-Chef warnt vor gezielten Angriffen auf Einsatzkräfte",
+     "summary": "Die Gewerkschaft der Polizei (GdP) befürchtet an Silvester neue Gewalt gegen Einsatzkräfte. „Das Gewaltpotenzial ist weiterhin hoch“, erklärt GdP-Chef Kopelke. Problematisch sei der gezielte Beschuss mit Pyrotechnik.",
+     "link": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-nacht-der-gewalt-gegen-unsere-polizei-gdp-chef-warnt-vor-gezielten-angriffen-auf-einsatzkraefte.html",
+     "image": "https://images.welt.de/6b351b735a25007e0a371a4c/f71b80195081414bdeca186f938b4406/ci23x11-w1200/dpa-com-261212-935-1803281-jpg",
+     "aggregator": false,
+     "published": "2026-12-31T03:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.22,
+   "outlets": [
+    "SPIEGEL",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-30T21:58:58+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Alexander Zverev verliert Spiel um Platz drei beim »Six Kings Slam«",
+     "summary": "Das sonst so erfolgreiche Sportjahr endet für Alexander Zverev mit einer Enttäuschung: Beim »Six Kings Slam« in Saudi-Arabien verlor der Weltranglistenerste das kleine Finale deutlich – die zweite Pleite binnen 48 Stunden.",
+     "link": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/430b5b83-b233-40cb-8f4d-111843d74bc1_w520_r2.08_fpx29.99_fpy52.99.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T19:54:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Musetti gewinnt Six Kings Slam und kassiert sechs Millionen Dollar",
+     "summary": "Der Italiener gewann das Finale des lukrativen Showturniers gegen Novak Djokovic, Carlos Alcaraz bezwang Alexander Zverev im kleinen Finale",
+     "link": "https://www.derstandard.at/story/3000000356454/musetti-gewinnt-six-kings-slam-und-kassiert-sechs-millionen-dollar?ref=rss",
+     "image": "https://i.ds.at/-dh5dA/rs:fill:150:0/plain/lido-images/2026/12/30/30895c12-9590-47b0-b755-167134e71e9e.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T21:58:58+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Alcaraz wieder zu stark: Zverev vergeigt kleines Finale beim umstrittenen \"Six Kings Slam\"",
+     "summary": "Es ist nur ein Show-Turnier, ein umstrittenes dazu, trotzdem dürfte Alexander Zverev die Niederlage beim \"Six Kings Slam\" in Saudi-Arabien gegen Carlos Alcaraz wurmen. Es war seine letzte Chance im Jahr 2026 auf den ersten Sieg gegen einen der drei großen Gegner.",
+     "link": "https://www.n-tv.de/sport/tennis/Zverev-vergeigt-kleines-Finale-beim-umstrittenen-Six-Kings-Slam-id31690687.html",
+     "image": "https://www.n-tv.de/img/31690698/1798655780/Img_4_3/250/641521717.jpg",
+     "aggregator": false,
+     "published": "2026-12-30T18:01:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.1,
+   "outlets": [
+    "SPIEGEL",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T02:08:00+00:00",
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Zahl der Toten nach Explosionen in Serbien auf 21 gestiegen",
+     "summary": "Fast 200 Häuser wurden vollständig zerstört, als es in einem serbischen Sprengstoffwerk zu einer Serie von Detonationen kam. Nun ist ein weiteres Opfer im Krankenhaus gestorben.",
+     "link": "https://www.spiegel.de/ausland/zahl-der-toten-nach-explosionen-in-serbien-auf-21-gestiegen-a-a423bfad-44a4-4275-8c1b-5cfcb62cfa18#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/f5512a9a-1360-4b59-a47a-851c590d6624_w520_r2.08_fpx59.32_fpy46.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T02:08:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Serbien: Zahl der Toten nach Explosionen in Sprengstoffwerk steigt auf 21",
+     "summary": "Nach der Explosionskatastrophe in Serbien ist ein weiteres Opfer gestorben. Sachverständige zählen fast 200 vollständig zerstörte Häuser.",
+     "link": "https://www.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru",
+     "image": "https://img.zeit.de/politik/ausland/2026-12/sprengstofffabrik-prva-iskra-baric-explosion-serbien-gru-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2026-12-31T01:30:12+00:00"
+    }
+   ]
+  }
+ ]
+}
