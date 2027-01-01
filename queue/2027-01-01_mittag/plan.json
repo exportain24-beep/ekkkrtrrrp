@@ -1,0 +1,115 @@
+{
+  "format": "single",
+  "candidate_id": 0,
+  "pillar": "GESELLSCHAFT",
+  "region": "CH",
+  "kicker": "CRANS-MONTANA",
+  "hook_screen": "KEIN PROZESS!",
+  "hook_text": "Crans-Montana: kein Prozess",
+  "hook_voice": "Crans-Montana: Ein Jahr nach einundvierzig Toten gibt es noch keinen Prozess.",
+  "beats": [
+    {
+      "voice": "Rund fünfzehn Gemeindevertreter und das Betreiberpaar Moretti stehen im Visier der Ermittler. Der Vorwurf: unter anderem fahrlässige Tötung.",
+      "big": "15",
+      "label": "Gemeindevertreter im Visier"
+    },
+    {
+      "voice": "Im Wallis starben in der Silvesternacht einundvierzig Menschen in der Bar Le Constellation, hundertfünfzehn wurden verletzt.",
+      "big": "41",
+      "label": "Tote in der Silvesternacht",
+      "map": {
+        "places": [
+          {
+            "name": "Crans-Montana",
+            "country": "CH",
+            "lat": 46.31,
+            "lon": 7.48,
+            "on": "Wallis"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "Zweitausendneunzehn endeten die regelmäßigen Brandschutzkontrollen in der Bar. Das hat die Gemeinde eingeräumt.",
+      "big": "2019",
+      "label": "danach keine Kontrollen mehr"
+    },
+    {
+      "voice": "Heute gedenken Angehörige, Überlebende und Einsatzkräfte in Grône der Opfer. Das Brandgutachten fehlt noch.",
+      "big": "GRÔNE",
+      "label": "Gedenkfeier für die Opfer"
+    }
+  ],
+  "loop_line": "Betreiber oder Behörden: Wer trägt die Schuld an einundvierzig Toten?",
+  "headline": "Crans-Montana: ein Jahr ohne Prozess",
+  "highlight": [
+    "Crans-Montana"
+  ],
+  "entities": [
+    "Crans-Montana",
+    "Le Constellation",
+    "Grône",
+    "Wallis"
+  ],
+  "youtube_title": "Crans-Montana ein Jahr danach: Wer trägt die Schuld an 41 Toten?",
+  "description_lead": "Ein Jahr nach der Brandkatastrophe in der Bar Le Constellation in Crans-Montana mit 41 Toten und 115 Verletzten gedenken Angehörige, Überlebende und Einsatzkräfte in Grône der Opfer. Ermittelt wird gegen das Betreiberpaar Moretti und rund 15 Gemeindevertreter – ein Prozess ist noch nicht in Sicht, das Brandgutachten steht aus.",
+  "tags": [
+    "Crans-Montana",
+    "Crans-Montana Brand",
+    "Brandkatastrophe Crans-Montana",
+    "Le Constellation",
+    "Jahrestag",
+    "Schweiz",
+    "Wallis",
+    "Grône",
+    "Moretti",
+    "Ermittlungen",
+    "Brandschutz",
+    "Gedenken",
+    "Silvester",
+    "Neujahr 2027"
+  ],
+  "hashtags": [
+    "#cransmontana",
+    "#schweiz",
+    "#gedenken"
+  ],
+  "facebook_caption_line1": "Crans-Montana ein Jahr danach: 41 Tote, 17 Beschuldigte im Visier – aber noch immer kein Prozess",
+  "facebook_question": "Wer trägt aus Ihrer Sicht die Hauptverantwortung – die Betreiber oder die Behörden?",
+  "comment_question": "Betreiber oder Behörden: Wer trägt für Sie die Hauptschuld an der Katastrophe von Crans-Montana?",
+  "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "GESCHICHTE",
+    "subcategory": "sicherheit_justiz",
+    "format": "NACHRICHT",
+    "why_it_matters": "Die Katastrophe wirft Fragen nach Brandschutzkontrollen in Bars und Clubs auf – auch für Gäste in Deutschland, Österreich und der Schweiz.",
+    "subjects": [
+      "Crans-Montana",
+      "Le Constellation",
+      "Grône"
+    ],
+    "sources": [
+      {
+        "org": "tagesschau",
+        "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+        "published": "2027-01-01",
+        "statistic": "41 Tote, 115 Verletzte",
+        "status": "bestätigt"
+      },
+      {
+        "org": "ZDFheute",
+        "url": "https://www.zdfheute.de/politik/ausland/schweiz-brand-crans-montana-fragen-aufklaerung-100.html",
+        "published": "2026-12-09",
+        "statistic": "rund 15 Gemeindevertreter und Betreiber beschuldigt; keine regelmäßigen Kontrollen nach 2019",
+        "status": "bestätigt"
+      },
+      {
+        "org": "Deutschlandfunk",
+        "url": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-100.html",
+        "published": "2027-01-01",
+        "statistic": "Gedenkfeier in Grône",
+        "status": "bestätigt"
+      }
+    ]
+  }
+}
