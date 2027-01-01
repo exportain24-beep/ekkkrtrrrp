@@ -1,0 +1,58 @@
+{
+  "format": "single",
+  "candidate_id": 6,
+  "new_development": "Der Preissprung ist jetzt da: Laut ADAC sind Benzin und Diesel mit dem Jahreswechsel um rund 17 Cent pro Liter gestiegen; der Tankstellen-Interessenverband wirft den Mineralölkonzernen Abzocke vor (gestern nur Prognose).",
+  "pillar": "WIRTSCHAFT",
+  "region": "DE",
+  "kicker": "SPRITPREISE",
+  "hook_screen": "+17 CENT!",
+  "hook_text": "Spritpreise: plus 17 Cent",
+  "hook_voice": "Spritpreise springen über Nacht um siebzehn Cent pro Liter.",
+  "beats": [
+    {
+      "voice": "Tankrabatt und Zwölf-Uhr-Regel sind seit Neujahr Geschichte. Tankstellen dürfen ihre Preise jetzt wieder jederzeit erhöhen.",
+      "big": "TANKRABATT",
+      "label": "seit Neujahr ausgelaufen"
+    },
+    {
+      "voice": "Abzocke! Das wirft der Tankstellen-Interessenverband den Mineralölkonzernen vor.",
+      "big": "ABZOCKE",
+      "label": "Vorwurf an die Ölkonzerne"
+    },
+    {
+      "voice": "Zwanzig bis dreißig Cent Aufschlag hatten Branchenverbände vor Neujahr sogar erwartet. Der ADAC meldet jetzt rund siebzehn Cent.",
+      "big": "20–30 CENT",
+      "label": "hatten Verbände erwartet"
+    },
+    {
+      "voice": "Sechster Januar: Erst dann greift der neue Spritpreisdeckel. Bis dahin zahlen Autofahrer den Aufschlag.",
+      "big": "6. JANUAR",
+      "label": "dann greift der Preisdeckel"
+    }
+  ],
+  "loop_line": "Nur das Ende des Rabatts – oder doch Abzocke an der Zapfsäule?",
+  "headline": "Spritpreise springen um 17 Cent",
+  "highlight": ["Spritpreise"],
+  "entities": ["ADAC", "Tankstelle", "Zapfsäule", "Benzinpreis"],
+  "youtube_title": "Spritpreise: 17 Cent mehr über Nacht – ist das Abzocke?",
+  "description_lead": "Nach dem Ende von Tankrabatt und 12-Uhr-Regel sind Benzin und Diesel laut ADAC mit dem Jahreswechsel um rund 17 Cent pro Liter teurer geworden – der Tankstellen-Interessenverband wirft den Mineralölkonzernen Abzocke vor. Der neue Spritpreisdeckel greift erst ab dem 6. Januar.",
+  "tags": ["Spritpreise", "Tankrabatt", "Spritpreisdeckel", "ADAC", "Benzinpreis", "Dieselpreis", "12-Uhr-Regel", "Tanken", "Tankstelle", "Mineralölkonzerne", "Benzin", "Diesel", "Autofahrer", "Spritpreise 2027", "1. Januar"],
+  "hashtags": ["#spritpreise", "#tankrabatt", "#benzinpreis"],
+  "facebook_caption_line1": "Spritpreise springen über Nacht um 17 Cent – Tankstellen-Verband spricht von Abzocke",
+  "facebook_question": "Nur das Ende des Rabatts oder Abzocke der Ölkonzerne – wie sehen Sie das?",
+  "comment_question": "Spritpreise plus 17 Cent: Ist das Abzocke – ja oder nein?",
+  "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "MOBILITÄT",
+    "subcategory": "inflation",
+    "format": "NACHRICHT",
+    "why_it_matters": "Tanken kostet Autofahrer in Deutschland seit Neujahr spürbar mehr – der Preisdeckel kommt erst am 6. Januar.",
+    "subjects": ["ADAC", "Tankstellen-Interessenverband", "Mineralölkonzerne"],
+    "sources": [
+      {"org": "SPIEGEL", "url": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8", "published": "2027-01-01", "statistic": "Benzin und Diesel laut ADAC um etwa 17 Cent pro Liter gestiegen", "status": "bestätigt"},
+      {"org": "tagesschau", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html", "published": "2027-01-01", "statistic": "Tankrabatt und 12-Uhr-Regel ausgelaufen, Preise gestiegen", "status": "bestätigt"},
+      {"org": "tagesschau", "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html", "published": "2026-12-31", "statistic": "Spritpreisdeckel greift ab 6. Januar", "status": "bestätigt"},
+      {"org": "ZDFheute", "url": "https://www.zdfheute.de/video/panorama-warteschlange-tankstellen-preise-video-100.html", "published": "2026-12-31", "statistic": "Branchenverbände erwarteten 20 bis 30 Cent Anstieg", "status": "prognose"}
+    ]
+  }
+}
