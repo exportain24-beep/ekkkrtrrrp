@@ -18,6 +18,7 @@
 | 2027-01-01 | Grafik (Inhaber-Auftrag 27. Dez 2026): Schlussfrage mit zwei Bildern der Geschichte statt eines Bildes über schwarzer Fläche; unscharfe Seitenstreifen der Agentur-Videobilder abgeschnitten (Titelbild) | eilblick/shots.py, eilblick/render.py | Haltequote letzte 5 s + Wiederholungen (Ø Wiedergabedauer in %), YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts 28.–31. Dez | Bewertung ab 4. Jan | läuft |
 | 2026-12-31 | Nacht-Analyse 31. Dez 23:20: kein zusätzlicher Hebel (Inhaber-Grafik 1. Jan läuft) | – | YT Ø + FB Ø je Upload-Tag | 31. Dez YT Ø 558 (6, 4–17 h) / FB Ø 358 (3 reife) | Bewertung 2. Jan | – |
 | 2027-01-02 | Grafik (Inhaber-Auftrag 27. Dez 2026): Kamera findet das Motiv auch ohne Gesicht (Helm, Auto, Schiff) – Titelbild und Einstellungen nie mehr neben dem Motiv; dasselbe Agenturfoto in zwei Ausschnitten nur einmal | eilblick/shots.py, eilblick/render.py | Viewed vs. swiped + Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts 29. Dez – 1. Jan | Bewertung ab 5. Jan | läuft |
+| 2027-01-01 | Nacht-Analyse 1. Jan 23:20: kein zusätzlicher Hebel (Inhaber-Grafik 2. Jan läuft) | – | YT Ø + FB Ø je Upload-Tag | 1. Jan YT Ø 15.035 / ohne Silvester 589 (6, 4–17 h) / FB Ø 20.934 (3 reife, ohne Silvester 221) | Bewertung 3. Jan | – |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.
@@ -29,6 +30,7 @@
   Stand 30. Dez: 3. Kuba-Video in 3 Tagen 1.276 → 51 → 606 YT; Folgen mit neuem Fakt tragen (Leverkusen „Vorsatz?“ 1.833). 2 Fälle Kuba, weiter sammeln.
   Stand 31. Dez: 4. Kuba-Video (Berlin rückt ab) 1.248 in 4 h (312 VPH) – Sperre eher nicht nötig, wenn neuer Akteur/Fakt; Leverkusen 3× in 3 Tagen trägt (4.749 → 2.478 → 1.439).
   Stand 31. Dez 23:20: 5. Kuba-Video (CIA) 22 in 5 h trotz guter Machart; 4. Leverkusen (Mordverdacht) 382 in 17 h → Kandidat: max. 3 Videos je Thema in 5 Tagen (≥ 3 Fälle erreicht).
+  Stand 1. Jan: CIA/Kuba YT 56 aber FB 3.698 (91 Likes) – Sperre würde FB schaden; falls umgesetzt, nur für Themenwahl mit YT-Priorität und mit FB-Gegenprobe.
 - **Bild zeigt die genannte Person:** (31. Dez 2. Fall: Merz-Short nennt Siegmund, zeigt Merz) Kuba/Merz 29. Dez – Text „Merz schweigt“, Porträt laut vidIQ ein britischer Politiker. Erst Plan/Bildquelle prüfen; Regelverstoß „nicht irreführend“, nicht nur Wachstum.
 - **Duplikat-Sperre beim Upload:** Kretschmer 29. Dez zweimal hochgeladen (28 s Abstand) – Abos/Kommentare verteilen sich auf 2 Videos.
 - **Tafel-Text abgeschnitten (erneut):** Nato 30. Dez „SATELLITEN IN G“, „WARNUNG DER (“ (vidIQ-Watch) trotz Fix 28. Dez. Erst prüfen, ob Video vor/nach Fix gerendert; Fälle sammeln.

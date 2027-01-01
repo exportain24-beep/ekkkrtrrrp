@@ -1,44 +1,45 @@
-# Learnings aus eigenen Daten (YouTube Analytics + FB-Plays) – Stand 31. Dez 2026, 23:20 Berlin (Nacht-Analyse)
-Datenlage: YT-Analytics bis 29. Dez (Verzug ~2 Tage); 30./31. Dez = öffentliche Zähler (≈22:20 UTC). FB = performance.md 31. Dez 16:54 UTC
+# Learnings aus eigenen Daten (YouTube Analytics + FB-Plays) – Stand 1. Jan 2027, 23:20 Berlin (Nacht-Analyse)
+Datenlage: YT-Analytics bis 30. Dez (Verzug ~2 Tage); 31. Dez/1. Jan = öffentliche Zähler (≈22:20 UTC). FB = performance.md 1. Jan 16:54 UTC
 (abend 1,4 h alt, fokus-politik/-prime noch nicht online) – vidIQ-FB nicht verbunden.
-Hebel heute: Inhaber-Grafik 1. Jan (Schlussfrage mit 2 Bildern) → kein weiterer Hebel; `chart` (30. Dez) + `map` (31. Dez) werden ab 1.–3. Jan bewertet.
+Hebel heute: Inhaber-Grafik 2. Jan (Motiv ohne Gesicht, Duplikat-Foto nur einmal) → kein weiterer Hebel; `chart`/`map`/Schlussfrage werden 3.–5. Jan bewertet.
 
 ## YouTube
-1. **31. Dez (Silvester): 6 Uploads, 3.346 Views, Ø 558 nach 4–17 h** – klar unter 30. Dez zur gleichen Zeit (Ø 1.224). Jetzt: 30. Dez Ø 1.440 · 29. Dez Ø 3.345 je Slot (20.068) · 28. Dez Ø 1.734 · 27. Dez Ø 1.413.
-2. **Bestes 31. Dez: Merz-Neujahrsansprache 1.312 in 9 h (164 VPH, 18 Komm.)** · Tempo: Gefangenentausch Ukraine 541 in 3 h (180 VPH) · Trump/Putin-Anruf 1.031 in 11 h (94 VPH).
-   vidIQ-Watch Merz: „MERZ-APPELL“ Sek. 0, Stimme sofort, Deutsch fehlerfrei; nur 2 Merz-Fotos, bei Siegmund (AfD) weiter Merz im Bild, Tafel kurz „REN“ → „RENTE“.
-3. **Schwächstes 31. Dez: CIA widerspricht Trump/Kuba 22 in 5 h (5,5 VPH)** · Tankrabatt endet 58 in 7 h (9,7 VPH) · Leverkusen-Mordverdacht 382 in 17 h (22 VPH).
-   vidIQ-Watch CIA: Machart gut (5 Bilder inkl. Karte Kuba, Schnitt 1–2 s, Deutsch fehlerfrei, nichts abgeschnitten) → Absturz liegt am Thema, nicht an der Grafik.
-4. **Themen-Ermüdung jetzt belegt:** Kuba 5 Videos in 5 Tagen 1.276 → 53 → 785 → 1.360 → 22; Leverkusen 4 in 4 Tagen 4.870 → 2.528 → 1.815 → 382.
-   Spätestens die 4./5. Folge fällt durch – auch mit neuem Fakt (Mordverdacht, CIA).
-5. **Bilderzahl allein entscheidet nicht:** Merz (2 Fotos) 1.312 vs. CIA (5 Bilder + Karte) 22 – Gesicht + frisches Thema schlägt Bildvielfalt.
-6. **Kretschmer/Gas = Dez-Rekord:** 6.691 + Duplikat 3.787 = 10.478 Views, 605 Likes, 236 Komm.; Ø-Wiedergabe 82,5 % (Analytics 24.–31. Dez, Bestwert).
-7. **Analytics 29. Dez: 13.590 Views / 6.110 engaged (45 %) / Ø 63 % / +9 Abos / 6 Shares** – Rekordtag (28. Dez 10.852 / +6 / 11; 27. Dez 7.622 / +4).
-8. **Traffic 24.–31. Dez:** Shorts-Feed 26.742 (79 %, Ø 60 %) · Suche 6.743 (20 %, Ø 65 %) · andere YT 351 · Kanal 79 · Abonnenten 72 (Ø 79 %).
-9. **Top Ø-Wiedergabe 24.–31. Dez:** Kretschmer 82,5 % · AfD-Verbot 69 % · Putin/Finnland 68 % · Kretschmer-Duplikat 67 % · Kugelbomben 64 % (4 Shares) ·
-   schwächste: Netanjahu 46 % · Hisbollah 48 % · Raketenwerk 49 % · Kuba/Merz 49 %.
-10. **Abos bleiben Hauptproblem:** 0,66 pro 1.000 Views (29. Dez), Ziel 2. Öffentlich 60 → 64 (30.–31. Dez).
-11. **Bild ≠ genannte Person (2. Fall):** Kuba/Merz 29. Dez (britischer Politiker) · Merz 31. Dez (Siegmund erwähnt, Merz gezeigt). Irreführungs-Risiko, kein reines Wachstumsthema.
-12. **Tafel kurz abgeschnitten (3. Fall seit 28.-Dez-Fix):** Nato „SATELLITEN IN G“ · Merz „REN“ (nur Übergang). Muster ≥ 3 erreicht → Prüfkandidat.
-13. **Format (seit 13. Nov):** 4er Ø 241 (3) vs. FOKUS Ø ~1.600 (27.–31. Dez, 31 Videos) – 4er bleibt gestrichen; 31. Dez = 6/6 FOKUS.
-14. Rekorde: Krim-Brücke 14.091 · Kretschmer 10.478 (2 Uploads) · Leverkusen 4.870 · Kujat 3.930 · Berthold 3.518 · Aiwanger 2.898.
-15. **Gewinner-Muster 27.–31. Dez:** Person + Streit/Ja-Nein-Frage (Kretschmer, Kujat, Pistorius, Merz) > Militär/Ausland ohne Gesicht > 4./5. Folge eines Themas.
+1. **1. Jan: 6 Uploads, 90.211 Views nach 4–17 h – Ø 15.035; ohne Silvester Ø 589** (31. Dez jetzt Ø 1.183 · 30. Dez Ø 1.515 · 29. Dez Ø 3.666 je Slot).
+2. **Silvester-Bilanz = Allzeit-Rekord YT: 87.265 Views, 632 Likes, 424 Komm. in 17 h (Breakout 11,4)** – schlägt Krim-Brücke 14.094 um Faktor 6.
+   vidIQ-Watch: Brandenburger Tor + „SILVESTER-BILANZ“ Sek. 0, Stimme sofort „ein Toter, 200 Festnahmen“, Deutsch fehlerfrei, nichts abgeschnitten; nur 2 Bilder.
+   → Muster: **nationales Gesprächsthema am Tag danach + harte Zahl + Ja/Nein-Streitfrage (Böllerverbot)** schlägt jede Bildregie.
+3. **Schwächstes 1. Jan: Trump-Autozölle Kanada 49 in 9 h (6 VPH)** – Neujahrsspringen 35 in 4 h (zu jung).
+   vidIQ-Watch Autozölle: „35 % ZOLL!“ Sek. 0, Balken-`chart` in Sek. 4, Deutsch fehlerfrei; nur 3 Fotos (Lkw, Grenze, Brücke) im Loop, kein Gesicht → Thema USA–Kanada ohne DACH-Bezug.
+4. **Verbraucher-Bezug trägt auch ohne Gesicht:** BMW/Mercedes-Rückruf „auch bei uns?“ 841 in 4 h (210 VPH) · Spritpreise 924 in 7 h (154 VPH) · Tankrabatt 823.
+   Gegensatz: Firma/Handel ohne DACH-Alltag Autozölle 49 · SpaceX/Meta/Nvidia < 10 (Nov).
+5. **Themen-Ermüdung bestätigt:** Kuba 5. Folge CIA 56 (YT) · Leverkusen 4. Folge 1.234 vs. 1. Folge 4.912. Kandidat „max. 3 Videos je Thema in 5 Tagen“ bleibt.
+6. **Analytics 30. Dez: 12.307 Views / 5.228 engaged (42 %) / Ø 66,5 % / +4 Abos / 6 Shares** · 29. Dez 13.590 / +9 · 28. Dez 10.790 / +6 / 11 Shares.
+7. **Traffic 25. Dez–1. Jan:** Shorts-Feed 37.050 (74 %, Ø 60 %) · Suche 8.384 (17 %, Ø 75 %) · andere YT 492 · Abonnenten 110 (Ø 76 %).
+8. **Top Ø-Wiedergabe 25. Dez–1. Jan:** Pistorius/AfD 108 % (Loops) · Kretschmer 82 % (+6 Abos) · Kretschmer-Duplikat 68 % · Putin/Finnland 67,5 % ·
+   schwächste: Raketenwerk 49 % · Kuba/Berlin 50 % · Hisbollah 48 % · Netanjahu 46 % · Anschlagsplan 45 % · Feuerpause 43 %.
+9. **Suche wächst:** 8.384 Views mit Ø 75 % – klare Titel mit Eigennamen (Leverkusen, Kretschmer) werden gesucht.
+10. **Abos bleiben das Hauptproblem:** 0,33 pro 1.000 Views (30. Dez), Ziel 2. Öffentlich 64 → 90 (31. Dez → 1. Jan 13:41, Silvester-Schub).
+11. **Format (seit 13. Nov):** 4er Ø 241 (3) vs. FOKUS Ø ~1.400 (27. Dez–1. Jan ohne Silvester) – 4er bleibt gestrichen; 1. Jan = 6/6 FOKUS.
+12. Rekorde YT: Silvester-Bilanz 87.265 · Krim-Brücke 14.094 · Kretschmer 12.010 (2 Uploads) · Leverkusen 4.912 · Kujat 4.154 · Leverkusen-Vorsatz 2.547.
+13. **Gewinner-Muster 27. Dez–1. Jan:** Deutschland-Gesprächsthema/Streitfrage (Silvester, Kretschmer, Kujat, Pistorius) > Verbraucher-Preis (Sprit, Rückruf)
+    > Ukraine/Russland > Ausland ohne DACH-Bezug (Autozölle Kanada, Kuba 5. Folge).
+14. **Offene Risiken (Kandidaten):** Bild ≠ genannte Person (2 Fälle) · Tafel kurz abgeschnitten (3 Fälle) · Kretschmer-Duplikat-Upload (1 Fall).
 
 ## Facebook
-16. **31. Dez FB (16:54 UTC): Trump/Putin 508 · Leverkusen-Mordverdacht 354 · Merz 212 · Tankrabatt 48 (1,4 h)** → Ø 358 der 3 reifen (30. Dez gleiche Zeit Ø 211).
-17. **30. Dez FB nach ~24–36 h: 4.042 Plays, Ø 674** – Pistorius/AfD 2.427 (107 Likes, 67 Komm.) · Leverkusen 500 · Ukraine 374 · Nato 271 · Kuba/Berlin 266 · Anschlagsplan 204.
-18. **29. Dez FB: 5.109, Ø 852** – Leverkusen-Folge 2.471 · Kretschmer 1.053 · Kujat 530 · Kuba/Merz 438 · Spanien 320 · Kanzlerwahl 297.
-19. **28. Dez FB: 3.745, Ø 624** – Putin/Finnland 1.145 · Leverkusen 1.035 · Kugelbomben 555 · Kuba 380 · Rüstung 318 · Serbien 312.
-20. **27. Dez FB: 3.864, Ø 644** – Raketenwerk 1.920 (96 Likes) · Finnland 750 · AfD 455 · Kuba 423 · Netanjahu 306 · Hisbollah 10.
-21. **Pistorius = FB-Engagement-Rekord Dez:** 107 Likes / 67 Komm. auf 2.427 Plays (FB > YT 1.684) – Bundeswehr + AfD-Streit zündet auf FB stärker als auf YT.
-22. **Leverkusen auf FB länger tragfähig als auf YT:** 1.035 → 2.471 → 500 → 354 (31. Dez, 12 h) vs. YT 4. Folge nur 382.
-23. **Ukraine/Russland bleibt FB-Stärke:** Raketenwerk 1.920 · Selenskyj 26. Dez 1.687 · Putin/Finnland 1.145 · Trump/Putin 508 (12 h) · Krim 83.252.
-24. **FB-Ø je Upload-Tag:** 14. Nov 1.111 · 17. Nov 41.564 · 26. Dez 1.687 · 27. Dez 644 · 28. Dez 624 · 29. Dez 852 · 30. Dez 674 · 31. Dez 358 (jung).
-25. **FB tot bei Tech/Firma/Alltag ohne Gesicht:** SpaceX 3 · Meta 2 · Nvidia 8 · Tankrabatt 48 (1,4 h, auch YT 58). Abend-Slot erst +24 h bewerten.
-26. **Doppel-Gewinner (YT ≥ 600 + FB ≥ 300):** Krim · Aiwanger · Berthold · Selenskyj · Finnland · Putin/Finnland · Kretschmer · Kujat · Leverkusen 1–3 ·
-    Pistorius · Kugelbomben · Rüstung · Serbien · Spanien · Kuba/Merz · Ukraine-Feuerpause · Trump/Putin.
+15. **1. Jan FB (16:54 UTC): Silvester-Bilanz 62.360 Plays (395 Likes, 103 Komm.) · Crans-Montana 254 · Autozölle 187 · Spritpreise 2 (1,4 h)** → Ø 20.934 (3 reife), ohne Silvester Ø 221.
+16. **Silvester auf FB = zweitbestes FB-Video aller Zeiten** (nach Krim 83.261) – dasselbe Thema gewinnt auf beiden Plattformen.
+17. **31. Dez FB jetzt: 6.451 Plays, Ø 1.075** – CIA/Kuba 3.698 (91 Likes) · Trump/Putin 939 · Gefangenentausch 635 · Leverkusen 621 · Merz 358 · Tankrabatt 200.
+18. **CIA/Kuba = Plattform-Gegensatz:** YT 56 (Themen-Ermüdung) vs. FB 3.698 – auf FB ermüdet ein Thema später; YT-Sperre darf FB nicht blind mitbremsen.
+19. **30. Dez FB: 7.066, Ø 1.178** – Pistorius/AfD 5.370 (214 Likes, 134 Komm.) · Leverkusen 526 · Ukraine 388 · Kuba/Berlin 297 · Nato 271 · Anschlagsplan 214.
+20. **29. Dez FB: Leverkusen-Vorsatz 2.529 · Kretschmer 1.066 · Kujat 536 · Kuba/Merz 444 · Spanien 322 · Kanzlerwahl 299.**
+21. **FB-Engagement-Treiber:** Bundeswehr/AfD-Streit (Pistorius 134 Komm.) · Silvester (103) · Krim (327) – Streitfrage mit Sicherheitsbezug.
+22. **Ukraine/Russland bleibt FB-Stärke:** Raketenwerk 1.924 · Selenskyj 1.691 · Putin/Finnland 1.153 · Trump/Putin 939 · Gefangenentausch 635.
+23. **FB-Ø je Upload-Tag:** 27. Dez 644 · 28. Dez 624 · 29. Dez 852 · 30. Dez 1.178 · 31. Dez 1.075 · 1. Jan 20.934 (jung, 3 reife).
+24. **FB schwach bei Wirtschaft ohne Gesicht:** Autozölle 187 · Tankrabatt 200 · SpaceX 3 · Meta 2 · Nvidia 8. Abend-Slot erst nach +24 h bewerten.
+25. **Doppel-Gewinner (YT ≥ 600 + FB ≥ 300):** Silvester · Krim · Kretschmer · Kujat · Leverkusen 1–4 · Pistorius · Putin/Finnland · Raketenwerk · Selenskyj ·
+    Kugelbomben · Serbien · Trump/Putin · Gefangenentausch · Merz-Neujahr · Kuba/Merz · Ukraine-Feuerpause.
 
 ## Ältere Learnings (6.–16. Nov), weiterhin gültig
-- Bekannte Person + Bruch/Konflikt Ø ~1.400 YT; Firma/Verband/Behörde ohne Gesicht Ø < 100 (14.–16. Nov, 27 Videos).
-- Zahl + Alltagsschmerz in Frame 1 trägt (Klingbeil „560 MILLIARDEN!“ 1.075); Marken-Titelkarte in Sek. 0–2 = Absprung (Quantum 117).
+- Bekannte Person + Bruch/Konflikt Ø ~1.400 YT; Firma/Verband/Behörde ohne Gesicht Ø < 100 (14.–16. Nov, 27 Videos) – Ausnahme: direkter Verbraucher-Bezug (Pkt. 4).
+- Zahl + Alltagsschmerz in Frame 1 trägt (Klingbeil „560 MILLIARDEN!“ 1.075; Silvester „ein Toter, 200 Festnahmen“ 87.265).
 - Sek. 4–5 Klippe in 3 von 4 Kurven (8. Nov) → Bildwechsel + harte Zahl in Beat 1.

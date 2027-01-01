@@ -206,3 +206,14 @@
 - Kein Hebel geändert: Inhaber-Grafik 1. Jan läuft, zweite Änderung würde Messung vermischen. Themen-Sperre-Kandidat wieder gestärkt (Kuba 5. Folge 22, Leverkusen 4. Folge 382).
 - 2027-01-01 11:15 Berlin · Growth-Brief · Credits 5.525 · Abos 67 · Views 133.763 · Top: Silvester-Bilanz 1.450 VPH
 - 2027-01-01 13:41 Berlin · Growth-Brief · Credits 5.500 · Abos 90 · Views 141.313 · Top: Silvester-Bilanz 3.685 VPH
+
+## 2027-01-01 (Lauf 1. Jan 23:20 Berlin · vidIQ: 6 Calls + 3 Polls, 40 Credits, Rest ≈ 5.460) – kein zusätzlicher Hebel (Inhaber-Grafik 2. Jan „Motiv ohne Gesicht, Duplikat-Foto nur einmal“ in shots.py/render.py ist der Hebel des Tages)
+- 1. Jan: 6 Uploads, alle FOKUS (05:15–18:30 UTC). YT (öffentlich ≈22:20 UTC): 90.211 Views, Ø 15.035 nach 4–17 h; ohne Silvester Ø 589. 31. Dez jetzt 7.098, Ø 1.183 · 30. Dez 9.092, Ø 1.515 · 29. Dez 21.998, Ø 3.666 je Slot.
+- FB 1. Jan (performance.md 16:54 UTC): Silvester 62.360 · Crans-Montana 254 · Autozölle 187 · Spritpreise 2 (1,4 h) → Ø 20.934 (3 reife), ohne Silvester Ø 221; fokus-politik/-prime noch nicht gemessen. FB 31. Dez: 6.451, Ø 1.075 (CIA/Kuba 3.698) · 30. Dez: 7.066, Ø 1.178 (Pistorius 5.370).
+- Headline/4er: keine (seit 16. Nov gestrichen). FOKUS 1. Jan: YT Ø 15.035 (ohne Silvester 589) / FB Ø 20.934 (ohne Silvester 221).
+- Bestes: Silvester-Bilanz/Böllerverbot 9KMgHqYYm74 YT 87.265 in 17 h (632 Likes, 424 Komm., Breakout 11,4 – Allzeit-Rekord YT) / FB 62.360 (395 Likes, 103 Komm.). Tempo danach: BMW/Mercedes-Rückruf HaskneeXr7k 841 in 4 h (210 VPH), Spritpreise H-l5ZgP2_hQ 924 in 7 h (154 VPH).
+- Schlechtestes: Trump-Autozölle Kanada LyDhp4UYQns YT 49 in 9 h (6 VPH) / FB 187. Neujahrsspringen KFPQ2Tqd_KY 35 in 4 h (zu jung).
+- YT-Analytics 30. Dez: 12.307 Views / 5.228 engaged (42 %) / Ø 66,5 % / +4 Abos / 6 Shares. Traffic 25. Dez–1. Jan: Shorts-Feed 37.050 (74 %), Suche 8.384 (17 %, Ø 75 %).
+- vidIQ-Watch 9KMgHqYYm74: Brandenburger Tor + „SILVESTER-BILANZ“ Sek. 0, Stimme sofort mit harter Zahl, Deutsch fehlerfrei, nichts abgeschnitten; nur 2 Bilder im Wechsel.
+- vidIQ-Watch LyDhp4UYQns: „35 % ZOLL!“ Sek. 0, `chart` 25 → 35 % in Sek. 4, Deutsch fehlerfrei, nichts abgeschnitten; 3 Fotos ohne Gesicht im Loop, kein DACH-Bezug → Thema, nicht Machart.
+- Kein Hebel geändert: Inhaber-Grafik 2. Jan läuft, zweite Änderung würde Messung vermischen. Neu: CIA/Kuba YT 56 vs. FB 3.698 – Themen-Sperre-Kandidat nur für YouTube-Logik belegt; Verbraucher-Bezug trägt auch ohne Gesicht (Rückruf, Sprit).
