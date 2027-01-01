@@ -1,0 +1,51 @@
+{
+  "format": "single",
+  "candidate_id": 10,
+  "pillar": "GESELLSCHAFT",
+  "region": "DE",
+  "kicker": "SILVESTER",
+  "hook_screen": "SILVESTER-BILANZ",
+  "hook_text": "Silvester-Bilanz: ein Toter",
+  "hook_voice": "Silvester-Bilanz: ein Toter und zweihundert Festnahmen allein in Berlin.",
+  "beats": [
+    {
+      "voice": "In Niedersachsen stirbt ein neununddreißigjähriger Mann. Feuerwerk verletzt ihn tödlich am Kopf.",
+      "big": "NIEDERSACHSEN",
+      "label": "Mann stirbt durch Feuerwerk"
+    },
+    {
+      "voice": "Zweihundert Festnahmen zählt die Berliner Polizei. Dort feuert ein Fahrer unter Drogen aus seinem Auto Feuerwerk auf Menschen.",
+      "big": "200",
+      "label": "Festnahmen in Berlin"
+    },
+    {
+      "voice": "Leipzig erlebt brennende Barrikaden und mehrere Verletzte, in Frankfurt werden Einsatzkräfte angegriffen. Insgesamt bleibt es aber überwiegend friedlich.",
+      "big": "LEIPZIG",
+      "label": "brennende Barrikaden"
+    },
+    {
+      "voice": "Böllerverbot gilt erstmals in den Niederlanden. Trotzdem stirbt dort ein Vierzigjähriger, nahe der deutschen Grenze.",
+      "big": "BÖLLERVERBOT",
+      "label": "erstmals in den Niederlanden"
+    }
+  ],
+  "loop_line": "Verbot wie bei den Nachbarn oder Freiheit: Braucht Deutschland ein Böllerverbot?",
+  "headline": "Silvester: ein Toter, 200 Festnahmen",
+  "highlight": ["Silvester"],
+  "entities": ["Polizei Berlin", "Leipzig", "Niedersachsen", "Niederlande"],
+  "youtube_title": "Silvester-Bilanz: 200 Festnahmen – braucht es ein Böllerverbot?",
+  "description_lead": "Silvester 2026 in Deutschland: In Niedersachsen stirbt ein 39-Jähriger durch Feuerwerk, die Berliner Polizei zählt 200 Festnahmen, in Leipzig brennen Barrikaden und in Frankfurt werden Einsatzkräfte angegriffen. In den Niederlanden gilt erstmals ein Böllerverbot – trotzdem stirbt dort ein 40-Jähriger nahe der deutschen Grenze.",
+  "tags": ["Silvester", "Silvester 2026", "Böllerverbot", "Silvester Bilanz", "Neujahr 2027", "Berlin", "Polizei Berlin", "Leipzig", "Frankfurt", "Niedersachsen", "Niederlande", "Feuerwerk", "Böller", "Festnahmen"],
+  "hashtags": ["#silvester", "#böllerverbot", "#neujahr2027"],
+  "facebook_caption_line1": "Silvester-Bilanz: Ein Toter in Niedersachsen, 200 Festnahmen in Berlin – und auch das Böllerverbot der Niederlande verhindert keinen Todesfall",
+  "facebook_question": "Braucht Deutschland ein Böllerverbot wie die Niederlande?",
+  "comment_question": "Böllerverbot für ganz Deutschland – ja oder nein?",
+  "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "POLITIK",
+    "subcategory": "sicherheit_justiz",
+    "format": "NACHRICHT",
+    "why_it_matters": "Die Silvesternacht-Bilanz befeuert die Debatte über ein Böllerverbot in Deutschland.",
+    "subjects": ["Polizei Berlin", "Niedersachsen", "Leipzig", "Niederlande"]
+  }
+}
