@@ -26,25 +26,30 @@
  "candidates": [
   {
    "id": 0,
-   "score": 17.03,
+   "score": 23.46,
    "outlets": [
     "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
     "Deutschlandfunk",
-    "SRF News",
+    "ORF",
+    "SPIEGEL",
     "Süddeutsche",
     "Handelsblatt",
     "NZZ",
     "n-tv"
    ],
    "regions": [
+    "AT",
     "CH",
-    "DE"
+    "DE",
+    "INT"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T03:14:53+00:00",
    "editorial": {
     "primary": "WELT",
-    "secondary": "POLITIK",
+    "secondary": null,
     "subcategory": "globale_konflikte",
     "content_type": "INTERNATIONAL_DEVELOPMENT",
     "format": "WELT_IM_UEBERBLICK",
@@ -52,256 +57,130 @@
      "scope": "INT",
      "countries": [
       "UA",
-      "RU",
-      "BY",
-      "US"
+      "RU"
      ],
      "regions": [
+      "AT",
       "CH",
-      "DE"
+      "DE",
+      "INT"
      ]
     },
     "evergreen": false,
     "confidence": "hoch",
-    "newsworthiness": 94,
-    "source_quality": 0.73,
-    "editorial_score": 60.0,
+    "newsworthiness": 100,
+    "source_quality": 0.79,
+    "editorial_score": 59.7,
     "criteria": {
      "public_interest": 0.7,
-     "importance": 0.45,
+     "importance": 0.65,
      "relevance": 0.4,
-     "originality": 0.75,
-     "statistical_value": 0.7,
+     "originality": 0.67,
+     "statistical_value": 0.35,
      "educational_value": 0.4,
-     "timeliness": 0.94,
-     "source_reliability": 0.73,
+     "timeliness": 0.97,
+     "source_reliability": 0.79,
      "audience_relevance": 0.0,
      "visual_potential": 1.0
     },
     "flags": [],
     "diversity": "Breaking (viele Medien) – Ausgleich ausgesetzt: WELT 39% der letzten 72 h",
-    "score_adjustment": 0.5
+    "score_adjustment": 0.49
    },
    "articles": [
     {
      "source": "tagesschau",
      "region": "DE",
      "weight": 1.0,
-     "title": "Russland und Ukraine tauschen Gefangene aus",
-     "summary": "Russland und Ukraine tauschen Gefangene aus",
-     "link": "https://www.tagesschau.de/video/video-1709020.html",
-     "image": "https://images.tagesschau.de/image/fd40ffa7-e54d-4e79-ada7-920109f4f4c0/AAABosvwYAI/AAABnSSvrFg/16x9-big/sendungsbild-1850364.jpg?width=1920",
+     "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "summary": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+     "image": "https://images.tagesschau.de/image/2680711d-1509-4f3b-aa35-dddcafe469e0/AAABos2CHPU/AAABnSSvrFg/16x9-big/sendungsbild-1850538.jpg?width=1920",
      "aggregator": false,
-     "published": "2026-12-31T11:50:57+00:00"
+     "published": "2026-12-31T19:09:53+00:00"
     },
     {
-     "source": "Deutschlandfunk",
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+     "summary": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
+     "link": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
+     "image": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T14:29:43+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:15:12+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+     "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "image": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T09:18:59+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
+     "summary": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
+     "image": "https://images.tagesschau.de/image/78e0ea0b-15f3-4d75-a147-cc7e2ea90f8c/AAABoq0hQZY/AAABnSSvrFg/16x9-big/ukraine-saporischschja-angriffe-russland-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-25T12:16:07+00:00"
+    },
+    {
+     "source": "ZDFheute",
      "region": "DE",
+     "weight": 1.0,
+     "title": "Ukraine-Krieg: Waffenruhe über Silvester in Kraft",
+     "summary": "Russland und die Ukraine haben eine 48-stündige Waffenruhe zum Jahreswechsel begonnen. Zuvor gab es schwere gegenseitige Angriffe und einen weiteren Gefangenenaustausch.",
+     "link": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html",
+     "image": "https://www.zdfheute.de/assets/kiew-ukraine-102~384x216?cb=1798679878597",
+     "aggregator": false,
+     "published": "2026-12-31T01:19:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
      "weight": 0.95,
-     "title": "Zum Jahreswechsel - Russland und Ukraine tauschen hunderte Gefangene aus",
-     "summary": "Die Ukraine und Russland haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. An der Grenze zwischen Belarus und der Ukraine wurden erneut 350 Gefangene von jeder Seite übergeben. Damit wurden seit gestern 1.400 Menschen freigelassen.",
-     "link": "https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
-     "image": "https://bilder.deutschlandfunk.de/f6/bc/b7/e7/f6bcb7e7-11f6-4c19-a3cc-c631456b3558/gefangenenaustausch-belarus-100-768x768.jpg",
+     "title": "News kompakt: Zweitägige Waffenruhe in der Ukraine in Kraft getreten",
+     "summary": "Die Feuerpause zwischen der Ukraine und Russland wird bislang eingehalten, Bundeskanzler Merz wirbt bei den Deutschen um Zuversicht und Geduld, und die Weltbevölkerung wächst weiter. Der DW-Nachrichtenüberblick.",
+     "link": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80322766_302.jpg",
      "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
+     "published": "2026-12-31T07:59:00+00:00"
     },
     {
-     "source": "SRF News",
-     "region": "CH",
+     "source": "Deutsche Welle",
+     "region": "INT",
      "weight": 0.95,
-     "title": "Krieg in der Ukraine – Weiterer Gefangenenaustausch zwischen Russland und der Ukraine",
-     "summary": "In Belarus wurden innert zwei Tagen der jeweils anderen Seite je 700 Gefangene übergeben.",
-     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-weiterer-gefangenenaustausch-zwischen-russland-und-der-ukraine",
-     "image": "https://www.srf.ch/static/cms/images//320ws/ed041d.webp",
+     "title": "Ukraine: Bergleute nach russischen Angriffen zeitweise eingeschlossen",
+     "summary": "Kurz vor der vereinbarten Waffenruhe zum Jahreswechsel hat Russland die Ukraine mit einer massiven Angriffswelle überzogen. In zahlreichen Regionen sind die Strom-, Wasser- und Wärmeversorgung beeinträchtigt.",
+     "link": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80319565_302.jpg",
      "aggregator": false,
-     "published": "2026-12-31T13:59:12+00:00"
-    },
-    {
-     "source": "Süddeutsche",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Krieg in der Ukraine: Russland und Ukraine beenden Gefangenenaustausch",
-     "summary": "In Belarus wurden wie am Vortag 350 Gefangene von jeder Seite übergeben, wie das russische Verteidigungsministerium mitteilt. Die Ukraine bestätigt die Angaben.",
-     "link": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-gefangenenaustausch-li.3597521",
-     "image": "https://www.sueddeutsche.de/2026/12/31/7bc20ffd-914e-41d9-9171-227f981babe5.jpg?rect=714%2C37%2C1501%2C1126&width=1000&fm=jpg&q=60",
-     "aggregator": false,
-     "published": "2026-12-31T12:13:44+00:00"
-    },
-    {
-     "source": "Handelsblatt",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Ukraine-Krieg: Kiew und Moskau tauschen Gefangene aus - Waffenruhe in Kraft",
-     "summary": "Mit von den USA vermittelten humanitären Aktionen gehen die Ukraine und Russland aus einem extrem schweren Jahr des Krieges. Bringt 2027 womöglich ein Ende der Kämpfe?",
-     "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-kiew-und-moskau-tauschen-gefangene-aus-waffenruhe-in-kraft/100281194.html",
-     "image": "https://images.handelsblatt.com/hz657TtSpxJs/cover/900/506/0/0/0/0/0.5/0.5/ukraine-krieg-gefangenenaustausch.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T14:30:13+00:00"
-    },
-    {
-     "source": "NZZ",
-     "region": "CH",
-     "weight": 0.9,
-     "title": "LIVE-TICKER - Krieg in der Ukraine: Ukraine und Russland tauschen 350 Gefangene aus",
-     "summary": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
-     "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-putin-aeussert-bedauern-nach-russlands-verletzung-des-finnischen-luftraums-ld.10021245",
-     "image": "https://img-msp-prod.nzz.ch/2026/12/30/aafb67bc-5c9c-41c0-a52f-1e31e8457d78.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4722,4722,x1037,y0",
-     "aggregator": false,
-     "published": "2026-12-31T10:10:32+00:00"
-    },
-    {
-     "source": "n-tv",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "\"Müssen jeden zurückbringen\": Moskau und Kiew tauschen Kriegsgefangene aus",
-     "summary": "Mehr als 3400 Menschen aus Russland und der Ukraine sind in diesem Monat freigekommen - der bislang größte Gefangenenaustausch seit Kriegsbeginn ist abgeschlossen. Unterdessen wirft Moskau Kiew angebliche Verstöße gegen die Waffenruhe vor.",
-     "link": "https://www.n-tv.de/politik/Moskau-und-Kiew-tauschen-Kriegsgefangene-aus-id31691891.html",
-     "image": "https://www.n-tv.de/img/31691953/1798722503/Img_4_3/250/2026-12-31T105814Z_363045485_RC2YIPAT3GHF_RTRMADP_3_UKRAINE-CRISIS-PRISONERS-EXCHANGE.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T13:44:12+00:00"
+     "published": "2026-12-30T11:31:00+00:00"
     }
    ]
   },
   {
    "id": 1,
-   "score": 16.78,
-   "outlets": [
-    "ZDFheute",
-    "ORF",
-    "SRF News",
-    "SPIEGEL",
-    "Süddeutsche",
-    "DER STANDARD",
-    "WELT"
-   ],
-   "regions": [
-    "AT",
-    "CH",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T15:48:00+00:00",
-   "editorial": {
-    "primary": "UMWELT",
-    "secondary": "GESELLSCHAFT",
-    "subcategory": "naturkatastrophen",
-    "content_type": "ENVIRONMENT_EVENT",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "IN"
-     ],
-     "regions": [
-      "AT",
-      "CH",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 94,
-    "source_quality": 0.73,
-    "editorial_score": 60.2,
-    "criteria": {
-     "public_interest": 0.7,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 0.8,
-     "statistical_value": 0.7,
-     "educational_value": 0.75,
-     "timeliness": 0.91,
-     "source_reliability": 0.73,
-     "audience_relevance": 0.0,
-     "visual_potential": 1.0
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.51
-   },
-   "articles": [
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Dutzende Tote nach Lawinenunglück in Kaschmir",
-     "summary": "In Kaschmir hat eine Lawine ein ganzes Dorf verschüttet. Mindestens 31 Menschen sind gestorben, weitere werden vermisst. In der Region schneit es seit Tagen heftig.",
-     "link": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
-     "image": "https://www.zdfheute.de/assets/winter-indien-kaschmir-100~384x216?cb=1798718677295",
-     "aggregator": false,
-     "published": "2026-12-31T15:48:00+00:00"
-    },
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Lawine verschüttet Dorf in Kaschmir: Mehr als 30 Tote",
-     "summary": "",
-     "link": "https://orf.at/stories/3452469/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T09:30:32+00:00"
-    },
-    {
-     "source": "SRF News",
-     "region": "CH",
-     "weight": 0.95,
-     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
-     "summary": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet.",
-     "link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
-     "image": "https://www.srf.ch/static/cms/images//320ws/97bd624.webp",
-     "aggregator": false,
-     "published": "2026-12-31T11:55:41+00:00"
-    },
-    {
-     "source": "SPIEGEL",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Indien: Behörden rechnen mit Dutzenden Toten bei Lawinenunglück",
-     "summary": "In der Himalaja-Region werden heftige Schneefälle zur Gefahr, nun ist ein ganzes Dorf von einer Lawine getroffen worden. Etliche Tote wurden bereits geborgen.",
-     "link": "https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1#ref=rss",
-     "image": "https://cdn.prod.www.spiegel.de/images/5f8d35bd-12f3-4390-9a8f-181ebfc59845_w520_r2.08_fpx45.9_fpy54.85.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T09:53:00+00:00"
-    },
-    {
-     "source": "Süddeutsche",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
-     "summary": "Nach Behördenangaben wurde das gesamte Dorf unter den Schneemassen begraben. Dutzende Menschen werden noch vermisst.",
-     "link": "https://www.sueddeutsche.de/panorama/indien-kaschmir-lawine-tote-vermisste-li.3603314",
-     "image": "https://www.sueddeutsche.de/2026/12/31/191080aa-2fcf-4f7f-94bb-617da80f9a03.jpg?rect=891%2C21%2C2280%2C1710&width=1000&fm=jpg&q=60",
-     "aggregator": false,
-     "published": "2026-12-31T11:05:02+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Mindestens 23 Tote bei Reisebusunglück im Osten der Türkei",
-     "summary": "Weitere 25 Menschen wurden verletzt",
-     "link": "https://www.derstandard.at/story/3000000356461/mindestens-23-tote-bei-reisebusungl252ck-im-osten-der-t252rkei?ref=rss",
-     "image": "https://i.ds.at/nHUYNw/rs:fill:150:0/plain/lido-images/2026/12/31/784892e6-3332-40a4-92d2-8af08642df54.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T07:05:36+00:00"
-    },
-    {
-     "source": "WELT",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "65 Tote, mehr als 1000 Touristen in Sicherheit gebracht – Lawine verschüttet Dorf in Indien",
-     "summary": "Nach tagelangen Schneefällen wurde in Indien ein ganzes Dorf von einer Lawine verschüttet. Mindestens 65 Menschen sollen dabei gestorben sein. Aus einem Skigebiet wurden Urlauber evakuiert.",
-     "link": "https://www.welt.de/vermischtes/article6b363510e383b776c4d3b934/skigebiet-in-kaschmir-65-tote-mehr-als-1000-touristen-in-sicherheit-gebracht-lawine-verschuettet-dorf-in-indien.html",
-     "image": "https://images.welt.de/6b363510e383b776c4d3b934/886efd9fc0c2e556f429dd5205671a67-master/ci23x11-w1200/2026-12-31t095949z-165608527-rc2xipaqd297-rtrmadp-3-asia-weather-india-jpg",
-     "aggregator": false,
-     "published": "2026-12-31T11:21:59+00:00"
-    }
-   ]
-  },
-  {
-   "id": 2,
-   "score": 15.49,
+   "score": 15.52,
    "outlets": [
     "tagesschau",
     "ZDFheute",
@@ -314,11 +193,11 @@
     "DE"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T03:14:53+00:00",
    "editorial": {
     "primary": "SPORT",
     "secondary": null,
-    "subcategory": "leistungen",
+    "subcategory": "olympische_sportarten",
     "content_type": "SPORTS_RESULT",
     "format": "NACHRICHT",
     "geo": {
@@ -329,25 +208,25 @@
      ]
     },
     "evergreen": false,
-    "confidence": "niedrig",
+    "confidence": "mittel",
     "newsworthiness": 82,
-    "source_quality": 0.73,
-    "editorial_score": 67.2,
+    "source_quality": 0.76,
+    "editorial_score": 65.0,
     "criteria": {
      "public_interest": 0.58,
      "importance": 0.25,
      "relevance": 1.0,
      "originality": 1.0,
-     "statistical_value": 0.7,
+     "statistical_value": 0.35,
      "educational_value": 0.4,
-     "timeliness": 0.94,
-     "source_reliability": 0.73,
+     "timeliness": 0.97,
+     "source_reliability": 0.76,
      "audience_relevance": 0.3,
      "visual_potential": 0.85
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": 0.86
+    "score_adjustment": 0.75
    },
    "articles": [
     {
@@ -365,8 +244,30 @@
      "source": "ZDFheute",
      "region": "DE",
      "weight": 1.0,
+     "title": "Furioser Sprung: Skispringerin jubelt über Podestplatz",
+     "summary": "Anna-Fay Scharfenberg jubelt nach ihrem zweiten Sprung bei der Vierschanzentournee in Garmisch-Partenkirchen. Da weiß sie noch gar nicht, dass es sie bis aufs Podest gehen wird.",
+     "link": "https://www.zdfheute.de/sport/video/scharfenberg-104.html",
+     "image": "https://www.zdfheute.de/assets/scharfenberg-102~384x216?cb=1798739294380",
+     "aggregator": false,
+     "published": "2026-12-31T17:49:15+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Anna-Fay Scharfenberg: Aus dem Windkanal aufs Tournee-Podest",
+     "summary": "Erst im November rückte Anna-Fay Scharfenberg in den A-Kader auf - jetzt springt die 20-Jährige in Garmisch sensationell auf Platz drei. Dahinter steckt ein kleines Detail.",
+     "link": "https://www.zdfheute.de/sport/wintersport/scharfenberg-vierschanzentournee-podest-garmisch-jubel-100.html",
+     "image": "https://www.zdfheute.de/assets/scharfenberg-tournee-100~384x216?cb=1798742308368",
+     "aggregator": false,
+     "published": "2026-12-31T18:59:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
      "title": "Scharfenberg sensationell auf Podest, Sieg geht an Strøm",
-     "summary": "Die junge Deutsche Anna-Fay Scharfenberg ist bei der Vierschanzentournee furios aufs Podest in Garmisch-Partenkirchen gesprungen. Den Tagessieg holte die Norwegerin Strøm.",
+     "summary": "Die junge Deutsche Anna-Fay Scharfenberg ist bei der Vierschanzentournee überraschend aufs Podest in Garmisch-Partenkirchen gesprungen. Den Tagessieg holte die Norwegerin Strøm.",
      "link": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-garmisch-partenkirchen-scharfenberg-reisch-freitag-100.html",
      "image": "https://www.zdfheute.de/assets/vierschanzentournee-garmisch-partenkirchen-anna-fay-scharfenberg-100~384x216?cb=1798726716833",
      "aggregator": false,
@@ -378,10 +279,21 @@
      "weight": 0.95,
      "title": "Vierschanzentournee - Anna-Fay Scharfenberg springt in Garmisch aufs Podest",
      "summary": "Beim zweiten Springen der Vierschanzentournee der Frauen hat Anna-Fay Scharfenberg den dritten Platz belegt.",
-     "link": "https://www.deutschlandfunk.de/anna-fay-scharfenberg-springt-in-garmisch-aufs-podest-100.html",
+     "link": "https://www.deutschlandfunk.de/anna-fay-scharfenberg-springt-in-garmisch-aufs-podest-110.html",
      "image": "https://bilder.deutschlandfunk.de/2f/10/c4/5d/2f10c45d-09da-476c-b63c-d28a0ffba966/garmisch-scharfenberg-100-1920x1920.jpg",
      "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
+     "published": "2027-01-01T03:14:53+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "\"Schlitzohr\" Scharfenberg schreibt Tournee-Geschichte",
+     "summary": "Anna-Fay Scharfenberg ist als erste deutsche Skispringerin bei der Vierschanzentournee aufs Podium gesprungen. Dass sie Geschichte geschrieben hat, kann sie noch nicht fassen - ihre Teamkolleginnen haben ihr das zugetraut.",
+     "link": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
+     "image": "https://images.sportschau.de/image/069794f4-821e-4937-9e0c-2f1e4ae1465e/AAABoszH2Zk/AAABnSSvrFg/16x9-big/scharfenberg-jubel-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T17:59:52+00:00"
     },
     {
      "source": "sportschau",
@@ -404,52 +316,1115 @@
      "image": "https://images.welt.de/6b366faf5a25007e0a372c5d/923095e8b79b7a5e99d819cfbec9fbfd-master/ci23x11-w1200/dpa-com-261231-936-184549-jpg",
      "aggregator": false,
      "published": "2026-12-31T15:46:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 15.28,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:14:53+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": "WIRTSCHAFT",
+    "subcategory": "regierungsentscheidungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CA"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 82,
+    "source_quality": 0.73,
+    "editorial_score": 60.3,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.4,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.97,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "Breaking (viele Medien) – Ausgleich ausgesetzt: POLITIK 56% der letzten 72 h",
+    "score_adjustment": 0.51
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "summary": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+     "link": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+     "image": "https://bilder.deutschlandfunk.de/6a/59/9e/73/6a599e73-825e-4506-b668-039b34c05239/usa-kanada-grenze-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
     },
     {
-     "source": "n-tv",
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
+     "summary": "",
+     "link": "https://orf.at/stories/3452518/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-31T21:52:23+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+     "summary": "Die US-Regierung plant, die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent anzuheben.",
+     "link": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/39fdb6.webp",
+     "aggregator": false,
+     "published": "2027-01-01T02:59:42+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an",
+     "summary": "Der US-Präsident erhebt im schwelenden Handelsstreit mit Kanada neue Zölle. Die Einfuhrabgaben für Autos fallen jedoch niedriger aus als zunächst angedroht.",
+     "link": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt",
+     "image": "https://img.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T00:59:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Zollstreit eskaliert: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "summary": "Bereits im Sommer hatte Präsident Trump eine Zollerhöhung für Autos aus Kanada angekündigt. Jetzt macht er ernst.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/zollstreit-eskaliert-usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an/100281302.html",
+     "image": "https://images.handelsblatt.com/32BzPEKtWHm8/cover/900/506/0/0/83/82/0.5/0.5/usa-kanada.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T00:29:57+00:00"
+    },
+    {
+     "source": "WELT",
      "region": "DE",
      "weight": 0.8,
-     "title": "\"Das ist unglaublich\": DSV-Adlerin feiert überraschenden Erfolg bei Silvester-Springen",
-     "summary": "Beim zweiten Springen der Vierschanzentournee der Frauen kann der DSV einen unerwarteten Erfolg verbuchen. Anna-Fay Scharfenberg überzeugt mit zwei starken Sprüngen und schnappt sich einen Platz auf dem Podest.",
-     "link": "https://www.n-tv.de/sport/Wintersport/DSV-Adlerin-feiert-ueberraschenden-Erfolg-bei-Silvester-Springen-id31692287.html",
-     "image": "https://www.n-tv.de/img/31692286/1798734014/Img_4_3/250/641823133.jpg",
+     "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
+     "summary": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
+     "link": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
+     "image": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w1200/1798471568645-2312014534-jpg",
      "aggregator": false,
-     "published": "2026-12-31T15:54:29+00:00"
+     "published": "2027-01-01T00:39:24+00:00"
     }
    ]
   },
   {
    "id": 3,
-   "score": 15.47,
+   "score": 13.91,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk",
+    "ZEIT ONLINE",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "من قلب احتفالات رأس السنة.. محافظ البحر الأحمر يجوب فنادق الغردقة ويشارك السائحين استقبال 2027"
+   ],
+   "newest": "2027-01-01T03:19:33+00:00",
+   "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "AUTOMOBIL",
+    "subcategory": "inflation",
+    "content_type": "ECONOMIC_STATISTICS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 68,
+    "source_quality": 0.73,
+    "editorial_score": 74.2,
+    "criteria": {
+     "public_interest": 0.5,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 0.86,
+     "statistical_value": 0.52,
+     "educational_value": 0.65,
+     "timeliness": 0.98,
+     "source_reliability": 0.73,
+     "audience_relevance": 1.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.21
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "So teuer könnten Diesel und Benzin nach Silvester werden",
+     "summary": "Rund 20 Cent pro Liter könnten die Preise für Diesel und Benzin ab 2027 steigen. Was das Ende des Tankrabatts und der neue Spritpreisdeckel damit zu tun haben - ein Überblick.",
+     "link": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
+     "image": "https://www.zdfheute.de/assets/tanken-spritpreis-100~384x216?cb=1796202687604",
+     "aggregator": false,
+     "published": "2026-12-30T04:52:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
+     "summary": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
+     "link": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Tankrabatt: Spritpreise steigen nach Ende des Tankrabatts",
+     "summary": "An den Tankstellen steigen die Preise, denn der Tankrabatt ist weggefallen. Bisher liegen sie aber noch innerhalb der Preisspanne des Rabatts.",
+     "link": "https://www.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel",
+     "image": "https://img.zeit.de/mobilitaet/2027-01/spritpreise-tankrabatt-thg-quote-deckel-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T03:19:33+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Dünnhäutige“ Kunden, Chaos an den Zapfsäulen – Autofahrer befürchten im neuen Jahr Preis-Schock",
+     "summary": "Mit dem Jahreswechsel läuft der Rabatt aus, der die Steuern auf Benzin und Diesel um knapp 17 Cent pro Liter gesenkt hat. Viele Autofahrer wollen sich vorher noch mit Sprit eindecken. Mancherorts muss die Polizei eingreifen.",
+     "link": "https://www.welt.de/politik/deutschland/article6b366b25a11b8fcd318505ef/tankrabatt-endet-duennhaeutige-kunden-chaos-an-den-zapfsaeulen-autofahrer-befuerchten-im-neuen-jahr-preis-schock.html",
+     "image": "https://images.welt.de/6b366b25a11b8fcd318505ef/4038c911d6b74bea094984d85091aa93-master/ci23x11-w1200/dpa-com-261230-936-183930-jpg",
+     "aggregator": false,
+     "published": "2026-12-31T16:03:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 13.76,
    "outlets": [
     "tagesschau",
-    "Deutsche Welle",
-    "Deutschlandfunk",
+    "ZDFheute",
     "ORF",
-    "SRF News",
-    "NZZ"
+    "SPIEGEL"
    ],
    "regions": [
     "AT",
+    "DE"
+   ],
+   "trend": [
+    "من قلب احتفالات رأس السنة.. محافظ البحر الأحمر يجوب فنادق الغردقة ويشارك السائحين استقبال 2027"
+   ],
+   "newest": "2027-01-01T02:49:00+00:00",
+   "editorial": {
+    "primary": "MOBILITÄT",
+    "secondary": null,
+    "subcategory": "haefen",
+    "content_type": "INDUSTRY_UPDATE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 68,
+    "source_quality": 0.78,
+    "editorial_score": 66.5,
+    "criteria": {
+     "public_interest": 0.5,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.94,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.5,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.83
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
+     "summary": "Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport in ungewöhnlicher Montur gemacht. Die Bilder von Feiern rund um den Globus.",
+     "link": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
+     "image": "https://images.tagesschau.de/image/ce7b0808-a687-4fa7-84f8-d6e4ef8521c4/AAABos6-zL4/AAABnSSvrFg/16x9-big/london-big-ben-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T00:55:40+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Menschen weltweit feiern den Jahreswechseln",
+     "summary": "Menschen weltweit feiern den Jahreswechseln",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
+     "image": "https://images.tagesschau.de/image/5cbd943c-cb91-427a-875d-5237ceda80ca/AAABos2DZC8/AAABnSSvrFg/16x9-big/sendungsbild-1850540.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:11:12+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sydney, Hongkong, London: So begrüßt die Welt das neue Jahr",
+     "summary": "Auf der ganzen Welt haben Menschen den Jahreswechsel eingeläutet. In Sydney, Hongkong und London wurde das neue Jahr mit riesigen Lichtspektakeln begrüßt.",
+     "link": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-welt-feuerwerk-bilder-100.html",
+     "image": "https://www.zdfheute.de/assets/australien-sydney-silvesterfeuerwerk-100~384x216?cb=1798724773567",
+     "aggregator": false,
+     "published": "2027-01-01T02:49:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Die Welt feiert in das neue Jahr",
+     "summary": "2027 hat in Teilen der Welt längst begonnen, während andere noch warten. Besonders spektakulär war auch heuer wieder das Feuerwerk in Sydney. Am Hafen hatten sich trotz Regens zehntausende Feiernde versammelt, um das Spektakel zu sehen und das neue Jahr zu begrüßen. Auch in Wien war die Feierlaune groß.",
+     "link": "https://orf.at/stories/3452507/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-31T18:58:19+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Fotostrecke: Silvester- und Neujahrsfeste 2027 auf der ganzen Welt",
+     "summary": "Prost Neujahr! Menschen weltweit begrüßen 2027. Die Fotos.",
+     "link": "https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/2a0f61c5-d3df-4b09-8aea-5f6f8c1a8486_w520_r2.08_fpx39_fpy92.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T13:27:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 13.66,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:14:53+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "ungluecke",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.71,
+    "editorial_score": 67.8,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.97,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.89
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
+     "summary": "Bei schweren Hagelschauern und Glätte haben sich auf der Autobahn 31 in Niedersachsen am Silvestertag mehrere Verkehrsunfälle ereignet. Etwa 20 Fahrzeuge waren beteiligt, mindestens ein Mensch starb.",
+     "link": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
+     "image": "https://images.ndr.de/image/d5055308-0346-4155-b414-899b6a6e9d79/AAABos0LMrk/AAABnSSvrFg/16x9-big/geeste-164.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T17:52:12+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31",
+     "summary": "Hagelschauer und Glätte haben auf der Autobahn 31 in Niedersachsen zu mehreren schweren Unfällen geführt.",
+     "link": "https://www.deutschlandfunk.de/mindestens-ein-todesopfer-bei-unfaellen-auf-a-104.html",
+     "image": "https://bilder.deutschlandfunk.de/8a/45/ff/a4/8a45ffa4-0554-4375-97e7-5d4ac5bb6de9/unfall-102-512x512.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
+     "summary": "Auf der Autobahn 31 im Westen von Niedersachsen ist es wegen der Wetterbedingungen zu mindestens sieben schweren Unfällen gekommen. Eine Person starb. Die Polizei bezeichnet die Lage als chaotisch.",
+     "link": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/10e15d6d-30ef-4c68-bf4b-7938e7bee7f2_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T18:12:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Hagel verursacht sieben schwere Unfälle auf Autobahn – mindestens ein Toter",
+     "summary": "Hagel und Glätte bringen den Verkehr auf der A31 im Emsland binnen Minuten zum Erliegen. Mindestens sieben Unfallstellen und ein Todesopfer sind die Folge. Zudem gibt es mehrere Schwerverletzte.",
+     "link": "https://www.welt.de/vermischtes/article6b3686ef5a25007e0a372ddd/niedersachsen-hagel-verursacht-sieben-schwere-unfaelle-auf-autobahn-mindestens-ein-toter.html",
+     "image": "https://images.welt.de/6b3686ef5a25007e0a372ddd/df18405b832f09a2a8f609c4ddfd9f21/ci23x11-w1200/dpa-com-261231-936-184670-jpg",
+     "aggregator": false,
+     "published": "2026-12-31T16:58:52+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Auch mehrere Schwerverletzte: Heftige Hagelschauer sorgen für Unfälle auf A31 - ein Toter",
+     "summary": "Auf der A31 in Niedersachsen kommt es am Silvestertag zu mehreren heftigen Unfällen. Hagelschauer und Glätte legen den Verkehr lahm. Bei den wetterbedingten Kollisionen stirbt mindestens eine Person.",
+     "link": "https://www.n-tv.de/panorama/Heftige-Hagelschauer-sorgen-fuer-Unfaelle-auf-A31-ein-Toter-id31692341.html",
+     "image": "https://www.n-tv.de/img/31692416/1798742277/Img_4_3/250/641833684.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T16:38:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 12.92,
+   "outlets": [
+    "ORF",
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "WELT",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T02:37:30+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "POLITIK",
+    "subcategory": "ungluecke",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "FR",
+      "NL"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.71,
+    "editorial_score": 69.3,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.65,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.52,
+     "educational_value": 0.4,
+     "timeliness": 0.93,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.96
+   },
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Ein Toter durch Böller in Niederlanden",
+     "summary": "",
+     "link": "https://orf.at/stories/3452519/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-31T23:03:16+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
+     "summary": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
+     "link": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/bedb7eb9-08fc-47f7-b569-557ede75f966_w520_r2.08_fpx64.03_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T02:25:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester im EU-Ausland: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden",
+     "summary": "In den Niederlanden gilt erstmals ein Böllerverbot. Zahlreiche Menschen haben trotzdem Feuerwerk gezündet. In Frankreich gab es bei einer Explosion mehrere Verletzte.",
+     "link": "https://www.zeit.de/gesellschaft/2027-01/feuerwerksverbot-niederlande-silvester-boeller-polizei-grenzkontrollen",
+     "image": "https://img.zeit.de/gesellschaft/2026-12/silvester-niederlande-bild/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T02:07:41+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
+     "summary": "Brände und Angriffe auf Polizisten. In den Niederlanden ist es in der Silvesternacht zu Krawallen gekommen. Ein 40-Jähriger verlor sein Leben. Dabei waren erstmals nur noch Knallerbsen und Wunderkerzen erlaubt.",
+     "link": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
+     "image": "https://images.welt.de/6b36de965a25007e0a3731e8/babb883c0c2946a3c938c29b1220904a-master/ci23x11-w1200/dpa-com-261231-99-706781-jpg",
+     "aggregator": false,
+     "published": "2026-12-31T23:13:42+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
+     "summary": "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin WELT Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester DIE ZEIT Brennende Barrikaden, explodierte Wohnung, Schreckschusspistolen BILD Neujahrsfeiern: Deutschland begrüßt das neue Jahr tagesschau.de Silvester 2026 in Berlin Pyrotechnik aus Mietwagen auf Menschen gefeuert – Jungen binden Böller an Benzinflasche Tagesspiegel",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYUJjX2U4Tlo5ZUxLRVl3RHcxWVV4MEs0bzJwalo3bTJ4ajhBVnpjdXZKN1FHVzhNUVhVUDBEbTNHZ0c3ckM2TVpWWF9OcE40T1Q3R0FSVEVBRm5qZWxoMXZHeWpIcjVqazFtM25MTFRNR3dsSVdKNlB2U0NVclVYWDNHbWVBaGJCSC04cmNaX2V4NFB6cXVqbGJQc1h2TjVPbEtrU1lBNTZxYU95dDNqQ0J6dUVxak1SM1oyMFdUWkc4OGFSbHhHWkVoa2w3bXZBSFRzN0RiUmtyUzlLV1QxR19XeVNLb0FnbkM0?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T02:37:30+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Silvester: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden",
+     "summary": "Silvester: Ein Toter und Verletzte trotz Böllerverbot in den Niederlanden DIE ZEIT Trotz Böllerverbot: Niederländer kaufen Feuerwerk in Deutschland - und verlieren es an der Grenze NDR.de Weniger Kontrollen, mehr Umsatz: Zweiter Verkaufstag bringt Pyro-Händlern etwas mehr Kundschaft RP Online BILD-Reporter bei Grenzkontrollen: Niederländer greifen gegen Böller durch BILD Silvester 2026 live: So läuft der Jahreswechsel in Deutschland noz.de",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWkEyZUZxQlhKQ0lQZkk3Wi1nc2RITF9idnlWZkVpM0FZX0xkVjhVS0pHaGxSOEJqUXVHblBaUzNEYjdVZF9PeUZTMXlLYWtONXdtYWctM2N1M3pkRjV3YVJDeXFmX1RPckFQNnR6cFlJRnJYSTlvVFBBWDdLU3lIVFpya0VGZHlMYlhYV1EzNjNSdEZNbHFIeFcwODA0Wk1UVXNsdldKMENmZ3NaOEFrVg?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-31T23:55:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 12.22,
+   "outlets": [
+    "ZDFheute",
+    "ORF",
+    "Handelsblatt",
+    "NZZ",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T19:50:00+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "REISEN",
+    "subcategory": "sicherheit_justiz",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "HU"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 82,
+    "source_quality": 0.72,
+    "editorial_score": 50.4,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.44,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.02
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen",
+     "summary": "In Ungarn soll ein Mann aus rassistischen Motiven ein neunjähriges Roma-Mädchen aus seiner Nachbarschaft getötet haben. Der Tatverdächtige wurde noch am Tatort festgenommen.",
+     "link": "https://www.zdfheute.de/politik/ausland/roma-maedchen-erschossen-ungarn-rassismus-drohung-100.html",
+     "image": "https://www.zdfheute.de/assets/ungarn-roma-maedchen-getoetet-100~384x216?cb=1798743432598",
+     "aggregator": false,
+     "published": "2026-12-31T19:50:00+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Roma-Mädchen in Ungarn nach rassistischen Drohungen getötet",
+     "summary": "",
+     "link": "https://orf.at/stories/3452474/",
+     "image": null,
+     "aggregator": false,
+     "published": "2026-12-31T10:23:45+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Minderheiten: Nach rassistischen Drohungen: Roma-Mädchen in Ungarn getötet",
+     "summary": "Der tödliche Angriff auf ein Roma-Mädchen weckt in Ungarn Erinnerungen an eine Serie rassistischer Mordanschläge. Welche Rolle spielten Warnungen vor der Tat?",
+     "link": "https://www.handelsblatt.com/politik/international/minderheiten-nach-rassistischen-drohungen-roma-maedchen-in-ungarn-getoetet/100281248.html",
+     "image": "https://images.handelsblatt.com/fNAqHOdSCjB8/cover/900/506/0/0/107/106/0.5/0.5/roma-maedchen-in-ungarn-getoetet.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T15:15:44+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Mann erschiesst neunjähriges Roma-Mädchen in Ungarn",
+     "summary": "In Ungarn hat ein Mann ein neunjähriges Roma-Mädchen erschossen. Er soll zuvor rassistische Drohungen im Internet veröffentlicht haben.",
+     "link": "https://www.nzz.ch/panorama/mann-erschiesst-neunjaehriges-roma-maedchen-in-ungarn-ld.10105092",
+     "image": "https://img-msp-prod.nzz.ch/2026/10/30/054adf58-5b1c-4099-aaac-40c0130f9701.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+     "aggregator": false,
+     "published": "2026-12-31T17:02:52+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen",
+     "summary": "Ungarns Premier Magyar unterbrach seinen Urlaub, um an den Tatort zu reisen. Der Täter soll zuvor rassistische Inhalte und Drohungen auf Facebook geteilt haben",
+     "link": "https://www.derstandard.at/story/3000000356484/neunj228hriges-roma-m228dchen-get246tet-magyar-unterbrach-skiurlaub?ref=rss",
+     "image": "https://i.ds.at/KJksHg/rs:fill:150:0/plain/lido-images/2026/12/31/51e5f056-823c-4980-a0e3-ac279dcf661f.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T10:47:58+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Magyar bricht Urlaub ab: Mann erschießt nach rassistischen Drohungen Roma-Mädchen in Ungarn",
+     "summary": "Zu Hause bei seinen Eltern wird ein Kind von einem Mann aus der Nachbarschaft getötet. Einem Bericht zufolge guckte es gerade Fernsehen. Dunkle Erinnerungen werden wach.",
+     "link": "https://www.n-tv.de/politik/Mann-erschiesst-nach-rassistischen-Drohungen-Roma-Maedchen-in-Ungarn-id31691907.html",
+     "image": "https://www.n-tv.de/img/31692035/1798724625/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T13:44:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 11.74,
+   "outlets": [
+    "ZDFheute",
+    "Deutschlandfunk",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:14:53+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "UMWELT",
+    "subcategory": "diplomatie",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.73,
+    "editorial_score": 49.4,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.8,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.97,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.25,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "WELT 39% der letzten 72 h",
+    "score_adjustment": -1.23
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump ernennt Lee Zeldin zum amtierenden UN-Botschafter",
+     "summary": "Donald Trump hat den Chef der Umweltschutzbehörde, Lee Zeldin, zum kommissarischen UN-Botschafter der USA ernannt. Er folgt auf Mike Waltz, nun Pressesprecher des Weißen Hauses.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
+     "image": "https://www.zdfheute.de/assets/lee-zeldin-usa-100~384x216?cb=1798759087899",
+     "aggregator": false,
+     "published": "2026-12-31T23:22:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
+     "summary": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
+     "link": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+     "image": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vereinte Nationen: Trump ernennt Lee Zeldin zum UN-Botschafter",
+     "summary": "Lee Zeldin wird die USA bei den Vereinten Nationen vertreten. Er kündigte an, die UN »für JEDEN letzten Cent an US-Steuergeldern zur Rechenschaft« zu ziehen.",
+     "link": "https://www.zeit.de/politik/ausland/2027-01/lee-zeldin-un-botschafter-usa-donald-trump-epa",
+     "image": "https://img.zeit.de/politik/2027-01/lee-zeldin-bild/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T00:51:31+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Weißes Haus: Trump macht Lee Zeldin zum amtierenden UN-Botschafter",
+     "summary": "Nach dem Abgang von Mike Waltz wäre der Posten bei den Vereinten Nationen vakant gewesen. Jetzt hat Präsident Trump einen Nachfolger.",
+     "link": "https://www.handelsblatt.com/politik/international/weisses-haus-trump-macht-lee-zeldin-zum-amtierenden-un-botschafter/100281309.html",
+     "image": "https://images.handelsblatt.com/CQRIwf3bwcY1/cover/900/506/0/0/109/108/0.5/0.5/lee-zeldin.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T23:45:38+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nachfolge für Mike Waltz: Trump besetzt UN-Posten mit Umweltbehörden-Chef Lee Zeldin",
+     "summary": "Der Botschafterposten bei den UN wird zum Jahreswechsel frei, weil Mike Waltz Sprecher des Weißen Hauses wird. Donald Trump setzt nun auf einen Mann, der bereits Klimaschutzregeln eingestampft hat.",
+     "link": "https://www.n-tv.de/politik/Trump-besetzt-UN-Posten-mit-Umweltbehoerden-Chef-Lee-Zeldin-id31692575.html",
+     "image": "https://www.n-tv.de/img/31692583/1798760398/Img_4_3/250/638893444.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T22:55:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 11.42,
+   "outlets": [
+    "ZDFheute",
+    "SPIEGEL",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T00:55:16+00:00",
+   "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "AUTOMOBIL",
+    "subcategory": "inflation",
+    "content_type": "ECONOMIC_STATISTICS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 58,
+    "source_quality": 0.72,
+    "editorial_score": 72.5,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.6,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.65,
+     "timeliness": 0.81,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.8,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.12
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Großer Andrang an den Tankstellen",
+     "summary": "Vor dem Jahreswechsel ist der Andrang an den Tankstellen groß. Branchenverbände erwarten ab Neujahr einen Anstieg der Spritpreise um 20 bis 30 Cent pro Liter.",
+     "link": "https://www.zdfheute.de/video/panorama-warteschlange-tankstellen-preise-video-100.html",
+     "image": "https://www.zdfheute.de/assets/tankstelle-wartschlange-100~384x216?cb=1798619590870",
+     "aggregator": false,
+     "published": "2026-12-30T11:06:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Tankrabatt endet: Verband spricht wegen großen Ansturms auf Tankstellen von »Chaos«",
+     "summary": "Neujahr dürften die Spritpreise merklich steigen. Den Silvestertag haben viele Autofahrer genutzt, um noch einmal vollzutanken. Mancherorts musste die Polizei den Verkehr regeln.",
+     "link": "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/3bb817ff-68c6-4868-8cc0-b08f2efff5d3_w520_r2.08_fpx29.98_fpy44.98.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T17:10:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kraftstoffkosten: Spritpreise springen um Mitternacht",
+     "summary": "Tankrabatt und 12-Uhr-Regel sind mit dem Jahreswechsel Geschichte. Die Reaktion an den Tankstellen folgt prompt.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/kraftstoffkosten-spritpreise-springen-um-mitternacht/100281300.html",
+     "image": "https://images.handelsblatt.com/twAVtXstWzSR/cover/900/506/0/0/107/107/0.5/0.5/tankrabatt-und-12-uhr-regel-beim-tanken-enden.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T00:43:57+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "12 Cent in einer Stunde – Spritpreise steigen zum Jahreswechsel",
+     "summary": "Kurz nach Mitternacht sind die Preise für Diesel und Benzin an deutschen Tankstellen gestiegen. Der Tankrabatt ist zum Jahreswechsel ausgelaufen. Die nächsten Tage könnten entscheidend für den weiteren Verlauf sein.",
+     "link": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/tankstellen-12-cent-in-einer-stunde-spritpreise-steigen-zum-jahreswechsel.html",
+     "image": "https://images.welt.de/6b36f7495a25007e0a3732eb/6ebd08a6f2d58631c930b2a95c3b8d4b-master/ci23x11-w1200/dpa-com-261231-936-184893-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T00:55:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 11.35,
+   "outlets": [
+    "ZDFheute",
+    "ZEIT ONLINE",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Silvester 2026 in Deutschland: Feuerwehr geht der Sprit aus – Demos in mehreren Städten"
+   ],
+   "newest": "2027-01-01T02:53:00+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "sicherheit_justiz",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 56,
+    "source_quality": 0.72,
+    "editorial_score": 64.0,
+    "criteria": {
+     "public_interest": 0.38,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.95,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.5,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.7
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Silvester in Deutschland: Mann stirbt durch Feuerwerksunfall",
+     "summary": "In ganz Deutschland haben Menschen das neue Jahr begrüßt. Polizei und Feuerwehr waren vielerorts im Einsatz, in Niedersachsen erlitt ein Mann tödliche Verletzungen.",
+     "link": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+     "image": "https://www.zdfheute.de/assets/silvester-berlin-brandenburger-tor-102~384x216?cb=1798759727504",
+     "aggregator": false,
+     "published": "2027-01-01T02:53:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester in Deutschland: Ein Toter, Verletzte und zahlreiche Festnahmen an Silvester",
+     "summary": "In Niedersachsen ist ein Mann durch Feuerwerkskörper tödlich verletzt worden. Die Berliner Polizei zählt 200 Festnahmen. In Frankfurt wurden Einsatzkräfte angegriffen.",
+     "link": "https://www.zeit.de/gesellschaft/2027-01/silvester-deutschland-feuerwerk-polizei",
+     "image": "https://img.zeit.de/gesellschaft/2027-01/silvester-berlin-bild/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T02:17:55+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Mann stirbt bei Feuerwerksunfall: Unfälle, Böller-Verletzungen und Festnahmen: Einsatzreiche Silvesternacht in Deutschland",
+     "summary": "Zum Jahreswechsel müssen Einsatzkräfte vielerorts besonders häufig ausrücken. Neben Verletzungen durch Pyrotechnik, gezielten Böller-Angriffen auf Polizisten und Verkehrsunfällen beschäftigt die Beamten auch ein bewaffneter Überfall auf einen Spielsalon. In Niedersachsen stirbt sogar ein Mann.",
+     "link": "https://www.n-tv.de/panorama/Unfaelle-Boeller-Verletzungen-und-Festnahmen-Einsatzreiche-Silvesternacht-in-Deutschland-id31692740.html",
+     "image": "https://www.n-tv.de/img/31692752/1798768308/Img_4_3/250/641854921.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T01:15:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 10.2,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "من قلب احتفالات رأس السنة.. محافظ البحر الأحمر يجوب فنادق الغردقة ويشارك السائحين استقبال 2027"
+   ],
+   "newest": "2027-01-01T03:17:31+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 44,
+    "source_quality": 0.79,
+    "editorial_score": 68.2,
+    "criteria": {
+     "public_interest": 0.27,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.98,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.5,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.91
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+     "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+     "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T03:17:31+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Silvesterfeier in Berlin",
+     "summary": "Silvesterfeier in Berlin",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html",
+     "image": "https://images.tagesschau.de/image/202a3067-1f8a-4422-88b9-5bea93cbbb55/AAABos1-nZM/AAABnSSvrFg/16x9-big/sendungsbild-1850534.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:06:09+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+     "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+     "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T03:17:31+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
+     "summary": "Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.",
+     "link": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
+     "image": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.6,
+   "outlets": [
+    "tagesschau",
+    "NZZ",
+    "WELT"
+   ],
+   "regions": [
     "CH",
     "DE",
     "INT"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T02:36:59+00:00",
    "editorial": {
-    "primary": "REISEN",
-    "secondary": "GESELLSCHAFT",
-    "subcategory": null,
-    "content_type": "INDUSTRY_UPDATE",
-    "format": "BRANCHEN_UPDATE",
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "ungluecke",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
     "geo": {
-     "scope": "INT",
+     "scope": "DACH",
      "countries": [
-      "TR"
+      "CH"
      ],
      "regions": [
-      "AT",
       "CH",
       "DE",
       "INT"
@@ -457,36 +1432,260 @@
     },
     "evergreen": false,
     "confidence": "mittel",
-    "newsworthiness": 82,
-    "source_quality": 0.76,
-    "editorial_score": 56.9,
+    "newsworthiness": 46,
+    "source_quality": 0.74,
+    "editorial_score": 60.8,
     "criteria": {
-     "public_interest": 0.58,
+     "public_interest": 0.23,
      "importance": 0.25,
-     "relevance": 0.4,
+     "relevance": 1.0,
      "originality": 0.83,
      "statistical_value": 0.7,
      "educational_value": 0.4,
-     "timeliness": 0.94,
-     "source_reliability": 0.76,
-     "audience_relevance": 0.0,
+     "timeliness": 0.93,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.3,
      "visual_potential": 1.0
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": 0.34
+    "score_adjustment": 0.54
    },
    "articles": [
     {
      "source": "tagesschau",
      "region": "DE",
      "weight": 1.0,
-     "title": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
-     "summary": "Reisebus stürzt in der Türkei Abhang hinunter - 23 Tote",
-     "link": "https://www.tagesschau.de/video/video-1709006.html",
-     "image": "https://images.tagesschau.de/image/9f78fb57-c0e0-4f36-9835-750794813c42/AAABost1RWM/AAABnSSvrFg/16x9-big/sendungsbild-1850344.jpg?width=1920",
+     "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+     "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
+     "image": "https://images.tagesschau.de/image/fc3579e8-22e8-485e-bef9-443f5f2d0c15/AAABostVjHg/AAABnSSvrFg/16x9-big/valentin-crans-montana-100.jpg?width=1920",
      "aggregator": false,
-     "published": "2026-12-31T09:37:02+00:00"
+     "published": "2026-12-31T09:01:51+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+     "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
+     "image": "https://images.tagesschau.de/image/fc3579e8-22e8-485e-bef9-443f5f2d0c15/AAABostVjHg/AAABnSSvrFg/16x9-big/valentin-crans-montana-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T09:01:51+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "DIE NEUESTEN ENTWICKLUNGEN - Crans-Montana: Feuerwehrkommandant von Crans-Montana tritt zurück",
+     "summary": "In der Bar «Le Constellation» in Crans-Montana im Wallis ist es in der Neujahrsnacht zu einem verheerenden Brand gekommen. 41 Personen sind ums Leben gekommen. Die Ermittlungen laufen. Das sind die neuesten Entwicklungen.",
+     "link": "https://www.nzz.ch/schweiz/brand-im-le-constellation-in-crans-montana-alle-news-im-live-ticker-ld.1918496",
+     "image": "https://img-msp-prod.nzz.ch/2026/01/29/b7e68638-aa61-440e-b383-e193e34c0fdc.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5339,5339,x0,y0",
+     "aggregator": false,
+     "published": "2026-12-31T17:33:02+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Die ganze Schweiz hält inne“ – Trauer in Crans-Montana ein Jahr nach der Brandtragödie",
+     "summary": "41 Menschen starben bei einem Brand in einer Bar vor einem Jahr. Sie feierten die Silvesternacht im Ferienort Crans-Montana. Ein Jahr danach trauern ihre Angehörigen am Ort des Schreckens.",
+     "link": "https://www.welt.de/vermischtes/article6b370eb55a25007e0a3733ab/silvesternacht-die-ganze-schweiz-haelt-inne-trauer-in-crans-montana-ein-jahr-nach-der-brandtragoedie.html",
+     "image": "https://images.welt.de/6b370eb55a25007e0a3733ab/ba0870cb1dc110d42fe461020c7d4959-master/ci23x11-w1200/gyi-2312446876-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T02:36:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 8.94,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T19:18:26+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IN"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.78,
+    "editorial_score": 50.4,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.41,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.02
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:18:26+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:18:26+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Dutzende Tote bei Lawinenunglück in Indien",
+     "summary": "Im indischen Teil der Region Kaschmir sind bei einem Lawinenunglück dutzende Menschen ums Leben gekommen.",
+     "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
+     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lawine-100~384x216?cb=1798719710529",
+     "aggregator": false,
+     "published": "2026-12-31T15:37:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "summary": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
+     "link": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80324771_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T11:34:00+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Mindestens 28 Tote nach Lawine in Kaschmir",
+     "summary": "Im Gurez-Tal ist eine Lawine niedergegangen, ein Rettungseinsatz läuft. Dutzende weitere Menschen werden noch vermisst.",
+     "link": "https://www.nzz.ch/panorama/in-kaschmir-sind-mindestens-sechzig-menschen-von-einer-lawine-verschuettet-worden-ld.10105121",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/31/6101fc3a-e075-4dde-8230-e7ce58af37ad.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3816,3816,x954,y0",
+     "aggregator": false,
+     "published": "2026-12-31T10:50:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.8,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "SRF News"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T19:01:19+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "REISEN",
+    "subcategory": "ungluecke",
+    "content_type": "ACCIDENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "TR"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.78,
+    "editorial_score": 47.4,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.8,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.38,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.13
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tote und Verletzte bei Busunglück im Osten der Türkei",
+     "summary": "Tote und Verletzte bei Busunglück im Osten der Türkei",
+     "link": "https://www.tagesschau.de/video/video-1709116.html",
+     "image": "https://images.tagesschau.de/image/39cc02bf-29ac-4be5-86b0-02191085487c/AAABos0YRSg/AAABnSSvrFg/16x9-big/sendungsbild-1850506.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T17:14:14+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Viele Tote bei Busunglück in der Türkei",
+     "summary": "Im Osten der Türkei sind bei einem Busunglück 23 Menschen gestorben und 25 verletzt worden.",
+     "link": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html",
+     "image": "https://www.zdfheute.de/assets/tuerkei-busunglueck-tote-100~384x216?cb=1798743780616",
+     "aggregator": false,
+     "published": "2026-12-31T19:01:19+00:00"
     },
     {
      "source": "Deutsche Welle",
@@ -500,28 +1699,6 @@
      "published": "2026-12-31T09:01:00+00:00"
     },
     {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Türkei - Mindestens 23 Tote bei Reisebusunglück",
-     "summary": "Bei einem Unfall mit einem Reisebus im Osten der Türkei sind mindestens 23 Menschen ums Leben gekommen.",
-     "link": "https://www.deutschlandfunk.de/mindestens-23-tote-bei-reisebusunglueck-102.html",
-     "image": "https://bilder.deutschlandfunk.de/6c/0c/5b/fc/6c0c5bfc-0b93-493a-9e04-3915fff2b34d/bus-tuerkei-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Reisebus stürzt in Türkei in Abgrund: 23 Tote",
-     "summary": "",
-     "link": "https://orf.at/stories/3452495/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T15:26:35+00:00"
-    },
-    {
      "source": "SRF News",
      "region": "CH",
      "weight": 0.95,
@@ -531,30 +1708,95 @@
      "image": "https://www.srf.ch/static/cms/images//320ws/bcaa91.webp",
      "aggregator": false,
      "published": "2026-12-31T10:09:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.53,
+   "outlets": [
+    "Süddeutsche",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "Silvester: Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin"
+   ],
+   "newest": "2027-01-01T01:12:57+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "sicherheit_justiz",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 44,
+    "source_quality": 0.72,
+    "editorial_score": 54.7,
+    "criteria": {
+     "public_interest": 0.27,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.83,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.5,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.24
+   },
+   "articles": [
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Einsatzgeschehen an Silvester: Deutschland feiert überwiegend friedlich ins neue Jahr – mehrere Festnahmen",
+     "summary": "Die Silvesterfeiern verliefen weitgehend ohne Zwischenfälle. Dennoch musste die Polizei vielfach einschreiten, es kam zu Festnahmen. Eine erste Bilanz.",
+     "link": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424",
+     "image": "https://www.sueddeutsche.de/2027/01/01/63f52daa-7ef8-4b86-a9a6-49ffb0c1f2f8.jpg?rect=379%2C0%2C3189%2C2392&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-01T01:12:57+00:00"
     },
     {
      "source": "NZZ",
      "region": "CH",
      "weight": 0.9,
-     "title": "Mindestens 23 Tote bei Busunglück in der Türkei",
-     "summary": "Ein Reisebus ist im Osten der Türkei auf vereister Strasse eine Klippe hinuntergestürzt.",
-     "link": "https://www.nzz.ch/panorama/bei-einem-busunglueck-in-der-tuerkei-kommen-mindestens-23-menschen-ums-leben-ld.10105062",
-     "image": "https://img-msp-prod.nzz.ch/2026/12/31/227981b3-3f4c-48fb-9dba-507fda79ac36.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3456,3456,x864,y0",
+     "title": "Mehrere Festnahmen bei Silvesterfeiern in Deutschland",
+     "summary": "Überwiegend ist Deutschland friedlich ins neue Jahr gestartet. Dennoch musste die Polizei vielfach einschreiten. Eine erste Bilanz.",
+     "link": "https://www.nzz.ch/panorama/mehrere-festnahmen-bei-silvesterfeiern-in-deutschland-ld.10105558",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/31/4366d2b1-0f51-42bc-a68e-3d7e4c446543.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4992,4992,x1247,y0",
      "aggregator": false,
-     "published": "2026-12-31T08:02:08+00:00"
+     "published": "2027-01-01T00:48:02+00:00"
     }
    ]
   },
   {
-   "id": 4,
-   "score": 13.96,
+   "id": 16,
+   "score": 8.26,
    "outlets": [
     "tagesschau",
     "ZDFheute",
-    "Deutschlandfunk",
     "ORF",
     "Golem",
-    "Spiegel"
+    "Deutschlandfunk"
    ],
    "regions": [
     "AT",
@@ -562,12 +1804,12 @@
     "INT"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2026-12-31T22:34:44+00:00",
    "editorial": {
-    "primary": "AUTOMOBIL",
-    "secondary": null,
-    "subcategory": "hersteller",
-    "content_type": "INDUSTRY_UPDATE",
+    "primary": "POLITIK",
+    "secondary": "WELT",
+    "subcategory": "parlament",
+    "content_type": "POLITICAL_DECISION",
     "format": "NACHRICHT",
     "geo": {
      "scope": "INT",
@@ -582,25 +1824,25 @@
      ]
     },
     "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 82,
+    "confidence": "niedrig",
+    "newsworthiness": 70,
     "source_quality": 0.75,
-    "editorial_score": 56.5,
+    "editorial_score": 57.0,
     "criteria": {
-     "public_interest": 0.58,
-     "importance": 0.65,
-     "relevance": 0.4,
+     "public_interest": 0.47,
+     "importance": 0.8,
+     "relevance": 0.7,
      "originality": 0.83,
      "statistical_value": 0.17,
      "educational_value": 0.4,
-     "timeliness": 0.94,
+     "timeliness": 0.64,
      "source_reliability": 0.75,
      "audience_relevance": 0.0,
      "visual_potential": 0.85
     },
     "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.33
+    "diversity": "POLITIK 56% der letzten 72 h",
+    "score_adjustment": -2.05
    },
    "articles": [
     {
@@ -637,17 +1879,6 @@
      "published": "2026-12-31T11:24:00+00:00"
     },
     {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
-     "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autobauer weitgehend vom amerikanischen Markt ausschließt.",
-     "link": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
-     "image": "https://bilder.deutschlandfunk.de/NO/VA/_8/03/NOVA_8030bbc3d71c396a7abac5c1aad3898d/craft-13589668-asset-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
      "source": "ORF",
      "region": "AT",
      "weight": 0.95,
@@ -670,110 +1901,118 @@
      "published": "2026-12-31T12:27:02+00:00"
     },
     {
-     "source": "Spiegel",
+     "source": "Deutschlandfunk",
      "region": "DE",
      "weight": 0.6,
-     "title": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt",
-     "summary": "Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt Spiegel Trump setzt Importverbot für chinesische Autos in Kraft tagesschau.de US-Gesetz zu chinesischen Autos: China kritisiert US-Importverbot für chinesische Autos DIE ZEIT USA News: CIA widerspricht Trump: Kubas Drohnen hätten USA nicht erreicht - Politik - SZ.de SZ.de USA vs. China: Droht der Handelswaffenstillstand zu zerbrechen? FAZ",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNGJQa3VXVEhGcjBPcFFWX0ZKZy1ZT0JvODdrUmRwWWhZajBJSlQyc1RJUmwxR242X2plakFWQjdZanRxeWdIZ2h1Vm9oYi1EMjNuTWRGay1vYkJNSmVEazR1Rng0djViMnRFNkRXdlRZd214Mi04UTVQU0I3bkNoSm9POFd6cTBMdnFJbUtuQzktQ0kxWFZodlQ1eHlTRl9zc0R5ck1ZbE5DTnpyUFRpREtBaUh4YURMUGVzelBoYTVUUkk4cElvelZ0U3pUMzBkVlhQUmdvQ2ZiUTZRNEdfZmFqcVBTbHhk?oc=5",
+     "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
+     "summary": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer Deutschlandfunk Trump setzt Importverbot für chinesische Autos in Kraft tagesschau.de US-Gesetz zu chinesischen Autos: China kritisiert US-Importverbot für chinesische Autos DIE ZEIT USA News: CIA widerspricht Trump: Kubas Drohnen hätten USA nicht erreicht - Politik - SZ.de SZ.de Donald Trump unterzeichnet Gesetz zum Verbot chinesischer Autos auf dem US-Markt Spiegel",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2k2WU1sSFVnbm9FN3RqYy0tbmJ5SmZ6bTNnMGQzUTVwMEw2VnNRZGRTQ09aOVBvbVloTW8wTVJuSU1GQ1J1eVcwWThXa1F0Y3owVUVkZXRUQk9XMm13bUR1aTBmV29nbjk3UTBqa083elhqdkp1UEY0eEM2UWRSQlQtQmFBSmZ2cGhKRGpZWWNhXzl4aGRCRDFGMzZDa0lETzhFcXZHZUt4XzBVR2JpQkxHb25ncWNoVEhkN1RKY1lsRVFNOXc?oc=5",
      "image": null,
      "aggregator": true,
-     "published": "2026-12-31T07:46:00+00:00"
+     "published": "2026-12-31T22:34:44+00:00"
     }
    ]
   },
   {
-   "id": 5,
-   "score": 13.74,
+   "id": 17,
+   "score": 8.03,
    "outlets": [
-    "WELT",
-    "n-tv"
+    "SPIEGEL",
+    "NZZ",
+    "WELT"
    ],
    "regions": [
+    "CH",
     "DE"
    ],
-   "trend": [
-    "a31",
-    "Mehrere Unfälle in Niedersachsen: 1 Toter! Hagel-Chaos auf der Autobahn",
-    "Heftige Hagelschauer: Mehrere Unfälle auf Autobahn innerhalb weniger Minuten - Polizei warnt"
-   ],
-   "newest": "2026-12-31T16:58:52+00:00",
+   "trend": [],
+   "newest": "2026-12-31T22:49:00+00:00",
    "editorial": {
-    "primary": "MOBILITÄT",
-    "secondary": "INFRASTRUKTUR",
-    "subcategory": "verkehrsinfrastruktur",
-    "content_type": "INDUSTRY_UPDATE",
-    "format": "BRANCHEN_UPDATE",
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "sicherheit_justiz",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
     "geo": {
      "scope": "DACH",
-     "countries": [],
+     "countries": [
+      "CH"
+     ],
      "regions": [
+      "CH",
       "DE"
      ]
     },
     "evergreen": false,
     "confidence": "niedrig",
-    "newsworthiness": 64,
-    "source_quality": 0.64,
-    "editorial_score": 65.4,
+    "newsworthiness": 46,
+    "source_quality": 0.69,
+    "editorial_score": 58.9,
     "criteria": {
-     "public_interest": 0.42,
-     "importance": 0.25,
+     "public_interest": 0.23,
+     "importance": 0.45,
      "relevance": 1.0,
      "originality": 1.0,
-     "statistical_value": 0.52,
+     "statistical_value": 0.17,
      "educational_value": 0.4,
-     "timeliness": 0.99,
-     "source_reliability": 0.64,
-     "audience_relevance": 0.75,
-     "visual_potential": 0.62
+     "timeliness": 0.66,
+     "source_reliability": 0.69,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.85
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": 0.77
+    "score_adjustment": 0.44
    },
    "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
+     "summary": "Ein Mann ist an einem Bahnhof im Schweizer Kanton Zürich erst geschlagen und getreten und schließlich auf die Schienen geworfen worden. Unter Verdacht stehen zwei deutsche Brüder.",
+     "link": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/a3361046-d028-4705-8bca-053c9391d137_w520_r2.08_fpx68.65_fpy48.96.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T22:49:00+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "MELDUNGEN POLIZEI - Zwei Tatverdächtige nach Angriff am Bahnhof Oberglatt verhaftet – 46-jähriger Dominikaner auf die Gleise geworfen",
+     "summary": "Die neusten Polizeimeldungen aus der Schweiz.",
+     "link": "https://www.nzz.ch/zuerich/polizei-findet-nach-brand-in-wohnhaus-drogen-und-suessigkeiten-ld.10096637",
+     "image": "https://img-msp-prod.nzz.ch/2026/06/29/cc878b98-1e92-4970-8d1b-dca3eb3cd5ed.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3000,3000,x750,y0",
+     "aggregator": false,
+     "published": "2026-12-31T22:25:15+00:00"
+    },
     {
      "source": "WELT",
      "region": "DE",
      "weight": 0.8,
-     "title": "Hagel verursacht sieben schwere Unfälle auf Autobahn – mindestens ein Toter",
-     "summary": "Hagel und Glätte bringen den Verkehr auf der A31 im Emsland binnen Minuten zum Erliegen. Mindestens sieben Unfallstellen und ein Todesopfer sind die Folge. Zudem gibt es mehrere Schwerverletzte.",
-     "link": "https://www.welt.de/vermischtes/article6b3686ef5a25007e0a372ddd/niedersachsen-hagel-verursacht-sieben-schwere-unfaelle-auf-autobahn-mindestens-ein-toter.html",
-     "image": "https://images.welt.de/6b3686ef5a25007e0a372ddd/6fa3c7f00a7f127683ab6db49be45fbe/ci23x11-w1200/dpa-com-261230-935-1838234-jpg",
+     "title": "Mann angegriffen und aufs Gleis geworfen – zwei Deutsche festgenommen",
+     "summary": "Das Brüderpaar steht unter Verdacht, den Mann in einem Bahnhof in der Schweiz mit Fäusten und Tritten schwer verletzt und anschließend auf die Schienen geworfen zu haben. Zeugen halfen dem Opfer rechtzeitig, kurz bevor ein Zug einfuhr.",
+     "link": "https://www.welt.de/vermischtes/article6b36ccee5a25007e0a373161/schweiz-mann-angegriffen-und-aufs-gleis-geworfen-zwei-deutsche-festgenommen.html",
+     "image": "https://images.welt.de/6b36ccee5a25007e0a373161/316fc92e4548ad2a554bf7d4bb04f585-master/ci23x11-w1200/dpa-com-261231-935-1840611-jpg",
      "aggregator": false,
-     "published": "2026-12-31T16:58:52+00:00"
-    },
-    {
-     "source": "n-tv",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "Auch mehrere Schwerverletzte: Heftige Hagelschauer sorgen für Unfälle auf A31 - ein Toter",
-     "summary": "Auf der A31 in Niedersachsen kommt es am Silvestertag zu mehreren heftigen Unfällen. Hagelschauer und Glätte legen den Verkehr lahm. Bei den wetterbedingten Kollisionen stirbt mindestens eine Person.",
-     "link": "https://www.n-tv.de/panorama/Heftige-Hagelschauer-sorgen-fuer-Unfaelle-auf-A31-ein-Toter-id31692341.html",
-     "image": "https://www.n-tv.de/img/31691547/1798707241/Img_4_3/250/image.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:38:18+00:00"
+     "published": "2026-12-31T22:03:50+00:00"
     }
    ]
   },
   {
-   "id": 6,
-   "score": 13.71,
+   "id": 18,
+   "score": 7.74,
    "outlets": [
-    "tagesschau",
-    "ZDFheute",
-    "Deutsche Welle",
-    "Deutschlandfunk",
-    "NZZ"
+    "SRF News",
+    "Handelsblatt"
    ],
    "regions": [
     "CH",
-    "DE",
-    "INT"
+    "DE"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T03:00:06+00:00",
    "editorial": {
     "primary": "UMWELT",
     "secondary": null,
@@ -781,889 +2020,65 @@
     "content_type": "ENVIRONMENT_EVENT",
     "format": "NACHRICHT",
     "geo": {
-     "scope": "INT",
+     "scope": "DACH",
      "countries": [
-      "IN"
+      "CH"
      ],
      "regions": [
-      "CH",
-      "DE",
-      "INT"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 70,
-    "source_quality": 0.77,
-    "editorial_score": 57.6,
-    "criteria": {
-     "public_interest": 0.47,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 0.83,
-     "statistical_value": 0.7,
-     "educational_value": 0.75,
-     "timeliness": 0.94,
-     "source_reliability": 0.77,
-     "audience_relevance": 0.0,
-     "visual_potential": 1.0
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.38
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T15:05:58+00:00"
-    },
-    {
-     "source": "tagesschau Ausland",
-     "region": "INT",
-     "weight": 1.0,
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T15:05:58+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Dutzende Tote bei Lawinenunglück in Indien",
-     "summary": "Im indischen Teil der Region Kaschmir sind bei einem Lawinenunglück dutzende Menschen ums Leben gekommen.",
-     "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
-     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lawine-100~384x216?cb=1798719710529",
-     "aggregator": false,
-     "published": "2026-12-31T15:37:00+00:00"
-    },
-    {
-     "source": "Deutsche Welle",
-     "region": "INT",
-     "weight": 0.95,
-     "title": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
-     "summary": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
-     "link": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-xml-mrss",
-     "image": "https://static.dw.com/image/80324771_302.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T11:34:00+00:00"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet - mehr als 60 Todesopfer befürchtet",
-     "summary": "Im indisch kontrollierten Teil Kaschmirs sind bei einem Lawinenabgang zahlreiche Menschen verschüttet worden.",
-     "link": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-106.html",
-     "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Himalaya - Dorf bei Lawine in Kaschmir verschüttet – mehr als 60 Todesopfer befürchtet",
-     "summary": "Im indisch kontrollierten Teil Kaschmirs sind bei einem Lawinenabgang zahlreiche Menschen verschüttet worden.",
-     "link": "https://www.deutschlandfunk.de/dorf-bei-lawine-in-kaschmir-verschuettet-mehr-als-60-todesopfer-befuerchtet-100.html",
-     "image": "https://bilder.deutschlandfunk.de/5e/89/33/b8/5e8933b8-6f1d-4e99-a02c-6dfa769f550a/kashmir-lawine-100-768x768.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "NZZ",
-     "region": "CH",
-     "weight": 0.9,
-     "title": "Mindestens 28 Tote nach Lawine in Kaschmir",
-     "summary": "Im Gurez-Tal ist eine Lawine niedergegangen, ein Rettungseinsatz läuft. Dutzende weitere Menschen werden noch vermisst.",
-     "link": "https://www.nzz.ch/panorama/in-kaschmir-sind-mindestens-sechzig-menschen-von-einer-lawine-verschuettet-worden-ld.10105121",
-     "image": "https://img-msp-prod.nzz.ch/2026/12/31/6101fc3a-e075-4dde-8230-e7ce58af37ad.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3816,3816,x954,y0",
-     "aggregator": false,
-     "published": "2026-12-31T10:50:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": 7,
-   "score": 12.78,
-   "outlets": [
-    "ORF",
-    "SRF News",
-    "WELT"
-   ],
-   "regions": [
-    "AT",
-    "CH",
-    "DE"
-   ],
-   "trend": [
-    "weltbevölkerung",
-    "Jährlich 0,9 Prozent mehr: Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
-    "Weltbevölkerung: Zahl der Menschen auf der Erde steigt auf mehr als 8,3 Milliarden"
-   ],
-   "newest": "2026-12-31T12:09:10+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": null,
-    "subcategory": "bevoelkerung",
-    "content_type": "POPULATION_STATISTICS",
-    "format": "GESELLSCHAFT_IM_WANDEL",
-    "geo": {
-     "scope": "EU",
-     "countries": [],
-     "regions": [
-      "AT",
       "CH",
       "DE"
      ]
     },
-    "evergreen": true,
+    "evergreen": false,
     "confidence": "hoch",
-    "newsworthiness": 76,
-    "source_quality": 0.72,
-    "editorial_score": 60.6,
+    "newsworthiness": 34,
+    "source_quality": 0.74,
+    "editorial_score": 55.0,
     "criteria": {
-     "public_interest": 0.53,
-     "importance": 0.45,
-     "relevance": 0.8,
-     "originality": 1.0,
-     "statistical_value": 0.7,
-     "educational_value": 0.4,
-     "timeliness": 0.6,
-     "source_reliability": 0.72,
-     "audience_relevance": 0.2,
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.0,
+     "educational_value": 0.6,
+     "timeliness": 0.95,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.55,
      "visual_potential": 0.62
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": 0.53
+    "score_adjustment": 0.25
    },
    "articles": [
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Weltbevölkerung steigt auf 8,34 Milliarden",
-     "summary": "",
-     "link": "https://orf.at/stories/3452478/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T11:25:57+00:00"
-    },
     {
      "source": "SRF News",
      "region": "CH",
      "weight": 0.95,
-     "title": "Globale Demografie – Weltbevölkerung wächst auf 8.34 Milliarden Menschen",
-     "summary": "Mehr als drei Viertel der Menschen leben in Asien und Afrika. In der EU schrumpft die Bevölkerung.",
-     "link": "https://www.srf.ch/news/international/globale-demografie-weltbevoelkerung-waechst-auf-8-34-milliarden-menschen",
-     "image": "https://www.srf.ch/static/cms/images//320ws/6548cf.webp",
+     "title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
+     "summary": "Der Start ins neue Jahr dürfte in vielen Teilen der Schweiz stürmisch ablaufen. Ein Ausblick mit dem SRF-Meteo-Experten.",
+     "link": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
+     "image": "https://www.srf.ch/static/cms/images//320ws/73364f.webp",
      "aggregator": false,
-     "published": "2026-12-30T14:34:27+00:00"
-    },
-    {
-     "source": "WELT",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
-     "summary": "Während die Bevölkerung in Europa weiter schrumpft, wächst sie vor allem südlich der Sahara. Zugleich ist fast ein Viertel der Weltbevölkerung jünger als 15 Jahre.",
-     "link": "https://www.welt.de/vermischtes/article6b363f92e383b776c4d3b9ff/jaehrlich-0-9-prozent-mehr-weltbevoelkerung-steigt-auf-8-34-milliarden-starkes-wachstum-in-afrika-bis-2050.html",
-     "image": "https://images.welt.de/6b363f92e383b776c4d3b9ff/b309f3ddb71521f535cde807c30de09a-master/ci23x11-w1200/dpa-com-260705-935-1458465-jpg",
-     "aggregator": false,
-     "published": "2026-12-31T12:09:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": 8,
-   "score": 12.35,
-   "outlets": [
-    "tagesschau Inland",
-    "ZDFheute",
-    "SRF News",
-    "DER STANDARD"
-   ],
-   "regions": [
-    "AT",
-    "CH",
-    "DE"
-   ],
-   "trend": [
-    "Warum Bleigießen an Silvester seit 2018 verboten ist"
-   ],
-   "newest": "2026-12-31T13:13:58+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": null,
-    "subcategory": null,
-    "content_type": "SOCIAL_TREND",
-    "format": "GESELLSCHAFT_IM_WANDEL",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "AT",
-      "CH",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "niedrig",
-    "newsworthiness": 68,
-    "source_quality": 0.77,
-    "editorial_score": 60.8,
-    "criteria": {
-     "public_interest": 0.5,
-     "importance": 0.25,
-     "relevance": 1.0,
-     "originality": 1.0,
-     "statistical_value": 0.17,
-     "educational_value": 0.4,
-     "timeliness": 0.72,
-     "source_reliability": 0.77,
-     "audience_relevance": 0.5,
-     "visual_potential": 0.7
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.54
-   },
-   "articles": [
-    {
-     "source": "tagesschau Inland",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Was ist beim Böllern erlaubt - und was nicht?",
-     "summary": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
-     "image": "https://images.tagesschau.de/image/9f43e250-12bb-4a76-9c78-0ca6dce1ac9d/AAABm2gXnTM/AAABnSSvrFg/16x9-big/silversterfeuerwerk-100.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-28T11:46:10+00:00"
-    },
-    {
-     "source": "tagesschau Wirtschaft",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Was ist beim Böllern erlaubt - und was nicht?",
-     "summary": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
-     "image": "https://images.tagesschau.de/image/9f43e250-12bb-4a76-9c78-0ca6dce1ac9d/AAABm2gXnTM/AAABnSSvrFg/16x9-big/silversterfeuerwerk-100.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-28T11:46:10+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Böller, Raketen, Verbote: Das gilt zu Silvester",
-     "summary": "Mit dem Start des Feuerwerksverkaufs am 29. Dezember greifen viele zu Böllern und Raketen. Was erlaubt ist und worauf beim Zünden unbedingt zu achten ist.",
-     "link": "https://www.zdfheute.de/ratgeber/silvester-boeller-verkaufsstart-feuerwerk-100.html",
-     "image": "https://www.zdfheute.de/assets/feuerwerk-silvester-2026-regeln-100~384x216?cb=1798453469045",
-     "aggregator": false,
-     "published": "2026-12-29T09:30:00+00:00"
-    },
-    {
-     "source": "SRF News",
-     "region": "CH",
-     "weight": 0.95,
-     "title": "Silvesternacht – Mit diesen Tipps zünden Sie Feuerwerk sicher",
-     "summary": "Noch darf privat «geböllert» werden. Worauf man bei Raketen und Co. achten sollte – ein Überblick.",
-     "link": "https://www.srf.ch/news/schweiz/silvesternacht-mit-diesen-tipps-zuenden-sie-feuerwerk-sicher",
-     "image": "https://www.srf.ch/static/cms/images//320ws/e05d97e.webp",
-     "aggregator": false,
-     "published": "2026-12-31T13:13:58+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Schluss mit der Böllerei! An einem Verkaufsverbot führt kein Weg vorbei",
-     "summary": "In einigen Städten und Orten ist privates Feuerwerk zu Silvester offiziell erlaubt, in vielen anderen nicht. Geböllert wird aber da und dort",
-     "link": "https://www.derstandard.at/story/3000000356072/schluss-mit-der-boellerei-an-einem-verkaufsverbot-fuehrt-kein-weg-vorbei?ref=rss",
-     "image": "https://i.ds.at/crscKA/rs:fill:150:0/plain/lido-images/2026/12/28/e906b863-d6b8-47b3-bd6d-cb281fabb40a.jpg",
-     "aggregator": false,
-     "published": "2026-12-29T04:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 9,
-   "score": 11.67,
-   "outlets": [
-    "tagesschau",
-    "ZDFheute",
-    "Deutschlandfunk",
-    "sportschau"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "SPORT",
-    "secondary": null,
-    "subcategory": "turniere",
-    "content_type": "SPORTS_RESULT",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 58,
-    "source_quality": 0.77,
-    "editorial_score": 54.7,
-    "criteria": {
-     "public_interest": 0.35,
-     "importance": 0.25,
-     "relevance": 1.0,
-     "originality": 0.83,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.94,
-     "source_reliability": 0.77,
-     "audience_relevance": 0.3,
-     "visual_potential": 0.7
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.24
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Deutsche Darts-Party endet: Schindler verpasst Viertelfinale",
-     "summary": "Martin Schindler hat sich im Achtelfinale der Darts-WM ein spannendes Match mit dem Briten Andrew Gilding geliefert. Am Ende musste er im Ally Pally als letzter Deutscher die Segel streichen.",
-     "link": "https://www.sportschau.de/regional/hr/hr-darts-martin-schindlers-wm-traum-platzt-im-achtelfinale-100.html",
-     "image": "https://images.sportschau.de/image/983cc272-b64c-4d96-a3df-05f77a1d508e/AAABose798o/AAABnSSvrFg/16x9-big/hr-martin-schindler-bei-der-darts-wm-100.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-30T16:22:48+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "So fällt die Bilanz der Deutschen bei der Darts-WM aus",
-     "summary": "Mit Martin Schindler ist der letzte Deutsche bei der Darts-WM ausgeschieden. Wie ist das Abschneiden zu bewerten? Und wer kann den haushohen Favoriten Luke Littler schlagen?",
-     "link": "https://www.zdfheute.de/sport/darts-wm-deutsche-bilanz-ausblick-viertelfinale-100.html",
-     "image": "https://www.zdfheute.de/assets/martin-schindler-114~384x216?cb=1798710703578",
-     "aggregator": false,
-     "published": "2026-12-31T11:42:00+00:00"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "\"Ally Pally\" - Darts-WM: Schindler scheitert im Achtelfinale am Briten Gilding",
-     "summary": "Bei der Darts-Weltmeisterschaft in London hat Martin Schindler den erstmaligen Einzug ins Viertelfinale verpasst.",
-     "link": "https://www.deutschlandfunk.de/darts-wm-schindler-scheitert-im-achtelfinale-am-briten-gilding-106.html",
-     "image": "https://bilder.deutschlandfunk.de/a2/ce/1a/f3/a2ce1af3-b056-42e2-85c8-cadbfe7da225/darts-martin-schindler-london-alexandra-palace-wm-niederlage-achtelfinale-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "sportschau",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Martin Schindler hadert mit Aus bei der Darts-WM",
-     "summary": "Martin Schindler hat bei der Darts-WM für ein Ausrufezeichen gesorgt, im Achtelfinale war für den Rodgauer allerdings Schluss. Seine Gefühlswelt musste er danach erstmal ordnen.",
-     "link": "https://www.sportschau.de/regional/hr/hr-bin-trotzdem-enttaeuscht--martin-schindler-hadert-mit-aus-bei-der-darts-wm-100.html",
-     "image": "https://images.sportschau.de/image/df3b03bb-a9ef-4e45-a146-f2636a95ef32/AAABostQ2LA/AAABnSSvrFg/16x9-big/hr-martin-schindler-kam-bei-der-darts-wm-bis-ins-achtelfinale-100.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T11:25:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": 10,
-   "score": 10.88,
-   "outlets": [
-    "Deutschlandfunk",
-    "ORF",
-    "SPIEGEL",
-    "DER STANDARD"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": "REISEN",
-    "subcategory": "sicherheit_justiz",
-    "content_type": "CRIME_AND_JUSTICE",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "HU"
-     ],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 58,
-    "source_quality": 0.73,
-    "editorial_score": 47.0,
-    "criteria": {
-     "public_interest": 0.35,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.94,
-     "source_reliability": 0.73,
-     "audience_relevance": 0.0,
-     "visual_potential": 0.85
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": -0.15
-   },
-   "articles": [
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Ungarn - Vermutlich rassistischer Mord an Roma-Kind löst Entsetzen aus",
-     "summary": "In Ungarn hat ein vermutlich rassistisch motivierter Mord an einem neunjährigen Roma-Mädchen Entsetzen ausgelöst.",
-     "link": "https://www.deutschlandfunk.de/vermutlich-rassistischer-mord-an-roma-kind-loest-entsetzen-aus-100.html",
-     "image": "https://bilder.deutschlandfunk.de/23/c8/21/25/23c82125-ae0f-4af6-a397-5f4615f18338/ungarn-roma-kind-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Roma-Mädchen in Ungarn nach rassistischen Drohungen getötet",
-     "summary": "",
-     "link": "https://orf.at/stories/3452474/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T10:23:45+00:00"
-    },
-    {
-     "source": "SPIEGEL",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Ungarn: Mann tötet neunjähriges Roma-Mädchen",
-     "summary": "In einem kleinen Dorf im Westen des Landes soll ein Mann eine Neunjährige nach rassistischen Drohungen mit einer Schrotflinte erschossen haben. Premierminister Magyar brach seinen Urlaub ab.",
-     "link": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss",
-     "image": "https://cdn.prod.www.spiegel.de/images/50691928-d1c5-4a36-a16d-09b9667ae675_w520_r2.08_fpx33.34_fpy50.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T11:15:00+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen",
-     "summary": "Ungarns Premier Magyar unterbrach seinen Urlaub, um an den Tatort zu reisen. Der Täter soll zuvor rassistische Inhalte und Drohungen auf Facebook geteilt haben",
-     "link": "https://www.derstandard.at/story/3000000356484/neunj228hriges-roma-m228dchen-get246tet-magyar-unterbrach-skiurlaub?ref=rss",
-     "image": "https://i.ds.at/KJksHg/rs:fill:150:0/plain/lido-images/2026/12/31/51e5f056-823c-4980-a0e3-ac279dcf661f.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T10:47:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": 11,
-   "score": 10.79,
-   "outlets": [
-    "tagesschau",
-    "ZDFheute",
-    "Deutsche Welle",
-    "DER STANDARD",
-    "WELT"
-   ],
-   "regions": [
-    "AT",
-    "DE",
-    "INT"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T13:55:17+00:00",
-   "editorial": {
-    "primary": "WELT",
-    "secondary": null,
-    "subcategory": "globale_konflikte",
-    "content_type": "INTERNATIONAL_DEVELOPMENT",
-    "format": "WELT_IM_UEBERBLICK",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "US",
-      "CU"
-     ],
-     "regions": [
-      "AT",
-      "DE",
-      "INT"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 70,
-    "source_quality": 0.8,
-    "editorial_score": 46.9,
-    "criteria": {
-     "public_interest": 0.47,
-     "importance": 0.45,
-     "relevance": 0.4,
-     "originality": 0.67,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.77,
-     "source_reliability": 0.8,
-     "audience_relevance": 0.0,
-     "visual_potential": 0.85
-    },
-    "flags": [],
-    "diversity": "WELT 39% der letzten 72 h",
-    "score_adjustment": -1.35
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
-     "summary": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
-     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html",
-     "image": "https://images.tagesschau.de/image/b0c3f5ca-0c96-4395-97e9-f1a1670eda1f/AAABoshnjzY/AAABnSSvrFg/16x9-big/sendungsbild-1850210.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-30T19:22:49+00:00"
-    },
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
-     "summary": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
-     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
-     "image": "https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T13:55:17+00:00"
-    },
-    {
-     "source": "tagesschau Ausland",
-     "region": "INT",
-     "weight": 1.0,
-     "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
-     "summary": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
-     "link": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
-     "image": "https://images.tagesschau.de/image/ee8805f1-9df6-4be2-8ee7-ee187503cd7d/AAABosxT6Is/AAABnSSvrFg/16x9-big/trump-kuba-110.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T13:55:17+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Was Trump mit dem Kuba-Angriff erreichen will",
-     "summary": "Die USA haben in der Nacht zu Montag Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele, erklärt ZDF-Korrespondentin Katharina Schuster.",
-     "link": "https://www.zdfheute.de/video/politik-trump-kuba-ziele-einordnung-video-100.html",
-     "image": "https://www.zdfheute.de/assets/donal-trump-pressekonferenz-kuba-angriff-100~384x216?cb=1798489590289",
-     "aggregator": false,
-     "published": "2026-12-28T20:43:00+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Trump meldet Angriffe des US-Militärs auf Kuba",
-     "summary": "Das US-Militär hat nach Angaben von US-Präsident Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm.",
-     "link": "https://www.zdfheute.de/video/kuba-angriffe-usa-video-100.html",
-     "image": "https://www.zdfheute.de/assets/kuba-usa-angriff-100~384x216?cb=1798450896507",
-     "aggregator": false,
-     "published": "2026-12-28T08:25:59+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Kuba bestreitet formellen Dialog mit Washington",
-     "summary": "Laut US-Präsident Donald Trump würden \"äußerst gute Gespräche\" mit kubanischen Vertretern geführt. Kuba hält dagegen: Es gebe weder Verhandlungen noch einen Dialogprozess.",
-     "link": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html",
-     "image": "https://www.zdfheute.de/assets/kuba-aussenminister-100~384x216?cb=1798690997152",
-     "aggregator": false,
-     "published": "2026-12-31T04:22:00+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Donald Trump zum US-Angriff auf Kuba",
-     "summary": "Nachdem die USA Kuba militärisch angegriffen hat, äußert sich der US-Präsident Donald Trump zu den aktuellen Geschehnissen.",
-     "link": "https://www.phoenix.de/angriff-auf-kuba-a-5257519.html",
-     "image": "https://www.zdfheute.de/assets/teaser-phoenix-donald-trump-zum-us-angriff-auf-kuba-5257692-100~384x216?cb=1798473007699",
-     "aggregator": false,
-     "published": "2026-12-28T15:36:00+00:00"
-    },
-    {
-     "source": "Deutsche Welle",
-     "region": "INT",
-     "weight": 0.95,
-     "title": "Von Sanktionen zu Bomben: Was bezweckt Trump mit dem Angriff auf Kuba?",
-     "summary": "Der US-Militärschlag gegen Kuba eröffnet eine neue Phase im Konflikt zwischen Washington und Havanna. Eine Analyse über die Ziele von Donald Trump und über die Chancen auf eine Verhandlungslösung.",
-     "link": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-xml-mrss",
-     "image": "https://static.dw.com/image/80309420_302.jpg",
-     "aggregator": false,
-     "published": "2026-12-29T19:29:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 12,
-   "score": 10.55,
-   "outlets": [
-    "tagesschau",
-    "ZDFheute",
-    "Süddeutsche",
-    "Handelsblatt",
-    "WELT"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T15:26:11+00:00",
-   "editorial": {
-    "primary": "POLITIK",
-    "secondary": null,
-    "subcategory": "politische_entwicklungen",
-    "content_type": "POLITICAL_DECISION",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 70,
-    "source_quality": 0.76,
-    "editorial_score": 56.0,
-    "criteria": {
-     "public_interest": 0.47,
-     "importance": 0.4,
-     "relevance": 1.0,
-     "originality": 0.67,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.88,
-     "source_reliability": 0.76,
-     "audience_relevance": 0.3,
-     "visual_potential": 0.7
-    },
-    "flags": [],
-    "diversity": "POLITIK 56% der letzten 72 h",
-    "score_adjustment": -2.1
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
-     "summary": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zusammenhalt auf",
-     "link": "https://www.tagesschau.de/video/video-1709078.html",
-     "image": "https://images.tagesschau.de/image/90a180ef-9fd1-4c4a-aaa0-156f8eebf4a2/AAABosy1Rls/AAABnSSvrFg/16x9-big/sendungsbild-1850454.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T15:26:11+00:00"
-    },
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-     "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-30T23:00:35+00:00"
-    },
-    {
-     "source": "tagesschau Inland",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-     "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-30T23:00:35+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Merz' Neujahrsansprache: \"Vertrauen wir uns selbst\"",
-     "summary": "Bundeskanzler Friedrich Merz (CDU) ruft zu Zuversicht und Zusammenhalt auf. In seiner Neujahrsansprache fordert er, Fremdenfeindlichkeit und Antisemitismus keinen Raum zu geben.",
-     "link": "https://www.zdfheute.de/video/merz-neujahrsansprache-zusammenhalt-video-100.html",
-     "image": "https://www.zdfheute.de/assets/merz-neujahrsansprache-100~384x216?cb=1798715716354",
-     "aggregator": false,
-     "published": "2026-12-31T11:15:00+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Merz: \"Lassen wir nicht zu, dass Spaltung unser Land prägt\"",
-     "summary": "In seiner Neujahrsansprache wirbt Kanzler Merz für Geduld, Zuversicht und Zusammenhalt. Zugleich fordert er, auf die Stärke der \"freiheitlichen Demokratie\" zu vertrauen.",
-     "link": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
-     "image": "https://www.zdfheute.de/assets/friedrich-merz-990~384x216?cb=1798633834443",
-     "aggregator": false,
-     "published": "2026-12-30T23:00:00+00:00"
-    },
-    {
-     "source": "Süddeutsche",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Neujahrsansprache: „Seien wir geduldig, wenn die Demokratie Zeit braucht“",
-     "summary": "Der Kanzler bittet in seiner Neujahrsansprache um Vertrauen und einen zuversichtlichen Blick auf das eigene Land, trotz aller Krisen. Den Kurs seiner Regierung will er fortsetzen – in vielen kleinen Schritten.",
-     "link": "https://www.sueddeutsche.de/politik/kanzler-merz-neujahrsansprache-zuversicht-li.3602606",
-     "image": "https://www.sueddeutsche.de/2026/12/30/9016d9e3-e8fd-4bb0-a009-42174987e2a7.jpg?rect=222%2C0%2C3556%2C2667&width=1000&fm=jpg&q=60",
-     "aggregator": false,
-     "published": "2026-12-30T23:11:01+00:00"
+     "published": "2026-12-31T16:13:02+00:00"
     },
     {
      "source": "Handelsblatt",
      "region": "DE",
      "weight": 0.9,
-     "title": "Neujahrsansprache: Merz ruft trotz Krisen zu Hoffnung im neuen Jahr auf",
-     "summary": "Der Bundeskanzler wirbt in seiner Neujahrsansprache für Zuversicht und Geduld. Er hält an den Reformen bei Rente, Gesundheit und Soziales fest. Auch die Ukraine will er weiter unterstützen.",
-     "link": "https://www.handelsblatt.com/politik/deutschland/kanzler-merz-ruft-trotz-krisen-zu-hoffnung-im-neuen-jahr-auf/100281240.html",
-     "image": "https://images.handelsblatt.com/T33JsrrHwQ9F/cover/900/506/0/0/313/312/0.5/0.5/germany-politics-merz-new-year-speech.jpg",
+     "title": "Meteorstrom: Sternschnuppen-Strom der Quadrantiden zum Start ins Jahr",
+     "summary": "Der nächste Sternschnuppen-Strom kommt gleich zu Beginn des Jahres. Wann und wie man die Quadrantiden am besten beobachten kann.",
+     "link": "https://www.handelsblatt.com/technik/forschung-innovation/meteorstrom-sternschnuppen-strom-der-quadrantiden-zum-start-ins-jahr/100281322.html",
+     "image": "https://images.handelsblatt.com/UAP5uqVmVapM/cover/900/506/0/0/170/170/0.5/0.5/meteorstrom-am-nachthimmel.jpg",
      "aggregator": false,
-     "published": "2026-12-31T08:55:29+00:00"
-    },
-    {
-     "source": "WELT",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "„Das ist nicht mehr der Kanzler des Aufbruchs, das ist jetzt der Kanzler der kleinen Schritte“",
-     "summary": "Politikwissenschaftler Oliver Lembcke erkennt in Friedrich Merz’ Neujahrsansprache einen neuen politischen Realismus. Doch der Kanzler müsse seinen Worten Taten folgen lassen. Sonst drohe er selbst zum Problem zu werden.",
-     "link": "https://www.welt.de/politik/deutschland/video6b3657d44c0bb151399da225/friedrich-merz-als-kanzler-der-kleinen-schritte-oliver-lembcke-analysiert-die-neujahrsansprache.html",
-     "image": "https://images.welt.de/6b3657d44c0bb151399da225/53d41084b0208400a916b3fae8e4673c/ci16x9-w1200/gyi-2311256786-jpg",
-     "aggregator": false,
-     "published": "2026-12-31T13:35:09+00:00"
+     "published": "2027-01-01T03:00:06+00:00"
     }
    ]
   },
   {
-   "id": 13,
-   "score": 10.12,
+   "id": 19,
+   "score": 7.71,
    "outlets": [
-    "tagesschau",
-    "SPIEGEL",
-    "ZEIT ONLINE"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T17:01:01+00:00",
-   "editorial": {
-    "primary": null,
-    "secondary": null,
-    "subcategory": null,
-    "content_type": "GENERAL_NEWS",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "niedrig",
-    "newsworthiness": 46,
-    "source_quality": 0.75,
-    "editorial_score": 60.7,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.25,
-     "relevance": 1.0,
-     "originality": 0.83,
-     "statistical_value": 0.7,
-     "educational_value": 0.4,
-     "timeliness": 0.99,
-     "source_reliability": 0.75,
-     "audience_relevance": 0.3,
-     "visual_potential": 0.85
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.54
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
-     "summary": "Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport gemacht. Die Bilder von Feiern rund um den Globus.",
-     "link": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-     "image": "https://images.tagesschau.de/image/4bfd9eed-6dee-4a0e-a183-cabb1e276b6e/AAABoswk1_I/AAABnSSvrFg/16x9-big/silvester-438.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T17:01:01+00:00"
-    },
-    {
-     "source": "SPIEGEL",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Fotostrecke: Silvester- und Neujahrsfeste 2027 auf der ganzen Welt",
-     "summary": "Das neue Jahr beginnt: Menschen weltweit verabschieden 2026 und begrüßen 2027.",
-     "link": "https://www.spiegel.de/panorama/fotostrecke-silvester-und-neujahrsfeste-2027-auf-der-ganzen-welt-a-3df3c5d8-f05b-4ded-a2fd-d635a520f8a7#ref=rss",
-     "image": "https://cdn.prod.www.spiegel.de/images/8e093d35-7a81-4e97-839a-182cf7c21ec0_w520_r2.08_fpx63.99_fpy50.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T13:27:00+00:00"
-    },
-    {
-     "source": "ZEIT ONLINE",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Jahreswechsel: Partys in aller Welt: Erste Länder begrüßen das Jahr 2027",
-     "summary": "",
-     "link": "https://www.zeit.de/news/2026-12/31/deutschland-und-die-welt-warten-auf-2027",
-     "image": "https://img.zeit.de/news/2026-12/31/deutschland-und-die-welt-warten-auf-2027-image-group/original__640x360",
-     "aggregator": false,
-     "published": "2026-12-31T16:30:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": 14,
-   "score": 9.86,
-   "outlets": [
-    "tagesschau",
     "ZDFheute",
     "Deutschlandfunk"
    ],
@@ -1671,11 +2086,11 @@
     "DE"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T03:14:53+00:00",
    "editorial": {
     "primary": "GESCHICHTE",
-    "secondary": "GESELLSCHAFT",
-    "subcategory": null,
+    "secondary": null,
+    "subcategory": "historische_ereignisse",
     "content_type": "HISTORICAL_DATA",
     "format": "GESCHICHTE_IN_ZAHLEN",
     "geo": {
@@ -1689,37 +2104,26 @@
     },
     "evergreen": true,
     "confidence": "hoch",
-    "newsworthiness": 46,
-    "source_quality": 0.79,
-    "editorial_score": 54.6,
+    "newsworthiness": 34,
+    "source_quality": 0.78,
+    "editorial_score": 48.8,
     "criteria": {
-     "public_interest": 0.23,
+     "public_interest": 0.12,
      "importance": 0.25,
      "relevance": 1.0,
-     "originality": 1.0,
+     "originality": 0.75,
      "statistical_value": 0.0,
      "educational_value": 0.6,
      "timeliness": 0.6,
-     "source_reliability": 0.79,
+     "source_reliability": 0.78,
      "audience_relevance": 0.3,
-     "visual_potential": 0.85
+     "visual_potential": 0.62
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": 0.23
+    "score_adjustment": -0.06
    },
    "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
-     "summary": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans Montana",
-     "link": "https://www.tagesschau.de/video/video-1709076.html",
-     "image": "https://images.tagesschau.de/image/1d075768-0921-4985-96c8-05226d3f5ed3/AAABosy3WhU/AAABnSSvrFg/16x9-big/sendungsbild-1850456.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T15:28:24+00:00"
-    },
     {
      "source": "ZDFheute",
      "region": "DE",
@@ -1735,977 +2139,61 @@
      "source": "Deutschlandfunk",
      "region": "DE",
      "weight": 0.95,
-     "title": "Silvesternacht - Gedenken an Brandkatastrophe im Schweizer Skiort Crans-Montana vor einem Jahr",
-     "summary": "Ein Jahr nach der Brandkatastrophe im Schweizer Skiort Crans-Montana wird in der Silvesternacht der Opfer gedacht.",
-     "link": "https://www.deutschlandfunk.de/gedenken-an-brandkatastrophe-im-schweizer-skiort-crans-montana-vor-einem-jahr-100.html",
+     "title": "Jahrestag - Gedenken an Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
+     "summary": "Ein Jahr nach der Brandkatastrophe in Crans-Montana gedenken Angehörige, Freunde und Bewohner des Schweizer Ortes der Opfer.",
+     "link": "https://www.deutschlandfunk.de/gedenken-an-opfer-der-brandkatastrophe-im-schweizer-skiort-crans-montana-108.html",
      "image": "https://bilder.deutschlandfunk.de/68/9b/65/9f/689b659f-f5ef-47f7-ba2d-77647bc214aa/crans-montana-114-1920x1920.jpg",
      "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": 15,
-   "score": 9.31,
-   "outlets": [
-    "tagesschau Ausland",
-    "Deutschlandfunk"
-   ],
-   "regions": [
-    "DE",
-    "INT"
-   ],
-   "trend": [
-    "Weltbevölkerung: Zahl der Menschen auf der Erde steigt auf mehr als 8,3 Milliarden"
-   ],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": null,
-    "subcategory": "ungluecke",
-    "content_type": "ACCIDENT",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "RS",
-      "IN"
-     ],
-     "regions": [
-      "DE",
-      "INT"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 44,
-    "source_quality": 0.78,
-    "editorial_score": 53.5,
-    "criteria": {
-     "public_interest": 0.27,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 0.86,
-     "statistical_value": 0.52,
-     "educational_value": 0.4,
-     "timeliness": 0.94,
-     "source_reliability": 0.78,
-     "audience_relevance": 0.45,
-     "visual_potential": 0.77
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.18
-   },
-   "articles": [
-    {
-     "source": "tagesschau Ausland",
-     "region": "INT",
-     "weight": 1.0,
-     "title": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-     "summary": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
-     "link": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
-     "image": "https://images.tagesschau.de/image/73766ebf-27cc-4045-968d-93d8d3fbce3c/AAABon6CWYA/AAABnSSvrFg/16x9-big/indien-explosion-kohlemine-100.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-16T11:00:01+00:00"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Ursache weiter unklar - Silvesterfeiern in Serbien nach Explosion in Sprengstofffabrik abgesagt - Zahl der Todesopfer steigt auf 21",
-     "summary": "In Serbien sind die meisten öffentlichen Silvesterfeiern wegen der verheerenden Explosion in einer Sprengstofffabrik vor drei Wochen abgesagt worden.",
-     "link": "https://www.deutschlandfunk.de/silvesterfeiern-in-serbien-nach-explosion-in-sprengstofffabrik-abgesagt-zahl-der-todesopfer-steigt-a-100.html",
-     "image": "https://bilder.deutschlandfunk.de/0b/14/96/9b/0b14969b-0716-4bdf-a238-4a79ff3b10a5/explosion-sprengstofffabrik-baric-serbien-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": 16,
-   "score": 8.59,
-   "outlets": [
-    "ORF",
-    "Handelsblatt",
-    "DER STANDARD"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T15:21:51+00:00",
-   "editorial": {
-    "primary": "MOBILITÄT",
-    "secondary": "INFRASTRUKTUR",
-    "subcategory": "luftfahrt",
-    "content_type": "INDUSTRY_UPDATE",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "IL"
-     ],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 46,
-    "source_quality": 0.72,
-    "editorial_score": 45.2,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.88,
-     "source_reliability": 0.72,
-     "audience_relevance": 0.25,
-     "visual_potential": 0.62
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": -0.24
-   },
-   "articles": [
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Schüsse auf Flughafen von Tel Aviv",
-     "summary": "",
-     "link": "https://orf.at/stories/3452494/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T15:21:51+00:00"
-    },
-    {
-     "source": "Handelsblatt",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Sicherheitsvorfall in Israel: Schüsse am Flughafen von Tel Aviv – Fahrer verletzt",
-     "summary": "Ein Autofahrer soll versucht haben, am Flughafen Ben Gurion eine Sperre zu durchbrechen. Die Wächter schießen auf ihn. Was bislang über den Vorfall bekannt ist.",
-     "link": "https://www.handelsblatt.com/politik/international/sicherheitsvorfall-in-israel-schuesse-am-flughafen-von-tel-aviv-fahrer-verletzt/100281279.html",
-     "image": "https://images.handelsblatt.com/2ZXiNxoMoToT/cover/900/506/0/0/107/106/0.5/0.5/flughafen-ben-gurion.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T14:46:17+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Sicherheitskräfte schossen am Flughafen Tel Aviv auf Autofahrer",
-     "summary": "Der Mann soll versucht haben, mit dem Auto eine Barriere zu durchbrechen. Er wurde leicht verletzt, die Polizei ermittelt",
-     "link": "https://www.derstandard.at/story/3000000356497/sch252sse-am-flughafen-von-tel-aviv-8211-fahrer-verletzt?ref=rss",
-     "image": "https://i.ds.at/MLHmjQ/rs:fill:150:0/plain/lido-images/2026/12/31/5caf90e8-bab4-467c-bfad-14fb365a90c2.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T15:17:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": 17,
-   "score": 8.56,
-   "outlets": [
-    "Deutschlandfunk",
-    "DER STANDARD",
-    "Golem"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "TECHNOLOGIE",
-    "secondary": "UNTERNEHMEN",
-    "subcategory": "kuenstliche_intelligenz",
-    "content_type": "TECHNOLOGY_DISCOVERY",
-    "format": "TECHNOLOGIE_UPDATE",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "US"
-     ],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 46,
-    "source_quality": 0.68,
-    "editorial_score": 44.6,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.94,
-     "source_reliability": 0.68,
-     "audience_relevance": 0.0,
-     "visual_potential": 0.85
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": -0.27
-   },
-   "articles": [
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
-     "summary": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
-     "link": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-106.html",
-     "image": "https://bilder.deutschlandfunk.de/53/5f/6f/3a/535f6f3a-d8a5-4ae3-995c-71f67856c677/wang-meta-ki-ai-chef-unternehmer-alexandr-connnect-conference-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Metas KI-Chef: Menschen sind \"Spasten\", die künftig von KI ersetzt werden",
-     "summary": "Alexandr Wang trat mit markigen Worten vor Start-up-Gründern auf. Er entschuldigte sich mittlerweile, sieht seine Aussagen aber aus dem Kontext gerissen",
-     "link": "https://www.derstandard.at/story/3000000356346/metas-ki-chef-menschen-sind-spasten-die-kuenftig-von-ki-ersetzt-werden?ref=rss",
-     "image": "https://i.ds.at/K9ExoQ/rs:fill:150:0/plain/lido-images/2026/12/30/01a167cd-7561-4d5a-9668-8b3a02444ed5.jpg",
-     "aggregator": false,
-     "published": "2026-12-30T11:03:35+00:00"
-    },
-    {
-     "source": "Golem",
-     "region": "DE",
-     "weight": 0.75,
-     "title": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
-     "summary": "Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. ( KI , Mark Zuckerberg )",
-     "link": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
-     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216854&amp;page=1&amp;ts=1798715641",
-     "aggregator": false,
-     "published": "2026-12-31T11:14:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": 18,
-   "score": 8.12,
-   "outlets": [
-    "ORF",
-    "SPIEGEL",
-    "ZEIT ONLINE"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:42:54+00:00",
-   "editorial": {
-    "primary": "WELT",
-    "secondary": "POLITIK",
-    "subcategory": "globale_konflikte",
-    "content_type": "INTERNATIONAL_DEVELOPMENT",
-    "format": "WELT_IM_UEBERBLICK",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "US",
-      "CU"
-     ],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "niedrig",
-    "newsworthiness": 46,
-    "source_quality": 0.73,
-    "editorial_score": 48.7,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.45,
-     "relevance": 0.4,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.97,
-     "source_reliability": 0.73,
-     "audience_relevance": 0.25,
-     "visual_potential": 0.62
-    },
-    "flags": [],
-    "diversity": "WELT 39% der letzten 72 h",
-    "score_adjustment": -1.26
-   },
-   "articles": [
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Kubanischer Regierungskritiker freigelassen",
-     "summary": "",
-     "link": "https://orf.at/stories/3452502/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T16:42:54+00:00"
-    },
-    {
-     "source": "SPIEGEL",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Kuba: Regierungskritiker Manuel Cuesta Morúa wieder freigelassen",
-     "summary": "Kubas Sicherheitsapparat nahm Manuel Cuesta Morúa nach dem US-Luftschlag fest – lange war unklar, wie es um ihn steht. Nun darf er die Arrestzelle unter strengen Auflagen verlassen.",
-     "link": "https://www.spiegel.de/ausland/kuba-regierungskritiker-cuesta-morua-wieder-freigelassen-a-560002c9-ce36-4cff-97eb-639386e44ccd#ref=rss",
-     "image": "https://cdn.prod.www.spiegel.de/images/86b38ff9-128f-4f0c-b065-0d749c1f0257_w520_r2.08_fpx50.38_fpy53.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T14:31:00+00:00"
-    },
-    {
-     "source": "ZEIT ONLINE",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Manuel Cuesta Morúa: Führender kubanischer Oppositioneller Cuesta wieder freigelassen",
-     "summary": "Nach Angaben seiner Organisation wurde Manuel Cuesta Morúa aus einer Zelle in den Hausarrest entlassen. Seine Festnahme folgte kurz auf den Angriff der USA auf Kuba.",
-     "link": "https://www.zeit.de/politik/ausland/2026-12/manuel-cuesta-morua-kuba-opposition-hausarrest-gxe",
-     "image": "https://img.zeit.de/politik/ausland/2026-12/manuel-cuesta-morua-kuba-opposition-hausarrest-gxe-foto-1/original__640x360",
-     "aggregator": false,
-     "published": "2026-12-31T16:23:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": 19,
-   "score": 8.01,
-   "outlets": [
-    "ZDFheute",
-    "WELT"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:03:17+00:00",
-   "editorial": {
-    "primary": "WIRTSCHAFT",
-    "secondary": "AUTOMOBIL",
-    "subcategory": "inflation",
-    "content_type": "ECONOMIC_STATISTICS",
-    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 34,
-    "source_quality": 0.72,
-    "editorial_score": 65.1,
-    "criteria": {
-     "public_interest": 0.12,
-     "importance": 0.4,
-     "relevance": 1.0,
-     "originality": 0.86,
-     "statistical_value": 0.52,
-     "educational_value": 0.65,
-     "timeliness": 0.93,
-     "source_reliability": 0.72,
-     "audience_relevance": 1.0,
-     "visual_potential": 0.62
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.75
-   },
-   "articles": [
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "So teuer könnten Diesel und Benzin nach Silvester werden",
-     "summary": "Rund 20 Cent pro Liter könnten die Preise für Diesel und Benzin ab 2027 steigen. Was das Ende des Tankrabatts und der neue Spritpreisdeckel damit zu tun haben - ein Überblick.",
-     "link": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html",
-     "image": "https://www.zdfheute.de/assets/tanken-spritpreis-100~384x216?cb=1796202687604",
-     "aggregator": false,
-     "published": "2026-12-30T04:52:00+00:00"
-    },
-    {
-     "source": "WELT",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "„Dünnhäutige“ Kunden, Chaos an den Zapfsäulen – Autofahrer befürchten im neuen Jahr Preis-Schock",
-     "summary": "Mit dem Jahreswechsel läuft der Rabatt aus, der die Steuern auf Benzin und Diesel um knapp 17 Cent pro Liter gesenkt hat. Viele Autofahrer wollen sich vorher noch mit Sprit eindecken. Mancherorts muss die Polizei eingreifen.",
-     "link": "https://www.welt.de/politik/deutschland/article6b366b25a11b8fcd318505ef/tankrabatt-endet-duennhaeutige-kunden-chaos-an-den-zapfsaeulen-autofahrer-befuerchten-im-neuen-jahr-preis-schock.html",
-     "image": "https://images.welt.de/6b366b25a11b8fcd318505ef/4038c911d6b74bea094984d85091aa93-master/ci23x11-w1200/dpa-com-261230-936-183930-jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:03:17+00:00"
+     "published": "2027-01-01T03:14:53+00:00"
     }
    ]
   },
   {
    "id": 20,
-   "score": 7.98,
+   "score": 7.68,
    "outlets": [
-    "tagesschau",
-    "ORF",
-    "n-tv"
+    "Deutschlandfunk",
+    "Handelsblatt"
    ],
    "regions": [
-    "AT",
     "DE"
    ],
    "trend": [],
-   "newest": "2026-12-31T12:43:11+00:00",
+   "newest": "2027-01-01T03:14:53+00:00",
    "editorial": {
-    "primary": "REISEN",
-    "secondary": "GESELLSCHAFT",
+    "primary": null,
+    "secondary": null,
     "subcategory": null,
-    "content_type": "INDUSTRY_UPDATE",
-    "format": "BRANCHEN_UPDATE",
-    "geo": {
-     "scope": "INT",
-     "countries": [
-      "TR"
-     ],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 46,
-    "source_quality": 0.73,
-    "editorial_score": 48.7,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.25,
-     "relevance": 0.4,
-     "originality": 1.0,
-     "statistical_value": 0.7,
-     "educational_value": 0.4,
-     "timeliness": 0.69,
-     "source_reliability": 0.73,
-     "audience_relevance": 0.0,
-     "visual_potential": 0.77
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": -0.06
-   },
-   "articles": [
-    {
-     "source": "tagesschau",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-     "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-     "link": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-     "image": "https://images.tagesschau.de/image/4ade4c75-0e40-4526-8035-89eaadd16e4d/AAABoss5Ak4/AAABnSSvrFg/16x9-big/bus-unglueck-tuerkei-102.jpg?width=1920",
-     "aggregator": false,
-     "published": "2026-12-31T12:43:11+00:00"
-    },
-    {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Mindestens 23 Tote bei Busunglück im Osten der Türkei",
-     "summary": "",
-     "link": "https://orf.at/stories/3452456/",
-     "image": null,
-     "aggregator": false,
-     "published": "2026-12-31T07:03:26+00:00"
-    },
-    {
-     "source": "n-tv",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "Auf Weg zu Silvesterfeier: 23 Menschen sterben bei Busunglück in der Türkei",
-     "summary": "Urlauber aus der Türkei möchten den Jahreswechsel in Georgien feiern. Doch bei einem verheerenden Glätteunfall stürzt ihr Bus 50 Meter in die Tiefe. Zahlreiche Menschen verlieren ihr Leben, Dutzende weitere werden verletzt. Schuld sollen nicht nur die Straßenverhältnisse sein.",
-     "link": "https://www.n-tv.de/panorama/23-Menschen-sterben-bei-Busunglueck-in-der-Tuerkei-id31691438.html",
-     "image": "https://www.n-tv.de/img/31691583/1798707968/Img_4_3/250/AFP__20261231__E3PK4T4__v1__HighRes__TurkeyAccident.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T07:27:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": 21,
-   "score": 7.86,
-   "outlets": [
-    "ZDFheute",
-    "Deutschlandfunk"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": "POLITIK",
-    "subcategory": "sicherheit_justiz",
-    "content_type": "CRIME_AND_JUSTICE",
+    "content_type": "GENERAL_NEWS",
     "format": "NACHRICHT",
     "geo": {
      "scope": "DACH",
      "countries": [
       "DE",
-      "CZ"
+      "IE",
+      "LT",
+      "RU"
      ],
      "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 34,
-    "source_quality": 0.78,
-    "editorial_score": 54.6,
-    "criteria": {
-     "public_interest": 0.12,
-     "importance": 0.45,
-     "relevance": 1.0,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.94,
-     "source_reliability": 0.78,
-     "audience_relevance": 0.3,
-     "visual_potential": 0.62
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.23
-   },
-   "articles": [
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "Illegale Böller: Polizeikontrollen an der Grenze",
-     "summary": "Zu Silvester suchen manche im Ausland nach stärkeren Böllern. Wieso diese hierzulande oft illegal sind, wie die Polizei kontrolliert und was sich in Tschechien geändert hat.",
-     "link": "https://www.zdfheute.de/politik/deutschland/feuerwerk-silvester-boeller-polen-tschechien-polizeikontrolle-illegal-100.html",
-     "image": "https://www.zdfheute.de/assets/gefahren-nutzung-illegale-pyrotechnik-100~384x216?cb=1798549359448",
-     "aggregator": false,
-     "published": "2026-12-30T07:23:00+00:00"
-    },
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper - Warnung vor \"Chaoten\"",
-     "summary": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten zum Teil illegales Feuerwerk beschlagnahmt.",
-     "link": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-warnung-vor-chaoten-100.html",
-     "image": "https://bilder.deutschlandfunk.de/46/87/b0/e3/4687b0e3-de06-4506-aa33-f842d3d5c91e/hessen-siegbach-illegales-feuerwerk-beschlagnahme-beschlagnahmung-polizei-100-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": 22,
-   "score": 7.78,
-   "outlets": [
-    "ZEIT ONLINE",
-    "Süddeutsche",
-    "Handelsblatt",
-    "SZ.de"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:23:35+00:00",
-   "editorial": {
-    "primary": "POLITIK",
-    "secondary": "SPORT",
-    "subcategory": null,
-    "content_type": "POLITICAL_DECISION",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 58,
-    "source_quality": 0.72,
-    "editorial_score": 58.3,
-    "criteria": {
-     "public_interest": 0.35,
-     "importance": 0.4,
-     "relevance": 1.0,
-     "originality": 0.83,
-     "statistical_value": 0.0,
-     "educational_value": 0.25,
-     "timeliness": 0.95,
-     "source_reliability": 0.72,
-     "audience_relevance": 0.55,
-     "visual_potential": 0.7
-    },
-    "flags": [],
-    "diversity": "POLITIK 56% der letzten 72 h",
-    "score_adjustment": -1.99
-   },
-   "articles": [
-    {
-     "source": "ZEIT ONLINE",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Neujahrsansprache: Siegmund bittet: «Geben Sie uns eine faire Chance»",
-     "summary": "",
-     "link": "https://www.zeit.de/news/2026-12/31/siegmund-will-kehrtwende-in-sachsen-anhalt",
-     "image": "https://img.zeit.de/news/2026-12/31/siegmund-will-kehrtwende-in-sachsen-anhalt-image-group/original__640x360",
-     "aggregator": false,
-     "published": "2026-12-31T16:23:35+00:00"
-    },
-    {
-     "source": "Süddeutsche",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "AfD-Ministerpräsident: Siegmund bittet um eine „faire Chance“ und wirbt für mehr Kinder",
-     "summary": "In seiner ersten Neujahrsansprache wiederholt der neue Ministerpräsident von Sachsen-Anhalt sein Mantra, er wolle Gräben zuschütten. Konkrete Ideen zur Lösung politischer Probleme kann er nicht vorweisen.",
-     "link": "https://www.sueddeutsche.de/politik/ulrich-siegmund-neujahrsansprache-sachsen-anhalt-afd-ministerpraesident-li.3602846",
-     "image": "https://www.sueddeutsche.de/2026/12/30/39fa5228-9d0e-49f6-a286-7ee17d3bd7a7.jpg?rect=223%2C0%2C3555%2C2666&width=1000&fm=jpg&q=60",
-     "aggregator": false,
-     "published": "2026-12-31T03:19:01+00:00"
-    },
-    {
-     "source": "Handelsblatt",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
-     "summary": "Eine desaströse Finanzlage und ein tief gespaltenes Land: Ministerpräsident Siegmund kündigt in seiner ersten Neujahrsansprache einen Kurswechsel für Sachsen-Anhalt an und bittet um eine Chance.",
-     "link": "https://www.handelsblatt.com/politik/deutschland/neujahrsansprache-siegmund-bittet-geben-sie-uns-eine-faire-chance/100281265.html",
-     "image": "https://images.handelsblatt.com/j1LSOKVfql-j/cover/900/506/0/0/107/107/0.5/0.5/ulrich-siegmund.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:23:35+00:00"
-    },
-    {
-     "source": "SZ.de",
-     "region": "DE",
-     "weight": 0.6,
-     "title": "Neujahrsansprache von Ulrich Siegmund: AfD-Ministerpräsident bittet um \"faire Chance\" - Politik - SZ.de",
-     "summary": "Neujahrsansprache von Ulrich Siegmund: AfD-Ministerpräsident bittet um \"faire Chance\" - Politik - SZ.de SZ.de „Desaströse“ Finanzlage – Siegmund will „Kehrtwende“ in Sachsen-Anhalt WELT Nachwuchs, Wirtschaft, Zusammenhalt: Das ist die Neujahrsrede von Ministerpräsident Ulrich Siegmund MDR.de Neujahrsrede von AfD-Ministerpräsident Siegmund „Lassen Sie uns nochmals eine Mauer einreißen – dieses Mal eine Brandmauer” Der Tagesspiegel „Ein Verkäufertyp wie Siegmund hat es da leicht“ RP Online",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjdVTVhud054ZkZYSG4yOWVEdFUxck5XX3NFNjNBMk5nOUM3TURWNVdJU2tIbGx1dy1ZQUNPVVBfNnE3OE1uaDBIZXg3X3B1RHlya3pudDFidE9qbTBlbXdZVVVwOHlNRGlfQnFZR3R3UTZUb1NwaGZnVXlkaGtROGFEVlRoTkVKOFJVUldfSVRVX0hoNV9vWnU3a0NxcXVQSGRjQzV3ZkQxaXBRU1ZlZmVyd1RsNWxwU2c?oc=5",
-     "image": null,
-     "aggregator": true,
-     "published": "2026-12-31T03:19:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": 23,
-   "score": 7.77,
-   "outlets": [
-    "Deutschlandfunk",
-    "WirtschaftsWoche"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "WIRTSCHAFT",
-    "secondary": null,
-    "subcategory": "inflation",
-    "content_type": "ECONOMIC_STATISTICS",
-    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "hoch",
-    "newsworthiness": 34,
-    "source_quality": 0.72,
-    "editorial_score": 58.8,
-    "criteria": {
-     "public_interest": 0.12,
-     "importance": 0.4,
-     "relevance": 1.0,
-     "originality": 1.0,
-     "statistical_value": 0.0,
-     "educational_value": 0.5,
-     "timeliness": 0.94,
-     "source_reliability": 0.72,
-     "audience_relevance": 0.8,
-     "visual_potential": 0.47
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.44
-   },
-   "articles": [
-    {
-     "source": "Deutschlandfunk",
-     "region": "DE",
-     "weight": 0.95,
-     "title": "Vor Ende des Tankrabatts - ADAC sieht Hinweise auf vorgezogene Preiserhöhungen",
-     "summary": "Am letzten Tag des sogenannten Tankrabatts sieht der ADAC Hinweise auf vorgezogene Preiserhöhungen der Mineralölkonzerne.",
-     "link": "https://www.deutschlandfunk.de/adac-sieht-hinweise-auf-vorgezogene-preiserhoehungen-100.html",
-     "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
-    },
-    {
-     "source": "WirtschaftsWoche",
-     "region": "DE",
-     "weight": 0.85,
-     "title": "Spritpreise: Vor Ende des Tankrabatts – vorgezogene Preiserhöhungen?",
-     "summary": "Heute Abend endet der Tankrabatt. An Tankstellen bilden sich lange Schlangen. Noch ist unklar, wie stark sich die Spritpreise rund um den Jahreswechsel erhöhen.",
-     "link": "https://www.wiwo.de/politik/konjunktur/spritpreise-vor-ende-des-tankrabatts-vorgezogene-preiserhoehungen/100281267.html",
-     "image": "https://images.wiwo.de/r8NLGScHI69H/cover/900/506/0/0/441/441/0.5/0.5/31.12.2026-nordrhein-westfalen-leverkusen-schlangen-von-autos-bilden-sich-gegen-mittag-an-einer-t.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T13:21:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": 24,
-   "score": 7.72,
-   "outlets": [
-    "Handelsblatt",
-    "DER STANDARD",
-    "n-tv"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T10:52:01+00:00",
-   "editorial": {
-    "primary": "WIRTSCHAFT",
-    "secondary": "POLITIK",
-    "subcategory": "internationaler_handel",
-    "content_type": "ECONOMIC_STATISTICS",
-    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "AT",
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 46,
-    "source_quality": 0.68,
-    "editorial_score": 63.8,
-    "criteria": {
-     "public_interest": 0.23,
-     "importance": 0.6,
-     "relevance": 1.0,
-     "originality": 0.83,
-     "statistical_value": 0.7,
-     "educational_value": 0.65,
-     "timeliness": 0.56,
-     "source_reliability": 0.68,
-     "audience_relevance": 0.55,
-     "visual_potential": 0.85
-    },
-    "flags": [],
-    "diversity": "",
-    "score_adjustment": 0.69
-   },
-   "articles": [
-    {
-     "source": "Handelsblatt",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
-     "summary": "Ab Januar 2027 werden 15 Prozent fällig, ein Jahr später soll der Satz auf 30 Prozent steigen. An den Rohstoffmärkten reagierten die Preise bereits deutlich.",
-     "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-verhaengt-zoelle-auf-kupfer-preise-schnellen-hoch/100281231.html",
-     "image": "https://images.handelsblatt.com/tYFXaHdz2tH4/cover/900/506/0/0/107/106/0.5/0.5/donald-trump.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T07:19:53+00:00"
-    },
-    {
-     "source": "DER STANDARD",
-     "region": "AT",
-     "weight": 0.85,
-     "title": "Trump verhängt Zölle auf Kupfer, Preise schnellen hoch",
-     "summary": "Ab dem Neujahrstag gelten 15 Prozent Zoll auf raffiniertes Kupfer, ab 2028 soll der Satz auf 30 Prozent steigen. Der Kupferpreis stieg um bis zu neun Prozent",
-     "link": "https://www.derstandard.at/story/3000000356474/trump-verh228ngt-z246lle-auf-kupfer-preise-schnellen-hoch?ref=rss",
-     "image": "https://i.ds.at/dICfNg/rs:fill:150:0/plain/lido-images/2026/12/31/bb8b3b16-77a3-40a4-83ae-9bb0b2d5e601.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T09:36:21+00:00"
-    },
-    {
-     "source": "n-tv",
-     "region": "DE",
-     "weight": 0.8,
-     "title": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-     "summary": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen. Für den US-Präsidenten sind die Abgaben trotz juristischer Rückschläge eine Säule seiner Außen- und Handelspolitik.",
-     "link": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-     "image": "https://www.n-tv.de/img/31691778/1798715958/Img_4_3/250/2026-12-31T053548Z_92423151_RC2TIPAJ2WKS_RTRMADP_3_USA-TRUMP-COPPER-TARIFFS.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T10:52:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": 25,
-   "score": 7.7,
-   "outlets": [
-    "ZDFheute",
-    "SPIEGEL"
-   ],
-   "regions": [
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:55:00+00:00",
-   "editorial": {
-    "primary": "WELT",
-    "secondary": "POLITIK",
-    "subcategory": "globaler_handel",
-    "content_type": "INTERNATIONAL_DEVELOPMENT",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [
-      "DE",
-      "US"
-     ],
-     "regions": [
-      "DE"
-     ]
-    },
-    "evergreen": false,
-    "confidence": "mittel",
-    "newsworthiness": 34,
-    "source_quality": 0.77,
-    "editorial_score": 61.3,
-    "criteria": {
-     "public_interest": 0.12,
-     "importance": 0.25,
-     "relevance": 1.0,
-     "originality": 0.75,
-     "statistical_value": 0.7,
-     "educational_value": 0.4,
-     "timeliness": 0.99,
-     "source_reliability": 0.77,
-     "audience_relevance": 0.55,
-     "visual_potential": 1.0
-    },
-    "flags": [],
-    "diversity": "WELT 39% der letzten 72 h",
-    "score_adjustment": -0.64
-   },
-   "articles": [
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
-     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
-     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
-     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
-     "aggregator": false,
-     "published": "2026-12-15T22:50:00+00:00"
-    },
-    {
-     "source": "ZDFheute",
-     "region": "DE",
-     "weight": 1.0,
-     "title": "G20-Gipfel: Pressekonferenz mit Merz und Klingbeil",
-     "summary": "Bundeskanzler Friedrich Merz (CDU) und Vizekanzler Lars Klingbeil (SPD) zum Abschluss des G20-Gipfels",
-     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
-     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-mit-merz-und-klingbeil-5255262-100~384x216?cb=1797376705210",
-     "aggregator": false,
-     "published": "2026-12-15T21:40:00+00:00"
-    },
-    {
-     "source": "SPIEGEL",
-     "region": "DE",
-     "weight": 0.9,
-     "title": "Zölle: Donald Trump treibt die Kupferpreise nach oben",
-     "summary": "Der US-Präsident hatte lange offengelassen, ob er seine Zolldrohung für Kupfer wahr macht. Nun kündigt er ab 1. Januar 15 Prozent an.",
-     "link": "https://www.spiegel.de/wirtschaft/zoelle-us-praesident-donald-trump-treibt-die-kupferpreise-nach-oben-a-a87bf54f-5c11-4868-a2bd-b016dc049cec#ref=rss",
-     "image": "https://cdn.prod.www.spiegel.de/images/d54ef31e-051c-4137-bb9f-9cb25a0efbd6_w520_r2.08_fpx50_fpy44.jpg",
-     "aggregator": false,
-     "published": "2026-12-31T13:31:00+00:00"
-    },
-    {
-     "source": "Spiegel",
-     "region": "DE",
-     "weight": 0.6,
-     "title": "Zölle: US-Präsident Donald Trump treibt die Kupferpreise nach oben",
-     "summary": "Zölle: US-Präsident Donald Trump treibt die Kupferpreise nach oben Spiegel Zollstreit mit den USA: Donald Trump verhängt Importzoll auf Kupfer Manager Magazin Southern Copper: Der kompakte Nachrichtenüberblick für Aktionäre wallstreetONLINE Trump verhängt Kupferzölle: Weltmarktpreise steigen, Versorgungsängste wachsen Yahoo! Finanzen Deutschland Trump erhöht Zoll auf Metall – Preis schnellt in die Höhe | USA-News T-Online",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUE5MbVUyZ2RUYXBXR2Vxckw5WVc1STNoVjhNbHZyUkNtSmRmQkJZcGo3MXNwbVpOSTZFa2I5WDR6SXllT3N3UTQyVUUzTnM3d1ZrcXFHV29RZ1hkR3IzOVZOblhtZDQ4Y0dvdVRHWU1nZDlNLVBiRy1XOWxMdnFfTjZia2gtdU1HQmNzWF9BbDh3T3kxMFYzbWZYbk5qUjNURGp3OGdic0sxMGNBQjQ5dnVKMUdSb2VaT2JkT0NhNXRHYWdQaUZBa1Bqcl9nbU1CUXlvZTU1bw?oc=5",
-     "image": null,
-     "aggregator": true,
-     "published": "2026-12-31T16:55:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": 26,
-   "score": 7.64,
-   "outlets": [
-    "Deutschlandfunk",
-    "ORF"
-   ],
-   "regions": [
-    "AT",
-    "DE"
-   ],
-   "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
-   "editorial": {
-    "primary": "GESELLSCHAFT",
-    "secondary": null,
-    "subcategory": "sicherheit_justiz",
-    "content_type": "CRIME_AND_JUSTICE",
-    "format": "NACHRICHT",
-    "geo": {
-     "scope": "DACH",
-     "countries": [],
-     "regions": [
-      "AT",
       "DE"
      ]
     },
     "evergreen": false,
     "confidence": "niedrig",
     "newsworthiness": 34,
-    "source_quality": 0.76,
+    "source_quality": 0.74,
     "editorial_score": 52.1,
     "criteria": {
      "public_interest": 0.12,
-     "importance": 0.45,
+     "importance": 0.25,
      "relevance": 1.0,
      "originality": 1.0,
      "statistical_value": 0.0,
      "educational_value": 0.25,
-     "timeliness": 0.94,
-     "source_reliability": 0.76,
+     "timeliness": 0.97,
+     "source_reliability": 0.74,
      "audience_relevance": 0.3,
-     "visual_potential": 0.23
+     "visual_potential": 0.62
     },
     "flags": [],
     "diversity": "",
@@ -2716,43 +2204,118 @@
      "source": "Deutschlandfunk",
      "region": "DE",
      "weight": 0.95,
-     "title": "Gerichtsurteil - Zehn Jahre Haft für Panamas Ex-Präsidenten Martinelli wegen Geldwäsche",
-     "summary": "In Panama ist der frühere Präsident Martinelli wegen des Vorwurfs der Korruption und der Geldwäsche zu zehn Jahren Haft verurteilt worden.",
-     "link": "https://www.deutschlandfunk.de/zehn-jahre-haft-fuer-panamas-ex-praesidenten-martinelli-wegen-geldwaesche-100.html",
-     "image": "https://bilder.deutschlandfunk.de/FI/LE/_c/27/FILE_c273df67e914bed05e95264873b4c8c6/ricardo-martinelli-57603487-jpg-100-768x768.jpg",
+     "title": "EU-Ratspräsidentschaft - Litauen übernimmt Vorsitz",
+     "summary": "Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.",
+     "link": "https://www.deutschlandfunk.de/litauen-uebernimmt-vorsitz-100.html",
+     "image": "https://bilder.deutschlandfunk.de/8a/82/3a/a4/8a823aa4-5b97-4932-a2b5-2a0677f59b5f/litauen-fahne-102-1920x1920.jpg",
      "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
+     "published": "2027-01-01T03:14:53+00:00"
     },
     {
-     "source": "ORF",
-     "region": "AT",
-     "weight": 0.95,
-     "title": "Panamas Ex-Präsident Martinelli zu Haftstrafe verurteilt",
-     "summary": "",
-     "link": "https://orf.at/stories/3452486/",
-     "image": null,
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Stabwechsel in Brüssel: Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+     "summary": "Litauen hat von heute an für sechs Monate eine Führungsrolle in der EU inne. Das Land will die Ostgrenze der Union besser schützen. Von Irland erbt es einen Streit, der vor allem Deutschland umtreibt.",
+     "link": "https://www.handelsblatt.com/politik/international/stabwechsel-in-bruessel-russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen/100281303.html",
+     "image": "https://images.handelsblatt.com/V6E8tEdX9YKQ/cover/900/506/0/0/107/106/0.5/0.5/litauens-ministerpraesident-sinkevicius.jpg",
      "aggregator": false,
-     "published": "2026-12-31T13:50:48+00:00"
+     "published": "2026-12-31T23:02:06+00:00"
     }
    ]
   },
   {
-   "id": 27,
-   "score": 7.57,
+   "id": 21,
+   "score": 7.52,
    "outlets": [
-    "ZDFheute",
+    "tagesschau Ausland",
     "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:14:53+00:00",
+   "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": "WELT",
+    "subcategory": "cybersicherheit",
+    "content_type": "TECHNOLOGY_DISCOVERY",
+    "format": "TECHNOLOGIE_UPDATE",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "FR"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.78,
+    "editorial_score": 45.0,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.97,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.25
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Neue Welle von Cyberangriffen trifft Frankreich",
+     "summary": "Frankreichs Premier Lecornu warnt vor Cyberangriffen von \"beispielloser Intensität\". Zuvor hatte ein groß angelegter Hackerangriff staatliche französische Dienste getroffen, darunter die Seite der Nationalversammlung.",
+     "link": "https://www.tagesschau.de/ausland/europa/frankreich-cyberangriffe-100.html",
+     "image": "https://images.tagesschau.de/image/29d86f50-f216-4db3-b9b4-ad6fefcf961c/AAABosdvI4M/AAABnSSvrFg/16x9-big/sebastien-lecornu-112.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-30T15:52:53+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
+     "summary": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
+     "link": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-104.html",
+     "image": "https://bilder.deutschlandfunk.de/a6/a3/16/21/a6a31621-3330-4465-8c67-4f9ae1b4a414/hotel-de-matignon-paris-regierungssitz-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 7.49,
+   "outlets": [
+    "ZEIT ONLINE",
+    "Handelsblatt"
    ],
    "regions": [
     "DE"
    ],
    "trend": [],
-   "newest": "2026-12-31T16:15:51+00:00",
+   "newest": "2027-01-01T03:10:04+00:00",
    "editorial": {
-    "primary": "GESELLSCHAFT",
+    "primary": null,
     "secondary": null,
-    "subcategory": "sicherheit_justiz",
-    "content_type": "CRIME_AND_JUSTICE",
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
     "format": "NACHRICHT",
     "geo": {
      "scope": "DACH",
@@ -2762,48 +2325,438 @@
      ]
     },
     "evergreen": false,
-    "confidence": "hoch",
+    "confidence": "niedrig",
     "newsworthiness": 34,
-    "source_quality": 0.78,
-    "editorial_score": 48.8,
+    "source_quality": 0.72,
+    "editorial_score": 51.0,
     "criteria": {
      "public_interest": 0.12,
      "importance": 0.25,
      "relevance": 1.0,
-     "originality": 0.5,
-     "statistical_value": 0.17,
-     "educational_value": 0.4,
-     "timeliness": 0.94,
-     "source_reliability": 0.78,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.97,
+     "source_reliability": 0.72,
      "audience_relevance": 0.3,
      "visual_potential": 0.47
     },
     "flags": [],
     "diversity": "",
-    "score_adjustment": -0.06
+    "score_adjustment": 0.05
+   },
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gesundheit: Ein Monat ohne Alkohol - Aufruf zum «Dry January»",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2027-01/01/ein-monat-ohne-alkohol-aufruf-zum-dry-january",
+     "image": "https://img.zeit.de/news/2027-01/01/ein-monat-ohne-alkohol-aufruf-zum-dry-january-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T03:10:04+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Bier, Wein und Co.: Kann der „Dry January“ weg? Wie sich Alkoholkonsum wandelt",
+     "summary": "Bierabsatz sinkt, alkoholfreie Alternativen werden beliebter – und immer mehr Menschen verzichten ganz auf Alkohol. Doch die Entwicklung geht in zwei Richtungen.",
+     "link": "https://www.handelsblatt.com/technik/forschung-innovation/bier-wein-und-co-kann-der-dry-january-weg-wie-sich-alkoholkonsum-wandelt/100281210.html",
+     "image": "https://images.handelsblatt.com/yU-MaYD1dM7C/cover/900/506/0/0/107/106/0.5/0.5/weihnachtsmarkt-in-rottweil.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T07:27:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.45,
+   "outlets": [
+    "ZEIT ONLINE",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:00:56+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.68,
+    "editorial_score": 55.2,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.96,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.26
+   },
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester: Brennende Barrikaden in Leipzig - mehrere Verletzte",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2027-01/01/pyrotechnik-auf-polizisten-in-leipzig-geworfen",
+     "image": "https://img.zeit.de/news/2027-01/01/pyrotechnik-auf-polizisten-in-leipzig-geworfen-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T03:00:56+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Todesfall in Niedersachsen – Über 200 Festnahmen in Berlin – Brennende Barrikaden in Leipzig",
+     "summary": "Ein 39-Jähriger hat sich eine tödliche Kopfverletzung durch Feuerwerk zugezogen. In Berlin wurden Menschen aus einem fahrenden Auto mit Feuerwerk beschossen – der Fahrer stand unter Drogen. Mehr zu Silvester im Live-Ticker.",
+     "link": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
+     "image": "https://images.welt.de/6b351b735a25007e0a371a4c/fd24e0c55e36918f436bd79fca4b1be1/ci23x11-w1200/dpa-com-270101-936-185002-jpg",
+     "aggregator": false,
+     "published": "2026-12-31T22:12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.24,
+   "outlets": [
+    "Deutsche Welle",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T03:14:53+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.76,
+    "editorial_score": 41.5,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.97,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.47
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.43
+   },
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Welpe Max: Der Papst ist auf den Hund gekommen",
+     "summary": "Muss man sich als katholisches Kirchenoberhaupt immer nur mit Würdenträgern, Priestern und Nonnen umgeben? Nein: Papst Leo XIV. hat jetzt ein Haustier.",
+     "link": "https://www.dw.com/de/welpe-max-der-papst-ist-auf-den-hund-gekommen/a-80314267?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80313275_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-29T13:42:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Vatikan - Papst ruft zum Jahresende zu Perspektivwechsel auf",
+     "summary": "Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.",
+     "link": "https://www.deutschlandfunk.de/papst-ruft-zum-jahresende-zu-perspektivwechsel-auf-104.html",
+     "image": "https://bilder.deutschlandfunk.de/0e/ce/30/04/0ece3004-8008-4f35-af5d-41830b319221/papst-140-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:14:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 6.88,
+   "outlets": [
+    "Handelsblatt",
+    "n-tv",
+    "n-tv.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T23:50:51+00:00",
+   "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": null,
+    "subcategory": "internationaler_handel",
+    "content_type": "ECONOMIC_STATISTICS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CA"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 46,
+    "source_quality": 0.68,
+    "editorial_score": 52.9,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.6,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.65,
+     "timeliness": 0.73,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.14
+   },
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Zölle: Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
+     "summary": "Kurz vorm Jahresende hat der US-Präsident den Handelsstreit mit Kanada neu entfacht. Der neue Zoll in Höhe von 35 Prozent soll auch für wichtige Autoteile gelten.",
+     "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html",
+     "image": "https://images.handelsblatt.com/EvEar4lpSCx3/cover/900/506/0/0/83/82/0.5/0.5/usa-kanada.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T21:56:29+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+     "summary": "25 Prozent Zoll gelten auf Autos und Teilen, die aus Kanada in die USA kommen. Trump kündigt an, diesen Satz verdoppeln zu wollen. Jetzt macht er Ernst, aber nicht ganz so wie geplant.",
+     "link": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+     "image": "https://www.n-tv.de/img/31692625/1798763126/Img_4_3/250/epi_1127721380_REUTERSFOTO_2026-12-30T004947Z 760780938 RC20IPAY8KT1 RTRMADP 3 CUBA-CRISIS-TRUMP-SECURITY.JPG_US President Donald .jpg",
+     "aggregator": false,
+     "published": "2026-12-31T23:50:51+00:00"
+    },
+    {
+     "source": "n-tv.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+     "summary": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada n-tv.de Neue Zölle: Kanada wirft USA Bruch von Abkommen vor T-Online USA und Kanada: Donald Trump hebt Zölle auf kanadische Autos auf 35 Prozent an DIE ZEIT Donald Trump: Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos WELT USA im Newsticker +++ USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an +++ Comdirect",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZml0SmlHelByM2IzcTVnd1hBVzI4aDhlcmx0QjJzVThYaWZzS0paSU5xekRqbktqT0RKeG5yYm9sNmFKTWdhNUk2aUR4cFYxN1dJWmdSY1V1cDRkR0l3WFVOMjlERjI1eE9SWFNGWnJrZTBfVWt4dmhMYk1wZ0lXWlRCWlRNYWdJMEZMTGYxSmRyOXhNbVdtRlhaNHFoa0k?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-31T23:50:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 6.73,
+   "outlets": [
+    "ZDFheute",
+    "SRF News",
+    "Süddeutsche"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2026-12-31T19:14:30+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IN"
+     ],
+     "regions": [
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.76,
+    "editorial_score": 46.6,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.8,
+     "statistical_value": 0.52,
+     "educational_value": 0.75,
+     "timeliness": 0.4,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.17
    },
    "articles": [
     {
      "source": "ZDFheute",
      "region": "DE",
      "weight": 1.0,
-     "title": "Leverkusen: Haftbefehl gegen Bewohner wegen Mordes",
-     "summary": "Nach dem Hauseinsturz in Leverkusen ermittelt die Polizei nun wegen Mordes. Gegen einen Bewohner wurde Haftbefehl erlassen. Die letzte vermisste Person wurde tot geborgen.",
-     "link": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-     "image": "https://www.zdfheute.de/assets/hauseinsturz-leverkusen-114~384x216?cb=1798645834441",
+     "title": "Dutzende Tote nach Lawinenunglück in Kaschmir",
+     "summary": "In Kaschmir hat eine Lawine ein ganzes Dorf verschüttet. Mindestens 31 Menschen sind gestorben, weitere werden vermisst. In der Region schneit es seit Tagen heftig.",
+     "link": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
+     "image": "https://www.zdfheute.de/assets/winter-indien-kaschmir-100~384x216?cb=1798718677295",
      "aggregator": false,
-     "published": "2026-12-30T16:50:00+00:00"
+     "published": "2026-12-31T15:48:00+00:00"
     },
     {
-     "source": "Deutschlandfunk",
-     "region": "DE",
+     "source": "SRF News",
+     "region": "CH",
      "weight": 0.95,
-     "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen",
-     "summary": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer Sprengstoffexplosion, teilten Polizei und Staatsanwaltschaft in Köln mit.",
-     "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-bewohner-erlassen-102.html",
-     "image": "https://bilder.deutschlandfunk.de/22/01/05/5a/2201055a-d7e6-47bd-833e-76e1f8e138b0/leverkusen-hauseinsturz-tote-100-1920x1920.jpg",
+     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
+     "summary": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet.",
+     "link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
+     "image": "https://www.srf.ch/static/cms/images//320ws/97bd624.webp",
      "aggregator": false,
-     "published": "2026-12-31T16:15:51+00:00"
+     "published": "2026-12-31T19:14:30+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Indien: Dorf in Kaschmir durch Lawine verschüttet - mindestens 28 Tote",
+     "summary": "Nach Behördenangaben wurde das gesamte Dorf unter den Schneemassen begraben. Dutzende Menschen werden noch vermisst.",
+     "link": "https://www.sueddeutsche.de/panorama/indien-kaschmir-lawine-tote-vermisste-li.3603314",
+     "image": "https://www.sueddeutsche.de/2026/12/31/191080aa-2fcf-4f7f-94bb-617da80f9a03.jpg?rect=891%2C21%2C2280%2C1710&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2026-12-31T11:05:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 6.72,
+   "outlets": [
+    "tagesschau Wirtschaft",
+    "ZDFheute"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "من قلب احتفالات رأس السنة.. محافظ البحر الأحمر يجوب فنادق الغردقة ويشارك السائحين استقبال 2027"
+   ],
+   "newest": "2026-12-31T18:00:00+00:00",
+   "editorial": {
+    "primary": "FINANZEN",
+    "secondary": null,
+    "subcategory": "boerse",
+    "content_type": "FINANCIAL_MARKETS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 44,
+    "source_quality": 0.8,
+    "editorial_score": 54.4,
+    "criteria": {
+     "public_interest": 0.27,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.8,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.31,
+     "source_reliability": 0.8,
+     "audience_relevance": 0.75,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.22
+   },
+   "articles": [
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
+     "summary": "Ab Januar fördert der Staat Wertpapiersparpläne als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen. Für wen ist das interessant - und was ist zu beachten? Von Bianca von der Au.",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
+     "image": "https://images.tagesschau.de/image/f2d16aa8-e158-443c-93bf-2ac418dc2551/AAABonhjczk/AAABnSSvrFg/16x9-big/rente-650.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-29T11:47:28+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Das ändert sich 2027 bei der Altersvorsorge",
+     "summary": "Im neuen Jahr ändert sich einiges bei der Rente: Statt des auslaufenden Riester-Modells fördert der Staat künftig Aktiendepots für die private Altersvorsorge.",
+     "link": "https://www.zdfheute.de/video/heute-nachrichten/altersvorsorge-depot-reform-video-100.html",
+     "image": "https://www.zdfheute.de/assets/altersvorsorge-110~384x216?cb=1798731161847",
+     "aggregator": false,
+     "published": "2026-12-31T18:00:00+00:00"
     }
    ]
   }
