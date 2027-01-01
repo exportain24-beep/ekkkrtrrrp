@@ -1,0 +1,120 @@
+{
+  "format": "single",
+  "candidate_id": 1,
+  "pillar": "AUTOMOBIL",
+  "region": "DE",
+  "kicker": "RÜCKRUF",
+  "hook_screen": "772.000 AUTOS!",
+  "hook_text": "Rückruf: 772.000 Autos",
+  "hook_voice": "BMW und Mercedes rufen siebenhundertzweiundsiebzigtausend Autos zurück!",
+  "beats": [
+    {
+      "voice": "China: Dort hat die Marktaufsichtsbehörde den Rückruf der beiden deutschen Premiumhersteller bekanntgegeben.",
+      "big": "CHINA",
+      "label": "Marktaufsicht meldet Rückruf",
+      "map": {
+        "places": [
+          {
+            "country": "CN",
+            "on": "China"
+          }
+        ]
+      }
+    },
+    {
+      "voice": "Brandgefahr bei BMW: Ein Stecker könnte undicht sein.",
+      "big": "BRANDGEFAHR",
+      "label": "bei BMW"
+    },
+    {
+      "voice": "Bremsschläuche bei Mercedes: Sie könnten Risse bekommen. Beides gilt als möglicher Sicherheitsmangel.",
+      "big": "BREMSSCHLÄUCHE",
+      "label": "Problem bei Mercedes"
+    },
+    {
+      "voice": "Werkstatt statt Straße: Hunderttausende Fahrzeuge müssen zurück. Gemeldet ist der Rückruf bisher nur für China.",
+      "big": "WERKSTATT",
+      "label": "Hunderttausende Autos zurück"
+    }
+  ],
+  "loop_line": "Nur China – oder müssen bald auch Fahrer bei uns in die Werkstatt?",
+  "headline": "BMW und Mercedes: Rückruf in China",
+  "highlight": [
+    "Rückruf"
+  ],
+  "entities": [
+    "BMW",
+    "Mercedes-Benz",
+    "China"
+  ],
+  "youtube_title": "Rückruf bei BMW und Mercedes: 772.000 Autos – auch bei uns?",
+  "description_lead": "BMW und Mercedes-Benz rufen in China rund 772.000 Autos wegen möglicher Sicherheitsmängel zurück, wie die chinesische Marktaufsichtsbehörde mitteilte. Bei BMW geht es um mögliche Brandgefahr durch einen undichten Stecker, bei Mercedes um rissanfällige Bremsschläuche.",
+  "tags": [
+    "Rückruf",
+    "BMW",
+    "Mercedes",
+    "Mercedes-Benz",
+    "BMW Rückruf",
+    "Mercedes Rückruf",
+    "China",
+    "Autoindustrie",
+    "Brandgefahr",
+    "Bremsen",
+    "Sicherheitsmängel",
+    "Werkstatt",
+    "Autobauer",
+    "Rückrufaktion",
+    "Auto"
+  ],
+  "hashtags": [
+    "#rückruf",
+    "#bmw",
+    "#mercedes"
+  ],
+  "facebook_caption_line1": "Rückruf bei BMW und Mercedes: 772.000 Autos müssen in China in die Werkstatt",
+  "facebook_question": "Vertrauen Sie deutschen Autobauern nach solchen Rückrufen noch genauso wie früher?",
+  "comment_question": "Rückruf bei BMW und Mercedes: Kommt so etwas bald auch in Deutschland – ja oder nein?",
+  "editorial": {
+    "primary": "AUTOMOBIL",
+    "secondary": "UNTERNEHMEN",
+    "subcategory": "hersteller",
+    "format": "NACHRICHT",
+    "why_it_matters": "Zwei der wichtigsten deutschen Autobauer müssen Hunderttausende Fahrzeuge wegen möglicher Brand- und Bremsmängel zurückrufen.",
+    "company": "BMW, Mercedes-Benz",
+    "subjects": [
+      "BMW",
+      "Mercedes-Benz",
+      "chinesische Marktaufsichtsbehörde"
+    ],
+    "sources": [
+      {
+        "org": "Deutschlandfunk",
+        "url": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+        "published": "2027-01-01",
+        "statistic": "rund 772.000 Fahrzeuge zurückgerufen",
+        "status": "bestätigt"
+      },
+      {
+        "org": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html",
+        "published": "2027-01-01",
+        "statistic": "Brandgefahr bei BMW, Bremsschläuche bei Mercedes; Mitteilung der chinesischen Marktaufsichtsbehörde",
+        "status": "offiziell"
+      },
+      {
+        "org": "SPIEGEL",
+        "url": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d",
+        "published": "2027-01-01",
+        "statistic": "potenziell undichter Stecker, rissanfälliger Schlauch",
+        "status": "bestätigt"
+      },
+      {
+        "org": "WirtschaftsWoche",
+        "url": "https://www.wiwo.de/unternehmen/auto/moegliche-brandgefahr-bmw-und-mercedes-rufen-in-china-rund-772.000-autos-zurueck/100281365.html",
+        "published": "2027-01-01",
+        "statistic": "rund 772.000 Autos, mögliche Brandgefahr und Bremsprobleme",
+        "status": "bestätigt"
+      }
+    ]
+  }
+}
