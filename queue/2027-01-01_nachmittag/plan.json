@@ -1,0 +1,122 @@
+{
+  "format": "single",
+  "candidate_id": 0,
+  "pillar": "WIRTSCHAFT",
+  "region": "INT",
+  "kicker": "AUTOZÖLLE",
+  "hook_screen": "35 % ZOLL!",
+  "hook_text": "Trump: 35 % Autozoll",
+  "hook_voice": "Trump erhöht die Autozölle gegen Kanada auf fünfunddreißig Prozent.",
+  "beats": [
+    {
+      "voice": "Bisher galten fünfundzwanzig Prozent. Der neue Zoll trifft nicht nur Autos, sondern auch wichtige Autoteile.",
+      "big": "25 %",
+      "label": "bisheriger Zoll",
+      "chart": {
+        "type": "bar",
+        "unit": "%",
+        "rows": [
+          [
+            "neu",
+            35,
+            "trifft"
+          ],
+          [
+            "bisher",
+            25,
+            "fünfundzwanzig"
+          ]
+        ]
+      }
+    },
+    {
+      "voice": "Kanadas Premier Carney spricht von einem Verstoß gegen das Handelsabkommen. Er droht mit Gegenmaßnahmen.",
+      "big": "CARNEY",
+      "label": "droht mit Gegenmaßnahmen"
+    },
+    {
+      "voice": "Zweite Front: Seit heute gilt Trumps Importverbot für chinesische Autos – für mindestens fünfzehn Jahre.",
+      "big": "15 JAHRE",
+      "label": "Verbot für China-Autos"
+    },
+    {
+      "voice": "Peking kündigt entschlossene Gegenmaßnahmen an. Das dürfte auch den Druck auf Europas Automärkte erhöhen.",
+      "big": "PEKING",
+      "label": "kündigt Vergeltung an"
+    }
+  ],
+  "loop_line": "Erst Kanada, dann China: Trifft Trumps Autokrieg als Nächstes Europa?",
+  "headline": "Trump erhöht Autozölle auf 35 Prozent",
+  "highlight": [
+    "Autozölle"
+  ],
+  "entities": [
+    "Donald Trump",
+    "Mark Carney",
+    "Kanada",
+    "Ottawa"
+  ],
+  "youtube_title": "Trump erhöht Autozölle auf 35 %: Trifft der Zollkrieg bald Europa?",
+  "description_lead": "US-Präsident Donald Trump erhöht im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile von 25 auf 35 Prozent – Kanadas Premier Mark Carney spricht von einem Verstoß gegen das Handelsabkommen und droht mit Gegenmaßnahmen. Zugleich gilt seit dem 1. Januar 2027 das US-Importverbot für chinesische Autos, China kündigt entschlossene Gegenmaßnahmen an.",
+  "tags": [
+    "Trump",
+    "Donald Trump",
+    "Zölle",
+    "Autozölle",
+    "Zollstreit",
+    "Handelsstreit",
+    "Kanada",
+    "Mark Carney",
+    "China",
+    "Importverbot",
+    "chinesische Autos",
+    "Autoindustrie",
+    "USA",
+    "Handelskrieg",
+    "2027"
+  ],
+  "hashtags": [
+    "#trump",
+    "#zölle",
+    "#kanada"
+  ],
+  "facebook_caption_line1": "Trump verschärft den Autokrieg: 35 Prozent Zoll auf Autos aus Kanada – und seit heute ein Verbot für China-Autos",
+  "facebook_question": "Erst Kanada, dann China – muss sich Europas Autoindustrie jetzt Sorgen machen?",
+  "comment_question": "Trumps Autozölle: Trifft der Zollkrieg bald auch Europa – ja oder nein?",
+  "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "WELT",
+    "subcategory": "internationaler_handel",
+    "format": "NACHRICHT",
+    "why_it_matters": "Der Zollkrieg der USA gegen Kanada und China dürfte auch den Druck auf Europas Automärkte erhöhen.",
+    "subjects": [
+      "Donald Trump",
+      "Mark Carney",
+      "Kanada",
+      "China"
+    ],
+    "sources": [
+      {
+        "org": "tagesschau",
+        "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+        "published": "2027-01-01",
+        "statistic": "Autozoll gegen Kanada von 25 auf 35 Prozent",
+        "status": "bestätigt"
+      },
+      {
+        "org": "SPIEGEL",
+        "url": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
+        "published": "2027-01-01",
+        "statistic": "US-Verbot chinesischer Autos ab 1. Januar, China droht mit Gegenmaßnahmen",
+        "status": "bestätigt"
+      },
+      {
+        "org": "n-tv",
+        "url": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+        "published": "2027-01-01",
+        "statistic": "Druck auf europäische Automärkte dürfte steigen",
+        "status": "bestätigt"
+      }
+    ]
+  }
+}
