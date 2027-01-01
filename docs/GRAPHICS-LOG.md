@@ -3,8 +3,9 @@
 ## 2027-01-02 The camera finds the subject without a face, no photo shown twice (FOKUS)
 - Safety check: all six Shorts of 1 Jan rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. Yesterday's `duo` worked, but in
   fokus-prime it showed two crops of one and the same photo: fixed below.
-- Research: automatic cropping by what stands out (rare colour, compact, not at the edge) when there is no face, arxiv.org/abs/2101.04051 and the saliency literature
-- Weakness (seen in the published fokus-prime of 1 Jan): frame 0 = thumbnail showed the gravel beside the ski jumper, he was cut off at the edge in 7 of 15 shots (no
+- Research: automatic cropping by what stands out (rare colour, compact, not at the edge) when there is no face, general saliency knowledge; the
+  web search gave papers and patents only, none read in full
+- Weakness (seen in the published fokus-prime of 1 Jan): frame 0 = thumbnail showed the gravel beside the ski jumper, he was cut off at the edge in 3 of 11 shots and at the end of 2 more (no
   face under the helmet, so the camera went where the most detail was); travels started on a blurred crowd; `same_photo` missed copies that only share a part.
 - Change: 1) `subject()` finds the thing with rare, compact colours; main shot, travel and detail stay on it, a travel has its subject in the picture from its first frame.
   Order: face, tilted head, subject, detail. 2) `overlaps()` recognises two partly overlapping crops of one photo; the copy with the better placed subject stays, in the place
