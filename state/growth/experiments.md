@@ -17,6 +17,7 @@
 | 2026-12-30 | Nacht-Analyse 31. Dez: kein zusätzlicher Hebel (Inhaber-Karten-Einstellung 31. Dez läuft) | – | YT Ø + FB Ø je Upload-Tag | 30. Dez YT Ø 1.224 (6, 3–18 h) / FB Ø 211 (3 reife) | Bewertung 2. Jan | – |
 | 2027-01-01 | Grafik (Inhaber-Auftrag 27. Dez 2026): Schlussfrage mit zwei Bildern der Geschichte statt eines Bildes über schwarzer Fläche; unscharfe Seitenstreifen der Agentur-Videobilder abgeschnitten (Titelbild) | eilblick/shots.py, eilblick/render.py | Haltequote letzte 5 s + Wiederholungen (Ø Wiedergabedauer in %), YT Ø / FB Ø je Upload-Tag | FOKUS-Shorts 28.–31. Dez | Bewertung ab 4. Jan | läuft |
 | 2026-12-31 | Nacht-Analyse 31. Dez 23:20: kein zusätzlicher Hebel (Inhaber-Grafik 1. Jan läuft) | – | YT Ø + FB Ø je Upload-Tag | 31. Dez YT Ø 558 (6, 4–17 h) / FB Ø 358 (3 reife) | Bewertung 2. Jan | – |
+| 2027-01-02 | Grafik (Inhaber-Auftrag 27. Dez 2026): Kamera findet das Motiv auch ohne Gesicht (Helm, Auto, Schiff) – Titelbild und Einstellungen nie mehr neben dem Motiv; dasselbe Agenturfoto in zwei Ausschnitten nur einmal | eilblick/shots.py, eilblick/render.py | Viewed vs. swiped + Ø Wiedergabedauer in % (YT Ø / FB Ø je Upload-Tag) | FOKUS-Shorts 29. Dez – 1. Jan | Bewertung ab 5. Jan | läuft |
 
 ## Kandidaten (noch NICHT umgesetzt)
 - **Bildvielfalt:** ≥ 4 verschiedene Fotos pro FOKUS-Short, kein Einzelporträt über die ganze Laufzeit.

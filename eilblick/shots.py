@@ -140,6 +140,73 @@ def interest(img: Image.Image, share: float) -> tuple[float, float]:
     return first, float(c[int(np.argmax(far))])
 
 
+def subject(img: Image.Image) -> tuple[float, float] | None:
+    """Centre (x, y) of the thing the photo is about when no head was found (a jumper under his helmet, a car, a ship): colours that are
+    rare in the photo, sit together in one place and do not run out at its edge. Texture does not count: detail alone put the camera
+    on the gravel beside the ski jumper (1 Jan 2027). None when nothing stands out clearly enough."""
+    if cv2 is None:
+        return None
+    try:
+        n = 200
+        h = max(40, int(img.height * n / img.width))
+        a = cv2.cvtColor(np.asarray(img.resize((n, h), Image.BOX)).astype(np.float32) / 255, cv2.COLOR_RGB2LAB)
+        px = cv2.GaussianBlur(a, (0, 0), 1.2).reshape(-1, 3)
+        cv2.setRNGSeed(7)                                    # the same photo is always framed the same way
+        c = cv2.kmeans(px, 14, None, (3, 25, 0.5), 2, cv2.KMEANS_PP_CENTERS)[2]
+        w = np.exp(-((px[:, None] - c[None]) ** 2).sum(2) / 162.0)
+        w /= w.sum(1, keepdims=True) + 1e-9
+        yy, xx = np.mgrid[0:h, 0:n]
+        x, y = (xx / n).ravel(), (yy / h).ravel()
+        m = w.sum(0) + 1e-6
+        mx, my = (w * x[:, None]).sum(0) / m, (w * y[:, None]).sum(0) / m
+        spread = (w * ((x[:, None] - mx) ** 2 + ((y[:, None] - my) * h / n) ** 2)).sum(0) / m
+        contrast = (np.sqrt(((c[:, None] - c[None]) ** 2).sum(2)) * (m / m.sum())[None]).sum(1)
+        rim = np.ones((h, n), bool)
+        rim[5:-5, 5:-5] = False
+        edge = (w * rim.ravel()[:, None]).sum(0) / m / rim.mean()
+        s = (w * (contrast * np.exp(-2.25 * spread / spread.mean() - 1.1 * edge))).sum(1).reshape(h, n).astype(np.float32)
+        s = cv2.GaussianBlur(s, (0, 0), 4)
+        s = np.maximum(0, s - np.percentile(s, 60))
+        s *= np.exp(-((xx / n - 0.5) ** 2 / 0.353 + (yy / h - 0.5) ** 2 / 0.405))
+        k = max(20, int(n * min(0.34, img.height * 0.777 / img.width)))       # at most the width of one full-height shot
+        col = s.sum(0) / (s.sum() + 1e-9)
+        win = np.convolve(col, np.ones(k), "valid")
+        i = int(win.argmax())
+        if win[i] < 0.66 or win[i] < 2.0 * k / n:            # spread over the photo: no clear subject
+            return None
+        q = s[:, i:i + k] ** 1.5
+        return float((q.sum(0) * (np.arange(i, i + k) + 0.5)).sum() / q.sum() / n), float((q.sum(1) * (np.arange(h) + 0.5)).sum() / q.sum() / h)
+    except Exception as e:
+        print(f"  subject search skipped: {e}")
+        return None
+
+
+def overlaps(a: Image.Image, b: Image.Image) -> bool:
+    """True when a and b are two crops of one photo that only share a part of it: matching points must agree on one pure shift and
+    scale, and the pixels of the shared part must be equal over at least 45 % of the smaller picture."""
+    def prep(im, w=640):
+        return cv2.cvtColor(np.asarray(im.resize((w, max(8, int(im.height * w / im.width))), Image.BILINEAR)), cv2.COLOR_RGB2GRAY)
+    ga, gb = prep(a), prep(b)
+    orb = cv2.ORB_create(1500)
+    (ka, da), (kb, db) = orb.detectAndCompute(ga, None), orb.detectAndCompute(gb, None)
+    if da is None or db is None or len(ka) < 30 or len(kb) < 30:
+        return False
+    good = [m[0] for m in cv2.BFMatcher(cv2.NORM_HAMMING).knnMatch(db, da, k=2) if len(m) == 2 and m[0].distance < 0.8 * m[1].distance]
+    if len(good) < 20:
+        return False
+    mat, ok = cv2.estimateAffinePartial2D(np.float32([kb[m.queryIdx].pt for m in good]), np.float32([ka[m.trainIdx].pt for m in good]),
+                                          method=cv2.RANSAC, ransacReprojThreshold=3.0)
+    if mat is None or int(ok.sum()) < 20 or abs(mat[1, 0]) > 0.03 * abs(mat[0, 0]) or not 0.3 < mat[0, 0] < 3.3:
+        return False
+    size = (ga.shape[1], ga.shape[0])
+    seen = cv2.erode(cv2.warpAffine(np.full_like(gb, 255), mat, size), np.ones((5, 5), np.uint8)) > 250
+    if seen.sum() < 0.45 * min(ga.size, gb.size * mat[0, 0] ** 2):
+        return False
+    p = cv2.GaussianBlur(ga, (0, 0), 2)[seen].astype(np.float32)
+    q = cv2.GaussianBlur(cv2.warpAffine(gb, mat, size), (0, 0), 2)[seen].astype(np.float32)
+    return float(np.corrcoef(p, q)[0, 1]) > 0.9
+
+
 def same_photo(a: Image.Image, b: Image.Image) -> bool:
     """True when b is another crop or size of the agency photo a (two outlets, one picture)."""
     if cv2 is None:
@@ -159,6 +226,7 @@ def same_photo(a: Image.Image, b: Image.Image) -> bool:
                     continue
                 if cv2.matchTemplate(base, t, cv2.TM_CCOEFF_NORMED).max() > 0.9:
                     return True
+        return overlaps(a, b)
     except Exception as e:
         print(f"  photo comparison skipped: {e}")
     return False
@@ -204,10 +272,14 @@ class Director:
             head = f[0] if f else head_hint(img)
             if head and not f:
                 x = head[0]
+            spot = None if head else subject(img)
+            if spot:
+                x = spot[0]
+                far = far if abs(far - x) > 0.4 * share else (0.0 if x > 0.5 else 1.0)
             if f:                                            # the other person, else the side the main shot does not show
                 others = [q[0] for q in f[1:] if q[2] > 0.5 * f[0][2] and abs(q[0] - x) > 0.4 * share]
                 far = others[0] if others else (far if abs(far - x) > 0.4 * share else (0.0 if x > 0.5 else 1.0))
-            self.info[key] = {"share": share, "face": f[0] if f else None, "head": head, "alone": alone, "x": x, "far": far}
+            self.info[key] = {"share": share, "face": f[0] if f else None, "head": head, "alone": alone, "x": x, "far": far, "spot": spot}
         return self.info[key]
 
     def window(self, img, cx, cy, size, w=None, h=None):
@@ -268,12 +340,13 @@ class Director:
         i = self.look(key, img)
         x, face = i["x"], i["face"]
         side = 1 if shot.turn % 2 else -1
-        # eyes in the upper third; without a face the middle of the photo
+        # eyes in the upper third; without a face the middle of the photo (a head sits above the coloured clothes that `subject` finds)
         eye = lambda size: face[1] + 0.13 * size if face else 0.47
         if shot.kind == "wide" and img.width / img.height > 1.15:
             return self.wide(key, img, i, k)
         if shot.kind == "travel" and abs(i["far"] - x) > 0.18:
-            reach = min(abs(i["far"] - x), 0.62 * i["share"])    # never faster than about half a frame per shot
+            # never faster than about half a frame per shot; a known subject is in the picture from the first frame of the travel on
+            reach = min(abs(i["far"] - x), (0.3 if i["head"] or i["spot"] else 0.62) * i["share"])
             x0 = x + math.copysign(reach, i["far"] - x)
             # stays inside the photo from the first frame on, otherwise the move would stand still at the edge
             lo, hi = i["share"] * 0.47, 1 - i["share"] * 0.47
@@ -285,10 +358,10 @@ class Director:
             want = min(0.86 if face[2] < 0.3 else 0.97, max(floor, face[2] * 2.9)) if face else max(floor, 0.68)
             if face and not i["alone"]:                      # never a close-up of somebody who may only stand next to the person in the news
                 want = 0.88
-            cx = x if face or shot.kind == "travel" else (x + i["far"]) / 2
+            cx = x if face or i["spot"] or shot.kind == "travel" else (x + i["far"]) / 2
             if i["head"] and not face:                       # a head we are not sure of: keep it whole, do not go close
                 want, cx = 0.92, x
-            return self.framed(img, i, cx, eye(want) if face else 0.44, want * (1.06 - 0.06 * k))
+            return self.framed(img, i, cx, eye(want) if face else min(0.56, max(0.42, i["spot"][1] - 0.14)) if i["spot"] else 0.44, want * (1.06 - 0.06 * k))
         z0, z1 = (0.99, 0.90) if side < 0 else (0.90, 0.99)
         z = z0 + (z1 - z0) * k
         return self.framed(img, i, x + side * 0.012 * (k - 0.5), eye(z), z)

@@ -1,5 +1,20 @@
 # Graphics log (daily graphics engineer, newest first)
 
+## 2027-01-02 The camera finds the subject without a face, no photo shown twice (FOKUS)
+- Safety check: all six Shorts of 1 Jan rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. Yesterday's `duo` worked, but in
+  fokus-prime it showed two crops of one and the same photo: fixed below.
+- Research: automatic cropping by what stands out (rare colour, compact, not at the edge) when there is no face, arxiv.org/abs/2101.04051 and the saliency literature
+- Weakness (seen in the published fokus-prime of 1 Jan): frame 0 = thumbnail showed the gravel beside the ski jumper, he was cut off at the edge in 7 of 15 shots (no
+  face under the helmet, so the camera went where the most detail was); travels started on a blurred crowd; `same_photo` missed copies that only share a part.
+- Change: 1) `subject()` finds the thing with rare, compact colours; main shot, travel and detail stay on it, a travel has its subject in the picture from its first frame.
+  Order: face, tilted head, subject, detail. 2) `overlaps()` recognises two partly overlapping crops of one photo; the copy with the better placed subject stays, in the place
+  of the first one. Plan format unchanged.
+- Files: eilblick/shots.py, eilblick/render.py, docs/EDITOR_GUIDE.md, state/growth/experiments.md
+- Test: py_compile, demo video, 10 photos x 4 shots before/after (rocket, cup, cat, jumper better; faces and unclear photos unchanged), full FOKUS render of the real plan with
+  its photos taken from the published video, 82 s -> 82 s. No pair of different photos was called a copy.
+- Result: kept. Watch: does the camera ever prefer a colourful advert to the person? Revert commit: none.
+- Next idea: photo of the person who is named at that moment (needs captions); a trained detector was not tried (download not allowed in the daily run).
+
 ## 2027-01-01 Two pictures for the closing question, no blurred strips beside a photo (FOKUS)
 - Safety check: all six Shorts of 31 Dec rendered and posted; the runs are red only because X/Twitter is disconnected in Buffer. `map` was used twice (Belarus, Havanna),
   both at the right word. `chart` is still not used.

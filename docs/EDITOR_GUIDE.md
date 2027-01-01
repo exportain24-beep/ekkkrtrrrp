@@ -368,7 +368,8 @@ Structure:
   number that is really **spoken in the first sentence of that beat** (✗ `STROMNETZ` while the voice says „Energieversorgung“);
   keep `label` ≤ 26 chars where possible – one line looks best and leaves more of the photo free.
   **One picture per sentence (29 Dec 2026):** the renderer cuts on the start of every beat and takes several shots out of each press photo
-  (main person, whole scene, travel, detail), copies of one agency photo are shown only once. So each beat should be about one visible thing, 4–8 s
+  (main person, whole scene, travel, detail), copies of one agency photo are shown only once. **The camera looks for the subject itself (2 Jan 2027)**, also without a face (helmet, car, ship); photos on
+  which one person or thing stands out clearly from a calm background work best, above all as the first one (= thumbnail). So each beat should be about one visible thing, 4–8 s
   long, and a candidate with photos from ≥ 2 outlets that show different scenes wins between equally strong stories.
   **Data shot (30 Dec 2026):** a beat about a number that only means something in comparison (votes, seats, share, money, before/after) gets an optional
   `chart`; it replaces the photo of that beat by a clean graphic. At most 1 (rarely 2) per video, never for a single loose number (`43`, `140 KM`):

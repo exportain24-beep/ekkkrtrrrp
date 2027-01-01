@@ -828,15 +828,19 @@ class SingleRenderer:
                 good.append(ph)
             except Exception as e:
                 print(f"  photo skipped ({ph.credit}): {e}")
-        # two outlets often show the same agency photo: keep the larger one, a real second picture is worth more
+        # two outlets often show the same agency photo: one of them is enough, a real second picture is worth more. It keeps the place of
+        # the first copy (the hook!), and it is the larger one unless its subject is cut off at the edge.
+        self.director = shots.Director(W, self.STAGE)
         kept = []
-        for ph in sorted(good, key=lambda p: -(p.w * p.h)):
-            if not any(shots.same_photo(self.pc.get(q), self.pc.get(ph)) for q in kept):
+        for ph in good:
+            q = next((q for q in kept if shots.same_photo(self.pc.get(q), self.pc.get(ph))), None)
+            if q is None:
                 kept.append(ph)
+            elif self.worth(ph) > self.worth(q):
+                kept[kept.index(q)] = ph
         if len(kept) < len(good):
             print(f"  {len(good) - len(kept)} photo(s) are copies of another one, not shown twice")
-        tl.photos = [ph for ph in good if ph in kept]
-        self.director = shots.Director(W, self.STAGE)
+        tl.photos = kept
         self.cuts = shots.plan_shots(tl.beats, tl.total, len(tl.photos), settings()["video"]["seconds_per_image"])
         self.charts = {}
         for b in tl.beats:
@@ -875,6 +879,12 @@ class SingleRenderer:
         for y in range(H):
             sd.line([(0, y), (W, y)], fill=(8, 8, 10, int(12 + 170 * (1 - smoother(y / 300)) + 214 * smoother((y - 1190) / 130))))
         self.shade_duo = shade
+
+    def worth(self, ph) -> float:
+        """How good a copy of one photo is: its size, less when its subject stands at the edge."""
+        i = self.director.look(str(ph.path), self.pc.get(ph))
+        x = i["x"] if i["head"] or i["spot"] else 0.5
+        return ph.w * ph.h * max(0.15, min(1.0, 3.2 * min(x, 1 - x)))
 
     def photo_at(self, t):
         if not self.tl.photos or not self.cuts:
