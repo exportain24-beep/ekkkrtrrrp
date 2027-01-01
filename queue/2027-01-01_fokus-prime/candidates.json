@@ -1,0 +1,2805 @@
+{
+ "slot": {
+  "id": "fokus-prime",
+  "format": "single",
+  "time": "19:30",
+  "label": "Fokus Prime Time",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die größte politische oder weltpolitische Entwicklung des Abends mit Folgen für Deutschland.",
+  "notify_subscribers": true
+ },
+ "slot_time": "2027-01-01T19:30:00+01:00",
+ "date_text": "Freitag, 1. Januar 2027",
+ "already_published": [
+  "Pistorius sichert Geheimplan vor AfD",
+  "Leverkusen: Mord-Haftbefehl gegen Bewohner",
+  "Trump sieht Friedenswillen bei Putin",
+  "Merz bittet um Geduld",
+  "Tankrabatt endet heute Nacht",
+  "CIA widerspricht Trump bei Kuba",
+  "Ukraine-Krieg: 1.400 Gefangene frei",
+  "Silvester: ein Toter, 200 Festnahmen",
+  "Crans-Montana: ein Jahr ohne Prozess",
+  "Trump erhöht Autozölle auf 35 Prozent",
+  "Spritpreise springen um 17 Cent",
+  "BMW und Mercedes: Rückruf in China"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 19.55,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "Handelsblatt",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "WIRTSCHAFT",
+    "subcategory": "globaler_handel",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CA"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 100,
+    "source_quality": 0.76,
+    "editorial_score": 63.3,
+    "criteria": {
+     "public_interest": 0.7,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.75,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.66
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "summary": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "image": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T06:02:13+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "summary": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "image": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T06:02:13+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump will Autozölle gegen Kanada deutlich erhöhen",
+     "summary": "US-Präsident Trump will die Zölle auf kanadische Autos von 25 auf 35 Prozent erhöhen. Premier Carney droht mit Gegenmaßnahmen. Doch Trump deutet eine Einigung an.",
+     "link": "https://www.zdfheute.de/wirtschaft/trump-kanada-autos-zoll-2027-100.html",
+     "image": "https://www.zdfheute.de/assets/kanada-containerschiff-montreal-100~384x216?cb=1798813547430",
+     "aggregator": false,
+     "published": "2027-01-01T15:38:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Zollstreit - USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "summary": "Im Handelskonflikt mit Kanada will die US-Regierung wie angedroht höhere Zölle auf Autos und Autoteile verhängen.",
+     "link": "https://www.deutschlandfunk.de/usa-kuendigen-35-prozent-zoll-auf-autos-aus-kanada-an-100.html",
+     "image": "https://bilder.deutschlandfunk.de/6a/59/9e/73/6a599e73-825e-4506-b668-039b34c05239/usa-kanada-grenze-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+     "summary": "Die US-Regierung plant, die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent anzuheben.",
+     "link": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/2df376.webp",
+     "aggregator": false,
+     "published": "2027-01-01T02:59:42+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "USA: Donald Trump erhöht Zölle auf Autos auf 35 Prozent – Kanada spricht von Wortbruch",
+     "summary": "Der Konflikt zwischen Washington und Ottawa geht in die nächste Runde: Die USA belegen Autos aus Kanada mit hohen Zöllen. Der nördliche Nachbar sieht ein Abkommen gebrochen und droht mit Konsequenzen.",
+     "link": "https://www.spiegel.de/ausland/usa-donald-trump-erhoeht-zoelle-auf-autos-auf-35-prozent-kanada-spricht-von-wortbruch-a-9c0d52e9-ecc8-40f6-9f8e-1bb029ddfcef#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/12078bdd-4a95-49cc-be26-2fe8db292194_w520_r2.08_fpx31.3_fpy50.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T10:29:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit eskaliert: Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
+     "summary": "Washington will die Zölle auf kanadische Autos und Autoteile erhöhen. Die Branche ist eng mit der Autoindustrie im Norden der USA verzahnt – ein neues Druckmittel im Handelsstreit?",
+     "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-eskaliert-trump-gegen-kanada-geht-der-zollkrieg-in-die-naechste-runde/100281302.html",
+     "image": "https://images.handelsblatt.com/9eVZeWD7xfcq/cover/900/506/0/0/83/82/0.5/0.5/usa-kanada.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:26:19+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Zölle: Trump erhöht Zölle auf Autos aus Kanada auf 35 Prozent",
+     "summary": "Kurz vorm Jahresende hat der US-Präsident den Handelsstreit mit Kanada neu entfacht. Der neue Zoll in Höhe von 35 Prozent soll auch für wichtige Autoteile gelten.",
+     "link": "https://www.handelsblatt.com/politik/international/zoelle-trump-erhoeht-zoelle-auf-autos-aus-kanada-auf-35-prozent/100281296.html",
+     "image": "https://images.handelsblatt.com/EvEar4lpSCx3/cover/900/506/0/0/83/82/0.5/0.5/usa-kanada.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T21:56:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 15.87,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "SPIEGEL",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "AUTOMOBIL",
+    "secondary": "UNTERNEHMEN",
+    "subcategory": "hersteller",
+    "content_type": "INDUSTRY_UPDATE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "CN"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 82,
+    "source_quality": 0.72,
+    "editorial_score": 59.6,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.25,
+     "relevance": 0.7,
+     "originality": 0.5,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.25,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.48
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Mögliche Sicherheitsmängel - BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "In China rufen die deutschen Autohersteller BMW und Mercedes-Benz insgesamt mehr als 772.000 Fahrzeuge wegen möglicher Sicherheitsmängel zurück.",
+     "link": "https://www.deutschlandfunk.de/bmw-und-mercedes-rufen-in-china-rund-772-000-autos-zurueck-100.html",
+     "image": "https://bilder.deutschlandfunk.de/ce/eb/f4/06/ceebf406-b291-448b-ae32-ba566ffbb159/logo-bmw-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "",
+     "link": "https://orf.at/stories/3452550/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T12:01:31+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
+     "summary": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
+     "link": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b53af7d7-96ab-4d02-9829-4409ff79027e_w520_r2.08_fpx51.95_fpy49.98.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T14:25:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Autobauer: BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen",
+     "summary": "Brandgefahr bei BMW, Probleme mit Bremsschläuchen bei Mercedes: Die Autobauer rufen in China hunderttausende Fahrzeuge zurück, teilte die chinesische Marktaufsichtsbehörde mit.",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html",
+     "image": "https://images.handelsblatt.com/L58V9dDmQQfn/cover/900/506/0/0/212/212/0.5/0.5/archiv-24.04.2026-china-peking-das-bmw-logo-ist-an-einem-messestand-waehrend-der-auto-china-202.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T08:28:36+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Mögliche Brandgefahr: BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "Bei BMW geht es um eine mögliche Brandgefahr, bei Mercedes um mögliche Probleme mit den Bremsen. Hunderttausende Autos müssen in China in die Werkstatt.",
+     "link": "https://www.wiwo.de/unternehmen/auto/moegliche-brandgefahr-bmw-und-mercedes-rufen-in-china-rund-772.000-autos-zurueck/100281365.html",
+     "image": "https://images.wiwo.de/Pm3uxRrxI65A/cover/900/506/0/0/314/313/0.5/0.5/file-photo-file-photo-a-bmw-logo-on-the-newly-presented-i3-long-wheelbase-model-at-the-companys-b.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:31:48+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "Die Autos werden wegen möglicher Sicherheitsmängel zurückgerufen",
+     "link": "https://www.derstandard.at/story/3000000356521/bmw-und-mercedes-rufen-in-china-rund-772000-autos-zur252ck?ref=rss",
+     "image": "https://i.ds.at/AHoQWw/rs:fill:150:0/plain/lido-images/2027/01/01/913afe87-1ff3-4f70-a2d3-a4521d513c7c.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:19:22+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "BMW und Mercedes rufen in China fast 800.000 Autos zurück",
+     "summary": "BMW und Mercedes rufen in China fast 800.000 Autos zurück Spiegel Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück DIE ZEIT BMW und Mercedes rufen in China rund 772.000 Autos zurück Finanzen.net Mögliche Sicherheitsmängel - BMW und Mercedes rufen in China rund 772.000 Autos zurück Deutschlandfunk Kühlmittelpumpen-Rückruf trifft nun auch 688.000 BMW in China BimmerToday",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONFJaN1REZXYwekJlZ2JqVUZIT0dQLXMtcE9LOWw0QVZjTFhrb0tHSlpRSnhESk9GYjM1czRZQllGektpU3VmTmFjMGIyYk1hMm9uUlREZUUzalpiODdvSUhRSVdRR2lLd2RrU1kwRllUck5JWnUtTzU3UmJJLUN6OTIydFQyb1EyZll1Z09VeHB3cmpnZUxDR0pNalNvM3JxbUFfaVcxYnRvTGVxdmxuekdxLUFucE85ZkZwQUhrbHNDeGZfc2s2YnFta3RxVkVYRFlFcmI1YzR4dw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T14:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 15.36,
+   "outlets": [
+    "Deutschlandfunk",
+    "SRF News",
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": "UNTERHALTUNG",
+    "subcategory": "olympische_sportarten",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "CH"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 82,
+    "source_quality": 0.71,
+    "editorial_score": 63.4,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.67
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Vierschanzentournee - Schweizer Gregor Deschwanden gewinnt Neujahrsspringen",
+     "summary": "Der Schweizer Skispringer Gregor Deschwanden hat das Neujahrsspringen der 75. Vierschanzentournee gewonnen.",
+     "link": "https://www.deutschlandfunk.de/schweizer-gregor-deschwanden-gewinnt-neujahrsspringen-102.html",
+     "image": "https://bilder.deutschlandfunk.de/0a/34/ed/20/0a34ed20-87a4-45db-adfe-3722937179d8/neujahr-springen-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Abbruch nach 1. Durchgang – Vom Winde verweht: Deschwanden siegt beim Neujahrsspringen",
+     "summary": "Das Neujahrsspringen in Garmisch-Partenkirchen muss wegen Windes abgebrochen werden. Gregor Deschwanden gewinnt dadurch.",
+     "link": "https://www.srf.ch/sport/mehr-sport/skispringen/abbruch-nach-1-durchgang-vom-winde-verweht-deschwanden-siegt-beim-neujahrsspringen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/306a906.webp",
+     "aggregator": false,
+     "published": "2027-01-01T16:32:30+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee: Gregor Deschwanden gewinnt Neujahrsspringen in Garmisch – Abbruch nach einem Durchgang",
+     "summary": "Abbruch nach dem ersten Durchgang, Favoriten weit abgeschlagen, mehrere deutsche Lichtblicke: Beim Neujahrsskispringen in Garmisch-Partenkirchen sorgte der Wind für Überraschungen – und einen Schweizer Tagessieg.",
+     "link": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-gregor-deschwanden-gewinnt-neujahrsspringen-in-garmisch-abbruch-nach-einem-durchgang-a-54c259dc-5ab9-4dc5-b9a0-77bc8e4ca83e#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/75d6b99a-0b91-4379-99ef-bc684802ebe2_w520_r2.08_fpx54.65_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:39:00+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Vierschanzentournee: Gregor Deschwanden aus der Schweiz gewinnt Neujahrsspringen",
+     "summary": "Aufgrund schwieriger Wetterverhältnisse muss das Neujahrsspringen nach einem Durchgang beendet werden. Der Schweizer Skispringer Gregor Deschwanden gewinnt überraschend.",
+     "link": "https://www.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger",
+     "image": "https://img.zeit.de/sport/2027-01/vierschanzentournee-neujahrsspringen-garmisch-partenkirchen-gregor-deschwanden-andreas-wellinger-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T16:34:47+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hörl verpasst Sieg unter Extrembedingungen bei zweitem Tournee-Springen",
+     "summary": "Gregor Deschwanden gewinnt im windigen Garmisch-Partenkirchen, wo nach einem Durchgang Schluss war. Tournee-Leader Lindvik profitierte von den Bedingungen und baut seine Führung aus",
+     "link": "https://www.derstandard.at/story/3000000356556/hoerl-verpasst-sieg-unter-extrembedingungen-bei-zweitem-tournee-springen?ref=rss",
+     "image": "https://i.ds.at/xqH1WQ/rs:fill:150:0/plain/lido-images/2027/01/01/79134e34-c39e-4fdf-a2b2-9d9a5abd7264.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:11:18+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Neujahrsspringen abgebrochen: Wellinger überrascht im Kampf gegen Wind, Außenseiter gewinnt",
+     "summary": "Der Wind wirbelt das Neujahrsspringen der Vierschanzentournee durcheinander: Der Wettkampf abgebrochen, mehrere Topspringer werden abgehängt. Aus deutscher Sicht gibt es positive Überraschungen, zwei Stars erleben das nächste Desaster. Den Sieg holt sich ein Außenseiter aus der Schweiz.",
+     "link": "https://www.n-tv.de/sport/Wintersport/Wellinger-ueberrascht-im-Kampf-gegen-Wind-Aussenseiter-gewinnt-id31694120.html",
+     "image": "https://www.n-tv.de/img/31694137/1798822223/Img_4_3/250/641914786.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:14:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 13.88,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "GESCHICHTE",
+    "secondary": null,
+    "subcategory": "historische_ereignisse",
+    "content_type": "HISTORICAL_DATA",
+    "format": "GESCHICHTE_IN_ZAHLEN",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "CH"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": true,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.79,
+    "editorial_score": 61.9,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.6,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.6,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.59
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+     "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+     "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T16:36:28+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+     "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+     "image": "https://images.tagesschau.de/image/63cc5042-8029-4910-b143-d8fccef89f2e/AAABotBEhDU/AAABnSSvrFg/16x9-big/crans-montana-138.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:01:21+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+     "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+     "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T16:36:28+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+     "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+     "image": "https://images.tagesschau.de/image/63cc5042-8029-4910-b143-d8fccef89f2e/AAABotBEhDU/AAABnSSvrFg/16x9-big/crans-montana-138.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:01:21+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+     "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
+     "image": "https://images.tagesschau.de/image/fc3579e8-22e8-485e-bef9-443f5f2d0c15/AAABostVjHg/AAABnSSvrFg/16x9-big/valentin-crans-montana-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T09:01:51+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
+     "summary": "In Grône in der Schweiz gedenken Betroffene, Angehörige und Einsatzkräfte der Opfer der Brandkatastrophe in Crans-Montana vor einem Jahr. Der Gedenkfeier wohnen auch der Schweizer Bundespräsident Cassis sowie Delegationen aus mehreren Ländern bei. In der Silvesternacht hatte es bereits eine Schweigeminute zum Zeitpunkt des Unglücks gegeben.",
+     "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-100.html",
+     "image": "https://bilder.deutschlandfunk.de/68/9b/65/9f/689b659f-f5ef-47f7-ba2d-77647bc214aa/crans-montana-114-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Nach Brandkatastrophe: Gedenken in Crans-Montana",
+     "summary": "",
+     "link": "https://orf.at/stories/3452520/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T06:37:59+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Jahrestag der Brandkatastrophe – Neujahrsnacht in Crans-Montana im Zeichen des Gedenkens",
+     "summary": "Angehörige von Opfer haben sich am Unglücksort versammelt, um der Opfer zu gedenken.",
+     "link": "https://www.srf.ch/news/schweiz/jahrestag-der-brandkatastrophe-neujahrsnacht-in-crans-montana-im-zeichen-des-gedenkens",
+     "image": "https://www.srf.ch/static/cms/images//320ws/ed8c8b.webp",
+     "aggregator": false,
+     "published": "2027-01-01T03:50:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 13.63,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 70,
+    "source_quality": 0.74,
+    "editorial_score": 56.9,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.34
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+     "summary": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.",
+     "link": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+     "image": "https://images.tagesschau.de/image/5a09820f-006a-4a50-ac30-9b18a957c746/AAABotEeKNQ/AAABnSSvrFg/16x9-big/papst-leo-angelus-gebet-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T12:14:58+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Papst wendet sich an Neujahr gegen \"Kult der Macht\"",
+     "summary": "Im Petersdom in Rom hat Papst Leo XIV. die traditionelle Neujahrsmesse gefeiert. Er rief die Menschen unter anderem dazu auf, Spaltungen in einer Welt der Konflikte zu überwinden.",
+     "link": "https://www.zdfheute.de/video/zdfheute-xpress/papst-feiert-neujahrsmesse-video-100.html",
+     "image": "https://www.zdfheute.de/assets/papst-leo-neujahrsmesse-100~384x216?cb=1798804656432",
+     "aggregator": false,
+     "published": "2027-01-01T12:46:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Neujahrsansprache - Papst warnt vor Verklärung der Macht",
+     "summary": "Papst Leo XIV. hat in seiner Neujahrsansprache vor einer Verklärung der Macht gewarnt.",
+     "link": "https://www.deutschlandfunk.de/papst-warnt-vor-verklaerung-der-macht-100.html",
+     "image": "https://bilder.deutschlandfunk.de/0c/40/5a/ca/0c405aca-cf96-43f0-acf5-6ec39b933f35/papst-142-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Papst Leo XIV. warnt in Neujahrsansprache vor Machtstreben und Überheblichkeit",
+     "summary": "Weder Vorherrschaft noch technologischer Fortschritt stillten die Sehnsucht der Menschen nach Frieden: Zu Neujahr warnt Papst Leo XIV. vor einem »Kult der Macht«. Und ruft dazu auf, Spaltungen zu überwinden.",
+     "link": "https://www.spiegel.de/ausland/papst-leo-xiv-warnt-in-neujahrsansprache-vor-machtstreben-und-ueberheblichkeit-a-8a29915c-c94b-4e51-9d61-c69ad556c1e3#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/48f7d028-ed00-4fa1-bff4-d80c8df3c4b9_w520_r2.08_fpx36_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:12:00+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Papst Leo XIV. warnt vor einem „Kult der Macht“",
+     "summary": "Zum Jahresbeginn ruft Papst Leo XIV. die Menschen zu mehr Zusammenhalt auf. Bei einer Messe im Petersdom mahnt er, Arroganz und Überheblichkeit abzulegen.",
+     "link": "https://www.welt.de/vermischtes/video6b37a5a0276c1fdc4cfafe0c/neujahrsbotschaft-papst-leo-xiv-warnt-vor-einem-kult-der-macht.html",
+     "image": "https://images.welt.de/6b37a5a0276c1fdc4cfafe0c/ffa15c6e6d94211b786389abee6d7702-master/ci16x9-w1200/dpa-com-270101-99-710537-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T13:39:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 13.54,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Tabakverbot in Großbritannien: Gesetz für »rauchfreie Generation« in Großbritannien ist in Kraft",
+    "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien"
+   ],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "parlament",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "EU",
+     "countries": [
+      "GR",
+      "GB"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 66,
+    "source_quality": 0.76,
+    "editorial_score": 69.1,
+    "criteria": {
+     "public_interest": 0.53,
+     "importance": 0.6,
+     "relevance": 0.8,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.2,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.95
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+     "summary": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+     "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+     "image": "https://images.tagesschau.de/image/678223d5-1093-46db-84ea-b8dc5fe790f8/AAABoUQAmWw/AAABnSSvrFg/16x9-big/zigaretten-170.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T16:09:13+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Tabak-Kaufverbot für jüngere Jahrgänge in Großbritannien",
+     "summary": "In Großbritannien ist ein Gesetz in Kraft getreten, mit dem langfristig eine rauchfreie Gesellschaft geschaffen werden soll. Seit heute gilt ein Tabak-Kaufverbot für alle Menschen, die am oder nach dem 1. Januar 2009 geboren wurden.",
+     "link": "https://www.tagesschau.de/ausland/europa/generationen-rauchverbot-grossbrannien-100.html",
+     "image": "https://images.tagesschau.de/image/678223d5-1093-46db-84ea-b8dc5fe790f8/AAABoUQAmWw/AAABnSSvrFg/16x9-big/zigaretten-170.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T16:09:13+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Neue Gesetze und Regeln in Europa - Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft getreten",
+     "summary": "In einigen europäischen Ländern sind zum Jahresbeginn neue Gesetze und Regeln in Kraft getreten. In Großbritannien etwa gilt seit heute ein Gesetz für eine rauchfreie Generation. Und: Als erstes EU-Land ist in Griechenland ein Social-Media-Verbot für unter 15-Jährige in Kraft getreten.",
+     "link": "https://www.deutschlandfunk.de/gesetz-fuer-rauchfreie-generation-in-grossbritannien-in-kraft-getreten-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a2/a9/4b/d2/a2a94bd2-bf78-4c58-a3c5-7b5ed0f8fb05/tabaksteuer-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Tabakverbot: Gesetz für \"rauchfreie Generation\" in Großbritannien in Kraft",
+     "summary": "Das Verbot gilt für alle ab dem 1. Jänner 2009 geborenen Menschen. Diese dürfen niemals im Land legal Tabak erwerben",
+     "link": "https://www.derstandard.at/story/3000000356513/gesetz-f252r-rauchfreie-generation-in-gro223britannien-in-kraft?ref=rss",
+     "image": "https://i.ds.at/ls9m6g/rs:fill:150:0/plain/lido-images/2027/01/01/67181d96-436e-4855-a592-1b152be7aca6.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T07:52:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 13.01,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "From the Premier League: English storm threatens Ronaldo in Riyadh derby",
+    "robinio vaz",
+    "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable"
+   ],
+   "newest": "2027-01-01T16:36:03+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "fussball",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 64,
+    "source_quality": 0.68,
+    "editorial_score": 62.1,
+    "criteria": {
+     "public_interest": 0.42,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.98,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.5,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.61
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Premier League: Hull-City-Trainer Sergej Jakirovic vermisst Stürmer Robinio Vaz",
+     "summary": "Fußballtalent Robinio Vaz sollte Aufsteiger Hull City in der Premier League helfen. Doch der Franzose setzte sich sportlich nicht durch – und erschien zuletzt nicht einmal mehr zum Training. Sein Trainer wundert sich.",
+     "link": "https://www.spiegel.de/sport/fussball/premier-league-hull-city-trainer-sergej-jakirovic-vermisst-stuermer-robinio-vaz-a-8b7c9e23-9788-4e0a-a1ea-f46cf8d1bb77#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/46fb3b20-c4ca-41db-8adb-973bcf353392_w520_r2.08_fpx63.8_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T13:41:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Weiß nicht, was vor sich geht\": Premier-League-Klub sucht verschwundenen 19-jährigen Stürmer",
+     "summary": "Robinio Vaz soll Hull City helfen, in der Premier League die Klasse zu halten. Doch beim Aufsteiger entwickeln sich die Dinge für den Teenager unglücklich: Er kommt nur zu wenigen Kurzeinsätzen, nun ist er verschwunden.",
+     "link": "https://www.n-tv.de/sport/fussball/Premier-League-Klub-sucht-verschwundenen-19-jaehrigen-Stuermer-id31694145.html",
+     "image": "https://www.n-tv.de/img/31693768/1798808252/Img_4_3/250/imago1084382485h.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:36:03+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "»Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz",
+     "summary": "»Weiß nicht, wo er ist« – Hull-City-Trainer vermisst Stürmer Vaz Spiegel \"Weiß nicht, was vor sich geht\": Premier-League-Klub sucht verschwundenen 19-jährigen Stürmer n-tv.de Vaz bleibt seit 2 Wochen Hull City fern – Trainer Jakirovic: „Sehr seltsame Situation“ Transfermarkt Rätselraten bei Hull wegen Stürmer Vaz: \"Ich weiß nicht, wo er ist\" Kicker „Sehr seltsame Situtation“: Premier-League-Stürmer seit fast zwei Wochen vermisst MOPO",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZk1fSGZ3QU9YU0ZVZTIwZVlwc1ozbjN4cWpUeFdaRVVrYTJvamFmQUduWGdDRHMxd1J1Q05RSEFocjJ5MFlyYVN1MG1HVkd0RlVRbDVuSmlXQzNnRmFuNGIxZzlqaWJxTFhZeDl3QmRyNXhLaEg3bmZkWl8tZE92dk4zVlJNYzYtTGpBMGtOY2lvbF85SXJXOWpIeTFHV1o4X2Q5bnZjTjZRUWxLZWlsNU5BNjFXd09CaERqUGNYekJkbkllRlNtYmtlWHpMTy1wV2dnSkFISnpjYWExVmFCbk43UXhPQlA0aXlHbg?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T13:41:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 12.59,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "AUTOMOBIL",
+    "subcategory": "inflation",
+    "content_type": "ECONOMIC_STATISTICS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 58,
+    "source_quality": 0.77,
+    "editorial_score": 72.0,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 0.86,
+     "statistical_value": 0.7,
+     "educational_value": 0.65,
+     "timeliness": 1.0,
+     "source_reliability": 0.77,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.1
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+     "summary": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "image": "https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T13:16:06+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Noch schnell tanken vor dem Jahreswechsel?",
+     "summary": "Zum Ende des Jahres laufen der \"Tankrabatt\" und die 12-Uhr-Regel aus. Der neue Spritpreisdeckel greift aber erst ab dem 6. Januar. Was bedeutet das für die Preise an der Zapfsäule?",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html",
+     "image": "https://images.tagesschau.de/image/17ffca89-5314-4a2e-b976-aa77401836de/AAABoreOVx0/AAABnSSvrFg/16x9-big/tanken-326.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T14:45:22+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+     "summary": "Tanken ist mit Beginn des Jahres teurer geworden. Der sogenannte Tankrabatt und die 12-Uhr-Regel sind mit dem Jahreswechsel ausgelaufen. Die Reaktion an den Tankstellen folgt prompt.",
+     "link": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "image": "https://images.tagesschau.de/image/70f683b3-124b-4620-967a-d0db17cd3124/AAABotDVxrA/AAABnSSvrFg/16x9-big/tankstelle-anzeige-nacht-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T13:16:06+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+     "summary": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
+     "link": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-102.html",
+     "image": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Spritpreise: Ende des Tankrabatts lässt Preise über Nacht steigen",
+     "summary": "Die Preise für Benzin und Diesel sind laut ADAC mit dem Jahreswechsel um etwa 17 Cent pro Liter gestiegen. Der Tankstellen-Interessenverband wirft den Mineralölkonzernen »Abzocke« vor.",
+     "link": "https://www.spiegel.de/wirtschaft/service/spritpreise-ende-des-tankrabatts-laesst-preise-ueber-nacht-steigen-a-fd59b10f-0ce4-44b5-bcd3-2ea014097bd8#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/68211f4e-b817-4585-a13c-7c49d0889489_w520_r2.08_fpx53.32_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:28:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ohne Rabatt und 12-Uhr-Regel: Wie Sie 2027 günstig tanken und Sprit sparen",
+     "summary": "Der Tankrabatt ist ausgelaufen und die Tankstellen dürfen ihre Preise wieder zu jeder Zeit erhöhen. Was könnte in dieser Konstellation der beste Tank-Moment sein - und was hilft beim Spritsparen?",
+     "link": "https://www.handelsblatt.com/mobilitaet/motor/ohne-rabatt-und-12-uhr-regel-wie-sie-2027-guenstig-tanken-und-sprit-sparen/100279649.html",
+     "image": "https://images.handelsblatt.com/uNBDlGSOROR1/cover/900/506/0/0/107/106/0.5/0.5/eine-frau-mit-einem-50-euro-schein-an-einer-tankstelle.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T02:15:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 10.59,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "ARBEIT",
+    "secondary": null,
+    "subcategory": "gehaelter",
+    "content_type": "LABOUR_STATISTICS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.77,
+    "editorial_score": 68.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.77,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.9
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Mindestlohn auf 14,60 Euro gestiegen",
+     "summary": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+     "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+     "image": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T14:54:06+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Mindestlohn auf 14,60 Euro gestiegen",
+     "summary": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn: Statt wie bisher bei 13,90 Euro liegt er nun bei 14,60 Euro pro Stunde. Gerade im Einzelhandel wird oft nur Mindestlohn gezahlt - von dort kommt Kritik an der Erhöhung.",
+     "link": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+     "image": "https://images.tagesschau.de/image/45316ec9-56bb-4802-a6ac-c9864388de5a/AAABotGwsuY/AAABnSSvrFg/16x9-big/kasse-supermarkt-110.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T14:54:06+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Jahreswechsel - Kraftstoffpreise wie erwartet gestiegen - höherer Mindestlohn gilt",
+     "summary": "Die Kraftstoffpreise sind zum neuen Jahr wie erwartet gestiegen.",
+     "link": "https://www.deutschlandfunk.de/kraftstoffpreise-wie-erwartet-gestiegen-hoeherer-mindestlohn-gilt-106.html",
+     "image": "https://bilder.deutschlandfunk.de/68/3c/df/2b/683cdf2b-72ed-4e38-8263-ec8c42e14f05/tankvorgang-tankstelle-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Lohnuntergrenze: Der Mindestlohn beträgt nun 14,60 Euro",
+     "summary": "Für Beschäftigte im Mindestlohnbereich gibt es seit Mitternacht 70 Cent mehr pro Stunde. Die Lohnuntergrenze ist gestiegen. Betroffen sind vor allem bestimmte Branchen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/lohnuntergrenze-der-mindestlohn-betraegt-nun-1460-euro/100281384.html",
+     "image": "https://images.handelsblatt.com/21wCFilcZdOX/cover/900/506/0/0/137/137/0.5/0.5/mindestlohn-steigt-auf-1460-euro.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:33:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 10.39,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "GESUNDHEIT",
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "HEALTH_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 46,
+    "source_quality": 0.73,
+    "editorial_score": 68.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 1.0,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.9
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "2026 - Zahl der Gewebespenden gestiegen",
+     "summary": "Im Jahr 2026 gab es 4.800 Gewebespenden. Das meldet die Deutsche Gesellschaft für Gewebetransplantation (DGFG). Das ist eine Steigerung um knapp 15 Prozent. Dabei handelt es sich um vorläufige Zahlen der DGFG, die nach eigenen Angaben etwa die Hälfte aller Gewebespenden vermittelt.",
+     "link": "https://www.deutschlandfunk.de/zahl-der-gewebespenden-gestiegen-100.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_f/93/NOVA_f9352dfe09672d01776f07abd6d74c7f/craft-12388203-asset-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Transplantationen: Zahl der Gewebespenden erneut gestiegen",
+     "summary": "Rund 10.000 Patienten haben 2026 über die Deutsche Gesellschaft für Gewebetransplantation eine neue Herzklappe oder ein anderes Organteil eingesetzt bekommen. Engpässe gibt es laut der Organisation weiterhin.",
+     "link": "https://www.spiegel.de/wissenschaft/medizin/transplantationen-zahl-der-gewebespenden-erneut-gestiegen-a-64e4b1f0-3345-459a-a5d1-b244c5540d99#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/54d048ec-dacd-47b2-a684-e5a9b850f960_w520_r2.08_fpx50.66_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:50:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Positiver Trend dauert an: Zahl der Gewebespenden steigt erneut",
+     "summary": "Die Zahl der Gewebespenden in Deutschland ist erneut gestiegen. Doch bei einem wichtigen Organteil bleibt die Versorgungslücke riesig.",
+     "link": "https://www.handelsblatt.com/technik/forschung-innovation/positiver-trend-dauert-an-zahl-der-gewebespenden-steigt-erneut/100281367.html",
+     "image": "https://images.handelsblatt.com/YDe90tLdyIKl/cover/900/506/0/0/107/106/0.5/0.5/gewebespenden.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 10.33,
+   "outlets": [
+    "ZDFheute",
+    "sportschau",
+    "WELT",
+    "Eurosport"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:35:00+00:00",
+   "editorial": {
+    "primary": "UNTERHALTUNG",
+    "secondary": null,
+    "subcategory": "musik",
+    "content_type": "CULTURE_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 58,
+    "source_quality": 0.72,
+    "editorial_score": 58.6,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.98,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.43
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wellinger Siebter beim Neujahrsspringen in Garmisch",
+     "summary": "Windlotterie in Garmisch-Partenkirchen und ein Achtungserfolg durch Andreas Wellinger: Beim verkürzten zweiten Springen der Vierschanzentournee belegt der Deutsche Rang sieben.",
+     "link": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-neujahrsspringen-2027-ergebnis-100.html",
+     "image": "https://www.zdfheute.de/assets/skispringen-garmisch-partenkirchen-andreas-wellinger-100~384x216?cb=1798816849205",
+     "aggregator": false,
+     "published": "2027-01-01T16:12:00+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wellinger - \"Gelungener Start ins neue Jahr\"",
+     "summary": "Andreas Wellinger spricht nach dem ersten Durchgang in Garmisch bei der Vierschanzentournee im Interview.",
+     "link": "https://www.sportschau.de/wintersport/skispringen/wellinger-gelungener-start-ins-neue-jahr,interview-wellinger-nach-erstem-durchgang-100.html",
+     "image": "https://images.sportschau.de/image/eeb5508b-9229-4a05-bfd0-790673846495/AAABotGtml8/AAABnSSvrFg/16x9-big/wellinger-284.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T14:41:07+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Mich freut das unheimlich für ihn“ – Wellinger glänzt beim Neujahrsspringen",
+     "summary": "Der Wind sorgt in Garmisch-Partenkirchen für ein turbulentes Neujahrsspringen ohne zweiten Durchgang. Während Andreas Wellinger erstmals in dieser Saison in die Top Ten springt, enttäuschen zwei andere hochdekorierte Teamkollegen.",
+     "link": "https://www.welt.de/sport/wintersport/article6b37a351a11b8fcd318516e2/vierschanzentournee-wellinger-wenn-man-immer-auf-den-sack-kriegt-ist-das-richtig-viel-wert.html",
+     "image": "https://images.welt.de/6b37a351a11b8fcd318516e2/e287cf05f660be55be663bae3d802aef-master/ci23x11-w1200/2027-01-01t143908z-1312748087-up1en1114p6zf-rtrmadp-3-ski-jumping-4hill-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:35:00+00:00"
+    },
+    {
+     "source": "Eurosport",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Neujahrsspringen abgebrochen: Wellinger in den Top Ten - Prevc schmiert ab",
+     "summary": "Neujahrsspringen abgebrochen: Wellinger in den Top Ten - Prevc schmiert ab Eurosport Vierschanzentournee: Wind-Chaos! Springen in Garmisch abgebrochen BILD Nur ein Durchgang: Deschwanden gewinnt Neujahrsspringen - Wellinger im Aufwind Kicker Abbruch in Garmisch-Patenkirchen: Außenseiter jubelt SPORT1 Deutscher Lichtblick bei chaotischem Neujahrsspringen WEB.DE",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVkloX0k3S05zUTBiSk0yYkluTGJKcU0xa3hzbFp5WUdJMzIwbHFjaWtLRUhkc1NxTGk2ZjV1WmplQmlfV0FJeTc1RjZ4SFBycXJMcG03dDh3NUd2Q2NMUl9ORWhRWlp2VUU0V1FKMThFTXFyMFFMeDFOZ3lEU1FCTTNXQk5mUEMzVVN0SmRQaVBwZS1hR2pBaXFPd0lCMGtFT3pudVpuNzlETmZpenZnWVEtOFdQRXctaDN1WG42N2s4T0JKXy1hOHUtX01LakkzakV2cjROU0NmVDctWVV0NnNwa2ZON3ZOREpFUFB0bDNvdUliQWNMOGVqY2o?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T15:49:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 10.16,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": "WELT",
+    "subcategory": "bevoelkerung",
+    "content_type": "POPULATION_STATISTICS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "IE",
+      "LT",
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.75,
+    "editorial_score": 61.4,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.57
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Vilnius - EU-Ratspräsidentschaft: Litauen übernimmt den Vorsitz",
+     "summary": "Litauen übernimmt heute turnusmäßig für sechs Monate die EU-Ratspräsidentschaft.",
+     "link": "https://www.deutschlandfunk.de/eu-ratspraesidentschaft-litauen-uebernimmt-den-vorsitz-100.html",
+     "image": "https://bilder.deutschlandfunk.de/8a/82/3a/a4/8a823aa4-5b97-4932-a2b5-2a0677f59b5f/litauen-fahne-102-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Große Aufgaben für Litauens EU-Ratsvorsitz",
+     "summary": "Mit 2027 übernimmt Litauen zum zweiten Mal in der Geschichte des Landes den Vorsitz im Rat der Europäischen Union. Damit erbt der bevölkerungsreichste Staat des Baltikums auch einen Rucksack voll mit dringenden Themen vom Vorgänger Irland. Neben Wirtschaft, Budgetsorgen und Fortschritten bei der EU-Erweiterung werden vor allem der Ukraine-Krieg und die Diskussion über die zunehmend bedrohte Sicherheit Europas den Vorsitz Litauens prägen.",
+     "link": "https://orf.at/stories/3451193/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T06:57:52+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Stabwechsel in Brüssel: Russlands Nachbar Litauen hat EU-Ratsvorsitz übernommen",
+     "summary": "Litauen hat von heute an für sechs Monate eine Führungsrolle in der EU inne. Das Land will die Ostgrenze der Union besser schützen. Von Irland erbt es einen Streit, der vor allem Deutschland umtreibt.",
+     "link": "https://www.handelsblatt.com/politik/international/stabwechsel-in-bruessel-russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen/100281303.html",
+     "image": "https://images.handelsblatt.com/V6E8tEdX9YKQ/cover/900/506/0/0/107/106/0.5/0.5/litauens-ministerpraesident-sinkevicius.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T23:02:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.72,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "parlament",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.71,
+    "editorial_score": 58.5,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.43
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Bundestag - CSU verlangt vollständigen Ausgleich der kalten Progression",
+     "summary": "Die CSU im Bundestag fordert einen vollständigen Ausgleich der kalten Progression für alle Steuerzahler.",
+     "link": "https://www.deutschlandfunk.de/csu-verlangt-vollstaendigen-ausgleich-der-kalten-progression-100.html",
+     "image": "https://bilder.deutschlandfunk.de/60/a2/0e/8e/60a20e8e-064b-474d-80c2-6778af72fe78/alexander-hoffmann-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
+     "summary": "Wie jedes Jahr startet die CSU im Bundestag mit einer Reihe von Forderungen in ihre Winterklausur. Zum Jahresauftakt gibt es einen Katalog zu Steuersenkungen, Energie, Verkehr und Handwerk.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/winterklausur-in-kloster-seeon-csu-fordert-automatischen-ausgleich-der-kalten-progression/100281301.html",
+     "image": "https://images.handelsblatt.com/nvN3QXGy1YY-/cover/900/506/0/0/107/106/0.5/0.5/alexander-hoffmann-csu.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:33:08+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Muss verpflichtend werden\": CSU fordert automatischen Ausgleich der kalten Progression",
+     "summary": "Wie jedes Jahr startet die CSU-Gruppe im Bundestag mit einer Reihe von Forderungen in ihre Winterklausur. Die Partei bekräftigt unter anderem ihre Forderung nach steuerlichen Entlastungen. Der Staat müsse sich etwa zum Ausgleich der kalten Progression verpflichten.",
+     "link": "https://www.n-tv.de/politik/CSU-fordert-automatischen-Ausgleich-der-kalten-Progression-id31694045.html",
+     "image": "https://www.n-tv.de/img/31694065/1798818723/Img_4_3/250/639663532.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T15:11:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.65,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "WIRTSCHAFT",
+    "subcategory": "globaler_handel",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "EU",
+     "countries": [
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.71,
+    "editorial_score": 57.3,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.65,
+     "relevance": 0.8,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.25,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.36
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Energie - EU-Verbot von Flüssigerdgas-Importen aus Russland in Kraft getreten",
+     "summary": "Ab heute darf kein russisches Flüssigerdgas mehr in die EU importiert werden.",
+     "link": "https://www.deutschlandfunk.de/eu-verbot-von-fluessigerdgas-importen-aus-russland-in-kraft-getreten-102.html",
+     "image": "https://bilder.deutschlandfunk.de/05/da/28/4d/05da284d-676c-49dc-b699-1527e641c530/lng-102-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Energie: Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
+     "summary": "Vor fast fünf Jahren begann Moskau seinen Angriffskrieg gegen die Ukraine. Die EU verhängte deswegen schon zahlreiche Sanktionen - eine Verordnung verbietet nun vollständig auch die LNG-Einfuhr.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/energie-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen/100281325.html",
+     "image": "https://images.handelsblatt.com/EW-k47-DWjwc/cover/900/506/0/0/107/106/0.5/0.5/energie-terminal-deutsche-ostsee.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T03:30:07+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "EU verbietet LNG-Import: Flüssiggas darf nun nicht mehr aus Russland kommen",
+     "summary": "Noch immer kauft Europa russisches Erdgas. Mit LNG ist nun nach fast fünf Jahren Krieg in der Ukraine Schluss. Die wichtigsten Fragen und Antworten.",
+     "link": "https://www.n-tv.de/wirtschaft/Fluessiggas-darf-nun-nicht-mehr-aus-Russland-kommen-id31693493.html",
+     "image": "https://www.n-tv.de/img/31693532/1798801508/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T11:31:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 9.5,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "NZZ"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T10:03:07+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IN"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.78,
+    "editorial_score": 51.5,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.51,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.08
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:18:26+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+     "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T19:18:26+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Dutzende Tote bei Lawinenunglück in Indien",
+     "summary": "Im indischen Teil der Region Kaschmir sind bei einem Lawinenunglück dutzende Menschen ums Leben gekommen.",
+     "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
+     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lawine-100~384x216?cb=1798719710529",
+     "aggregator": false,
+     "published": "2026-12-31T15:37:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Lawine in Indien verschüttet Dorf - mindestens 28 Tote",
+     "summary": "Seit Tagen sorgen in der Himalaya-Region heftige Schnee- und Regenfälle für Erdrutsche und Unfälle. Im indischen Teil Kaschmirs wurde nun ein ganzes Dorf unter einer Lawine begraben.",
+     "link": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80324771_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T11:34:00+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Mindestens 30 Tote nach Lawinenunglück in Kaschmir – Suche nach Vermissten wird verstärkt",
+     "summary": "Im Gurez-Tal ist eine Lawine niedergegangen. Zahlreiche Menschen werden noch vermisst.",
+     "link": "https://www.nzz.ch/panorama/mindestens-30-tote-nach-lawinenunglueck-in-kaschmir-suche-nach-vermissten-wird-verstaerkt-ld.10105121",
+     "image": "https://img-msp-prod.nzz.ch/2026/12/27/742b1ab8-1483-4079-92d6-f1c362d724ca.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=5504,5504,x1376,y0",
+     "aggregator": false,
+     "published": "2027-01-01T10:03:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 9.45,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "zigarette",
+    "Tabakverbot in Großbritannien: Gesetz für »rauchfreie Generation« in Großbritannien ist in Kraft"
+   ],
+   "newest": "2027-01-01T13:32:02+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "regierungsentscheidungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "GB"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 54,
+    "source_quality": 0.68,
+    "editorial_score": 53.4,
+    "criteria": {
+     "public_interest": 0.42,
+     "importance": 0.6,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.76,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.2,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.17
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Großbritannien: Wer heute noch nicht 18 Jahre alt ist, wird in Großbritannien niemals Zigaretten kaufen dürfen",
+     "summary": "Mit einem der weltweit strengsten Anti-Rauch-Gesetze hofft die britische Regierung auf eine »rauchfreie Generation«, die ihr Leben lang keinen Tabak kaufen darf. E-Zigaretten bleiben erlaubt.",
+     "link": "https://www.spiegel.de/ausland/grossbritannien-wer-heute-noch-nicht-18-jahre-alt-ist-wird-in-grossbritannien-niemals-zigaretten-kaufen-duerfen-a-1d44940e-3cfb-4f73-bf56-dabf9d390e5f#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/80779546-6318-43d7-a3d3-cda8d0c3fa0e_w520_r2.08_fpx50.83_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:09:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Für \"rauchfreie Generation\": Großbritannien führt neues Tabak-Verkaufsverbot ein",
+     "summary": "Wer an Silvester jünger als 18 Jahre alt war, wird in Großbritannien niemals legal Zigaretten kaufen dürfen. Ein entsprechendes Verkaufsverbot tritt dort zu Jahresbeginn in Kraft. Die zuständige Ministerin spricht von einem \"historischen Meilenstein\". Zuminidest in Europa ist es eine Premiere.",
+     "link": "https://www.n-tv.de/wirtschaft/Grossbritannien-fuehrt-neues-Tabak-Verkaufsverbot-ein-id31693869.html",
+     "image": "https://www.n-tv.de/img/31693871/1798810753/Img_4_3/250/458502796.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T13:32:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 9.23,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": "WELT",
+    "subcategory": "kuenstliche_intelligenz",
+    "content_type": "TECHNOLOGY_DISCOVERY",
+    "format": "TECHNOLOGIE_UPDATE",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CN"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.71,
+    "editorial_score": 48.9,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.86,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.06
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Handelsstreit - China will \"zu gegebener Zeit\" auf US-Autoverbot reagieren",
+     "summary": "Im Handelsstreit mit den USA hat China Gegenmaßnahmen angekündigt.",
+     "link": "https://www.deutschlandfunk.de/china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren-100.html",
+     "image": "https://bilder.deutschlandfunk.de/35/ab/61/c5/35ab61c5-02b2-4fa6-89e8-4b3fcc3aba66/china-hafen-autos-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit: Peking plant Gegenmaßnahmen zum US-Verbot chinesischer Autos",
+     "summary": "China kündigt Vergeltung gegen das US-Gesetz an, das chinesische Autos bis mindestens 2042 vom US-Markt ausschließt. Details nennt Peking nicht.",
+     "link": "https://www.handelsblatt.com/politik/international/us-handel-peking-plant-gegenmassnahmen-zum-us-verbot-chinesischer-autos/100281370.html",
+     "image": "https://images.handelsblatt.com/S7rNeq-dr5jD/cover/900/506/0/0/171/402/0.5/0.5/file-photo-byd-dolphin-surf-electric-cars-are-parked-infront-of-the-venue-where-byd-carmaker-holds.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:47:53+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit: China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
+     "summary": "Washington versperrt chinesischen Autobauern weitgehend den Zugang zum US-Markt. Peking kündigt nun Gegenmaßnahmen an. Auch im Streit um KI-Chips droht neuer Ärger.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-china-will-zu-gegebener-zeit-auf-us-autoverbot-reagieren/100281335.html",
+     "image": "https://images.handelsblatt.com/6v0KfdlI5dAA/cover/900/506/0/0/106/106/0.5/0.5/auto-china-2026.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T06:48:18+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "USA sperren China-Autos aus: China kündigt \"entschlossene\" Reaktion auf US-Autoverbot an",
+     "summary": "Die USA verbieten den Import chinesischer Autos. Die Volksrepublik will das nicht hinnehmen. Der Streit dürfte auch den Druck auf die europäischen Automärkte erhöhen.",
+     "link": "https://www.n-tv.de/wirtschaft/China-kuendigt-entschlossene-Reaktion-auf-US-Autoverbot-an-id31693183.html",
+     "image": "https://www.n-tv.de/img/31654788/1797498127/Img_4_3/250/541114700.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:41:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 9.22,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "SPIEGEL",
+    "Golem"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T10:40:00+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": "WELT",
+    "subcategory": "parlament",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CN"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 58,
+    "source_quality": 0.74,
+    "editorial_score": 49.8,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.8,
+     "relevance": 0.4,
+     "originality": 0.75,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.56,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.01
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "summary": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+     "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+     "image": "https://images.tagesschau.de/image/14b35d87-4eba-495f-b043-ad5be5cf598c/AAABostJTUQ/AAABnSSvrFg/16x9-big/chinesische-autos-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T09:39:06+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "summary": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+     "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+     "image": "https://images.tagesschau.de/image/14b35d87-4eba-495f-b043-ad5be5cf598c/AAABostJTUQ/AAABnSSvrFg/16x9-big/chinesische-autos-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T09:39:06+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump verhängt Importverbot für chinesische Autos",
+     "summary": "Präsident Trump hat ein Gesetz zum Einfuhrverbot chinesischer Autos in die USA unterschrieben. Es ist einer der härtesten Schritte Washingtons im Automobilsektor seit Jahrzehnten.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
+     "image": "https://www.zdfheute.de/assets/china-export-autos-100~384x216?cb=1798709270693",
+     "aggregator": false,
+     "published": "2026-12-31T11:24:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "China: Handelsministerium droht mit »entschlossenen Gegenmaßnahmen« nach Bann vom US-Automarkt",
+     "summary": "Mit seiner Unterschrift hat US-Präsident Donald Trump dafür gesorgt, dass ab heute keine chinesischen Autos mehr in den USA verkauft werden dürfen. Aus Peking kommt Kritik, aber vorerst keine Vergeltung.",
+     "link": "https://www.spiegel.de/wirtschaft/china-handelsministerium-droht-mit-entschlossenen-gegenmassnahmen-nach-bann-vom-us-automarkt-a-dd73496c-5e21-407a-a7b0-d7c834534289#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/12eb54f3-c7bd-42fc-8617-f11f11d0ca50_w520_r2.08_fpx39.98_fpy49.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T10:40:00+00:00"
+    },
+    {
+     "source": "Golem",
+     "region": "DE",
+     "weight": 0.75,
+     "title": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
+     "summary": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. ( Politik , Donald Trump )",
+     "link": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
+     "image": "https://cpx.golem.de/cpx.php?class=17&amp;aid=216858&amp;page=1&amp;ts=1798720022",
+     "aggregator": false,
+     "published": "2026-12-31T12:27:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 9.12,
+   "outlets": [
+    "tagesschau",
+    "Deutsche Welle",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T13:37:00+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "WIRTSCHAFT",
+    "subcategory": "globaler_handel",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "EU",
+     "countries": [
+      "GR",
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.77,
+    "editorial_score": 60.3,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.65,
+     "relevance": 0.8,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.77,
+     "source_reliability": 0.77,
+     "audience_relevance": 0.25,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.51
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+     "summary": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+     "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+     "image": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:26:28+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+     "summary": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+     "link": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
+     "image": "https://images.tagesschau.de/image/ed62d3f2-2ca8-46f9-a021-b609fca5b150/AAABotA3shc/AAABnSSvrFg/16x9-big/fluessiggas-schiff-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:26:28+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+     "summary": "Künftig darf kein LNG aus Russland mehr in die Europäische Union importiert werden. Ein entsprechendes Verbot gilt seit dem Jahreswechsel. Hintergrund ist der Ukraine-Krieg.",
+     "link": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80330815_302.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:04:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Social Media: Griechenland verbietet Instagram, TikTok und Co. für unter 15-Jährige",
+     "summary": "Wer jünger als 15 ist und in Griechenland lebt, darf nicht mehr auf Social Media. Mit dem Jahreswechsel ist ein entsprechendes Verbot in Kraft getreten – ein Novum in der Europäischen Union.",
+     "link": "https://www.spiegel.de/ausland/social-media-griechenland-verbietet-instagram-tiktok-und-co-fuer-unter-15-jaehrige-a-60489fd1-b9c3-4b35-ab0a-e5385a96af9d#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/7270e64c-0dd3-4442-9580-0f5d0585ea12_w520_r2.08_fpx52_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T13:37:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 9.01,
+   "outlets": [
+    "ZDFheute",
+    "Süddeutsche",
+    "n-tv",
+    "FAZ"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T13:13:08+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "olympische_sportarten",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 58,
+    "source_quality": 0.72,
+    "editorial_score": 54.6,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.74,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.23
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Furioser Sprung: Skispringerin jubelt über Podestplatz",
+     "summary": "Anna-Fay Scharfenberg jubelt nach ihrem zweiten Sprung bei der Vierschanzentournee in Garmisch-Partenkirchen. Da weiß sie noch gar nicht, dass es sie bis aufs Podest gehen wird.",
+     "link": "https://www.zdfheute.de/sport/video/scharfenberg-104.html",
+     "image": "https://www.zdfheute.de/assets/scharfenberg-102~384x216?cb=1798739294380",
+     "aggregator": false,
+     "published": "2026-12-31T17:49:15+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Anna-Fay Scharfenberg: Sie schenkt den deutschen Skispringern neue Hoffnung",
+     "summary": "In der Krise der DSV-Athleten gelingt Anna-Fay Scharfenberg bei der Vierschanzentournee ein verblüffend weiter Sprung auf den dritten Platz. Über eine 20-Jährige, die längst auch die Schattenseiten des Lebens kennengelernt hat.",
+     "link": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-anna-fay-scharfenberg-3-platz-li.3603401",
+     "image": "https://www.sueddeutsche.de/2026/12/31/12b8431a-e7c8-407b-99fd-d0beb99a2978.jpg?rect=135%2C0%2C2560%2C1920&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-01T13:13:08+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Das ist unglaublich\": DSV-Adlerin feiert überraschenden Erfolg bei Silvester-Springen",
+     "summary": "Beim zweiten Springen der Vierschanzentournee der Frauen kann der DSV einen unerwarteten Erfolg verbuchen. Anna-Fay Scharfenberg überzeugt mit zwei starken Sprüngen und schnappt sich einen Platz auf dem Podest.",
+     "link": "https://www.n-tv.de/sport/Wintersport/DSV-Adlerin-feiert-ueberraschenden-Erfolg-bei-Silvester-Springen-id31692287.html",
+     "image": "https://www.n-tv.de/img/31692286/1798734014/Img_4_3/250/641823133.jpg",
+     "aggregator": false,
+     "published": "2026-12-31T15:54:29+00:00"
+    },
+    {
+     "source": "FAZ",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Anna-Fay Scharfenberg Dritte bei Vierschanzentournee in Garmisch",
+     "summary": "Anna-Fay Scharfenberg Dritte bei Vierschanzentournee in Garmisch FAZ Vierschanzentournee: So tickt unsere neue Skisprung-Heldin Anna-Fay Scharfenberg BILD Hannawald beeindruckt nach deutscher Skisprung-Sensation SPORT1 \"Das ist unglaublich\": DSV-Adlerin feiert überraschenden Erfolg bei Silvester-Springen n-tv.de \"Weiß selber nicht, wie\": Scharfenberg feiert ihren Tournee-Coup Eurosport",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa0dBT2xLcjV0ektHTTRlak1tS2hkVnlMYldOdERzbmFvQ3JUX0djQTB0MXh3SEFMYV9zaDFVYmstR2I5ZkNBVm1vQ2VrNi0yRWxtZFVZODJXanVlc1NxLVRSbk9hdlFrdnl0NVZJVHNWSVgtMlZ0d1FnakhHRmRLbmpvOWVMUFhSaWdGRFpfRzZzS2xkemxvMUdUcDBFa0drbWVLYnRldmRLQmJJVkxKYnUzNmpQckJfWUVmWGp3d1NGNEhQNk9COUdn?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2026-12-31T18:35:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 8.28,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "UNTERHALTUNG",
+    "secondary": null,
+    "subcategory": "musik",
+    "content_type": "CULTURE_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "UA"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.79,
+    "editorial_score": 57.7,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.39
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+     "summary": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
+     "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+     "image": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T16:49:39+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
+     "summary": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
+     "link": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
+     "image": "https://images.tagesschau.de/image/efbeb306-c191-4247-9010-4df392d44d0e/AAABosyv47w/AAABnSSvrFg/16x9-big/wiener-philharmoniker-108.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T16:49:39+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Wiener Musikverein - Millionen Menschen verfolgen Neujahrskonzert per Livestream - Boykott in der Ukraine und im Baltikum",
+     "summary": "Für Millionen Menschen weltweit ist das Neujahrskonzert der Wiener Philharmoniker eine liebgewonne Tradition. Wer nicht das Glück oder auch das nötige Geld hatte, ein Ticket zu erwerben, konnte das vom ORF in mehr als 150 Ländern übertragene Konzert im Fernsehen oder per Livestream verfolgen.",
+     "link": "https://www.deutschlandfunk.de/millionen-menschen-verfolgen-neujahrskonzert-per-livestream-boykott-in-der-ukraine-und-im-baltikum-102.html",
+     "image": "https://bilder.deutschlandfunk.de/ae/cb/b1/c6/aecbb1c6-a041-4fd8-9e56-4c9c06c6bab3/sokhiev-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 8.03,
+   "outlets": [
+    "ZDFheute",
+    "SRF News",
+    "Süddeutsche"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T11:47:00+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IN"
+     ],
+     "regions": [
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.76,
+    "editorial_score": 50.5,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.86,
+     "statistical_value": 0.35,
+     "educational_value": 0.75,
+     "timeliness": 0.64,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.03
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Lawine verschüttet Dorf: Suche nach Vermissten läuft",
+     "summary": "Eine gewaltige Lawine hat in Kaschmir ein ganzes Dorf verschüttet. Zahlreiche Menschen kamen ums Leben, weitere werden vermisst. Indiens Rettungskräfte sind im Großeinsatz.",
+     "link": "https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
+     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lavine-evakuierung-100~384x216?cb=1798803716585",
+     "aggregator": false,
+     "published": "2027-01-01T11:47:00+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
+     "summary": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet.",
+     "link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
+     "image": "https://www.srf.ch/static/cms/images//320ws/97bd624.webp",
+     "aggregator": false,
+     "published": "2026-12-31T19:14:30+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Lawine in Kaschmir: Das verschüttete Dorf",
+     "summary": "Nach dem Unglück werden 31 Tote geborgen, viele sind noch vermisst. Es gab Warnungen – aber überhört werden die Menschen in den entlegenen Hochtälern des Himalajas oft.",
+     "link": "https://www.sueddeutsche.de/panorama/schnee-lawine-katastrophe-kaschmir-pakistan-armee-li.3603371",
+     "image": "https://www.sueddeutsche.de/2026/12/31/191080aa-2fcf-4f7f-94bb-617da80f9a03.jpg?rect=510%2C0%2C2667%2C2000&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-01T03:06:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 8.01,
+   "outlets": [
+    "DER STANDARD",
+    "n-tv",
+    "SPORT1"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:12:41+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "turniere",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.66,
+    "editorial_score": 56.9,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.95,
+     "source_reliability": 0.66,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.34
+   },
+   "articles": [
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Gary Anderson scheitert bei der Darts-WM – Smith oder Joyce im Finale",
+     "summary": "Der \"Flying Scotsman\" scheidet überraschend klar gegen Ross Smith aus. Zuvor setzte sich Ryan Joyce gegen Alan Soutar durch",
+     "link": "https://www.derstandard.at/story/3000000356549/ryan-joyce-erster-halbfinalist-bei-der-darts-wm?ref=rss",
+     "image": "https://i.ds.at/TvAoow/rs:fill:150:0/plain/lido-images/2027/01/01/033193a1-386c-40c4-9e93-77cd71ee4dba.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T14:35:48+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Sensations-Halbfinale vs. Joyce: Ross Smith katapultiert grantigen Gary Anderson aus der Darts-WM",
+     "summary": "Die Darts-WM 2027 bekommt mindestens einen Überraschungs-Finalisten, vielleicht sogar einen Sensations-Mann im Endspiel: Europameister Ross Smith und die Nummer 27 der Welt, Ryan Joyce, schaffen den Sprung ins Halbfinale.",
+     "link": "https://www.n-tv.de/sport/Ross-Smith-katapultiert-grantigen-Gary-Anderson-aus-der-Darts-WM-id31694122.html",
+     "image": "https://www.n-tv.de/img/31694151/1798823331/Img_4_3/250/imago1087658101h.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:12:41+00:00"
+    },
+    {
+     "source": "SPORT1",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Darts-WM: Ross Smith entzaubert Gary Anderson",
+     "summary": "Darts-WM: Ross Smith entzaubert Gary Anderson SPORT1 Schock bei der Darts-WM: Fan-Liebling Anderson ist raus! BILD Sensations-Halbfinale vs. Joyce: Ross Smith katapultiert grantigen Gary Anderson aus der Darts-WM n-tv.de Zweimaliger Weltmeister Anderson scheitert im Viertelfinale Kicker Darts-WM heute live: Littler, Humphries und Anderson kämpfen um den Halbfinaleinzug Sportbuzzer",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYmt2dm45Z1RKSkVEUGJsSkkyOWxvaE0zMTdMYUlxLWJYSWhJVF9PU1FiTVBCcl8yYU5qSDJkM2tfSk53bndkSjFScVdTeERydzdia1dicm8yRTFTWlhmV2R2aWxvZ3hCR0c5eXJFbGpXeEZETFVDcWhQRzVPdV9PeHhPZ3gxd0lDR1B1ZXpuVFk2U1NpM2VybVNtS1Rsd3U0VHdvUGtpSQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T16:05:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 7.9,
+   "outlets": [
+    "tagesschau Ausland",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:51+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "UA",
+      "IL",
+      "PS"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.78,
+    "editorial_score": 50.1,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.01
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Gazastreifen - Mindestens 14 Tote nach israelischen Angriffen auf Palästinensergebiet",
+     "summary": "Nach israelischen Angriffen im Gazastreifen hat sich die Zahl der Todesopfer erhöht.",
+     "link": "https://www.deutschlandfunk.de/mindestens-14-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-100.html",
+     "image": "https://bilder.deutschlandfunk.de/ef/9e/30/99/ef9e3099-da42-4319-813b-c81770b3b98e/hamas-gaza-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:50:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 7.85,
+   "outlets": [
+    "ORF",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:50:58+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "FR"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.74,
+    "editorial_score": 53.3,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 1.0,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.25,
+     "visual_potential": 0.53
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.16
+   },
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+     "summary": "",
+     "link": "https://orf.at/stories/3452572/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T16:50:58+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wetter: Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom",
+     "image": "https://img.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T16:43:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 7.81,
+   "outlets": [
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:35:29+00:00",
+   "editorial": {
+    "primary": "GESUNDHEIT",
+    "secondary": "POLITIK",
+    "subcategory": "gesundheitssysteme",
+    "content_type": "HEALTH_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.68,
+    "editorial_score": 60.2,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.65,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.6,
+     "timeliness": 0.98,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.47
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.51
+   },
+   "articles": [
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krankenkassen: Krankenkassen: Zusatzbeiträge bleiben insgesamt stabil",
+     "summary": "Ein Sparpaket zeigt Wirkung bei den Zusatzbeiträgen für gesetzlich Versicherte. Der Spitzenverband dringt auf weitere Reformen.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/krankenkassen-krankenkassen-zusatzbeitraege-bleiben-insgesamt-stabil/100281317.html",
+     "image": "https://images.handelsblatt.com/8x6IUNuKltZC/cover/900/506/0/0/73/72/0.5/0.5/krankenversicherungskarten.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T11:02:16+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Millionen Mitglieder profitieren: Krankenkassen-Zusatzbeiträge bleiben insgesamt stabil",
+     "summary": "Ein Sparpaket zeigt Wirkung bei den Zusatzbeiträgen für gesetzlich Versicherte. Der Spitzenverband dringt dennoch auf weitere Reformen. Gesundheitsminister Linnemann kündigt derweil bereits die nächste Reformrunde für die Krankenversicherung an.",
+     "link": "https://www.n-tv.de/ratgeber/Krankenkassen-Zusatzbeitraege-bleiben-insgesamt-stabil-id31694141.html",
+     "image": "https://www.n-tv.de/img/31688271/1798822953/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:35:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.78,
+   "outlets": [
+    "ZEIT ONLINE",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T16:25:10+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "AT",
+      "LB"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.7,
+    "editorial_score": 58.7,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.97,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.44
+   },
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Unifil-Mission im Libanon: Blauhelm-Mission beginnt »geordneten Rückzug« aus dem Libanon",
+     "summary": "Die 1978 gestartete Unifil-Mission im Libanon ist zum Jahreswechsel ausgelaufen. Während des Rückzugs sollen die Baluhelme weiter bei der Minenräumung helfen.",
+     "link": "https://www.zeit.de/politik/ausland/2027-01/unifil-mission-libanon-abzug-mandat-uno",
+     "image": "https://img.zeit.de/politik/ausland/2027-01/unifil-mission-libanon-abzug-mandat-uno-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-01T16:25:10+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Blauhelm-Mission UNIFIL beginnt \"geordneten Rückzug\" aus dem Libanon",
+     "summary": "Mit Jahreswechsel ist das Mandat ausgelaufen. Österreichisches Bundesheer war zuletzt mit knapp 180 Personen beteiligt. Furcht vor Sicherheitsvakuum im Süden des Landes",
+     "link": "https://www.derstandard.at/story/3000000356557/blauhelm-mission-unifil-beginnt-geordneten-r252ckzug-aus-dem-libanon?ref=rss",
+     "image": "https://i.ds.at/TW13Gw/rs:fill:150:0/plain/lido-images/2027/01/01/d28bb202-b6ed-4ebf-88e3-aca2af0040e7.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:20:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.64,
+   "outlets": [
+    "tagesschau",
+    "Süddeutsche"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T15:47:22+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "fussball",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DK"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.76,
+    "editorial_score": 54.3,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.92,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.21
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Silvesternacht am Brandenburger Tor",
+     "summary": "Silvesternacht am Brandenburger Tor",
+     "link": "https://www.tagesschau.de/video/video-1709340.html",
+     "image": "https://images.tagesschau.de/image/97b241e2-d069-4f3b-960f-fee66decc23a/AAABotHvHkI/AAABnSSvrFg/16x9-big/sendungsbild-1850790.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T15:47:22+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Silvester-Bilder: So heißt die Welt 2027 willkommen",
+     "summary": "In Berlin erstrahlt das Brandenburger Tor im Glanz des Feuerwerks, in Bangkok leuchtet der Fluss Chao Praya, Sydney feiert groß wie nie. Und in Dänemark gehen die Menschen baden. Die Bilder.",
+     "link": "https://www.sueddeutsche.de/panorama/silvester-2027-feuerwerk-bilder-sydney-li.3603387",
+     "image": "https://www.sueddeutsche.de/2026/12/31/6e4549d6-4847-4076-88ce-a8398875cd39.jpg?rect=223%2C0%2C3555%2C2666&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-01T05:50:26+00:00"
+    }
+   ]
+  }
+ ],
+ "editorial_balance": {
+  "note": "Letzte 72 h: 18 Videos – WELT 6, POLITIK 6, WIRTSCHAFT 3, GESELLSCHAFT 2, AUTOMOBIL 1.",
+  "window_hours": 72,
+  "videos": 18,
+  "categories": {
+   "WELT": 6,
+   "POLITIK": 6,
+   "WIRTSCHAFT": 3,
+   "GESELLSCHAFT": 2,
+   "AUTOMOBIL": 1
+  },
+  "subcategories": {
+   "sicherheit_justiz": 2,
+   "internationaler_handel": 1,
+   "inflation": 1,
+   "hersteller": 1
+  },
+  "formats": {
+   "NACHRICHT": 18
+  },
+  "subjects": {
+   "Polizei Berlin": 1,
+   "Niedersachsen": 1,
+   "Leipzig": 1,
+   "Niederlande": 1,
+   "Crans-Montana": 1,
+   "Le Constellation": 1,
+   "Grône": 1,
+   "Donald Trump": 1,
+   "Mark Carney": 1,
+   "Kanada": 1,
+   "China": 1,
+   "ADAC": 1,
+   "Tankstellen-Interessenverband": 1,
+   "Mineralölkonzerne": 1,
+   "BMW": 1,
+   "Mercedes-Benz": 1,
+   "chinesische Marktaufsichtsbehörde": 1
+  },
+  "countries": {
+   "DE": 1,
+   "CH": 1,
+   "US": 1,
+   "CA": 1,
+   "CN": 1
+  }
+ }
+}
