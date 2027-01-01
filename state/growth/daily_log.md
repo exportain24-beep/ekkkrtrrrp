@@ -204,3 +204,4 @@
 - vidIQ-Watch jTSPO0Vd0aE: „MERZ-APPELL“ Sek. 0, Stimme sofort, Deutsch fehlerfrei; nur 2 Merz-Fotos; bei Siegmund (AfD) weiter Merz im Bild; Tafel im Übergang kurz „REN“ → „RENTE“.
 - vidIQ-Watch ZdF_LtTXYi0: „CIA GEGEN TRUMP!“ Sek. 0, Schnitt 1–2 s, 5 Bilder inkl. Kuba-Karte, Deutsch fehlerfrei, nichts abgeschnitten → Absturz = Themen-Ermüdung, nicht Machart.
 - Kein Hebel geändert: Inhaber-Grafik 1. Jan läuft, zweite Änderung würde Messung vermischen. Themen-Sperre-Kandidat wieder gestärkt (Kuba 5. Folge 22, Leverkusen 4. Folge 382).
+- 2027-01-01 11:15 Berlin · Growth-Brief · Credits 5.525 · Abos 67 · Views 133.763 · Top: Silvester-Bilanz 1.450 VPH
