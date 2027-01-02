@@ -1,0 +1,60 @@
+{
+  "format": "single",
+  "candidate_id": 1,
+  "pillar": "WELT",
+  "region": "EU",
+  "kicker": "UKRAINE",
+  "hook_screen": "WAFFENRUHE VORBEI!",
+  "hook_text": "Ukraine-Krieg: Waffenruhe vorbei",
+  "hook_voice": "Ukraine-Krieg: Kaum endet die Waffenruhe, schickt Russland Raketen.",
+  "beats": [
+    {
+      "voice": "Kiew meldet Drohnen- und Raketenangriffe, direkt nach dem Ende am späten Freitagabend. In der Ukraine heulen wieder die Sirenen.",
+      "big": "KIEW",
+      "label": "meldet neue Angriffe"
+    },
+    {
+      "voice": "Tausende Verstöße schon während der zwei Tage Feuerpause. Kiew und Moskau werfen sich gegenseitig Angriffe vor.",
+      "big": "TAUSENDE",
+      "label": "Verstöße gemeldet"
+    },
+    {
+      "voice": "Sechs Zivilisten wurden laut ukrainischen Angaben getötet, mindestens fünfzehn verletzt.",
+      "big": "SECHS",
+      "label": "Zivilisten getötet – laut Kiew"
+    },
+    {
+      "voice": "Drei Feuerpausen haben die USA vermittelt. Die letzte gilt am sechsten und siebten Januar, zum orthodoxen Weihnachtsfest.",
+      "big": "DREI",
+      "label": "Feuerpausen – eine fehlt noch"
+    }
+  ],
+  "loop_line": "Putin hat sie Trump zugesagt – aber hält wenigstens die letzte Waffenruhe?",
+  "headline": "Ukraine: Waffenruhe vorbei, Raketenalarm",
+  "highlight": ["Waffenruhe"],
+  "entities": ["Kiew", "Ukraine", "Wladimir Putin", "Donald Trump"],
+  "youtube_title": "Ukraine-Krieg: Waffenruhe vorbei – hält Putin die letzte Feuerpause?",
+  "description_lead": "Ukraine-Krieg: Die Neujahrs-Waffenruhe zwischen Russland und der Ukraine ist vorbei – kurz danach meldet Kiew Drohnen- und Raketenangriffe, in der Ukraine gilt wieder Luftalarm. Nach Tausenden gemeldeten Verstößen ruht die Hoffnung nun auf der letzten von den USA vermittelten Feuerpause zum orthodoxen Weihnachtsfest am 6. und 7. Januar, die Putin Trump zugesagt hat.",
+  "tags": ["Ukraine-Krieg", "Putin", "Waffenruhe", "Trump", "Selenskyj", "Kiew", "Ukraine", "Russland", "Feuerpause", "Luftalarm", "Neujahrs-Waffenruhe", "orthodoxes Weihnachten", "Friedensverhandlungen", "nachrichten aktuell"],
+  "hashtags": ["#ukrainekrieg", "#waffenruhe", "#putin"],
+  "facebook_caption_line1": "Ukraine-Krieg: Neujahrs-Waffenruhe vorbei – sofort wieder Luftalarm, Kiew meldet Raketen- und Drohnenangriffe",
+  "facebook_question": "Drei Feuerpausen, Tausende Verstöße: Bringen solche kurzen Waffenruhen überhaupt etwas?",
+  "comment_question": "Hält die letzte Waffenruhe am 6. und 7. Januar – ja oder nein?",
+  "editorial": {
+    "primary": "WELT",
+    "secondary": "POLITIK",
+    "subcategory": "globale_konflikte",
+    "format": "NACHRICHT",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "why_it_matters": "Das Ende der Waffenruhe zeigt, wie brüchig die US-Vermittlung ist – der Krieg in der Ukraine betrifft Europas Sicherheit direkt.",
+    "company": "",
+    "subjects": ["Ukraine", "Russland", "Wladimir Putin", "Donald Trump"],
+    "sources": [
+      {"org": "tagesschau", "url": "https://www.tagesschau.de/", "published": "2027-01-02", "statistic": "Waffenruhe offiziell beendet, Raketenalarm ausgelöst", "status": "bestätigt"},
+      {"org": "ZEIT ONLINE", "url": "https://www.zeit.de/", "published": "2027-01-02", "statistic": "Russland startete unmittelbar nach Ende Drohnen und Raketen", "status": "bestätigt"},
+      {"org": "DER STANDARD", "url": "https://www.derstandard.at/", "published": "2027-01-01", "statistic": "Sechs Zivilisten getötet, mindestens 15 verletzt (ukrainische Angaben)", "status": "bestätigt"},
+      {"org": "SRF News", "url": "https://www.srf.ch/news", "published": "2027-01-01", "statistic": "Zweite von drei vereinbarten Feuerpausen", "status": "bestätigt"},
+      {"org": "WEB.DE (dpa)", "url": "https://web.de/magazine/politik/russland-krieg-ukraine/waffenruhe-beendet-russische-raketen-treffen-kiew-43087222", "published": "2026-12-26", "statistic": "Dritte Feuerpause 6./7. Januar, von den USA vermittelt, von Putin Trump zugesagt", "status": "bestätigt"}
+    ]
+  }
+}
