@@ -1,0 +1,56 @@
+{
+  "format": "single",
+  "candidate_id": 18,
+  "pillar": "TECHNOLOGIE",
+  "region": "DE",
+  "kicker": "DIGITALER AUSWEIS",
+  "hook_screen": "AUSWEIS AUFS HANDY!",
+  "hook_text": "Ausweis aufs Handy",
+  "hook_voice": "Personalausweis aufs Handy: Ab heute startet die App d-you.",
+  "beats": [
+    {
+      "voice": "Die App d-you gibt es seit heute zum Download. Die Bundesregierung nennt sie digitale Brieftasche.",
+      "big": "D-YOU",
+      "label": "ab heute zum Download"
+    },
+    {
+      "voice": "Digitalminister Karsten Wildberger steht hinter dem Projekt. Neben dem Ausweis soll auch der Führerschein in die App.",
+      "big": "WILDBERGER",
+      "label": "Digitalminister, CDU"
+    },
+    {
+      "voice": "Pakete abholen oder Verträge schließen: Das verspricht die App. Doch anfangs geht davon noch wenig.",
+      "big": "PAKETE",
+      "label": "Funktionen noch begrenzt"
+    },
+    {
+      "voice": "Die Plastikkarte bleibt vorerst. Ausweis und Führerschein im Kartenformat gelten weiter, d-you ist freiwillig.",
+      "big": "PLASTIKKARTE",
+      "label": "bleibt vorerst gültig"
+    }
+  ],
+  "loop_line": "Kann die Karte also bald weg – oder bleibt das Handy nur Ergänzung?",
+  "headline": "Ausweis aufs Handy: d-you startet",
+  "highlight": ["Ausweis"],
+  "entities": ["d-you", "Karsten Wildberger", "Personalausweis", "Smartphone"],
+  "youtube_title": "Ausweis aufs Handy: d-you startet heute – kann die Plastikkarte weg?",
+  "description_lead": "Ab heute gibt es die App d-you: Personalausweis und Führerschein kommen aufs Smartphone, verantwortlich ist Digitalminister Karsten Wildberger (CDU). Pakete abholen oder Verträge schließen soll damit möglich werden, anfangs sind die Funktionen aber begrenzt – und die Plastikkarte bleibt vorerst gültig.",
+  "tags": ["d-you", "d-you App", "digitaler Personalausweis", "Personalausweis Handy", "Karsten Wildberger", "Digitalminister", "Führerschein digital", "digitale Brieftasche", "EUDI-Wallet", "Bundesregierung", "Digitalisierung", "Smartphone", "Ausweis", "nachrichten aktuell"],
+  "hashtags": ["#dyou", "#personalausweis", "#digitalisierung"],
+  "facebook_caption_line1": "Personalausweis aufs Handy: Die App d-you startet heute – auch der Führerschein soll digital werden",
+  "facebook_question": "Würden Sie Ihren Ausweis aufs Handy laden – oder bleiben Sie bei der Karte?",
+  "comment_question": "Laden Sie sich d-you herunter – ja oder nein?",
+  "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": "POLITIK",
+    "format": "NACHRICHT",
+    "why_it_matters": "Jeder Bürger in Deutschland kann seinen Personalausweis ab heute zusätzlich aufs Smartphone laden – freiwillig, die Karte bleibt gültig.",
+    "company": "",
+    "subjects": ["d-you", "Karsten Wildberger", "Bundesregierung"],
+    "sources": [
+      {"org": "tagesschau.de", "url": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html", "published": "2027-01-02", "statistic": "App d-you ab heute zum Download, Ende der Plastikkarte dauert noch", "status": "bestätigt"},
+      {"org": "Handelsblatt", "url": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-personalausweis-auf-dem-handy-was-die-d-you-app-bringt/100281448.html", "published": "2027-01-02", "statistic": "Pakete abholen, Verträge schließen – anfangs noch begrenzt", "status": "bestätigt"},
+      {"org": "t-online", "url": "https://www.t-online.de/digital/aktuelles/id_101597398/digitale-brieftasche-d-you-app-startet-funktionen-sicherheit-und-kritik.html", "published": "2027-01-02", "statistic": "Personalausweis und Führerschein im Kartenformat bleiben gültig, Nutzung freiwillig", "status": "bestätigt"}
+    ]
+  }
+}
