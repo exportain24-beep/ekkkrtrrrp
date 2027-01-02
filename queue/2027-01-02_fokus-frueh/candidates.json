@@ -1,0 +1,2783 @@
+{
+ "slot": {
+  "id": "fokus-frueh",
+  "format": "single",
+  "time": "06:15",
+  "label": "Fokus am Morgen",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die wichtigste Eilmeldung der Nacht, die die Menschen in Deutschland, Österreich und der Schweiz heute betrifft.",
+  "notify_subscribers": false
+ },
+ "slot_time": "2027-01-02T06:15:00+01:00",
+ "date_text": "Samstag, 2. Januar 2027",
+ "already_published": [
+  "Leverkusen: Mord-Haftbefehl gegen Bewohner",
+  "Trump sieht Friedenswillen bei Putin",
+  "Merz bittet um Geduld",
+  "Tankrabatt endet heute Nacht",
+  "CIA widerspricht Trump bei Kuba",
+  "Ukraine-Krieg: 1.400 Gefangene frei",
+  "Silvester: ein Toter, 200 Festnahmen",
+  "Crans-Montana: ein Jahr ohne Prozess",
+  "Trump erhöht Autozölle auf 35 Prozent",
+  "Spritpreise springen um 17 Cent",
+  "BMW und Mercedes: Rückruf in China",
+  "Wind-Abbruch beim Neujahrsspringen"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 15.9,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "SRF News",
+    "n-tv",
+    "Spiegel",
+    "BILD"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "GESCHICHTE",
+    "secondary": "WELT",
+    "subcategory": "historische_ereignisse",
+    "content_type": "HISTORICAL_DATA",
+    "format": "GESCHICHTE_IN_ZAHLEN",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "CH",
+      "IL",
+      "PS"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": true,
+    "confidence": "hoch",
+    "newsworthiness": 94,
+    "source_quality": 0.79,
+    "editorial_score": 76.5,
+    "criteria": {
+     "public_interest": 0.7,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.6,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.33
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "tagesschau 20:00 Uhr",
+     "summary": "Mehr als 400 Festnahmen an Silvester in Berlin, Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana, Tote bei israelischen Angriffen im Gazastreifen, Papst Leo XIV. ruft zum neuen Jahr zu Frieden und Versöhnung auf, Spritpreise nach Ende des sogenannten Tankrabatts sind zum Jahreswechsel gestiegen, Das neue staatlich geförderte Altersvorsorgedepot startet, Musikwelt gedenkt zum 200. Todestag dem deutschen Komponisten mit einem Beethoven-Jahr, Abbruch des Neujahrsspringen bei der Vierschanzentournee nach ersten Durchgang wegen starkem Wind, Silvesterfeiern weltweit. Neu",
+     "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709502.html",
+     "image": "https://images.tagesschau.de/image/62f8a74b-6994-4e4d-8083-a5cb5aa0346f/AAABotK65Y4/AAABnSSvrFg/16x9-big/sendungsbild-1850906.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T19:32:04+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+     "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+     "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T17:45:53+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+     "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+     "image": "https://images.tagesschau.de/image/63cc5042-8029-4910-b143-d8fccef89f2e/AAABotBEhDU/AAABnSSvrFg/16x9-big/crans-montana-138.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:01:21+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "summary": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
+     "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
+     "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T17:45:53+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+     "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+     "link": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+     "image": "https://images.tagesschau.de/image/63cc5042-8029-4910-b143-d8fccef89f2e/AAABotBEhDU/AAABnSSvrFg/16x9-big/crans-montana-138.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T08:01:21+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wie konnte es zur Katastrophe in Crans-Montana kommen?",
+     "summary": "Je tiefer die Ermittlungen zur Brandkatastrophe in dem Schweizer Skiort reichen, desto deutlicher wird, dass die Ursachen weit über die Brandnacht hinausgehen könnten.",
+     "link": "https://www.zdfheute.de/video/panorama-crans-montana-video-100.html",
+     "image": "https://www.zdfheute.de/assets/crans-montana-constellation-100~384x216?cb=1798022528979",
+     "aggregator": false,
+     "published": "2026-12-31T10:00:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Schweiz - Gedenkfeier für Opfer von Brand in Crans-Montana vor einem Jahr",
+     "summary": "In der Schweiz ist der Opfer der Brandkatastrophe in Crans-Montana vor einem Jahr gedacht worden. Bundespräsident Cassis sicherte in seiner Ansprache weitere Aufklärung zu. An die Hinterbliebenen und Überlebenden gewandt, sagte er wörtlich: \"Sie haben ein Recht auf Wahrheit.\"",
+     "link": "https://www.deutschlandfunk.de/gedenkfeier-fuer-opfer-von-brand-in-crans-montana-vor-einem-jahr-108.html",
+     "image": "https://bilder.deutschlandfunk.de/d2/8c/f7/09/d28cf709-6ae5-4c6e-a704-35a39e43569e/crans-montana-gedenken-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Jahrestag der Brandkatastrophe – Neujahrsnacht in Crans-Montana im Zeichen des Gedenkens",
+     "summary": "Angehörige von Opfer haben sich am Unglücksort versammelt, um der Opfer zu gedenken.",
+     "link": "https://www.srf.ch/news/schweiz/jahrestag-der-brandkatastrophe-neujahrsnacht-in-crans-montana-im-zeichen-des-gedenkens",
+     "image": "https://www.srf.ch/static/cms/images//320ws/ed8c8b.webp",
+     "aggregator": false,
+     "published": "2027-01-01T03:50:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 15.22,
+   "outlets": [
+    "tagesschau Ausland",
+    "Deutschlandfunk",
+    "ORF",
+    "DER STANDARD",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 82,
+    "source_quality": 0.71,
+    "editorial_score": 61.0,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.55
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "US-Gericht blockiert Umwandlung von Todesstrafen in Kalifornien",
+     "summary": "Kaliforniens Gouverneur Newsom wollte alle Todesurteile im Bundesstaat in lebenslange Haftstrafen umwandeln lassen. Doch das Oberste Gericht erteilte dem Vorhaben eine Absage.",
+     "link": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
+     "image": "https://images.tagesschau.de/image/9f1362a7-4314-478c-9c50-6cb0f6dec695/AAABotGqFyg/AAABnSSvrFg/16x9-big/kalifornien-oberster-gerichtshof-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T15:20:02+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "USA - Kalifornisches Gericht bremst Newsom bei Umwandlung von Todesstrafen aus",
+     "summary": "In den USA hat das Oberste Gericht von Kalifornien eine Initiative von Gouverneur Newsom teilweise untersagt, wonach alle Todesstrafen in lebenslange Haft umgewandelt werden sollten.",
+     "link": "https://www.deutschlandfunk.de/kalifornisches-gericht-bremst-newsom-bei-umwandlung-von-todesstrafen-aus-102.html",
+     "image": "https://bilder.deutschlandfunk.de/7a/ba/2e/d1/7aba2ed1-0858-4f8a-96e4-28dea3a125e3/gavin-newsom-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Kalifornien: 167 Todesurteile werden zu Haftstrafen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452582/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T19:33:27+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Kaliforniens Gouverneur Newsom wandelt 167 Todesurteile in Haftstrafen um",
+     "summary": "Ursprünglich hatte der Demokrat Gavin Newsom das Ziel ausgegeben, alle mehr als 500 bestehenden Todesurteile in Kalifornien umzuwandeln",
+     "link": "https://www.derstandard.at/story/3000000356519/kalifornien-oberstes-gericht-kippt-umwandlung-hunderter-todesurteile?ref=rss",
+     "image": "https://i.ds.at/ow62iQ/rs:fill:150:0/plain/lido-images/2027/01/01/f4136178-e839-4984-a373-f9fa645de45f.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T08:48:05+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Rückschlag für Newsom – Oberstes Gericht kippt Umwandlung hunderter Todesurteile in Haftstrafen",
+     "summary": "Kaliforniens Gouverneur wollte über 500 Todesurteile in lebenslange Haftstrafen umwandeln. Drei Richter stimmten dafür, Newsom hätte die Zustimmung von vier Richtern benötigt.",
+     "link": "https://www.welt.de/politik/ausland/article6b37c5aea11b8fcd318519ef/kalifornien-rueckschlag-fuer-newsom-oberstes-gericht-kippt-umwandlung-hunderter-todesurteile-in-haftstrafen.html",
+     "image": "https://images.welt.de/6b37c5aea11b8fcd318519ef/f8d78aaffd190e6f6b5cb052baec479c-master/ci23x11-w1200/dpa-com-261223-99-656069-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T15:45:54+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Signal an Trump aus Kalifornien: Gericht kippt Gavin Newsoms Umwandlung von Hunderten Todesurteilen",
+     "summary": "Nach zwei Amtszeiten verlässt Gavin Newsom das Amt des Gouverneurs von Kalifornien. Vorher sorgt er allerdings noch für Aufsehen: Er wandelt Hunderte Todesurteile in Haftstrafen um. Das Oberste Gericht des US-Bundesstaats lässt das allerdings so nicht gelten.",
+     "link": "https://www.n-tv.de/politik/Gericht-kippt-Gavin-Newsoms-Umwandlung-von-Hunderten-Todesurteilen-id31693550.html",
+     "image": "https://www.n-tv.de/img/31306258/1798802372/Img_4_3/250/619406572.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T11:04:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 12.46,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "SRF News",
+    "Handelsblatt",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T15:38:00+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "WIRTSCHAFT",
+    "subcategory": "globaler_handel",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CA"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 82,
+    "source_quality": 0.75,
+    "editorial_score": 55.2,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.85,
+     "relevance": 0.4,
+     "originality": 0.75,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.14,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.26
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "summary": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "image": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T06:02:13+00:00"
+    },
+    {
+     "source": "tagesschau Wirtschaft",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+     "summary": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
+     "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+     "image": "https://images.tagesschau.de/image/ad5db158-9aca-4d2e-8f0d-185e11360fd8/AAABotBpN4A/AAABnSSvrFg/16x9-big/truck-bruecke-usa-kanada-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T06:02:13+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump will Autozölle gegen Kanada deutlich erhöhen",
+     "summary": "US-Präsident Trump will die Zölle auf kanadische Autos von 25 auf 35 Prozent erhöhen. Premier Carney droht mit Gegenmaßnahmen. Doch Trump deutet eine Einigung an.",
+     "link": "https://www.zdfheute.de/wirtschaft/trump-kanada-autos-zoll-2027-100.html",
+     "image": "https://www.zdfheute.de/assets/kanada-containerschiff-montreal-100~384x216?cb=1798813547430",
+     "aggregator": false,
+     "published": "2027-01-01T15:38:00+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+     "summary": "Die US-Regierung plant, die Zölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent anzuheben.",
+     "link": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
+     "image": "https://www.srf.ch/static/cms/images//320ws/2df376.webp",
+     "aggregator": false,
+     "published": "2027-01-01T02:59:42+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit eskaliert: Trump gegen Kanada: Geht der Zollkrieg in die nächste Runde?",
+     "summary": "Washington will die Zölle auf kanadische Autos und Autoteile erhöhen. Die Branche ist eng mit der Autoindustrie im Norden der USA verzahnt – ein neues Druckmittel im Handelsstreit?",
+     "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-eskaliert-trump-gegen-kanada-geht-der-zollkrieg-in-die-naechste-runde/100281302.html",
+     "image": "https://images.handelsblatt.com/9eVZeWD7xfcq/cover/900/506/0/0/83/82/0.5/0.5/usa-kanada.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:26:19+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Vergeltung statt Versöhnung: Donald Trump erhöht die Zölle für kanadische Autos auf 35 Prozent, Kanada schiesst zurück",
+     "summary": "Der Handelsstreit zwischen Kanada und den USA geht 2027 mit unverminderter Härte weiter. Die Demokraten wollen gegen Trumps Zölle vorgehen; ob sie Erfolg haben, ist offen.",
+     "link": "https://www.nzz.ch/wirtschaft/vergeltung-statt-versoehnung-donald-trump-erhoeht-die-zoelle-fuer-kanadische-autos-auf-35-prozent-kanada-schiesst-zurueck-ld.10105730",
+     "image": "https://img-msp-prod.nzz.ch/2026/08/24/48f52981-d494-43b4-b5a9-b024c4cb6a20.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=3732,3732,x932,y0",
+     "aggregator": false,
+     "published": "2027-01-01T14:10:23+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "DIE NEUESTEN ENTWICKLUNGEN - Handelsstreit: USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "summary": "Der amerikanische Präsident verursacht mit seinen umstrittenen Zöllen weltweit Turbulenzen. Die neuesten Entwicklungen.",
+     "link": "https://www.nzz.ch/wirtschaft/trump-und-zoelle-aktuelle-news-und-hintergruende-ld.1869433",
+     "image": "https://img-msp-prod.nzz.ch/2026/09/17/2c454b9c-fd81-41c8-9cf1-8c78c25a37a1.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=1742,1742,x436,y0",
+     "aggregator": false,
+     "published": "2027-01-01T13:03:21+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "USA kündigen 35-Prozent-Zoll auf Autos aus Kanada an",
+     "summary": "Die angedrohten Zölle fallen niedriger aus als zunächst angedroht",
+     "link": "https://www.derstandard.at/story/3000000356509/usa-k252ndigen-35-prozent-zoll-auf-autos-aus-kanada-an?ref=rss",
+     "image": "https://i.ds.at/S4HGrQ/rs:fill:150:0/plain/lido-images/2026/10/25/603f4b5b-8c50-46eb-b1af-13d8871bc9d4.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T07:16:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 12.3,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "UNTERHALTUNG",
+    "secondary": null,
+    "subcategory": "musik",
+    "content_type": "CULTURE_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.7,
+    "editorial_score": 64.6,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.73
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "US-Band - \"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben",
+     "summary": "Der durch den Hit \"La Bamba\" bekannte Musiker Louie Pérez ist im Alter von 73 Jahren gestorben.",
+     "link": "https://www.deutschlandfunk.de/la-bamba-machte-sie-beruehmt-los-lobos-mitgruender-louie-p-rez-gestorben-112.html",
+     "image": "https://bilder.deutschlandfunk.de/5b/8c/33/e2/5b8c33e2-e03e-4d6f-90ce-12043ef41511/louie-perez-los-lobos-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Louie Pérez: »La Bamba«-Star ist tot",
+     "summary": "Über ein halbes Jahrzehnt stand Louie Pérez als Teil der Band Los Lobos auf der Bühne. Nun ist er im Alter von 73 Jahren gestorben.",
+     "link": "https://www.spiegel.de/panorama/leute/louie-perez-la-bamba-star-ist-tot-a-f57e8fa8-c66d-4201-806c-4cb49c398187#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/5ec3a255-6ff8-4720-b274-b1e2bc82a147_w520_r2.08_fpx55.15_fpy54.97.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T21:09:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Los-Lobos-Mitgründer Louie Pérez im Alter von 73 Jahren gestorben",
+     "summary": "\"La Bamba\" machte die Band weltberühmt. Pérez war Schlagzeuger und einer der Hauptkomponisten",
+     "link": "https://www.derstandard.at/story/3000000356564/los-lobos-mitgr252nder-louie-p233rez-im-alter-von-73-jahren-gestorben?ref=rss",
+     "image": "https://i.ds.at/lM5ttw/rs:fill:150:0/plain/lido-images/2027/01/01/cf6120f8-c4bf-48be-8083-bc4283b3a49c.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T21:05:29+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Schlaganfall mit 73 Jahren: \"La Bamba\"-Star Louie Pérez ist tot",
+     "summary": "Mit \"La Bamba\" gelingt der Band Los Lobos um Louie Pérez der Durchbruch. Vier Grammys gewinnen die Musiker, die bis kurzem noch zusammen auftraten. Jetzt ist Perez gestorben.",
+     "link": "https://www.n-tv.de/leute/La-Bamba-Star-Louie-Perez-ist-tot-id31694395.html",
+     "image": "https://www.n-tv.de/img/31694397/1798844377/Img_4_3/250/GettyImages-2266649117.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T22:03:09+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "»La Bamba«-Star Louie Pérez ist tot",
+     "summary": "»La Bamba«-Star Louie Pérez ist tot Spiegel „La Bamba“ war sein größter Hit: „Los Lobos“-Star ist tot BILD \"La Bamba\"-Star Louie Pérez ist tot T-Online \"La Bamba\" machte sie berühmt: Los-Lobos-Mitgründer Louie Pérez gestorben Deutschlandfunk Kultur Los-Lobos-Mitgründer Louie Pérez im Alter von 73 Jahren gestorben derStandard.de",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjRwWUp4QjB2NGFTMGY3dnlNay1Jd2tqR1h6UlhVWXNOOXlabWNjNFliSXg3eFlmSFBmTVpLLXAzVHZ0aDgtYldPUjREU3FCd3NiUXFDZ1gtX0xPWTFKVlJUS1B1eEhnZVlZWGxqY0hqbDRDQTlpLXdNS0x1MkNZZGZHVzlXU0JHUHkwdjQxZ2NPU0NtYWtyVk40dmo2VFhSS1hGaXJUS3NEYmxoUm9n?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T21:09:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 11.91,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir"
+   ],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IL",
+      "PS"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 56,
+    "source_quality": 0.77,
+    "editorial_score": 60.7,
+    "criteria": {
+     "public_interest": 0.38,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.77,
+     "audience_relevance": 0.45,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.54
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
+     "summary": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
+     "link": "https://www.tagesschau.de/tagesthemen/video-1709520.html",
+     "image": "https://images.tagesschau.de/image/18da6135-e933-4f3c-8571-11256bece0f7/AAABotNiIPw/AAABnSSvrFg/16x9-big/sendungsbild-1850968.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T22:32:40+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "summary": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+     "image": "https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T15:46:07+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen",
+     "summary": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 15 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+     "link": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+     "image": "https://images.tagesschau.de/image/b83a6ea9-0cee-420f-86eb-9dfb9ddf16b8/AAABotC35K4/AAABnSSvrFg/16x9-big/gaza-auto-zerstoert-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T15:46:07+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Gazastreifen - Mindestens 18 Tote nach israelischen Angriffen auf Palästinensergebiet",
+     "summary": "Nach israelischen Angriffen im Gazastreifen hat sich die Zahl der Todesopfer erhöht.",
+     "link": "https://www.deutschlandfunk.de/mindestens-18-tote-nach-israelischen-angriffen-auf-palaestinensergebiet-102.html",
+     "image": "https://bilder.deutschlandfunk.de/ef/9e/30/99/ef9e3099-da42-4319-813b-c81770b3b98e/hamas-gaza-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Hamas: Mindestens 18 Tote bei israelischen Angriffen in Gaza",
+     "summary": "Darunter zwei Kinder. Der Zivilschutz spricht von insgesamt 20 Toten",
+     "link": "https://www.derstandard.at/story/3000000356517/nahost-pal228stinenser-neun-tote-bei-israelischen-angriffen-in-gaza?ref=rss",
+     "image": "https://i.ds.at/z0BQBw/rs:fill:150:0/plain/lido-images/2027/01/01/ef138689-110d-4f9a-bb15-4c8a51fa5e96.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T08:31:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 11.54,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "SRF News",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.74,
+    "editorial_score": 53.4,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.86,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.17
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+     "summary": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
+     "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
+     "image": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Luftalarm in Ukraine kurz nach Ende der Waffenruhe",
+     "summary": "",
+     "link": "https://orf.at/stories/3452585/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T21:17:28+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg in der Ukraine – Die Neujahrs-Waffenruhe ist offiziell beendet",
+     "summary": "Die zweitägige Waffenruhe ist zu Ende. Es war die zweite von drei vereinbarten Feuerpausen.",
+     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-die-neujahrs-waffenruhe-ist-offiziell-beendet",
+     "image": "https://www.srf.ch/static/cms/images//320ws/87f1ce.webp",
+     "aggregator": false,
+     "published": "2027-01-01T21:25:01+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Neujahrswaffenruhe zwischen Russland und der Ukraine offiziell beendet",
+     "summary": "Sechs Zivilisten wurden laut ukrainischen Angaben durch russische Angriffe getötet, mindestens 15 verletzt. Auch auf russischer Seite gab es Verletzte",
+     "link": "https://www.derstandard.at/jetzt/livebericht/3000000356505/selenskyj-erste-gripen-kampfjets-aus-schweden-im-februar?ref=rss",
+     "image": "https://i.ds.at/C4aiNg/rs:fill:150:0/plain/lido-images/2027/01/01/562761d4-2cd4-4681-9e31-22699eb72793.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T08:00:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 10.59,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "DER STANDARD",
+    "n-tv",
+    "Spiegel"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:24:32+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "US",
+      "IL",
+      "PS",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.37,
+    "editorial_score": 65.5,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.98,
+     "source_reliability": 0.37,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [
+     "unbestätigt"
+    ],
+    "diversity": "",
+    "score_adjustment": -1.23
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
+     "summary": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+     "image": "https://images.tagesschau.de/image/24fdf3e8-fb55-4598-9155-a1d11c5b0360/AAABotPaTM8/AAABnSSvrFg/16x9-big/israel-1448.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T03:24:32+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Zivilschutz meldet viele Tote bei israelischen Angriffen",
+     "summary": "Trotz der im Gazastreifen geltenden Waffenruhe sind bei israelischen Angriffen offenbar zahlreiche Menschen getötet worden. Israels Militär spricht von Angriffen auf Terroristen.",
+     "link": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html",
+     "image": "https://www.zdfheute.de/assets/gazastreifen-israel-angriffe-tote-kind-100~384x216?cb=1798831179204",
+     "aggregator": false,
+     "published": "2027-01-01T20:28:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "USA und Israel starten erneut massive Angriffe auf den Iran – Luftabwehr in Israel, Jordanien und Emiraten aktiviert",
+     "summary": "Ziel der US-israelischen Angriffe dürften der Oberste Führer Mojtaba Khamenei und etliche weitere ranghohe Regimevertreter gewesen sein. Die neue Offensive soll laut US-Berichten \"Tage dauern\"",
+     "link": "https://www.derstandard.at/story/3000000356566/usa-und-israel-starten-erneut-massive-angriffe-auf-den-iran-trump-warnt-tehera?ref=rss",
+     "image": "https://i.ds.at/EyyUuw/rs:fill:150:0/plain/lido-images/2027/01/01/c8f0b1b3-b2bb-49e5-b4fe-25565935445b.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T23:18:44+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Eisenkot und Militär äußern sich: Was wollen die USA und Israel im Iran erreichen?",
+     "summary": "In der Nacht fliegen plötzlich wieder Bomben und Raketen im Nahen Osten. Ein Regimewechsel sei nicht gewünscht, sagen die beteiligten Personen. Sie verfolgen bei diesem Schlag einen anderen Plan.",
+     "link": "https://www.n-tv.de/politik/Was-wollen-die-USA-und-Israel-im-Iran-erreichen-id31694493.html",
+     "image": "https://www.n-tv.de/img/31694498/1798858171/Img_4_3/250/640755421.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T01:52:15+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Mindestens 14 Tote nach Angriffen Israels in Gaza",
+     "summary": "Mindestens 14 Tote nach Angriffen Israels in Gaza Spiegel Gazastreifen: Offenbar mindestens 15 Tote bei israelischen Angriffen tagesschau.de Kein Kurswechsel unter Eisenkot: Israel tötet trotz Waffenruhe etliche Menschen im Gazastreifen n-tv.de Zahlreiche Tote bei Luftangriffen auf Gaza - Panorama - SZ.de SZ.de Gazastreifen - Mindestens 18 Tote nach israelischen Angriffen auf Palästinensergebiet Deutschlandfunk",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanFyYjNVa2doRm1QYkduLV8xS2NmM1R5MVNOei02czBmWHBraXNlVHRuR0JTUW9EOWFhdlRsalV1UVlSdjFQMFktNFhIYzNlVjFsWXRoUDdNeW43RTBjNEZZXzBkckwweTBwZ3ZJYXIyWTJqV2h5N3N0M2tYdlE5NmtPbzRCZTRobGNrYjZqR3Z0TnZYV1RyN3pkYTJpdXJDeGZtRHI5ZVlpN3k4YU13SlFnMXktWmlUTGpEZUowMF9RMm9Hd084RG5icGtMMG0wckpn?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T20:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 10.57,
+   "outlets": [
+    "tagesschau",
+    "ORF",
+    "SPIEGEL",
+    "n-tv",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T20:28:00+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "FR"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.74,
+    "editorial_score": 71.2,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.49,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.06
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T19:52:14+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T19:52:14+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Sturm in Frankreich: 550.000 Haushalte ohne Strom",
+     "summary": "",
+     "link": "https://orf.at/stories/3452572/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T16:50:58+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm",
+     "summary": "Sturm »Eric« sorgt in Frankreich für Chaos. Mehr als eine halbe Million Haushalte müssen zeitweise ohne Strom auskommen, Züge können nicht mehr fahren. Auch ein wichtiges Wahrzeichen bleibt geschlossen.",
+     "link": "https://www.spiegel.de/ausland/wetter-in-europa-sturm-eric-legt-stromversorgung-in-frankreich-lahm-a-fa930df9-8eef-4b20-8d21-0196cea84ae4#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/2705891e-bd45-48f4-9471-a29f694b3e36_w520_r2.08_fpx69.99_fpy54.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T20:28:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Sturmtief sorgt für Unwetter: 550.000 Haushalte in Frankreich ohne Strom",
+     "summary": "In Frankreich sind Hunderttausende Haushalte ohne Strom, viele Züge fahren nicht. Auch ein wichtiges Wahrzeichen ist von Einschränkungen betroffen. Schuld ist Sturm \"Eric\", der inzwischen auch Kurs auf Deutschland nimmt.",
+     "link": "https://www.n-tv.de/panorama/550-000-Haushalte-in-Frankreich-ohne-Strom-id31694207.html",
+     "image": "https://www.n-tv.de/img/31694212/1798826792/Img_4_3/250/641903665.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T18:08:06+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "summary": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland tagesschau.de „Orkanartige Böen“ ziehen über Deutschland – Frau in Freiburg unter umgestürztem Baum eingeklemmt WELT Wetter in Europa: Sturm »Eric« legt Stromversorgung in Frankreich lahm Spiegel Sturm in Frankreich: 400.000 Haushalte ohne Strom WEB.DE Sturm \"Eric\" fegt über Frankreich, die Schweiz, Deutschland und Österreich derStandard.de",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lX3BJYlQ0ZnRYMjNrbjJfQlBQbjhaRWxRWmg2T3FUSEhrNFVobEUzeGJHamNtcWhyTDl4OTROQlpRTlpmZGlsY3VsNVBLY1lMWTQyTTJvZVVuM1U3MUZXcVA1RG5mZG1lSENkS2pnZmxUZw?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T19:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 10.41,
+   "outlets": [
+    "ORF",
+    "SPIEGEL",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T14:25:00+00:00",
+   "editorial": {
+    "primary": "AUTOMOBIL",
+    "secondary": "UNTERNEHMEN",
+    "subcategory": "hersteller",
+    "content_type": "INDUSTRY_UPDATE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "CN"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.71,
+    "editorial_score": 48.2,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 0.7,
+     "originality": 0.5,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.06,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.25,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.09
+   },
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "",
+     "link": "https://orf.at/stories/3452550/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T12:01:31+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "BMW und Mercedes: Rückruf von fast 800.000 Autos in China",
+     "summary": "Ein potenziell undichter Stecker, ein rissanfälliger Schlauch: Wegen möglicher Sicherheitsmängel müssen die deutschen Premiumhersteller BMW und Mercedes in China Hunderttausende Fahrzeuge in die Werkstätten holen.",
+     "link": "https://www.spiegel.de/wirtschaft/unternehmen/bmw-und-mercedes-rueckruf-von-fast-800-000-autos-in-china-a-738c706c-3382-451f-923a-629d8b605c4d#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b53af7d7-96ab-4d02-9829-4409ff79027e_w520_r2.08_fpx51.95_fpy49.98.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T14:25:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Autobauer: BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen",
+     "summary": "Brandgefahr bei BMW, Probleme mit Bremsschläuchen bei Mercedes: Die Autobauer rufen in China hunderttausende Fahrzeuge zurück, teilte die chinesische Marktaufsichtsbehörde mit.",
+     "link": "https://www.handelsblatt.com/unternehmen/industrie/autobauer-bmw-und-mercedes-muessen-in-china-rund-770.000-autos-zurueckrufen/100281358.html",
+     "image": "https://images.handelsblatt.com/L58V9dDmQQfn/cover/900/506/0/0/212/212/0.5/0.5/archiv-24.04.2026-china-peking-das-bmw-logo-ist-an-einem-messestand-waehrend-der-auto-china-202.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T08:28:36+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Mögliche Brandgefahr: BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "Bei BMW geht es um eine mögliche Brandgefahr, bei Mercedes um mögliche Probleme mit den Bremsen. Hunderttausende Autos müssen in China in die Werkstatt.",
+     "link": "https://www.wiwo.de/unternehmen/auto/moegliche-brandgefahr-bmw-und-mercedes-rufen-in-china-rund-772.000-autos-zurueck/100281365.html",
+     "image": "https://images.wiwo.de/Pm3uxRrxI65A/cover/900/506/0/0/314/313/0.5/0.5/file-photo-file-photo-a-bmw-logo-on-the-newly-presented-i3-long-wheelbase-model-at-the-companys-b.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:31:48+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "BMW und Mercedes rufen in China rund 772.000 Autos zurück",
+     "summary": "Die Autos werden wegen möglicher Sicherheitsmängel zurückgerufen",
+     "link": "https://www.derstandard.at/story/3000000356521/bmw-und-mercedes-rufen-in-china-rund-772000-autos-zur252ck?ref=rss",
+     "image": "https://i.ds.at/AHoQWw/rs:fill:150:0/plain/lido-images/2027/01/01/913afe87-1ff3-4f70-a2d3-a4521d513c7c.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:19:22+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Autobauer: BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen",
+     "summary": "Autobauer: BMW und Mercedes müssen in China rund 770.000 Autos zurückrufen Handelsblatt Rückruf in China: BMW und Mercedes rufen in China mehr als 700.000 Autos zurück DIE ZEIT BMW und Mercedes rufen in China rund 772.000 Autos zurück Finanzen.net BMW und Mercedes rufen in China fast 800.000 Autos zurück Spiegel Mögliche Sicherheitsmängel - BMW und Mercedes rufen in China rund 772.000 Autos zurück Deutschlandfunk",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc05NWmE5QUR6ckpPeGxidFljaWgwczJteXhEVFg1MGR0RWdsbndkbmp2YXdub2ZmclJzcDVPUnZOeXZuVnpmMExqWTQ4SzZVNDlubURCdlBEZE1wX1BwbERaSEphUkFIaEtEUksyWkxhVHNfOFQ1VFFiUmJZQlRWQlZYN3Y1eVB0VUJfM1NDcV9PSHE1VlRGVnVHS0dvSG9kZWJNUkVHdko2UjllaDJMTGJqem9YaXVsNUp1U1ptY2NOSjZpZDRPaFVDN2NEY21BTmtuQTBqbXE?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T08:28:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 10.18,
+   "outlets": [
+    "tagesschau Inland",
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "regierungsentscheidungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.79,
+    "editorial_score": 56.1,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 0.67,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.31
+   },
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T17:07:55+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Merz' Neujahrsansprache: \"Vertrauen wir uns selbst\"",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) ruft zu Zuversicht und Zusammenhalt auf. In seiner Neujahrsansprache fordert er, Fremdenfeindlichkeit und Antisemitismus keinen Raum zu geben.",
+     "link": "https://www.zdfheute.de/video/merz-neujahrsansprache-zusammenhalt-video-100.html",
+     "image": "https://www.zdfheute.de/assets/merz-neujahrsansprache-100~384x216?cb=1798715716354",
+     "aggregator": false,
+     "published": "2026-12-31T11:15:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Merz: \"Lassen wir nicht zu, dass Spaltung unser Land prägt\"",
+     "summary": "In seiner Neujahrsansprache wirbt Kanzler Merz für Geduld, Zuversicht und Zusammenhalt. Zugleich fordert er, auf die Stärke der \"freiheitlichen Demokratie\" zu vertrauen.",
+     "link": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+     "image": "https://www.zdfheute.de/assets/friedrich-merz-990~384x216?cb=1798633834443",
+     "aggregator": false,
+     "published": "2026-12-30T23:00:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
+     "summary": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er sich für 2027 Kooperation statt Konfrontation.",
+     "link": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-104.html",
+     "image": "https://bilder.deutschlandfunk.de/c3/c3/d6/36/c3c3d636-1c4c-4153-bec9-054acd142e11/hendrik-wuest-neujahrsansprache-gelsenkirchen-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 10.03,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "internationale_organisationen",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "AT",
+      "LB"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.73,
+    "editorial_score": 61.1,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.56
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "UNO - Blauhelm-Mission Unifil beginnt \"geordneten Rückzug\" aus dem Libanon",
+     "summary": "Nach dem Ablauf ihres Mandats hat die UNO-Mission Unifil im Libanon den Beginn des geordneten Rückzugs aus dem Süden des Landes bekanntgegeben.",
+     "link": "https://www.deutschlandfunk.de/blauhelm-mission-unifil-beginnt-geordneten-rueckzug-aus-dem-libanon-104.html",
+     "image": "https://bilder.deutschlandfunk.de/f5/09/f3/aa/f509f3aa-5a14-447b-a581-2ce4298f5367/unifil-blauhelme-libanon-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "UNO-Mission startet „geordneten Rückzug“",
+     "summary": "Die Blauhelmmission im Libanon (UNIFIL) hat nach dem Auslaufen ihres Mandats nach fast 50 Jahren am Freitag den Beginn ihres „geordneten“ Rückzugs aus dem Süden des Landes bekanntgegeben. Der Einsatz endet inmitten großer Spannungen im Land. Hintergrund ist ein Streit über die Entwaffnung der proiranischen Terrororganisation Hisbollah.",
+     "link": "https://orf.at/stories/3452573/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T20:00:48+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Blauhelm-Mission UNIFIL beginnt \"geordneten Rückzug\" aus dem Libanon",
+     "summary": "Mit Jahreswechsel ist das Mandat ausgelaufen. Österreichisches Bundesheer war zuletzt mit knapp 180 Personen beteiligt. Furcht vor Sicherheitsvakuum im Süden des Landes",
+     "link": "https://www.derstandard.at/story/3000000356557/blauhelm-mission-unifil-beginnt-geordneten-r252ckzug-aus-dem-libanon?ref=rss",
+     "image": "https://i.ds.at/TW13Gw/rs:fill:150:0/plain/lido-images/2027/01/01/d28bb202-b6ed-4ebf-88e3-aca2af0040e7.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:20:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 9.51,
+   "outlets": [
+    "ZDFheute",
+    "SRF News"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [
+    "lawine",
+    "Notfälle: Kaschmir - Lawinen reißen mindestens 60 Menschen in den Tod",
+    "Lawine verschüttet Dorf in Indien - 31 Leichen geborgen"
+   ],
+   "newest": "2027-01-01T17:59:00+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IN"
+     ],
+     "regions": [
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 64,
+    "source_quality": 0.78,
+    "editorial_score": 46.1,
+    "criteria": {
+     "public_interest": 0.42,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.86,
+     "statistical_value": 0.17,
+     "educational_value": 0.75,
+     "timeliness": 0.31,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.2,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.19
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Lawine verschüttet Dorf: Suche nach Vermissten läuft",
+     "summary": "Eine gewaltige Lawine hat in Kaschmir ein ganzes Dorf verschüttet. Zahlreiche Menschen kamen ums Leben, weitere werden vermisst. Indiens Rettungskräfte sind im Großeinsatz.",
+     "link": "https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
+     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lavine-evakuierung-100~384x216?cb=1798803716585",
+     "aggregator": false,
+     "published": "2027-01-01T17:59:00+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
+     "summary": "Nach tagelangen Schneefällen sind durch eine Lawine mindestens 65 Menschen gestorben. Ein Dorf wurde verschüttet.",
+     "link": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
+     "image": "https://www.srf.ch/static/cms/images//320ws/97bd624.webp",
+     "aggregator": false,
+     "published": "2026-12-31T19:14:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 9.47,
+   "outlets": [
+    "tagesschau Ausland",
+    "SRF News",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T02:54:31+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR",
+      "IQ"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.76,
+    "editorial_score": 50.3,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.95,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.01
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "summary": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+     "image": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-22T08:09:53+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg im Nahen Osten – USA und Israel: Militäroperation gegen den Iran gestartet",
+     "summary": "Die USA und Israel bestätigen den Angriff. Iran kündigt Vergeltungsangriffe an.",
+     "link": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-und-israel-militaeroperation-gegen-den-iran-gestartet",
+     "image": "https://www.srf.ch/static/cms/images//320ws/af898f.webp",
+     "aggregator": false,
+     "published": "2027-01-02T02:26:46+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Irankrieg: Iran meldet Tod von früherem Präsidentschaftskandidaten",
+     "summary": "Der Spitzenfunktionär Said Dschalili ist offenbar bei den Angriffen getötet worden. Die USA setzten eine ihrer stärksten konventionellen Bomben ein. Das Liveblog",
+     "link": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live",
+     "image": "https://img.zeit.de/politik/ausland/2027-01/file-photo-iranian-presidential-candidate-saeed-jalili-attends-a-campaign-event-in-tehran-bild/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-02T02:54:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 9.33,
+   "outlets": [
+    "ORF",
+    "Handelsblatt",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T02:53:01+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.71,
+    "editorial_score": 55.5,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.85,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.95,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.28
+   },
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "USA: „Superbombe“ MOAB im Iran eingesetzt",
+     "summary": "",
+     "link": "https://orf.at/stories/3452598/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T02:41:50+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran-Krieg: US-Militär bestätigt Einsatz von „Superbombe“ MOAB im Iran",
+     "summary": "Bereits in der ersten Amtszeit von Präsident Trump setzten die USA die GBU-43 - auch bekannt als „Mutter aller Bomben“ - ein. Nun hat Trump sie auch im Iran-Krieg genutzt.",
+     "link": "https://www.handelsblatt.com/politik/international/iran-krieg-us-militaer-bestaetigt-einsatz-von-superbombe-moab-im-iran/100281434.html",
+     "image": "https://images.handelsblatt.com/AOGTwKPPdhch/cover/900/506/0/0/107/106/0.5/0.5/us-praesident-donald-trump.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T02:53:01+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "8200 Kilogramm Sprengstoff: USA haben \"Mutter aller Bomben\" im Iran eingesetzt",
+     "summary": "Bei den nächtlichen Angriffen auf den Iran soll auch ein spezielles Geschoss eingesetzt worden sein. Medien berichten, das US-Militär habe MOAB gezündet - die \"Mutter aller Bomben\". Sie verursacht enorme Schäden.",
+     "link": "https://www.n-tv.de/politik/USA-haben-Mutter-aller-Bomben-im-Iran-eingesetzt-id31694504.html",
+     "image": "https://www.n-tv.de/img/31694501/1798858514/Img_4_3/250/89855059.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T02:14:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 8.99,
+   "outlets": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T21:21:25+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CU",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.74,
+    "editorial_score": 47.5,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.5,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.55,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.25,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.12
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Donald Trump zum US-Angriff auf Kuba",
+     "summary": "Nachdem die USA Kuba militärisch angegriffen hat, äußert sich der US-Präsident Donald Trump zu den aktuellen Geschehnissen.",
+     "link": "https://www.phoenix.de/angriff-auf-kuba-a-5257519.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-donald-trump-zum-us-angriff-auf-kuba-5257692-100~384x216?cb=1798473007699",
+     "aggregator": false,
+     "published": "2026-12-28T15:36:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+     "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+     "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80218074_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Laut Medienbericht: USA bereiten mögliche zweite Angriffswelle gegen Kuba vor",
+     "summary": "Das \"Wall Street Journal\" berichtet, die USA würden Militärgerät für Offensiveinsätze in Stellung bringen. US-Präsident Trump hatte den Einsatz von Bodentruppen nicht ausgeschlossen",
+     "link": "https://www.derstandard.at/story/3000000356558/us-bericht-china-und-russland-unterst252tzen-kuba-bei-drohnen-entwicklung?ref=rss",
+     "image": "https://i.ds.at/E5BJGw/rs:fill:150:0/plain/lido-images/2027/01/01/876c5433-4ef8-4ca5-b02a-6dab0fabadda.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T17:25:13+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Trump berät mit Sicherheitsteam: Iran warnt USA vor Angriff - es droht \"beispiellose Wirtschaftskrise\"",
+     "summary": "Nach dem US-Angriff auf Kuba könnte vor dem US-Angriff auf den Iran sein. Die Briten ziehen ihr Botschaftspersonal ab, während Trump und sein nationales Sicherheitsteam über neue Angriffe beraten. Das Land im Nahen Osten droht.",
+     "link": "https://www.n-tv.de/politik/Iran-warnt-USA-vor-Angriff-es-droht-beispiellose-Wirtschaftskrise-id31694372.html",
+     "image": "https://www.n-tv.de/img/31694444/1798850046/Img_4_3/250/641938810.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T21:21:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 8.79,
+   "outlets": [
+    "tagesschau",
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T23:42:17+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "MOBILITÄT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "AT",
+      "CH",
+      "FR",
+      "GB"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.73,
+    "editorial_score": 62.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.52,
+     "educational_value": 0.75,
+     "timeliness": 0.72,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.55,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.6
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "summary": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
+     "link": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
+     "image": "https://images.tagesschau.de/image/8cc185d6-1dc6-42e2-aafa-ccbe6264498b/AAABotNkEYU/AAABnSSvrFg/16x9-big/sendungsbild-1850972.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T22:34:48+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Sturmtief «Eric» sorgt in Frankreich und der Schweiz für Stromausfälle und beeinträchtigt den Flugverkehr",
+     "summary": "Der Sturm «Eric» fegt mit heftigen Böen über Frankreich hinweg: Hunderttausende Haushalte sind ohne Strom, viele Züge fahren nicht. Inzwischen hat der Sturm auch die Schweiz erreicht, wo es zu Stromausfällen, Strassensperrungen und Flugannullierungen kommt.",
+     "link": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
+     "image": "https://img-msp-prod.nzz.ch/2027/01/01/e29d6af7-3346-4142-aae4-b7ee8ba49efb.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4325,4325,x721,y0",
+     "aggregator": false,
+     "published": "2027-01-01T23:42:17+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Sturm \"Eric\" fegt über Frankreich, die Schweiz, Deutschland und Österreich",
+     "summary": "Im Norden Frankreichs sind 550.000 Haushalte ohne Strom. Swiss streicht zehn Flüge. Zahlreiche Feuerwehreinsätze in Vorarlberg und Tirol, Sturmböen bis 100 km/h in der Obersteiermark erwartet",
+     "link": "https://www.derstandard.at/story/3000000356559/sturm-eric-in-frankreich-400000-haushalte-ohne-strom?ref=rss",
+     "image": "https://i.ds.at/Ztf8gA/rs:fill:150:0/plain/lido-images/2027/01/01/ab852e6f-01a4-440d-9c48-cb73e7dfd5e2.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T17:59:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 8.18,
+   "outlets": [
+    "ZDFheute",
+    "sportschau",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T14:05:57+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "fussball",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.71,
+    "editorial_score": 51.5,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.03,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.08
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Uli Hoeneß verteidigt Umgang des FC Bayern mit Musiala",
+     "summary": "Uli Hoeneß verteidigt den Umgang des FC Bayern mit dem erkrankten Jamal Musiala. Der Klub stehe voll hinter dem Spieler, doch es gehe \"auch um wirtschaftliche Fragen\".",
+     "link": "https://www.zdfheute.de/sport/musiala-hoeness-erkrankung-fc-bayern-100.html",
+     "image": "https://www.zdfheute.de/assets/jamal-musiala-174~384x216?cb=1795358984129",
+     "aggregator": false,
+     "published": "2027-01-01T09:20:00+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Hoeneß verteidigt Aussagen über Musiala",
+     "summary": "Trotz heftiger Kritik aus den eigenen Reihen hält Uli Hoeneß seine Aussagen über die gesundheitliche Situation und sportliche Perspektive von Jamal Musiala für gerechtfertigt.",
+     "link": "https://www.sportschau.de/regional/br/br-fc-bayern-hoeness-verteidigt-aussagen-ueber-musiala-104.html",
+     "image": "https://images.sportschau.de/image/e6697870-ed7e-4380-bf4d-39ee82bd951e/AAABotDo3uQ/AAABnSSvrFg/16x9-big/br-jamal-musiala-238.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T10:59:50+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Uli Hoeneß über Causa Musiala: \"Es wurde niemand angegriffen\"",
+     "summary": "Bayerns Ehrenpräsident betont: \"Wir alle stehen voll und ganz hinter Jamal Musiala.\" Gleichzeitig sagt er: \"Aber ich bin auch Realist\"",
+     "link": "https://www.derstandard.at/story/3000000356547/hoene223-252ber-musiala-ich-bin-realist?ref=rss",
+     "image": "https://i.ds.at/gHKUsQ/rs:fill:150:0/plain/lido-images/2027/01/01/15599c1d-a358-4710-9f3b-bc5579dbdcb8.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T14:05:57+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Keine Reue auch bei Rummenigge: Hoeneß erklärt Musiala-Eklat: \"So was hat der FC Bayern noch nie erlebt\"",
+     "summary": "Die Gesundheit von Jamal Musiala treibt Uli Hoeneß um. Die Ikone des FC Bayern hält es für sinnvoll, die neurologische Erkrankung des 23-Jährigen öffentlich gemacht zu haben. Schließlich gehe es um etwas, das es in der langen Geschichte des deutschen Rekordmeisters noch nie gegeben habe.",
+     "link": "https://www.n-tv.de/sport/fussball/Hoeness-erklaert-Musiala-Eklat-So-was-hat-der-FC-Bayern-noch-nie-erlebt-id31693569.html",
+     "image": "https://www.n-tv.de/img/31693584/1798807530/Img_4_3/250/imago1072940543h.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T11:45:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 8.16,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.74,
+    "editorial_score": 59.9,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.49
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "2026 - Zahl der Gewebespenden gestiegen",
+     "summary": "Im Jahr 2026 gab es 4.800 Gewebespenden. Das meldet die Deutsche Gesellschaft für Gewebetransplantation (DGFG). Das ist eine Steigerung um knapp 15 Prozent. Dabei handelt es sich um vorläufige Zahlen der DGFG, die nach eigenen Angaben etwa die Hälfte aller Gewebespenden vermittelt.",
+     "link": "https://www.deutschlandfunk.de/zahl-der-gewebespenden-gestiegen-104.html",
+     "image": "https://bilder.deutschlandfunk.de/NO/VA/_f/93/NOVA_f9352dfe09672d01776f07abd6d74c7f/craft-12388203-asset-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Positiver Trend dauert an: Zahl der Gewebespenden steigt erneut",
+     "summary": "Die Zahl der Gewebespenden in Deutschland ist erneut gestiegen. Doch bei einem wichtigen Organteil bleibt die Versorgungslücke riesig.",
+     "link": "https://www.handelsblatt.com/technik/forschung-innovation/positiver-trend-dauert-an-zahl-der-gewebespenden-steigt-erneut/100281367.html",
+     "image": "https://images.handelsblatt.com/YDe90tLdyIKl/cover/900/506/0/0/107/106/0.5/0.5/gewebespenden.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T09:00:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 7.94,
+   "outlets": [
+    "Deutschlandfunk",
+    "ZEIT ONLINE"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "parlament",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.74,
+    "editorial_score": 55.4,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.6,
+     "relevance": 1.0,
+     "originality": 0.75,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.99,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.47
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.27
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Auch einzelne Tage möglich - Niedersachsen: Aus Bildungsurlaub wird Bildungszeit",
+     "summary": "Beschäftigte in Niedersachsen sollen ab dem neuen Jahr leichter und flexibler sogenannte Bildungszeit bei voller Lohnfortzahlung nutzen können.",
+     "link": "https://www.deutschlandfunk.de/niedersachsen-aus-bildungsurlaub-wird-bildungszeit-100.html",
+     "image": "https://bilder.deutschlandfunk.de/f1/fb/5d/6c/f1fb5d6c-5445-4f37-b594-69ecef07ad14/volkshochschule-deutschland-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gesetzesänderung: Aus Bildungsurlaub wird in Niedersachsen Bildungszeit",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2027-01/02/aus-bildungsurlaub-wird-in-niedersachsen-bildungszeit",
+     "image": "https://img.zeit.de/news/2027-01/02/aus-bildungsurlaub-wird-in-niedersachsen-bildungszeit-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-02T03:00:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 7.37,
+   "outlets": [
+    "Deutschlandfunk",
+    "ORF"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "RU",
+      "US",
+      "CU",
+      "CN"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.76,
+    "editorial_score": 42.0,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.99,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.38
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.4
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+     "summary": "Nach dem US-Angriff auf Havanna hat der kubanische Präsident Díaz-Canel in seiner Neujahrsbotschaft die Bürger zu Geschlossenheit aufgerufen. Díaz-Canel sagte, die Einheit sei die Grundlage für die Unabhängigkeit und Souveränität des Landes. Ähnlich äußerte sich sein Vorgänger Raul Castro.",
+     "link": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-104.html",
+     "image": "https://bilder.deutschlandfunk.de/d0/c0/09/ab/d0c009ab-af7c-4a1c-86cd-27f46e9efa25/diaz-canel-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Kuba wird „alle Hindernisse überwinden“",
+     "summary": "Wenige Tage nach dem US-Angriff auf Kuba hat sich der frühere kubanische Staatspräsident Raul Castro in einer Neujahrsbotschaft zuversichtlich gezeigt. Sein Land werde „alle Hindernisse überwinden“. Den Angriff der USA erwähnte er dabei nicht. Nur wenige Stunden zuvor hatte sich US-Präsident Donald Trump überzeugt gezeigt, dass die Familie Castro Kuba verlassen werde. China und Russland sollen Kuba unterdessen einem US-Geheimdienstbericht zufolge bei seinem Drohnenprogramm unterstützt haben.",
+     "link": "https://orf.at/stories/3452557/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T15:22:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 7.29,
+   "outlets": [
+    "Deutschlandfunk",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:32:33+00:00",
+   "editorial": {
+    "primary": "AUTOMOBIL",
+    "secondary": null,
+    "subcategory": "elektroautos",
+    "content_type": "INDUSTRY_UPDATE",
+    "format": "BRANCHEN_UPDATE",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "NO",
+      "CN"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.7,
+    "editorial_score": 46.5,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.52,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.18
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Automarkt - Norweger kaufen immer mehr chinesische E-Autos - Marktanteil bei Neuwagen mehr als 20 Prozent",
+     "summary": "In Norwegen ist im vergangenen Jahr rund jeder fünfte verkaufte Neuwagen von chinesischen Herstellern produziert worden.",
+     "link": "https://www.deutschlandfunk.de/norweger-kaufen-immer-mehr-chinesische-e-autos-marktanteil-bei-neuwagen-mehr-als-20-prozent-104.html",
+     "image": "https://bilder.deutschlandfunk.de/e8/5b/ed/25/e85bed25-ebb3-4246-a8fa-8de47c57a019/norwegen-lofoten-e-auto-autos-zapfsaeule-zunahme-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T03:32:33+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "China macht sich in Europa breit: Norweger kaufen immer mehr chinesische E-Autos",
+     "summary": "Norwegen ist der globale E-Auto-Primus. 2026 waren gut 98 Prozent aller verkauften Neufahrzeuge E-Autos. Doch offenbar findet ein Wandel statt: Immer mehr E-Autos stammen aus China.",
+     "link": "https://www.n-tv.de/wirtschaft/Norweger-kaufen-immer-mehr-chinesische-E-Autos-id31694061.html",
+     "image": "https://www.n-tv.de/img/31694089/1798820081/Img_4_3/250/566887292.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T16:35:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 6.79,
+   "outlets": [
+    "tagesschau Ausland",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T00:26:00+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": "WELT",
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "CN"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.76,
+    "editorial_score": 51.2,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.77,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.06
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erdbeben in China - mehr als 60 Tote im Nordwesten des Landes",
+     "summary": "Ein Erdbeben hat den Nordwesten Chinas erschüttert. Mehr als 60 Menschen starben, andere wurden unter Trümmern eingeschlossen. Schnee und Erdrutsche erschweren die Rettungsarbeiten.",
+     "link": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "image": "https://images.tagesschau.de/image/77821aee-1f50-419d-b486-a936da1b284b/AAABonNK-nI/AAABnSSvrFg/16x9-big/erdbeben-china-132.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-14T10:37:08+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Kolumbien: Mindestens 29 Tote bei Armeeangriff auf bewaffnete Gruppe",
+     "summary": "Kolumbien wird derzeit von einer schweren Welle der Gewalt erschüttert. Bei einem Angriff der Armee auf eine bewaffnete Gruppe starben laut Regierungsangaben mindestens 29 Menschen.",
+     "link": "https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/a547cc57-6cd8-4066-896b-76ac30a3cf03_w520_r2.08_fpx46.67_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T00:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 6.78,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv",
+    "SPORT1"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T22:53:12+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "leistungen",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.68,
+    "editorial_score": 57.2,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.8,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.66,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.36
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale",
+     "summary": "Der 19 Jahre alte Doppelweltmeister Luke Littler hat erst ein einziges Spiel bei einer Darts-WM verloren. Nach einem beeindruckenden Sieg gegen Rob Cross bekommt er nun im Halbfinale in London die Chance auf eine Revanche.",
+     "link": "https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/690aaa09-b65c-45d6-a1e2-4bb116db65fe_w520_r2.08_fpx51_fpy36.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T22:44:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Sieg im Weltmeister-Duell: Luke Littler macht Traum-Halbfinale bei der Darts-WM perfekt",
+     "summary": "Luke Littler übersteht auch bei der Darts-WM 2027 einen harten Test von Rob Cross. Gegen den Weltmeister von 2018 gewinnt der Titelverteidiger mit 5:3 - und fordert im Halbfinale seinen größten Konkurrenten.",
+     "link": "https://www.n-tv.de/sport/Luke-Littler-macht-Traum-Halbfinale-bei-der-Darts-WM-perfekt-id31694357.html",
+     "image": "https://www.n-tv.de/img/31694407/1798857241/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T22:53:12+00:00"
+    },
+    {
+     "source": "SPORT1",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Darts-WM: Luke Littler im Halbfinale! Gigantenduell perfekt",
+     "summary": "Darts-WM: Luke Littler im Halbfinale! Gigantenduell perfekt SPORT1 Darts-WM: Littler macht Traum-Halbfinale gegen Humphries perfekt BILD Darts-WM heute live: Littler, Humphries und Anderson kämpfen um den Halbfinaleinzug Sportbuzzer Darts-WM 2027: Luke Littler siegt gegen Rob Cross und ist erneut im Halbfinale Spiegel Darts-WM: Außenseiter steht im Halbfinale – Weltmeister ausgeschieden RP Online",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3lMOGhYQlRwRkF6cEx4TzJKNzUxTGo3em1oN1IxTExvanEwb2lWV2ZNZkVuWXZJb1FEUF9RQVZxNjIxZjRtbTE2cjBLSDItdHpReEFnVU9QYlhWNWowX1BvY2NWV1dOTF9kaDM3UWR5TU5LRkFEQjVYRTc3ZmtDVFE2SXdtMVFYVU1mcGt2UjhGZFB0NTU0TURkVGpkYkxfSXlrYV9RdlNDSTZtOUR0em1DWTVTQndSMHBmZ2lkWmFSemty?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T22:26:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 6.69,
+   "outlets": [
+    "tagesschau Ausland",
+    "ORF"
+   ],
+   "regions": [
+    "AT",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T01:10:52+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IL"
+     ],
+     "regions": [
+      "AT",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 24,
+    "source_quality": 0.78,
+    "editorial_score": 42.2,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.82,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.38
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.39
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "summary": "Die Hisbollah-Miliz hat den Tod ihres Generalstabschefs Abu Issa bestätigt. Er sei bei einem israelischen Angriff getötet worden. Es war der erste Angriff Israels seit Monaten - und der erste unter der Führung des neuen Premiers Eisenkot.",
+     "link": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "image": "https://images.tagesschau.de/image/00def3cc-6711-4496-85e9-10e4ef8407ba/AAABorbNVn8/AAABnSSvrFg/16x9-big/libanon-angriff-118.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T10:11:58+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Israels Armee warnt Hisbollah vor Angriffen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452597/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T01:10:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 6.66,
+   "outlets": [
+    "ZEIT ONLINE",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T01:44:28+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "POLITIK",
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "IR"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.68,
+    "editorial_score": 47.8,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.85,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.86,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.11
+   },
+   "articles": [
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "US-Luftangriffe auf den Iran: US-Demokraten wollen Irankrieg beenden",
+     "summary": "Nach den neuen Angriffen auf den Iran wollen US-Demokraten den Krieg per Gesetz beenden. Zwei Abgeordnete planen ein Amtsenthebungsverfahren gegen Donald Trump.",
+     "link": "https://www.zeit.de/politik/ausland/2027-01/us-luftangriffe-iran-hakeem-jeffries-demokraten-kongress",
+     "image": "https://img.zeit.de/politik/ausland/2027-01/us-luftangriffe-iran-hakeem-jeffries-demokraten-kongress-foto-1/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-02T01:44:28+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Wegen neuem Iran-Krieg: US-Demokraten wollen Amtsenthebung Trumps beantragen",
+     "summary": "Donald Trump lässt den Krieg mit dem Iran wieder aufflammen. In der Nacht fliegen die Raketen quer durch den Nahen Osten. Den US-Demokraten wird das zu viel, zwei von ihnen starten ein Amtsenthebungsverfahren.",
+     "link": "https://www.n-tv.de/politik/US-Demokraten-wollen-Amtsenthebung-Donald-Trumps-beantragen-id31694460.html",
+     "image": "https://www.n-tv.de/img/31694459/1798853802/Img_4_3/250/GettyImages-2308754735.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T00:54:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 6.55,
+   "outlets": [
+    "sportschau",
+    "WELT",
+    "Joyn"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T22:33:25+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "fussball",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.68,
+    "editorial_score": 54.8,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.64,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.24
+   },
+   "articles": [
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Union Berlin verpflichtet Ex-Herthaner Davie Selke",
+     "summary": "Der 1. FC Union Berlin hat Stürmer Davie Selke zurück in die Fußball-Bundesliga geholt. Der 31-Jährige wechselt vom türkischen Erstligisten Istanbul Basaksehir nach Berlin.",
+     "link": "https://www.sportschau.de/regional/rbb/rbb-union-berlin-verpflichtet-ex-herthaner-davie-selke-102.html",
+     "image": "https://images.sportschau.de/image/1f743d44-c840-4783-918d-a368cc58d278/AAABotLHgsk/AAABnSSvrFg/16x9-big/rbb-fussballspieler-davie-selke-wird-von-union-berlin-verpflichtet-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T22:33:25+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Davie Selke kehrt in die Bundesliga zurück",
+     "summary": "Nur Schalke 04 war in der Bundesliga bislang harmloser als Union Berlin. Nun soll Davie Selke der Offensive neues Leben einhauchen. Der Stürmer spielte einst für den Stadtrivalen.",
+     "link": "https://www.welt.de/sport/fussball/article6b37fcfba006df248423f9fc/union-berlin-er-spielte-einst-fuer-den-stadtrivalen-davie-selke-kehrt-in-die-bundesliga-zurueck.html",
+     "image": "https://images.welt.de/6b37fcfba006df248423f9fc/1a747160179484c81eac6d0a48f36be6-master/ci23x11-w1200/gyi-2248243249-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T19:35:09+00:00"
+    },
+    {
+     "source": "Joyn",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Transfer-Ticker: Fix! Davie Selke kehrt in die Bundesliga zurück",
+     "summary": "Transfer-Ticker: Fix! Davie Selke kehrt in die Bundesliga zurück Joyn Union Berlin: Ex-Hertha-Stürmer Davie Selke vor Wechsel nach Köpenick BILD Selke vor Deutschland-Rückkehr – Union Berlin zahlt marktwertgerechte Ablöse Transfermarkt Davie Selke verstärkt den 1. FC Union Berlin 1. FC Union Berlin Stürmer soll Krisenklub retten: Davie Selke kehrt in die Bundesliga zurück n-tv.de",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2IzZmlFUVhqRV9FY0hYS1hYalBDRVM1bzhYcGhvV2FMSy1MbTlrb1Q3ODZPZkduWm44M25pN3NHclJyOVJPRUMzWndFdVlqTlpzdWtRbDhKYS1aTVZDR09TSHRhNlduY1V0R2lQVVhMYmpSV1NmZE5NZWJVeE1zeW1RWFRTYThNYnBEUVBCaURXZC1ndHdpenYwcXFHcGVIaEhDX0ZHNjNLSEh1a3RLOXBVQU9pSVhRYnZfUUhMR2R0dC1wbEZzRUdnQjI?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-01T19:27:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 6.49,
+   "outlets": [
+    "WELT",
+    "BILD"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T03:24:05+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "turniere",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.64,
+    "editorial_score": 57.4,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.98,
+     "source_reliability": 0.64,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.53
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.37
+   },
+   "articles": [
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Deutschlands Darts-Star durchbricht die nächste Schallmauer",
+     "summary": "Die WM ist noch nicht vorbei, aber schon jetzt steht fest, dass Martin Schindler erneut deutsche Darts-Geschichte schreibt. Er klettert in der Weltrangliste unter die besten zehn.",
+     "link": "https://www.welt.de/sport/darts/article6b38154ea11b8fcd31851e37/darts-wm-erster-deutscher-in-den-top-10-martin-schindler-durchbricht-schallmauer.html",
+     "image": "https://images.welt.de/6b38154ea11b8fcd31851e37/548e632e2ee1c0b5b7db564328379e31/ci23x11-w1200/dpa-com-261230-99-698738-jpg",
+     "aggregator": false,
+     "published": "2027-01-01T21:31:03+00:00"
+    },
+    {
+     "source": "BILD",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Darts-WM: Schindler schreibt erneut deutsche Geschichte",
+     "summary": "Darts-WM: Schindler schreibt erneut deutsche Geschichte BILD 20:06 Abbruch bei Neujahrsspringen - aber Deutsche jubeln n-tv.de Martin Schindler springt als erster Deutscher in die Top 10 rbb24.de Trotz WM-Aus im Achtelfinale: Darts-Ikone fordert Schindler für Premier League BILD Darts-WM 2027: Bester Average, meiste 180er und weitere Statistiken SPORT1",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYk5oRkZ0ZE9GalRJWnlqSS1IcHAzbFk4dnVSRmVlNHkxaE9ZQkhNbjZRWDFQN1ZZQ1hETU5fNXR1T0N1ZUpDRWxQaTEtMWZPdmNGelRQS2JlZlpfNF9BM1RuUlJzYW9fOXZVbVFpenJMcXNaM3hHNG84VTJkN1planpJekMya1JPMDdHREloUm56U1FLeTVldTQ0anNMUkVYU3dybjNhOHJfMmtNMlF0LWNidzZ3MEk?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T03:24:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 6.44,
+   "outlets": [
+    "ORF",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-01T20:40:00+00:00",
+   "editorial": {
+    "primary": "UNTERHALTUNG",
+    "secondary": "GESUNDHEIT",
+    "subcategory": "musik",
+    "content_type": "CULTURE_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "GB"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.71,
+    "editorial_score": 39.1,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.5,
+     "source_reliability": 0.71,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.54
+   },
+   "articles": [
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "The Who wollen neues Album herausbringen",
+     "summary": "",
+     "link": "https://orf.at/stories/3452580/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-01T19:29:47+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "The Who: Gitarrist Pete Townshend plant erstes Album nach sieben Jahren Pause",
+     "summary": "The-Who-Gitarrist Pete Townshend hat ein neues Album der britischen Rockband angekündigt. Ihm zufolge soll es im Frühjahr erscheinen – auch wenn seine Frau dem Projekt skeptisch gegenüberstehe.",
+     "link": "https://www.spiegel.de/panorama/leute/the-who-gitarrist-pete-townshend-plant-erstes-album-nach-sieben-jahren-pause-a-a873af39-318a-424f-8456-59ccaf077531#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/d5799d2f-0001-0004-0000-000000383229_w520_r2.08_fpx51.18_fpy52.93.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T20:40:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Wir haben einen Plattenvertrag\": The Who kündigen erstes Album seit sieben Jahren an",
+     "summary": "The Who gehören zu den größten Rockbands aller Zeiten. Das letzte Album liegt allerdings schon mehr als sieben Jahre zurück. Doch Fans dürfen sich auf neue Songs freuen: Gitarrist Pete Townshend zufolge erscheinend sie bereits in wenigen Wochen.",
+     "link": "https://www.n-tv.de/leute/The-Who-kuendigen-erstes-Album-seit-sieben-Jahren-an-id31694343.html",
+     "image": "https://www.n-tv.de/img/31694346/1798836703/Img_4_3/250/536925665.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T20:02:01+00:00"
+    }
+   ]
+  }
+ ],
+ "editorial_balance": {
+  "note": "Letzte 72 h: 18 Videos – POLITIK 6, WELT 5, WIRTSCHAFT 3, GESELLSCHAFT 2, AUTOMOBIL 1.",
+  "window_hours": 72,
+  "videos": 18,
+  "categories": {
+   "POLITIK": 6,
+   "WELT": 5,
+   "WIRTSCHAFT": 3,
+   "GESELLSCHAFT": 2,
+   "AUTOMOBIL": 1,
+   "SPORT": 1
+  },
+  "subcategories": {
+   "sicherheit_justiz": 2,
+   "internationaler_handel": 1,
+   "inflation": 1,
+   "hersteller": 1,
+   "olympische_sportarten": 1
+  },
+  "formats": {
+   "NACHRICHT": 18
+  },
+  "subjects": {
+   "Polizei Berlin": 1,
+   "Niedersachsen": 1,
+   "Leipzig": 1,
+   "Niederlande": 1,
+   "Crans-Montana": 1,
+   "Le Constellation": 1,
+   "Grône": 1,
+   "Donald Trump": 1,
+   "Mark Carney": 1,
+   "Kanada": 1,
+   "China": 1,
+   "ADAC": 1,
+   "Tankstellen-Interessenverband": 1,
+   "Mineralölkonzerne": 1,
+   "BMW": 1,
+   "Mercedes-Benz": 1,
+   "chinesische Marktaufsichtsbehörde": 1,
+   "Gregor Deschwanden": 1,
+   "Andreas Wellinger": 1,
+   "Vierschanzentournee": 1
+  },
+  "countries": {
+   "CH": 2,
+   "DE": 1,
+   "US": 1,
+   "CA": 1,
+   "CN": 1
+  }
+ }
+}
