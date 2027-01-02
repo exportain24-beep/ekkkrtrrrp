@@ -218,3 +218,4 @@
 - vidIQ-Watch LyDhp4UYQns: „35 % ZOLL!“ Sek. 0, `chart` 25 → 35 % in Sek. 4, Deutsch fehlerfrei, nichts abgeschnitten; 3 Fotos ohne Gesicht im Loop, kein DACH-Bezug → Thema, nicht Machart.
 - Kein Hebel geändert: Inhaber-Grafik 2. Jan läuft, zweite Änderung würde Messung vermischen. Neu: CIA/Kuba YT 56 vs. FB 3.698 – Themen-Sperre-Kandidat nur für YouTube-Logik belegt; Verbraucher-Bezug trägt auch ohne Gesicht (Rückruf, Sprit).
 - 2027-01-02 05:41 Berlin · Growth-Brief · Credits 5.430 · Abos 103 · Views 157.131 · Top: Silvesternacht-Bilanz (german_facts 52.891 VPH; unser Video 87.760)
+- 2027-01-02 13:41 Berlin · Growth-Brief · Credits 5.405 · Abos 102 · Views 237.535 · Top: Silvesternacht-Bilanz ausklingend (german_facts 34.484 VPH); neu: Rente-Mythos (4.495 VPH); eigenes bestes: Iran/Superbombe 290 VPH
