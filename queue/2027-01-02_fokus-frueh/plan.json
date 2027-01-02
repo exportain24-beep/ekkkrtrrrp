@@ -1,0 +1,92 @@
+{
+  "format": "single",
+  "candidate_id": 6,
+  "pillar": "WELT",
+  "region": "INT",
+  "kicker": "IRAN-KRIEG",
+  "hook_screen": "SUPERBOMBE IM IRAN",
+  "hook_text": "Iran-Krieg: Superbombe",
+  "hook_voice": "Trump zündet im Iran-Krieg die Mutter aller Bomben.",
+  "beats": [
+    {
+      "voice": "MOAB heißt die Superbombe: achttausendzweihundert Kilo Sprengstoff. Das US-Militär bestätigt den Einsatz.",
+      "big": "MOAB",
+      "label": "8.200 Kilo Sprengstoff"
+    },
+    {
+      "voice": "Chamenei selbst war ein Ziel: Irans Oberster Führer stand im Visier von USA und Israel.",
+      "big": "CHAMENEI",
+      "label": "Oberster Führer im Visier"
+    },
+    {
+      "voice": "Dschalili ist offenbar tot. Der frühere Präsidentschaftskandidat kam laut Iran bei den Angriffen ums Leben.",
+      "big": "DSCHALILI",
+      "label": "offenbar getötet"
+    },
+    {
+      "voice": "Israel meldet Raketen aus dem Iran, auch Jordanien und die Emirate schalten die Luftabwehr ein. Die Offensive soll Tage dauern.",
+      "big": "RAKETEN",
+      "label": "Iran schlägt zurück",
+      "map": {
+        "places": [
+          {
+            "country": "IL",
+            "on": "Israel"
+          }
+        ]
+      }
+    }
+  ],
+  "loop_line": "Einen Regimewechsel wollen die Angreifer nach eigenen Angaben nicht – doch überlebt Chamenei?",
+  "headline": "Iran-Krieg: Superbombe und Jagd auf Chamenei",
+  "highlight": [
+    "Iran-Krieg"
+  ],
+  "entities": [
+    "Donald Trump",
+    "Modschtaba Chamenei",
+    "Said Dschalili",
+    "Iran"
+  ],
+  "youtube_title": "Iran-Krieg: Trump zündet Superbombe – überlebt Chamenei?",
+  "description_lead": "Iran-Krieg: USA und Israel starten in der Nacht neue massive Angriffe auf den Iran, das US-Militär bestätigt den Einsatz der Superbombe MOAB. Ziel war auch Irans Oberster Führer Modschtaba Chamenei, der frühere Präsidentschaftskandidat Said Dschalili ist laut Iran offenbar tot – Iran feuert Raketen auf Israel.",
+  "tags": [
+    "Iran-Krieg",
+    "Iran",
+    "Trump",
+    "Donald Trump",
+    "Chamenei",
+    "Modschtaba Chamenei",
+    "Said Dschalili",
+    "MOAB",
+    "Mutter aller Bomben",
+    "Israel",
+    "USA",
+    "Nahost",
+    "Raketen",
+    "Krieg"
+  ],
+  "hashtags": [
+    "#irankrieg",
+    "#iran",
+    "#trump"
+  ],
+  "facebook_caption_line1": "Iran-Krieg: USA setzen die „Mutter aller Bomben“ ein – auch Irans Oberster Führer Chamenei war Ziel der Angriffe",
+  "facebook_question": "Führen die neuen Angriffe zu einem Ende des Iran-Kriegs – oder zu einem noch größeren Krieg?",
+  "comment_question": "Bringen die neuen Angriffe den Iran-Krieg schneller zum Ende – ja oder nein?",
+  "editorial": {
+    "primary": "WELT",
+    "secondary": "POLITIK",
+    "subcategory": "globale_konflikte",
+    "format": "NACHRICHT",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "why_it_matters": "Die neue US-israelische Offensive gegen Irans Führung kann den Krieg im Nahen Osten ausweiten.",
+    "subjects": [
+      "Donald Trump",
+      "Modschtaba Chamenei",
+      "Said Dschalili",
+      "Iran",
+      "Israel"
+    ]
+  }
+}
