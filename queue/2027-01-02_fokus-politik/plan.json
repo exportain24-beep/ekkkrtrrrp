@@ -1,0 +1,54 @@
+{
+  "format": "single",
+  "candidate_id": 0,
+  "new_development": "Seit dem Morgen neu: Iran meldet fast 100 Tote, die Revolutionsgarden greifen als Vergeltung die Ölindustrie in Saudi-Arabien und den Emiraten an, die Bundesregierung ist sehr besorgt und weitet ihre Reisewarnungen aus, Parteien warnen vor Folgen für Energiepreise.",
+  "pillar": "POLITIK",
+  "region": "DE",
+  "kicker": "IRAN-KRIEG",
+  "hook_screen": "ANGRIFF AUFS ÖL",
+  "hook_text": "Iran-Krieg: Angriff aufs Öl",
+  "hook_voice": "Iran-Krieg: Iran schlägt zurück und greift die Ölindustrie am Golf an.",
+  "beats": [
+    {
+      "voice": "Fast hundert Tote meldet Iran nach der Angriffsnacht von USA und Israel. Getroffen wurden auch die Atomanlagen Natans und Isfahan.",
+      "big": "100 TOTE",
+      "label": "laut iranischen Angaben"
+    },
+    {
+      "voice": "Saudi-Arabien und die Emirate: Dort greifen Irans Revolutionsgarden jetzt petrochemische Anlagen an.",
+      "big": "SAUDI-ARABIEN",
+      "label": "Vergeltung am Golf",
+      "map": {"places": [{"country": "SA", "on": "Saudi-Arabien"}]}
+    },
+    {
+      "voice": "Die Bundesregierung ist sehr besorgt und weitet ihre Reisewarnungen für die Region aus.",
+      "big": "REISEWARNUNG",
+      "label": "Berlin reagiert"
+    },
+    {
+      "voice": "Parteien in Berlin warnen vor Folgen für unsere Sicherheit und die Energiepreise.",
+      "big": "ENERGIEPREISE",
+      "label": "Folgen für Deutschland"
+    }
+  ],
+  "loop_line": "Trump sagt, der Einsatz sei zeitlich nicht begrenzt – wie teuer wird dieser Krieg für uns?",
+  "headline": "Iran-Krieg: Angriffe auf Ölindustrie",
+  "highlight": ["Iran-Krieg"],
+  "entities": ["Iran", "Saudi-Arabien", "Bundesregierung", "Donald Trump"],
+  "youtube_title": "Iran-Krieg: Angriff auf Golf-Öl – wird Energie bei uns teurer?",
+  "description_lead": "Iran-Krieg: Nach den Angriffen von USA und Israel meldet Iran fast 100 Tote, die Revolutionsgarden schlagen gegen petrochemische Anlagen in Saudi-Arabien und den Vereinigten Arabischen Emiraten zurück. Die Bundesregierung ist sehr besorgt und weitet Reisewarnungen aus, Parteien warnen vor Folgen für Sicherheit und Energiepreise – Donald Trump kündigt weitere Angriffe an.",
+  "tags": ["Iran-Krieg", "Iran", "Trump", "Bundesregierung", "Energiepreise", "Saudi-Arabien", "Vereinigte Arabische Emirate", "Revolutionsgarden", "Reisewarnung", "Natans", "Isfahan", "Israel", "Nahost", "Ölpreis"],
+  "hashtags": ["#irankrieg", "#iran", "#energiepreise"],
+  "facebook_caption_line1": "Iran-Krieg: Iran greift die Ölindustrie am Golf an – Berlin ist sehr besorgt und warnt vor Reisen in die Region",
+  "facebook_question": "Wird der Iran-Krieg auch bei uns Energie teurer machen?",
+  "comment_question": "Rechnen Sie wegen des Iran-Kriegs mit höheren Energiepreisen – ja oder nein?",
+  "editorial": {
+    "primary": "POLITIK",
+    "secondary": "WELT",
+    "subcategory": "internationale_beziehungen",
+    "format": "NACHRICHT",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "why_it_matters": "Irans Angriffe auf die Ölindustrie am Golf und die neuen Reisewarnungen betreffen Sicherheit, Reisende und Energiepreise in Deutschland.",
+    "subjects": ["Iran", "Bundesregierung", "Saudi-Arabien", "Vereinigte Arabische Emirate", "Donald Trump"]
+  }
+}
