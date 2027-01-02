@@ -1,45 +1,36 @@
-# Growth-Brief – 1. Jan 2027, 13:41 Berlin (vidIQ, 25 Credits, Rest 5.500)
+# Growth-Brief – 2. Jan 2027, 05:41 Berlin (vidIQ, 30 Credits, Rest 5.430)
 
 ## Kanal
-- **90 Abos (+23 seit 31. Dez = Tagesrekord, +46 in 7 Tagen) · 141.313 Views (+7.550 seit 31. Dez, +54.060 in 7 Tagen) · 152 Videos.**
-- Abo-Quote heute ≈ 3 pro 1.000 neue Views (Ziel 2) – erstmals über Ziel, getragen vom Silvester-Video.
+- **103 Abos (+36 seit 31. Dez = neuer Tagesrekord, +59 in 7 Tagen) · 157.131 Views (+23.368 seit 31. Dez, +69.857 in 7 Tagen) · 156 Videos.**
+- Abo-Quote 1. Jan ≈ 1,5 pro 1.000 neue Views (Ziel 2) – Silvester-Schub hält, aber unter Ziel.
 
-## Eigene Uploads (öffentliche Zähler, 13:41)
-- **Bestes:** „Silvester-Bilanz: 200 Festnahmen – braucht es ein Böllerverbot?“ **25.794 in 7 h = 3.685 VPH**, 438 Likes, 223 Komm., Breakout 11,9x (Kanalrekord nach 7 h).
-- Neu: „Crans-Montana ein Jahr danach: Wer trägt die Schuld an 41 Toten?“ 435 in 1 h (435 VPH) – noch zu jung zum Urteilen.
-- Solide: Merz-Neujahrsansprache 1.822 (79 VPH, 31 Komm.) · Gefangenentausch Ukraine 1.290 (72 VPH) · Trump nach Putin-Anruf 1.290 (52 VPH).
-- **Schwächstes:** CIA widerspricht Trump/Kuba **44 (2,3 VPH)** · Tankrabatt endet 406 (19 VPH) · Leverkusen-Mordverdacht 913 (29 VPH).
-- Lektion: Das Tagesthema, das gerade ALLE erleben (Silvesternacht), + harte Zahl + Ja/Nein-Frage = 50–100x unser Normaltempo und 223 Kommentare.
-  Abos folgen dem Reißer-Tempo – am Tag nach Großereignissen sofort das Ereignis selbst bringen, nicht die 4./5. Folge alter Themen.
+## Eigene Uploads 1. Jan (öffentliche Zähler, 05:41)
+- **Bestes:** „Silvester-Bilanz: 200 Festnahmen – braucht es ein Böllerverbot?“ **87.760 Views, 629 Likes, 424 Komm., Breakout 11,4x** – vidIQ listet es unter den DACH-Outliers der Woche.
+- Stark: „Rückruf bei BMW und Mercedes: 772.000 Autos – auch bei uns?“ 1.144 (104 VPH) · Crans-Montana 1.155 (68 VPH) · Spritpreise 17 Cent 949 (73 VPH).
+- **Schwächstes:** „Trump erhöht Autozölle auf 35 %“ **60 (4 VPH)** · Neujahrsspringen 99 in 10 h (9,9 VPH) · CIA/Kuba (31. Dez) 61.
+- Lektion: Verbraucher-Frage mit „auch bei uns?“ (Rückruf 104 VPH) schlägt dieselbe Autobranche ohne DACH-Bezug (Autozölle 4 VPH) um Faktor 26.
 
-## Heißeste DACH-Themen in Shorts (seit 31. Dez)
-1. **Silvesternacht-Bilanz** – unser Video 3.685 VPH · Stuttgarter Zeitung „Silvesternacht in Deutschland: Zahlreiche Verletzte und Hunderte Festnahmen“ 6.052 / 2.631 VPH ·
-   :newstime (gleicher Titel) 3.824 / 1.530 VPH · impuls politico „Angriff in Deutschland, 93 000 Polizisten in Frankreich“ 23,2K / 1.195 VPH. Nachlegen nur mit neuen amtlichen Zahlen, keine Verletzten-Bilder.
-2. **AfD Sachsen-Anhalt / Siegmund** – Vindex „AfD spart Millionen in Sachsen-Anhalt“ 115,7K / 8.542 VPH · BundesKönig „Ulrich Siegmund (AfD) macht deutlich“ 98,9K / 7.127 VPH ·
-   Streetvoices „Siegmund Gänsehaut-Moment“ 44,8K / 4.044 VPH · Berlin360° YouGov-Umfrage Sachsen-Anhalt 17,4K (3,3x). Nur neutral: Umfragezahl + Gegenstimme.
-3. **Sozialstaat & Steuergeld** – OOPS „Sozialstaat unbezahlbar“ 119,6K / 6.917 VPH (209 Komm.) · Vindex „Finanzminister verballert Steuergeld“ 120,4K / 6.475 VPH ·
-   Barbara Ruscher „Alleinerziehend in Deutschland: Wo bleibt der Sozialstaat?“ 16,2K / 1.060 VPH.
-4. **Rente** – DK-Finanzkanzlei (230 Abos) „45 Jahre Mindestlohn, Vollzeit: Das ist deine Rente“ 115,6K / 5.109 VPH (133 Komm.) ·
-   Hallervorden „Regierung trickst bei der Rente – oder?“ 57,2K / 2.401 VPH · Finanztip „Sparst Du für Deine Rente – oder …?“ 6,2K / 1.246 VPH (7 h).
-5. **Thüringen: Höcke vs. Voigt** – Streetvoices „Björn Höcke-Drohung an Mario Voigt“ 91,1K / 6.447 VPH. Nur belegtes Zitat, beide Seiten.
-6. **Neu ab 1. Januar / Sprit** – OOPS „Ab dem 01.01.2027“ 19,3K / 1.524 VPH · TONY BROWN Spritpreise 34,7K / 2.258 VPH ·
-   ZDFheute „Teurer Sprit ab Neujahr“ 63,7K (2x) · watson „Das ändert sich ab dem 1. Januar in der Schweiz“ 73,1K (45x Breakout).
-7. **Trump & Autos** – My Finance Time „Trump verbietet China-Autos: Wird es auch für Mercedes eng?“ 49,8K / 6,2K VPH (30x) → DE-Folge Autoindustrie.
-8. **Österreich: Stocker/Putin** – OE24 „Stockers Kriegs-Sager: So kontert Putin-Botschaft“ 64,9K (135x Breakout) – DACH-Reichweite über AT.
-- Kuba im Markt abgekühlt (tagesschau 671K/702K, aber 3 Tage alt); bei uns tot (44 Views). Leverkusen: WELT Netzreporter 107K / 527 VPH, bei uns ermüdet.
-- Wettbewerber-Outliers (7 Kanäle, diese Woche): keine Treffer.
+## Heißeste DACH-Themen in Shorts (seit 1. Jan)
+1. **Silvesternacht-Bilanz (Tag 2)** – german_facts „So lief die Silvesternacht gestern ab in Deutschland“ 497K / 52.891 VPH · OOPS „Silvester in Berlin“ 313K / 29.359 VPH ·
+   Stuttgarter Zeitung „…Zahlreiche Verletzte und Hunderte Festnahmen“ 62,8K / 3.532 VPH · :newstime 41,7K (2x). Nachlegen nur mit neuen amtlichen Zahlen/Böllerverbot-Debatte, keine Verletzten-Bilder.
+2. **Kanzler-Umfrage 2027** – „Kanzlersturz 2027? Fast jeder Zweite in Deutschland rechnet damit.“ 113K / 7.686 VPH (Kanal 1,2K Abos!). Neutral: Umfragezahl + Quelle.
+3. **Bundesbank / Bargeld** – tatzeiten „Warum steckt die Bundesbank Geld in den Trockner?“ 165K / 21.761 VPH (692 Abos) – Erklär-Frage zu Alltagsgeld zieht.
+4. **Trump vs. China-Autos & deutsche Hersteller** – My Finance Time „Trump verbietet China-Autos: Wird es auch für Mercedes eng?“ 57K, **30x**, 6.2K VPH. DACH-Bezug im Titel = Unterschied zu unserem Autozoll-Flop.
+5. **Sprit/Geld/Löhne/Rente** – WEN „Endlich darf ich wieder bezahlen #spritpreise“ 50,7K / 5.567 VPH · Maja Göpel „Deutschland braucht die höchsten Löhne“ 62K / 3.925 VPH (272 Komm.) ·
+   Summenstrich „Bis 67 arbeiten bringt am meisten Rente? Falsch“ 16,6K / 2.329 VPH.
+6. **Thüringen** – german_facts „Wegen gestern schaut gerade ganz Deutschland nach Thüringen“ 22K in 4 h / 5.340 VPH – Anlass aus Daten nicht erkennbar, vor Nutzung mit ≥2 Quellen prüfen.
+7. **Neuerungen ab 1. Januar** – watson „Das ändert sich ab dem 1. Januar in der Schweiz“ 74,5K, **45x** · AT: OE24 „Stockers Kriegs-Sager: So kontert Putin-Botschaft“ 68,4K, **135x**.
+8. **Dauerbrenner der Woche** – tagesschau Kuba/Díaz-Canel 694K (5,2x) · Leverkusen Hauseinsturz: ZDFheute 257K, RTL WEST 134K, WELT Haftbefehl 29,5K (Themen-Ermüdung bei uns beachten: max. 3 je Thema/5 Tage).
+   eineminutenachrichten „Corona-Alarm in Europa! Neuinfektionen fast verdoppelt!“ 220K (2,6x).
+- Politik-Clips mit Parteien (Vindex „Die SPD verliert einen Landrat“ 83K / 6.601 VPH, AfD-Statement-Clips) laufen stark – für uns nur als neutrale Fakten-Meldung mit Gegenstimme.
 
-## Gewinner-Titelmuster (echte Titel)
-- „Silvester-Bilanz: 200 Festnahmen – braucht es ein Böllerverbot?“ (unser) – Ereignis: Zahl – Ja/Nein-Frage.
-- „45 Jahre Mindestlohn, Vollzeit: Das ist deine Rente“ – Zahl + Du-Bezug + Alltagsschmerz, 7 s.
-- „Trump verbietet China-Autos: Wird es auch für Mercedes eng?“ – Person + Handlung, dann DE-Folge als Frage.
-- Muster: Zahl/Person vorn, Folge für „dich“, Ja/Nein-Schluss. Top-VPH-Clips anderer Kanäle oft 6–10 s.
+## Gewinner-Titelmuster
+- **Zeitbezug „gestern/heute“ + Deutschland:** „So lief die Silvesternacht gestern ab in Deutschland“ (52.891 VPH).
+- **Zahl/Anteil + Frage an alle:** „Kanzlersturz 2027? Fast jeder Zweite in Deutschland rechnet damit.“ (7.686 VPH).
+- **Warum-Frage zu Alltagsgeld:** „Warum steckt die Bundesbank Geld in den Trockner?“ (21.761 VPH).
+- **Ereignis + „auch für uns?“:** „Trump verbietet China-Autos: Wird es auch für Mercedes eng?“ (30x) – deckt sich mit unserem Rückruf-Erfolg.
+- Konkurrenz-Kanäle (eineminutenachrichten, ZDFheute, WELT u. a.): diese Woche keine Breakouts in der Kanal-Abfrage.
 
-## Keywords (vidIQ, YouTube-Suche DE – Werte aus 05:41-Lauf 31. Dez, kein neuer Abruf im 13:41-Lauf)
-- nachrichten 173.422 · nachrichten live 42.749 · nachrichten aktuell 31.362 · welt nachrichten 28.117 · nachrichten heute 18.494.
-- Saison-Tags, wenn zutreffend: Silvester, Silvesternacht, Böllerverbot, 2027, 1. Januar, Rente, Spritpreise, Sozialstaat.
-
-## Für den Rest des 1. Jan
-- Ein Thema pro Short, Gesicht/Zahl im ersten Bild. Kandidaten: Silvester-Folge nur mit neuer amtlicher Bilanz (Polizei/Feuerwehr/Kliniken) ·
-  Was ändert sich 2027 (Rente, Mindestlohn, Sprit – mit Euro/Cent-Zahl) · Sozialstaat-Kosten mit belegter Zahl · Sachsen-Anhalt-Umfrage neutral.
-- Keine Herkunfts-Zuspitzung, keine Gerüchte, keine Gewaltbilder; politisch neutral; keine Kuba-/Leverkusen-Folge ohne großen neuen Fakt.
+## Keywords (vidIQ, YouTube-Suche DE, Monatsvolumen)
+- nachrichten 168.452 · nachrichten live 39.763 · **nachrichten aktuell 34.125** · welt nachrichten 28.020 · nachrichten heute 18.574.
+- Empfehlung: „nachrichten aktuell“/„nachrichten heute“ in Beschreibung/Hashtags, wo sachlich passend; Silvester, Rente, Spritpreise, Bundesbank als Eigennamen in Titel-Anfang.
