@@ -1,0 +1,2910 @@
+{
+ "slot": {
+  "id": "fokus-politik",
+  "format": "single",
+  "time": "18:30",
+  "label": "Fokus Politik",
+  "focus": "Nur Tie-Breaker – immer zuerst die populärsten, meistberichteten Nachrichten. Bei Gleichstand bevorzugt: Die eine große politische oder sicherheitspolitische Enthüllung bzw. Eilmeldung des Tages aus Berlin, Wien, Bern oder Brüssel (Regierung, Kanzleramt, Hackerangriffe, Spionage, große Entscheidungen, Skandale).",
+  "notify_subscribers": false
+ },
+ "slot_time": "2027-01-02T18:30:00+01:00",
+ "date_text": "Samstag, 2. Januar 2027",
+ "already_published": [
+  "CIA widerspricht Trump bei Kuba",
+  "Ukraine-Krieg: 1.400 Gefangene frei",
+  "Silvester: ein Toter, 200 Festnahmen",
+  "Crans-Montana: ein Jahr ohne Prozess",
+  "Trump erhöht Autozölle auf 35 Prozent",
+  "Spritpreise springen um 17 Cent",
+  "BMW und Mercedes: Rückruf in China",
+  "Wind-Abbruch beim Neujahrsspringen",
+  "Iran-Krieg: Superbombe und Jagd auf Chamenei",
+  "Ukraine: Waffenruhe vorbei, Raketenalarm",
+  "Sturmtief Eric: ein Toter im Süden",
+  "Ausweis aufs Handy: d-you startet"
+ ],
+ "candidates": [
+  {
+   "id": 0,
+   "score": 25.33,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutsche Welle",
+    "SRF News",
+    "SPIEGEL",
+    "ZEIT ONLINE",
+    "Süddeutsche",
+    "Handelsblatt",
+    "NZZ",
+    "WELT",
+    "n-tv"
+   ],
+   "regions": [
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:44:00+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "POLITIK",
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 100,
+    "source_quality": 0.8,
+    "editorial_score": 77.7,
+    "criteria": {
+     "public_interest": 0.7,
+     "importance": 0.65,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.99,
+     "source_reliability": 0.8,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.39
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+     "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+     "image": "https://images.tagesschau.de/image/a3af8a27-5663-4899-b44c-068c39865352/AAABotcSoLc/AAABnSSvrFg/16x9-big/israel-1460.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T14:50:50+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "summary": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+     "image": "https://images.tagesschau.de/image/a9d33043-ab17-4b78-a9e6-1dfec4800940/AAABotYFJ7U/AAABnSSvrFg/16x9-big/friedrich-merz-574.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:12:04+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA und Israel starten Angriffe auf Ziele im Iran",
+     "summary": "USA und Israel starten Angriffe auf Ziele im Iran",
+     "link": "https://www.tagesschau.de/video/video-1709736.html",
+     "image": "https://images.tagesschau.de/image/3f433897-2054-482c-a1f5-0807c6214276/AAABotb82_k/AAABnSSvrFg/16x9-big/sendungsbild-1851250.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:20:22+00:00"
+    },
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "USA und Israel greifen Iran an",
+     "summary": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "image": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T08:24:55+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "summary": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html",
+     "image": "https://images.tagesschau.de/image/a9d33043-ab17-4b78-a9e6-1dfec4800940/AAABotYFJ7U/AAABnSSvrFg/16x9-big/friedrich-merz-574.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:12:04+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+     "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+     "image": "https://images.tagesschau.de/image/a3af8a27-5663-4899-b44c-068c39865352/AAABotcSoLc/AAABnSSvrFg/16x9-big/israel-1460.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T14:50:50+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "USA und Israel greifen Iran an",
+     "summary": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
+     "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+     "image": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T08:24:55+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "90 Sekunden, um Schutz zu suchen - die Nacht in Tel Aviv",
+     "summary": "Die USA und Israel greifen erneut Iran an: In Tel Aviv verbringen die Menschen wegen Gegenangriffen Irans die Nacht in Schutzräumen. Eine ZDF-Reporterin erlebt den Ausnahmezustand.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-iran-angriffe-tel-aviv-reportage-israel-nahost-100.html",
+     "image": "https://www.zdfheute.de/assets/tel-aviv-122~384x216?cb=1798887479878",
+     "aggregator": false,
+     "published": "2027-01-02T13:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "score": 14.28,
+   "outlets": [
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "DER STANDARD",
+    "WELT",
+    "DIE ZEIT"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "FINANZEN",
+    "secondary": null,
+    "subcategory": "boerse",
+    "content_type": "FINANCIAL_MARKETS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 82,
+    "source_quality": 0.7,
+    "editorial_score": 69.9,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.0
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Gleichstellung - Frauenanteil in Dax-Vorständen steigt auf Höchststand - bleibt jedoch unter 30 Prozent",
+     "summary": "Der Frauenanteil in den Vorständen der Dax-Konzerne ist auf einen Höchststand gestiegen.",
+     "link": "https://www.deutschlandfunk.de/frauenanteil-in-dax-vorstaenden-steigt-auf-hoechststand-bleibt-jedoch-unter-30-prozent-100.html",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Spitzenpositionen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+     "summary": "Seit 2021 müssen börsennotierte Unternehmen mehr Frauen in die Chefetagen befördern. Bei Dax-Konzernen wirkt die Vorgabe. Doch in der zweiten Reihe geht es rückwärts.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/karriere-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281476.html",
+     "image": "https://images.handelsblatt.com/-7b2ERSNvKSx/cover/900/506/0/0/605/0/0.5/0.5/archiv-07.07.2021-berlin-illustration-eine-frau-geht-in-einem-buerohaus-eine-treppe-hoch.-gest.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T09:28:53+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Spitzenpositionen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+     "summary": "Seit 2021 sind börsennotierte Unternehmen verpflichtet, mehr Frauen in die Chefetagen zu befördern. Bei den Dax-Konzernen hat das den gewünschten Effekt. Doch in der zweiten Reihe geht es rückwärts.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/spitzenpositionen-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281461.html",
+     "image": "https://images.handelsblatt.com/yfKMoS6yovWI/cover/900/506/0/0/115/115/0.5/0.5/symbolbild-frau-in-unternehmen.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T06:00:05+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Geschlechterparität: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+     "summary": "Seit 2021 sind börsennotierte Unternehmen verpflichtet, mehr Frauen in die Chefetagen zu befördern. Bei Dax-Konzernen hat das den erhofften Effekt.",
+     "link": "https://www.wiwo.de/finanzen/boerse/geschlechterparitaet-frauenanteil-in-dax-vorstaenden-steigt-auf-rekordhoch/100281477.html",
+     "image": "https://images.wiwo.de/im33G0ScgATA/cover/900/506/0/0/606/0/0.5/0.5/archiv-07.07.2021-berlin-illustration-eine-frau-geht-in-einem-buerohaus-eine-treppe-hoch.-gest.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T09:17:49+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Frauenanteil in DAX-Vorständen steigt auf Rekordhoch",
+     "summary": "67 von 247 Vorstandsposten sind laut einer Analyse von Russell Reynolds Associates von Frauen besetzt. Das ist ein Anteil von rund 27 Prozent",
+     "link": "https://www.derstandard.at/story/3000000356584/frauenanteil-in-dax-vorst228nden-steigt-auf-rekordhoch?ref=rss",
+     "image": "https://i.ds.at/ZVlaTg/rs:fill:150:0/plain/lido-images/2027/01/02/3314e991-0ebf-4ce9-bda2-1e9d6abc74f1.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:48:36+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Mehr Frauen in Dax-Vorständen – aber kaum eine schafft es an die Spitze",
+     "summary": "Der Frauenanteil in den Chefetagen erreicht mit 27,1 Prozent einen Höchststand. Besonders häufig verantworten Managerinnen das Personalressort. Bei den Vorstandsvorsitzenden dominieren weiterhin Männer.",
+     "link": "https://www.welt.de/wirtschaft/article6b38db35d034db398dbab4be/boersenunternehmen-mehr-frauen-in-dax-vorstaenden-aber-kaum-eine-schafft-es-an-die-spitze.html",
+     "image": "https://images.welt.de/6b38db35d034db398dbab4be/cbbd8aad9ed9096bf1ccc80f80dad05b-master/ci23x11-w1200/dpa-com-270102-935-1843377-jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:58:09+00:00"
+    },
+    {
+     "source": "DIE ZEIT",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Frauen in Dax-Vorständen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch",
+     "summary": "Frauen in Dax-Vorständen: Frauenanteil in Dax-Vorständen steigt auf Rekordhoch DIE ZEIT Gleichstellung: Frauenanteil in Dax-Vorständen erreicht Rekordhoch Spiegel Frauen in Dax-Vorständen auf Rekordhoch, aber seltener an der Spitze FAZ Top News im Newsticker +++ Frauenanteil in Dax-Vorständen steigt auf Rekordhoch +++ Comdirect Frauenanteil in Dax-Vorständen steigt auf Rekordhoch WELT",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0lKeVVEV1VDN0NUSml1anRVUnE1S1dFa1lWMTVOMS11U1ltTjZuLXd1eXl1eTlnUUt4THR3QTg0VGo5NXEwUk95bWZiM2FRSmdScFROenFMa2pMUE02aDR6OFowT1psTXkzTUg0NE1iUTh0UHE4WXpMUEl0cFJFTmNEUXRvak5MQWg5Y0tzLUFCaTlOZXhHMVRObWR6emx5WTJqQVlESG5VazlqNU5F?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T11:24:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "score": 14.09,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "Deutschlandfunk",
+    "Handelsblatt",
+    "WELT"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 70,
+    "source_quality": 0.75,
+    "editorial_score": 66.2,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 1.0,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.81
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+     "summary": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+     "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+     "image": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T13:56:17+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
+     "summary": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
+     "link": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html",
+     "image": "https://images.tagesschau.de/image/c851d3f6-a700-472a-83f5-c5a14ac548e9/AAABotUSoLU/AAABnSSvrFg/16x9-big/angriff-iran-104.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T13:56:17+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "\"Mutter aller Bomben\" im Einsatz - Druck auf Trump wächst",
+     "summary": "Die USA und Israel greifen erneut Iran an, das US-Militär nutzt die \"Mutter aller Bomben\". Was die Waffe kann und was für Trump auf dem Spiel steht.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-israel-iran-angriffe-bombe-100.html",
+     "image": "https://www.zdfheute.de/assets/us-militaer-angriff-iran-100~384x216?cb=1798884333125",
+     "aggregator": false,
+     "published": "2027-01-02T10:08:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Hintergrund - \"Mutter aller Bomben\" von der US-Armee im Iran eingesetzt",
+     "summary": "Bei den jüngsten Angriffen auf den Iran haben die USA nach eigenen Angaben auch ihre stärkste nicht-atomare Bombe eingesetzt: Die als \"Mutter aller Bomben\" bezeichnete Bombe wurde demnach auf eine von den iranischen Revolutionsgarden genutzte Insel abgeworfen.",
+     "link": "https://www.deutschlandfunk.de/mutter-aller-bomben-von-der-us-armee-im-iran-eingesetzt-100.html",
+     "image": "https://bilder.deutschlandfunk.de/99/c5/b0/91/99c5b091-c5a1-4485-94f0-3b14852978e4/mother-of-all-bombs-100-1280x1280.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran-Krieg: Die „Mutter aller Bomben“ – Was der Einsatz der GBU-43 bedeutet",
+     "summary": "Die rund 9.500 Kilogramm schwere Bombe gilt als stärkste nichtnukleare Waffe der US-Streitkräfte. Fachleute werten den Einsatz als weitere Eskalation und als Warnung an die iranische Marine.",
+     "link": "https://www.handelsblatt.com/politik/international/iran-krieg-die-mutter-aller-bomben-was-der-einsatz-der-gbu-43-bedeutet/100281504.html",
+     "image": "https://images.handelsblatt.com/QJTCOgbI8-3Q/cover/900/506/0/0/0/0/0.5/0.5/handout-02.01.2027-auf-diesem-bild-aus-einem-vom-us-zentralkommando-veroeffentlichten-vid.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T12:28:36+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "USA werfen „Mutter aller Bomben“ auf Iran ab – das macht die Superwaffe so gefährlich",
+     "summary": "Die USA haben ihre gewaltigste konventionelle Bombe über einer iranischen Insel abgeworfen. Die Waffe kann große Flächen verwüsten. Ihr Einsatz ist jedoch ein äußerst riskantes Manöver.",
+     "link": "https://www.welt.de/wirtschaft/plus6b38e566d034db398dbab54d/militaerschlag-usa-werfen-mutter-aller-bomben-auf-iran-ab-das-macht-die-superwaffe-so-gefaehrlich.html",
+     "image": "https://images.welt.de/6b38e566d034db398dbab54d/561597628858b07d8b75a4da71fea48d-master/ci23x11-w1200/89855059-jpg",
+     "aggregator": false,
+     "published": "2027-01-02T13:02:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "score": 13.81,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "Handelsblatt",
+    "WirtschaftsWoche",
+    "heise online",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T12:27:00+00:00",
+   "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": "POLITIK",
+    "subcategory": "kuenstliche_intelligenz",
+    "content_type": "TECHNOLOGY_DISCOVERY",
+    "format": "TECHNOLOGIE_UPDATE",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CN"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 82,
+    "source_quality": 0.73,
+    "editorial_score": 51.1,
+    "criteria": {
+     "public_interest": 0.58,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.75,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.75,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.06
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "summary": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
+     "link": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
+     "image": "https://images.tagesschau.de/image/14b35d87-4eba-495f-b043-ad5be5cf598c/AAABostJTUQ/AAABnSSvrFg/16x9-big/chinesische-autos-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T09:39:06+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump verhängt Importverbot für chinesische Autos",
+     "summary": "Präsident Trump hat ein Gesetz zum Einfuhrverbot chinesischer Autos in die USA unterschrieben. Es ist einer der härtesten Schritte Washingtons im Automobilsektor seit Jahrzehnten.",
+     "link": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
+     "image": "https://www.zdfheute.de/assets/china-export-autos-100~384x216?cb=1798709270693",
+     "aggregator": false,
+     "published": "2026-12-31T11:24:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit: US-Chipgesetz gegen China tritt in Kraft – Peking droht mit Gegenmaßnahmen",
+     "summary": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Er unterschrieb das Gesetz nicht, blockierte es aber auch nicht.",
+     "link": "https://www.handelsblatt.com/politik/international/handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft/100281489.html",
+     "image": "https://images.handelsblatt.com/-wIV7mhoUcB7/cover/900/506/0/0/232/232/0.5/0.5/files-this-aerial-view-shows-byd-electric-cars-that-will-be-exported-to-south-america-stacked-at-t.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:28:47+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Handelsstreit: US-Chipgesetz gegen China tritt in Kraft",
+     "summary": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Er unterschrieb das Gesetz nicht, blockierte es aber auch nicht.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-us-chipgesetz-gegen-china-tritt-in-kraft/100281482.html",
+     "image": "https://images.handelsblatt.com/gwSMZVFIuAkm/cover/900/506/0/0/107/106/0.5/0.5/xi-jinping-und-donald-trump.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T09:41:20+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "KI-Chips: US-Chipgesetz gegen China tritt in Kraft",
+     "summary": "US-Präsident Donald Trump kritisierte das Gesetz, blockierte es aber nicht. Die chinesische Regierung droht mit Gegenmaßnahmen.",
+     "link": "https://www.wiwo.de/politik/ausland/ki-chips-us-chipgesetz-gegen-china-tritt-in-kraft/100281490.html",
+     "image": "https://images.wiwo.de/sIt8x-lxWvZz/cover/900/506/0/0/278/147/0.5/0.5/g20-summit-in-florida-u.s.-president-donald-trump-r-and-chinese-president-xi-jinping-attend-a-group.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:37:21+00:00"
+    },
+    {
+     "source": "heise online",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "US-Chipgesetz gegen China tritt in Kraft",
+     "summary": "Die neuen Exportregeln der USA für KI-Chips können nach Worten von US-Präsident Trump das Verhältnis zu Peking zerrütten. Dennoch gelten sie jetzt.",
+     "link": "https://www.heise.de/news/US-Chipgesetz-gegen-China-tritt-in-Kraft-11574390.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T12:27:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "US-Chipgesetz gegen China tritt in Kraft",
+     "summary": "Peking droht mit \"entschlossenen Gegenmaßnahmen\". US-Präsident Trump unterzeichnete das Gesetz nicht, legte aber auch kein Veto dagegen ein",
+     "link": "https://www.derstandard.at/story/3000000356582/us-chipgesetz-gegen-china-tritt-in-kraft?ref=rss",
+     "image": "https://i.ds.at/Qe6tiA/rs:fill:150:0/plain/lido-images/2027/01/02/1f44c647-1812-4816-bbb3-16c05fe35c38.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:06:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "score": 13.4,
+   "outlets": [
+    "tagesschau",
+    "ORF",
+    "NZZ",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T13:40:03+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "AT",
+      "CH",
+      "FR"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.73,
+    "editorial_score": 72.7,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 0.8,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.84,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 1.14
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T19:52:14+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+     "summary": "Ein schwerer Sturm hat Frankreich getroffen, Hunderttausende Haushalte waren ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+     "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+     "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T19:52:14+00:00"
+    },
+    {
+     "source": "ORF",
+     "region": "AT",
+     "weight": 0.95,
+     "title": "Sturm „Eric“: Hunderttausende ohne Strom in Frankreich",
+     "summary": "",
+     "link": "https://orf.at/stories/3452701/",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T13:40:03+00:00"
+    },
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Sturmtief «Eric» sorgt in Frankreich und der Schweiz für Stromausfälle und beeinträchtigt den Flugverkehr",
+     "summary": "Der Wintersturm «Eric» hat in Frankreich mindestens fünf Menschen verletzt und Hunderttausende Haushalte von der Stromversorgung abgeschnitten. In der Schweiz laufen am Samstag die Reparaturarbeiten an beschädigten Stromleitungen.",
+     "link": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
+     "image": "https://img-msp-prod.nzz.ch/2027/01/02/38d7dad8-d253-4f91-b58f-6b6d9dad71d0.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=4000,4000,x1000,y0",
+     "aggregator": false,
+     "published": "2027-01-02T11:20:08+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Sturm \"Eric\" fegt über Frankreich, die Schweiz, Deutschland und Österreich",
+     "summary": "Im Norden Frankreichs sind 550.000 Haushalte ohne Strom. Swiss streicht zehn Flüge. Zahlreiche Feuerwehreinsätze in Vorarlberg und Tirol, Sturmböen bis 100 km/h in der Obersteiermark erwartet",
+     "link": "https://www.derstandard.at/story/3000000356559/sturm-eric-in-frankreich-400000-haushalte-ohne-strom?ref=rss",
+     "image": "https://i.ds.at/Ztf8gA/rs:fill:150:0/plain/lido-images/2027/01/01/ab852e6f-01a4-440d-9c48-cb73e7dfd5e2.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T17:59:24+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Sturmtief sorgt für Unwetter: 550.000 Haushalte in Frankreich ohne Strom",
+     "summary": "In Frankreich sind Hunderttausende Haushalte ohne Strom, viele Züge fahren nicht. Auch ein wichtiges Wahrzeichen ist von Einschränkungen betroffen. Schuld ist Sturm \"Eric\", der inzwischen auch Kurs auf Deutschland nimmt.",
+     "link": "https://www.n-tv.de/panorama/550-000-Haushalte-in-Frankreich-ohne-Strom-id31694207.html",
+     "image": "https://www.n-tv.de/img/31694212/1798826792/Img_4_3/250/641903665.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T18:08:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "score": 13.32,
+   "outlets": [
+    "tagesschau Ausland",
+    "Deutschlandfunk",
+    "Süddeutsche",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [
+    "Straße von Hormus: Iran meldet 13 Schiffe, die auf Seeminen gelaufen sind – sieben sollen in Flammen stehen"
+   ],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR",
+      "IQ",
+      "SA"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 68,
+    "source_quality": 0.75,
+    "editorial_score": 56.7,
+    "criteria": {
+     "public_interest": 0.5,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.2,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.34
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "summary": "Die Angriffe im Nahen Osten gehen weiter: Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+     "link": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+     "image": "https://images.tagesschau.de/image/977330a7-7030-4a37-bc7b-e959dbad49e0/AAABopyzH-U/AAABnSSvrFg/16x9-big/irans-rakete-kuwait-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-22T08:09:53+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Krieg im Nahen Osten - Nach US-israelischen Angriffen: Iran greift Ölindustrie in Saudien-Arabien und Vereinigten Arabischen Emiraten an",
+     "summary": "Als Reaktion auf die amerikanisch-israelischen Luftangriffe auf den Iran haben die Revolutionsgarden Vergeltungsschläge gegen petrochemische Anlagen in Saudi-Arabien und den Vereinigten Arabischen Emiraten geflogen.",
+     "link": "https://www.deutschlandfunk.de/nach-us-israelischen-angriffen-iran-greift-oelindustrie-in-saudien-arabien-und-vereinigten-arabische-106.html",
+     "image": null,
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Krieg in Nahost: Für den Nahen Osten beginnt der Albtraum erneut",
+     "summary": "Iran greift in nur wenigen Stunden fast alle Länder der Region an. Meist kann die Luftabwehr die Drohnen und Raketen abfangen. Aber wie lange noch?",
+     "link": "https://www.sueddeutsche.de/politik/iran-israel-angriff-raketen-drohnen-li.3603869",
+     "image": "https://www.sueddeutsche.de/2027/01/02/7d126d54-86dc-4e52-b1a2-f855e5d0eabb.jpg?rect=220%2C0%2C3515%2C2636&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-02T08:26:47+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran-Krieg: Iran meldet auch Angriffe auf Atomanlagen Natans und Isfahan",
+     "summary": "Die wichtigsten Anlagen des iranischen Nuklearprogramms werden erneut ins Visier genommen. Etwa in Isfahan, wo beinahe atomwaffentaugliches Material vermutet wird.",
+     "link": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-meldet-auch-angriffe-auf-atomanlagen-natans-und-isfahan/100281499.html",
+     "image": "https://images.handelsblatt.com/eTaR51BNdC1u/cover/900/506/0/0/108/107/0.5/0.5/atomanlage-in-isfahan-angegriffen.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T12:16:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "score": 12.89,
+   "outlets": [
+    "ZDFheute",
+    "SRF News",
+    "sportschau",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T14:02:22+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "olympische_sportarten",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "AT",
+      "BR"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 70,
+    "source_quality": 0.72,
+    "editorial_score": 60.3,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.87,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.51
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Franzose Orecchioni schockt die Konkurrenz, Grammel Vierter",
+     "summary": "Der Franzose Diego Orecchioni hat völlig überraschend den Riesenslalom von Kranjska Gora gewonnen. Bester Deutscher war Anton Grammel auf Rang vier.",
+     "link": "https://www.zdfheute.de/sport/wintersport/ski-alpin-kranjska-gora-riesenslalom-maenner-ergebnis-100.html",
+     "image": "https://www.zdfheute.de/assets/diego-orecchioni-alpin-ski-100~384x216?cb=1798894539273",
+     "aggregator": false,
+     "published": "2027-01-02T13:19:00+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Riesenslalom in Kranjska Gora – Orecchioni fährt in wildem Rennen überraschend zum Sieg",
+     "summary": "Die Franzosen feiern in Kranjska Gora einen Doppelsieg. Loïc Meillard kann seine Halbzeitführung nicht nutzen.",
+     "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-kranjska-gora-orecchioni-faehrt-in-wildem-rennen-ueberraschend-zum-sieg",
+     "image": "https://www.srf.ch/static/cms/images//320ws/89dbcb.webp",
+     "aggregator": false,
+     "published": "2027-01-02T13:02:16+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Riesenslalom-Krimi: Grammel verpasst Podest hauchdünn",
+     "summary": "Der Riesenslalom in Kranjska Gora endet mit einem Überraschungssieg des Franzosen Diego Orecchioni. Anton Grammel verpasst bei schwierigen Bedingungen das Podest hauchdünn.",
+     "link": "https://www.sportschau.de/wintersport/ski-alpin/riesenslalom-krimi-grammel-verpasst-podest-hauchduenn,ski-alpin-riesenslalom-kranjska-gora-102.html",
+     "image": "https://images.sportschau.de/image/6cd45f1c-f344-4d9d-afb7-8282dcb3becb/AAABotZqKaI/AAABnSSvrFg/16x9-big/grammel-112.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T12:57:32+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Orecchioni gewinnt überraschend RTL in Kranjska Gora",
+     "summary": "Der Franzose setzt sich in einem wilden Rennen vor Landsmann Anguenot und Pinheiro Braathen aus Brasilien durch. Schwarz wird als bester Österreicher Fünfter",
+     "link": "https://www.derstandard.at/story/3000000356583/meillard-vor-krimi-entscheidung-in-kranjska-gora-voran?ref=rss",
+     "image": "https://i.ds.at/mLoI-g/rs:fill:150:0/plain/lido-images/2027/01/02/a87e85cd-c926-428d-815b-d2951d618230.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:09:52+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "\"Kampf von oben bis unten\": Hundertstel-Krimi kostet deutsches Ski-Ass den Podestplatz",
+     "summary": "Anton Grammel gelingt im Riesenslalom von Kranjska Gora das nächste Top-Ergebnis. Eine Hundertstelsekunde fehlt dem 28-Jährigen aber zum Podest. Ein Franzose feiert einen Sensationssieg.",
+     "link": "https://www.n-tv.de/sport/Wintersport/Hundertstel-Krimi-kostet-deutsches-Ski-Ass-den-Podestplatz-id31695502.html",
+     "image": "https://www.n-tv.de/img/31695466/1798899806/Img_4_3/250/imago1087669566h.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T14:02:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "score": 11.88,
+   "outlets": [
+    "tagesschau",
+    "SRF News",
+    "Handelsblatt",
+    "DER STANDARD",
+    "n-tv"
+   ],
+   "regions": [
+    "AT",
+    "CH",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T12:08:29+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "AT",
+      "CH",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 70,
+    "source_quality": 0.73,
+    "editorial_score": 52.6,
+    "criteria": {
+     "public_interest": 0.47,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.86,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 0.73,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.13
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
+     "summary": "Die Waffenruhe zwischen Russland und der Ukraine war von Beginn an brüchig. Beide Seiten beklagten zahlreiche Verstöße. Seit vergangener Nacht ist die Feuerpause nun auch offiziell beendet, die Angriffe wurden wieder aufgenommen.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+     "image": "https://images.tagesschau.de/image/f1594edf-d848-4a53-a307-9dfc5611a351/AAABotY7NlU/AAABnSSvrFg/16x9-big/sumy-128.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T12:08:29+00:00"
+    },
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
+     "image": "https://images.tagesschau.de/image/c86dcb8d-6d54-4096-8698-a779ea0aa5dd/AAABorMRWQY/AAABnSSvrFg/16x9-big/ukraine-kiew-224.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-26T19:15:12+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Krieg in der Ukraine – Die Neujahrs-Waffenruhe ist offiziell beendet",
+     "summary": "Die zweitägige Waffenruhe ist zu Ende. Es war die zweite von drei vereinbarten Feuerpausen.",
+     "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-die-neujahrs-waffenruhe-ist-offiziell-beendet",
+     "image": "https://www.srf.ch/static/cms/images//320ws/87f1ce.webp",
+     "aggregator": false,
+     "published": "2027-01-01T21:25:01+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ukraine-Krieg: Neujahrs-Waffenruhe in der Ukraine beendet",
+     "summary": "Nach Ablauf der Neujahrs-Waffenruhe zwischen der Ukraine und Russland wird Alarm vor möglichen russischen Angriffen mit Raketen und Kampfdrohnen ausgelöst. Der Krieg kehrt zurück.",
+     "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html",
+     "image": "https://images.handelsblatt.com/7F2GWRzjFYaH/cover/900/506/0/0/107/106/0.5/0.5/silvester-kiew.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T21:43:39+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Moskau nimmt Angriffe nach Waffenruhe auf",
+     "summary": "Auch die Ukraine hat die Gegenangriffe wieder aufgenommen",
+     "link": "https://www.derstandard.at/jetzt/livebericht/3000000356554/moskau-nimmt-angriffe-nach-waffenruhe-auf?ref=rss",
+     "image": "https://i.ds.at/ctZxLQ/rs:fill:150:0/plain/lido-images/2027/01/02/22f84c7c-ccfd-4b8e-954f-65418eb57f1b.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:15:37+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Nach Ablauf der Waffenruhe: Russland setzt Angriffe mit unverminderter Härte fort",
+     "summary": "Am Neujahrstag um 23 Uhr lief die brüchige Waffenruhe zwischen Russland und der Ukraine aus. Moskau lässt daraufhin keine Zeit verstreichen und nimmt umgehend seine nächtlichen Luftangriffe und Offensivbemühungen an der Front wieder auf.",
+     "link": "https://www.n-tv.de/politik/Russland-setzt-Angriffe-mit-unverminderter-Haerte-fort-id31695047.html",
+     "image": "https://www.n-tv.de/img/31695057/1798888604/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "score": 10.78,
+   "outlets": [
+    "ZDFheute",
+    "Süddeutsche",
+    "WELT"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [
+    "Dem Iran bricht seine wichtigste Einnahmequelle weg – doch Trumps massiver Wirtschaftsdruck stößt an Grenzen"
+   ],
+   "newest": "2027-01-02T15:15:40+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 56,
+    "source_quality": 0.7,
+    "editorial_score": 51.9,
+    "criteria": {
+     "public_interest": 0.38,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.8,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.95,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.2,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.09
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Trump: US-Demokraten \"beste Waffe Irans\"",
+     "summary": "Nach Luftangriffen der USA und Israels auf Iran hat US-Präsident Trump die Entscheidung verteidigt. Iran sei eine \"blutrünstige Diktatur\". Außerdem griff er die Demokraten scharf an.",
+     "link": "https://www.zdfheute.de/politik/ausland/iran-usa-donald-trump-israel-luftangriffe-100.html",
+     "image": "https://www.zdfheute.de/assets/trump-778~384x216?cb=1798901117642",
+     "aggregator": false,
+     "published": "2027-01-02T15:01:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Gemeinsamer Militäreinsatz: USA und Israel greifen Iran an",
+     "summary": "Laut US-Präsident Donald Trump ist der Militäreinsatz nicht zeitlich begrenzt. Iran meldet erste Todesfälle – die Streitkräfte starten Vergeltungsangriffe.",
+     "link": "https://www.sueddeutsche.de/politik/teheran-krieg-maschhad-explosionen-isfahan-bandar-abba-tel-aviv-vergeltungsschlaege-eisenkot-trump-li.3603806",
+     "image": "https://www.sueddeutsche.de/2027/01/01/d968dbed-78a7-4c27-aae8-f78e8097f2d6.jpg?rect=667%2C0%2C2667%2C2000&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-02T00:21:53+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "„Entwaffnung und Vernichtung der Bedrohung durch dieses frenetische, terroristische Regime“",
+     "summary": "US-Präsident Donald Trump verteidigt die Angriffe auf den Iran und kündigt weitere Militärschläge an. Als Ziel nennt er, Irans Fähigkeit zum Bau einer Kernwaffe dauerhaft zu zerstören. Sehen Sie Trumps Statement hier in voller Länge.",
+     "link": "https://www.welt.de/politik/ausland/video6b3910685a25007e0a37528c/trump-ueber-angriff-auf-iran-entwaffnung-und-vernichtung-der-bedrohung-durch-dieses-frenetische-terroristische-regime.html",
+     "image": "https://images.welt.de/6b3910685a25007e0a37528c/85f2db695c925ea24456746a70fb0795/ci16x9-w1200/1798902279678-2312598348-jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:15:40+00:00"
+    },
+    {
+     "source": "WELT",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Israel bestätigt Angriffe auf Irans Atomanlagen – USA setzen „Mutter aller Bomben“ ein",
+     "summary": "Nach einer monatelangen Phase relativer Ruhe haben die USA und Israel den Iran mit massiven Luftangriffen überzogen. Die Reporter Daniel Koop und Gerit Seebald berichten.",
+     "link": "https://www.welt.de/politik/ausland/video6b38f0295a25007e0a37504b/krieg-in-nahost-israel-bestaetigt-angriffe-auf-irans-atomanlagen-usa-setzen-mutter-aller-bomben-ein.html",
+     "image": "https://images.welt.de/6b38f0295a25007e0a37504b/cd5b3a7f2edd53d3eb2b4ab2cd1343af/ci16x9-w1200/2027-01-02t103033z-275118396-rc23kpahjofi-rtrmadp-3-iran-crisis-jpg",
+     "aggregator": false,
+     "published": "2027-01-02T12:55:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "score": 10.35,
+   "outlets": [
+    "tagesschau Ausland",
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "UA",
+      "IN"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.79,
+    "editorial_score": 59.4,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.65,
+     "relevance": 0.7,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.47
+   },
+   "articles": [
+    {
+     "source": "tagesschau Ausland",
+     "region": "INT",
+     "weight": 1.0,
+     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
+     "summary": "Bei erneuten Angriffen sind in der Ukraine mindestens zwölf Menschen ums Leben gekommen. Die Ukraine setzte Präsident Selenskyj zufolge erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
+     "link": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "image": "https://images.tagesschau.de/image/a3b506bb-70ed-4c42-a843-fdf4bb58151a/AAABorfva18/AAABnSSvrFg/16x9-big/karte-ukraine-frontverlaeufe-2268.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-27T19:19:57+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Dutzende Tote bei Lawinenunglück in Indien",
+     "summary": "Im indischen Teil der Region Kaschmir sind bei einem Lawinenunglück dutzende Menschen ums Leben gekommen.",
+     "link": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
+     "image": "https://www.zdfheute.de/assets/indien-kaschmir-lawine-100~384x216?cb=1798719710529",
+     "aggregator": false,
+     "published": "2026-12-31T15:37:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Deutsche NGO - Sea Watch: \"Mindestens 25 tote Migranten im Mittelmeer\"",
+     "summary": "Bei einem Unglück im Mittelmeer sind vermutlich mindestens 25 Migranten ums Leben gekommen.",
+     "link": "https://www.deutschlandfunk.de/sea-watch-mindestens-25-tote-migranten-im-mittelmeer-100.html",
+     "image": "https://bilder.deutschlandfunk.de/a0/b2/48/f5/a0b248f5-4764-4e8b-ab55-9d09330a9b53/bootsfluechtlinge-lampedusa-mittelmeer-schiff-boot-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "score": 10.32,
+   "outlets": [
+    "tagesschau",
+    "ZDFheute",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:31:00+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": "naturkatastrophen",
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "AT"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.78,
+    "editorial_score": 63.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.17,
+     "educational_value": 0.75,
+     "timeliness": 0.97,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.65
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+     "summary": "Umgestürzte Bäume, blockierte Straßen, gestörter Bahnverkehr - im Süden Deutschlands stürmte es. Feuerwehr und Polizei rückten zu Hunderten Einsätzen aus.",
+     "link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html",
+     "image": "https://images.tagesschau.de/image/5b810b3f-8ec2-4104-a8c2-69f4cb4918f4/AAABotXZrQY/AAABnSSvrFg/16x9-big/baum-unwetter-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T10:02:22+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Sturmnacht: Verletzte und Hunderte Einsätze",
+     "summary": "Umgestürzte Bäume, gesperrte Bahnstrecken und mehrere Verletzte: Ein schwerer Sturm hat in Deutschland Hunderte Einsätze ausgelöst. In Österreich kam ein Mann ums Leben.",
+     "link": "https://www.zdfheute.de/video/panorama-sturmnacht-wetter-sueden-100.html",
+     "image": "https://www.zdfheute.de/assets/sturmnacht-wetter-sueden-100~384x216?cb=1798897430540",
+     "aggregator": false,
+     "published": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Schwere Sturmnacht: Diese Regionen waren besonders betroffen",
+     "summary": "Wegen eines schweren Sturms ist es im Süden Deutschlands zu zahlreichen Rettungseinsätzen gekommen - mehrere Menschen wurden verletzt. Diese Regionen traf es besonders stark.",
+     "link": "https://www.zdfheute.de/panorama/sturm-unwetter-einsaetze-unfaelle-verletzte-100.html",
+     "image": "https://www.zdfheute.de/assets/sturm-deutschland-100~384x216?cb=1798904489148",
+     "aggregator": false,
+     "published": "2027-01-02T15:31:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Sturm in Baden-Württemberg, Bayern, Österreich: Mehrere Verletzte, ein Toter",
+     "summary": "Schwerer Sturm im Süden Deutschlands und den Alpen: Allein in Baden-Württemberg mussten Feuerwehr und Polizei zu mehr als 1000 Einsätzen ausrücken. In Österreich kam ein Mensch ums Leben.",
+     "link": "https://www.spiegel.de/panorama/sturm-in-baden-wuerttemberg-bayern-oesterreich-mehrere-verletzte-ein-toter-a-455196e3-d739-4750-b734-b76ece860961#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/0f669ba2-e2ec-4af9-8b29-aa40b1016839_w520_r2.08_fpx35.32_fpy44.97.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "score": 10.23,
+   "outlets": [
+    "tagesschau",
+    "SPIEGEL",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:51:57+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": "WELT",
+    "subcategory": "regierungsentscheidungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "IR"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.74,
+    "editorial_score": 62.7,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 1.0,
+     "relevance": 1.0,
+     "originality": 0.8,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.64
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Liveblog zum Iran-Krieg: ++ Bundesregierung weitet Reisewarnungen aus ++",
+     "summary": "Nach der Eskalation im Iran-Krieg hat die Bundesregierung neue Reisewarnungen für mehrere Länder der Region beschlossen. US-Präsident Trump hat die iranische Führung bei einer Pressekonferenz als \"Narco-Regime\" bezeichnet.",
+     "link": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+     "image": "https://images.tagesschau.de/image/c9029359-90ea-42ce-91d1-98cb6eac6487/AAABotcH8lA/AAABnSSvrFg/16x9-big/wadephul-krisenstab-100.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:51:57+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran-Krieg Live-Ticker: Trump gibt US-Demokraten Schuld am Irankrieg",
+     "summary": "In seinem Statement zu den erneuten Angriffen der US-Streitkräfte auf Iran wirft US-Präsident Donald Trump der Opposition in den Vereinigten Staaten vor, die »beste Waffe« des Regimes in Teheran zu sein. Die Live-Analyse.",
+     "link": "https://www.spiegel.de/ausland/iran-krieg-live-ticker-trump-gibt-us-demokraten-schuld-am-irankrieg-a-4bb66704-85ac-4a66-bd6b-31d50d623df2#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b26b0f51-3ca2-4c13-ae89-0ddb3c6d35cd_w520_r2.08_fpx65.99_fpy44.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T14:49:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran: Trumps Eskalation im Iran-Krieg: Warum gerade jetzt?",
+     "summary": "Seit Monaten scheint ein diplomatischer Durchbruch zwischen Washington und Teheran in weiter Ferne - und die Angriffe auf Handelsschiffe nahmen zu. Warum folgt ausgerechnet jetzt die Offensive?",
+     "link": "https://www.handelsblatt.com/politik/international/iran-trumps-eskalation-im-iran-krieg-warum-gerade-jetzt/100281453.html",
+     "image": "https://images.handelsblatt.com/rYrAPgft-DTX/cover/900/506/0/0/107/106/0.5/0.5/us-praesident-trump.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T09:34:03+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Iran-Krieg: Warum kommt Trumps Eskalation im Iran-Krieg gerade jetzt?",
+     "summary": "Seit Monaten scheint ein diplomatischer Durchbruch zwischen Washington und Teheran in weiter Ferne – und die Angriffe auf Handelsschiffe nahmen zu. Warum folgt ausgerechnet jetzt die Offensive?",
+     "link": "https://www.handelsblatt.com/politik/international/iran-krieg-warum-kommt-trumps-eskalation-im-iran-krieg-gerade-jetzt/100281470.html",
+     "image": "https://images.handelsblatt.com/wMP73NBPrCxZ/cover/900/506/0/0/232/278/0.5/0.5/archiv-25.12.2026-usa-palm-beach-us-praesident-donald-trump-hoert-zu-nachdem-er-an-einem-telefon.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T08:13:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "score": 10.23,
+   "outlets": [
+    "tagesschau Inland",
+    "ZDFheute",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "regierungsentscheidungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.79,
+    "editorial_score": 57.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 0.75,
+     "statistical_value": 0.17,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.79,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.35
+   },
+   "articles": [
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "image": "https://images.tagesschau.de/image/9827dc84-c061-4da9-82ff-36a12b433098/AAABoskvEgc/AAABnSSvrFg/16x9-big/merz-2052.jpg?width=1920",
+     "aggregator": false,
+     "published": "2026-12-31T17:07:55+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Merz' Neujahrsansprache: \"Vertrauen wir uns selbst\"",
+     "summary": "Bundeskanzler Friedrich Merz (CDU) ruft zu Zuversicht und Zusammenhalt auf. In seiner Neujahrsansprache fordert er, Fremdenfeindlichkeit und Antisemitismus keinen Raum zu geben.",
+     "link": "https://www.zdfheute.de/video/merz-neujahrsansprache-zusammenhalt-video-100.html",
+     "image": "https://www.zdfheute.de/assets/merz-neujahrsansprache-100~384x216?cb=1798715716354",
+     "aggregator": false,
+     "published": "2026-12-31T11:15:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
+     "summary": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er sich für 2027 Kooperation statt Konfrontation.",
+     "link": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-104.html",
+     "image": "https://bilder.deutschlandfunk.de/c3/c3/d6/36/c3c3d636-1c4c-4153-bec9-054acd142e11/hendrik-wuest-neujahrsansprache-gelsenkirchen-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "score": 10.16,
+   "outlets": [
+    "tagesschau",
+    "ZEIT ONLINE",
+    "Handelsblatt",
+    "tagesschau.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:36:07+00:00",
+   "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": "POLITIK",
+    "subcategory": "smartphones",
+    "content_type": "TECHNOLOGY_DISCOVERY",
+    "format": "TECHNOLOGIE_UPDATE",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.76,
+    "editorial_score": 51.3,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.38,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.98,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.06
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+     "summary": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Der Personalausweis in Form der bekannten Plastikkarte gilt weiter wie bisher.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+     "image": "https://images.tagesschau.de/image/484e2da4-e04e-4251-ac86-014407addc51/AAABotZ01ig/AAABnSSvrFg/16x9-big/smartphone-d-you-app-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:28:49+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+     "summary": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Der Personalausweis in Form der bekannten Plastikkarte gilt weiter wie bisher.",
+     "link": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html",
+     "image": "https://images.tagesschau.de/image/484e2da4-e04e-4251-ac86-014407addc51/AAABotZ01ig/AAABnSSvrFg/16x9-big/smartphone-d-you-app-102.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T15:28:49+00:00"
+    },
+    {
+     "source": "ZEIT ONLINE",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Digitalisierung: Personalausweis auf dem Handy - was die «d-you«-App bringt",
+     "summary": "",
+     "link": "https://www.zeit.de/news/2027-01/02/personalausweis-auf-dem-handy-was-die-d-you-app-bringt",
+     "image": "https://img.zeit.de/news/2027-01/02/personalausweis-auf-dem-handy-was-die-d-you-app-bringt-image-group/original__640x360",
+     "aggregator": false,
+     "published": "2027-01-02T15:36:07+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Digitaler Staat: Personalausweis auf dem Handy – welche Funktionen die „d-you“-App bieten soll",
+     "summary": "Pakete abholen, ein Konto eröffnen oder Verträge schließen: Die „d-you“-App mit dem Personalausweis auf dem Smartphone verspricht neue Möglichkeiten. Anfangs sind diese aber noch begrenzt.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/digitaler-staat-personalausweis-auf-dem-handy-was-die-d-you-app-kann/100281474.html",
+     "image": "https://images.handelsblatt.com/qLZRw3Z4O58O/cover/900/506/0/0/0/521/0.5/0.5/archiv-20.11.2026-berlin-ein-digitaler-ausweis-in-der-testversion-der-d-you-app-wird-in-einer-a.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T08:44:21+00:00"
+    },
+    {
+     "source": "tagesschau.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
+     "summary": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis tagesschau.de D-You-Wallet der Bundesregierung offiziell gestartet heise online Personalausweis und Führerschein: Was die neue digitale Brieftasche \"d-you\" kann FAZ Mit Ausweisfunktion - Digitale Brieftasche \"d-you\" startet - Funktionen noch eingeschränkt Deutschlandfunk Neue App \"d-you\" holt die EUDI-Wallet nach Deutschland: So kommt der Personalausweis aufs Handy WDR",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzBkUmdKZjc1eGQwaDJ2MDBOeXcyc195SGNIa3cxMXo0bzJobXVJYmVZcEoxekUzSVpRYmtVZkJoVUZMa2NNX1hoUGhHMzBkWHNQRkNBVnZGaFUtYWNGcjh2OXNsUjVySVpFdFB0X1pvcHV3eURiRGZ3NDd3RTh0bHNnZDM?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T13:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "score": 9.91,
+   "outlets": [
+    "ZDFheute",
+    "SPIEGEL",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T13:33:00+00:00",
+   "editorial": {
+    "primary": "GESUNDHEIT",
+    "secondary": "MOBILITÄT",
+    "subcategory": "krankenhaeuser",
+    "content_type": "HEALTH_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.72,
+    "editorial_score": 63.8,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.75,
+     "timeliness": 0.83,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.3,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.69
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Bruchlandung in Florida",
+     "summary": "Schreckmoment bei der Landung in Florida: Ein JetBlue-Flugzeug setzt ohne ausgefahrenes Bugfahrwerk auf. Fünf Menschen werden verletzt. Die Passagiere müssen die Maschine verlassen",
+     "link": "https://www.zdfheute.de/video/panorama-bruchlandung-flugzeug-florida-100.html",
+     "image": "https://www.zdfheute.de/assets/bruchlandung-florida-jetblue-100~384x216?cb=1798891830140",
+     "aggregator": false,
+     "published": "2027-01-02T13:33:00+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Miami, Florida: Flugzeug landet ohne Bugfahrwerk – mehrere Verletzte",
+     "summary": "In Florida ist eine Maschine der Fluggesellschaft JetBlue ohne ausgefahrenes Bugfahrwerk gelandet. Fotos zeigen das nach vorn gekippte Flugzeug. Mehrere Menschen wurden verletzt.",
+     "link": "https://www.spiegel.de/panorama/miami-florida-flugzeug-landet-ohne-bugfahrwerk-mehrere-verletzte-a-51effee1-9700-41e4-be4e-c4a215e4a1a2#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/b0a840bc-4318-4d3b-b83c-a52441d59ec7_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T12:08:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Passagierflugzeug mit Problemen: Mehrere Verletzte bei Bruchlandung in Florida",
+     "summary": "Schrecksekunde für 135 Passagiere an Bord einer Airbus-Maschine: Nach Problemen mit dem Bugfahrwerk muss ihr A320-Jet in Florida notlanden. Mehrere Menschen kommen verletzt ins Krankenhaus.",
+     "link": "https://www.n-tv.de/panorama/Mehrere-Verletzte-bei-Bruchlandung-in-Florida-id31695326.html",
+     "image": "https://www.n-tv.de/img/31695331/1798895953/Img_4_3/250/image.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T13:01:43+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Miami, Florida: Flugzeug landet ohne Bugfahrwerk – mehrere Verletzte",
+     "summary": "Miami, Florida: Flugzeug landet ohne Bugfahrwerk – mehrere Verletzte Spiegel JetBlue-Airbus landet auf Nase: Fünf Passagiere in Klinik BILD Wieder Notlandung wegen des Bugfahrwerks! JetBlue-Airbus erlebt Déjà-vu RTL.de Notlandung dieses Airbus A320 von Jetblue ging 2005 um die Welt - jetzt ist es wieder passiert aeroTELEGRAPH JetBlue-Flug landet in Florida mit eingefahrenem Bugfahrwerk MarketScreener Deutschland",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWZ6U1dPY3NIVXRhRUxQUjIyTTJEVVBJM3pfcWJ4RWNNX0NWeEJwbWFxMlloM091bmRFejJtZXBaN1pwNGJDdy1Kdml0M2tPOTF5WjdnLUIydTY2V2RUeW10d1ZCWGF0WjV6WEcydUpIZktpQ2l6R1RRaDNKMjdYSjZYdGJFTVJEcDRxNnE4aEFjMElIUGNHOTMzb1A2UFVnS2NvSktXQ0x6cElwUmdnU2JHQUNxZDZNY0hXcDBpQ1hhb1hTYjZTNXhHdVA3R1ls?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T12:08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "score": 9.9,
+   "outlets": [
+    "NZZ",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "CH"
+   ],
+   "trend": [
+    "Irankrieg: Gerade gelangte wieder Öl durch die Straße von Hormus. Jetzt stiftet Trump erneut Chaos",
+    "Dem Iran bricht seine wichtigste Einnahmequelle weg – doch Trumps massiver Wirtschaftsdruck stößt an Grenzen"
+   ],
+   "newest": "2027-01-02T14:21:37+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "CH"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 44,
+    "source_quality": 0.7,
+    "editorial_score": 48.3,
+    "criteria": {
+     "public_interest": 0.42,
+     "importance": 0.45,
+     "relevance": 0.4,
+     "originality": 0.83,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.89,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.2,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.09
+   },
+   "articles": [
+    {
+     "source": "NZZ",
+     "region": "CH",
+     "weight": 0.9,
+     "title": "Setzt Trump erneut bunkerbrechende Bomben gegen Iran ein? So könnte ein Angriff ablaufen",
+     "summary": "Das Regime in Teheran baut womöglich bereits an der nächsten Festung für sein Atomprogramm. Wollen die USA auch diese ausschalten, wäre der militärische Aufwand erheblich, aber erprobt.",
+     "link": "https://www.nzz.ch/international/setzt-trump-erneut-bunkerbrechende-bomben-gegen-iran-ein-so-koennte-ein-angriff-ablaufen-ld.10016664",
+     "image": "https://img-msp-prod.nzz.ch/2026/07/23/6bb0b307-dd72-4801-9672-c649b79bb492.jpg?width=200&height=200&fit=bounds&quality=75&auto=webp&crop=2160,2160,x840,y0",
+     "aggregator": false,
+     "published": "2027-01-02T14:21:37+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Warum soll der neue Angriff auf den Iran mehr bringen als die früheren?",
+     "summary": "Trump will Handlungsfähigkeit beweisen, Israels Premier Eisenkot macht aus innenpolitischen Gründen mit. Aber das Regime in Teheran dürfte auch diesen Schlag überstehen",
+     "link": "https://www.derstandard.at/story/3000000356568/warum-soll-der-neue-angriff-auf-den-iran-mehr-bringen-als-die-frueheren?ref=rss",
+     "image": "https://i.ds.at/Ye4FmA/rs:fill:150:0/plain/lido-images/2027/01/02/b713b4f6-0544-42b6-b2e0-007e218b24e8.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T06:55:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "score": 9.61,
+   "outlets": [
+    "Deutsche Welle",
+    "Deutschlandfunk",
+    "Handelsblatt"
+   ],
+   "regions": [
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "UA",
+      "RU"
+     ],
+     "regions": [
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.75,
+    "editorial_score": 50.6,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 1.0,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.03
+   },
+   "articles": [
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "Russland und Ukraine nehmen Kampfhandlungen wieder auf",
+     "summary": "Die Neujahrs-Waffenruhe ist vorbei. In der Ukraine wurde umgehend Luftalarm ausgelöst. In wenigen Tagen soll es eine weitere Feuerpause geben.",
+     "link": "https://www.dw.com/de/russland-und-ukraine-nehmen-kampfhandlungen-wieder-auf/a-80334889?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80334782_302.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:58:00+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+     "summary": "Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.",
+     "link": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+     "image": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Ukraine-Krieg: Erster Luftalarm nach Neujahrs-Waffenruhe in der Ukraine",
+     "summary": "Die Neujahrs-Waffenruhe ist vorbei, in der Ukraine wird unmittelbar danach erster Alarm vor Luftangriffen ausgelöst. Ein ähnliches Szenario wie nach der Weihnachts-Feuerpause.",
+     "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-erster-luftalarm-nach-neujahrs-waffenruhe-in-der-ukraine/100281455.html",
+     "image": "https://images.handelsblatt.com/TGmVQHrCIBny/cover/900/506/0/0/107/106/0.5/0.5/silvester-kiew.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T04:49:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "score": 9.37,
+   "outlets": [
+    "ZDFheute",
+    "Handelsblatt",
+    "WirtschaftsWoche"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:36:07+00:00",
+   "editorial": {
+    "primary": "TECHNOLOGIE",
+    "secondary": null,
+    "subcategory": "smartphones",
+    "content_type": "TECHNOLOGY_DISCOVERY",
+    "format": "TECHNOLOGIE_UPDATE",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.73,
+    "editorial_score": 49.5,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.5,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.98,
+     "source_reliability": 0.73,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.7
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": -0.03
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "d-you-App: Was bringt der Ausweis auf dem Handy?",
+     "summary": "Der Start soll ein Aufbruch sein: Mit der d-you-App kommt der Personalausweis aufs Smartphone. Doch wie funktioniert die Einrichtung und wo lässt sich der digitale Ausweis nutzen?",
+     "link": "https://www.zdfheute.de/ratgeber/eudi-wallet-digitaler-personalausweis-d-you-app-100.html",
+     "image": "https://www.zdfheute.de/assets/d-you-app-einfuehrung-digitaler-personalausweis-eudi-wallet-100~384x216?cb=1798633155640",
+     "aggregator": false,
+     "published": "2027-01-02T12:05:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Digitalisierung: Personalausweis auf dem Handy - was die „d-you„-App bringt",
+     "summary": "Pakete abholen, online ein Konto eröffnen oder Verträge schließen: Die „d-you“-App mit dem Personalausweis auf dem Smartphone verspricht neue Möglichkeiten. Anfangs sind diese aber noch begrenzt.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-personalausweis-auf-dem-handy-was-die-d-you-app-bringt/100281448.html",
+     "image": "https://images.handelsblatt.com/6uDDaZGN9NER/cover/900/506/0/0/107/107/0.5/0.5/digitalminister-karsten-wildberger.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:36:07+00:00"
+    },
+    {
+     "source": "WirtschaftsWoche",
+     "region": "DE",
+     "weight": 0.85,
+     "title": "Digitalisierung: Personalausweis auf dem Handy – was die „d-you“-App bringt",
+     "summary": "Ob Pakete abholen oder Verträge abschließen: Die „d-you“-App mit dem Personalausweis auf dem Smartphone verspricht neue Möglichkeiten. Anfangs sind diese aber noch begrenzt.",
+     "link": "https://www.wiwo.de/technologie/digitale-welt/digitalisierung-personalausweis-auf-dem-handy-was-die-d-you-app-bringt/100281480.html",
+     "image": "https://images.wiwo.de/h9GrqD9o4GT3/cover/900/506/0/0/257/265/0.5/0.5/archiv-20.11.2026-berlin-bundesdigitalminister-karsten-wildberger-cdu-gibt-eine-pressekonferen.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T09:48:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "score": 8.59,
+   "outlets": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "Süddeutsche",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE",
+    "INT"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T10:08:35+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "CU",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "DE",
+      "INT"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 58,
+    "source_quality": 0.75,
+    "editorial_score": 48.2,
+    "criteria": {
+     "public_interest": 0.35,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 0.5,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.59,
+     "source_reliability": 0.75,
+     "audience_relevance": 0.0,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "Thema „Donald Trump“ schon 3×",
+    "score_adjustment": -0.89
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Donald Trump zum US-Angriff auf Kuba",
+     "summary": "Nachdem die USA Kuba militärisch angegriffen hat, äußert sich der US-Präsident Donald Trump zu den aktuellen Geschehnissen.",
+     "link": "https://www.phoenix.de/angriff-auf-kuba-a-5257519.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-donald-trump-zum-us-angriff-auf-kuba-5257692-100~384x216?cb=1798473007699",
+     "aggregator": false,
+     "published": "2026-12-28T15:36:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "G20-Gipfel: Pressekonferenz von US-Präsident Trump",
+     "summary": "Pressekonferenz von US-Präsident Donald Trump zum Abschluss des G20-Gipfels, dazu eine Einschätzung von ZDF-Korrespondent David Sauer",
+     "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-der-tag/ua-pressekonferenz-von-fr-a-5247387.html",
+     "image": "https://www.zdfheute.de/assets/teaser-phoenix-g20-gipfel-pressekonferenz-von-us-praesident-trump-5255280-100~384x216?cb=1797376104643",
+     "aggregator": false,
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "source": "Deutsche Welle",
+     "region": "INT",
+     "weight": 0.95,
+     "title": "US-Angriffe auf Kuba: Was bislang bekannt ist",
+     "summary": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen. Das Ausmaß der Angriffe ist noch unklar. Die Kritik an Präsident Donald Trumps Vorgehen wächst. Kritiker nennen den Militäreinsatz völkerrechtswidrig.",
+     "link": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
+     "image": "https://static.dw.com/image/80218074_302.jpg",
+     "aggregator": false,
+     "published": "2026-12-28T19:11:00+00:00"
+    },
+    {
+     "source": "Süddeutsche",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nahost: Jetzt ist es vor allem ein Krieg der USA",
+     "summary": "Obwohl der Krieg in den USA so unpopulär ist, greift Donald Trump erneut das iranische Regime an. Wie es dazu kam, was der US-Präsident erreichen will und wie das Regime in Teheran reagiert.",
+     "link": "https://www.sueddeutsche.de/politik/iran-krieg-donald-trump-israel-usa-chamenei-strasse-von-hormus-li.3603882",
+     "image": "https://www.sueddeutsche.de/2027/01/02/abe0cb1a-458f-48b8-8407-a86388e9fe96.jpg?rect=0%2C0%2C1000%2C750&width=1000&fm=jpg&q=60",
+     "aggregator": false,
+     "published": "2027-01-02T10:08:35+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Laut Medienbericht: USA bereiten mögliche zweite Angriffswelle gegen Kuba vor",
+     "summary": "Das \"Wall Street Journal\" berichtet, die USA würden Militärgerät für Offensiveinsätze in Stellung bringen. US-Präsident Trump hatte den Einsatz von Bodentruppen nicht ausgeschlossen",
+     "link": "https://www.derstandard.at/story/3000000356558/us-bericht-china-und-russland-unterst252tzen-kuba-bei-drohnen-entwicklung?ref=rss",
+     "image": "https://i.ds.at/E5BJGw/rs:fill:150:0/plain/lido-images/2027/01/01/876c5433-4ef8-4ca5-b02a-6dab0fabadda.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T17:25:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "score": 8.26,
+   "outlets": [
+    "SPIEGEL",
+    "sportschau",
+    "SPORT1"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:37:00+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": "GESELLSCHAFT",
+    "subcategory": "olympische_sportarten",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.72,
+    "editorial_score": 53.0,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.98,
+     "source_reliability": 0.72,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.47
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.15
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Wintersport: Sturz und Gewehr-Drama kosten Biathletinnen das Podest",
+     "summary": "Die deutsche Staffel lag in Pokljuka auf Platz zwei, als Julia Tannheimer im Schneetreiben stürzte. Beim letzten Schießen wurde es für die Schlussläuferin noch schwieriger. Auch den Männern unterlief ein Fauxpas.",
+     "link": "https://www.spiegel.de/sport/wintersport/wintersport-sturz-und-gewehr-drama-kosten-biathletinnen-das-podest-a-8faa1a87-7f60-4441-b7f1-1e9a902dde54#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/0622135d-6017-4109-8d13-fa77f46374a8_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:37:00+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Biathlon: Tannheimer-Tragödie kostet DSV-Staffel das Podest",
+     "summary": "Die deutschen Biathletinnen hatten beim Weltcup auf der tief verschneiten Pokljuka bis zum letzten Schießen das Podest fest im Blick. Dann stürzte Julia Tannheimer als Schlussläuferin.",
+     "link": "https://www.sportschau.de/wintersport/biathlon/tannheimer-tragoedie-kostet-dsv-staffel-podest,biathlon-staffel-frauen-178.html",
+     "image": "https://images.sportschau.de/image/6e3b795c-fec2-416b-8e53-20f9c0ea8a86/AAABotbcetM/AAABnSSvrFg/16x9-big/tannheimer-124.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T14:42:06+00:00"
+    },
+    {
+     "source": "SPORT1",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Tränen-Drama um Tannheimer: Frauen-Staffel nach Sturz Achte",
+     "summary": "Tränen-Drama um Tannheimer: Frauen-Staffel nach Sturz Achte SPORT1 Tränen-Drama in Staffel: Deutsche Biathletin Tannheimer weint am Schießstand! BILD Biathlon: Tannheimer-Tragödie kostet DSV-Staffel das Podest sportschau.de Weltcup: Sturz und Gewehr-Drama kosten Biathletinnen das Podest DIE ZEIT Sturz und Waffenprobleme: Tränen-Drama um Tannheimer WEB.DE",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVjhsUEtaTGhob0JjYUg1REpzWnNCcGFkYXVQN1BzWXN4ZENCbVRpNVhaMl95RFpRSjYxMzdFNDFvUVdUemV1Mjl6cVdoWlhRMTJxZlhSaTZ5UXpmZmFheHo4UDd4Y2dnbVJPMlY2d0c5eGpHc1hEVEg0emhud2E3YVJ5MnlOOEYxaktHX3FxVnNqT3JUbDRQX1JpNHh2TWRsRFk2dVBhQ00yR3RFN0I4bkpjMGN5UQ?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T14:39:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "score": 8.23,
+   "outlets": [
+    "Deutschlandfunk",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "WIRTSCHAFT",
+    "secondary": "WELT",
+    "subcategory": "inflation",
+    "content_type": "ECONOMIC_STATISTICS",
+    "format": "WIRTSCHAFT_KURZ_ERKLAERT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE",
+      "IR"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.7,
+    "editorial_score": 65.0,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.8,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.0,
+     "educational_value": 0.5,
+     "timeliness": 1.0,
+     "source_reliability": 0.7,
+     "audience_relevance": 1.0,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.75
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Iran-Krieg - \"Wirtschaftsweise\" Schnitzer: \"Neuer Energiepreisschock droht\"",
+     "summary": "Die Vorsitzende des Wirtschafts-Sachverständigenrats, Schnitzer, warnt vor einem Energiepreisschock. Eine solche Entwicklung infolge der erneuten Eskalation im Iran-Krieg würde Deutschland und die Wirtschaft hierzulande doppelt hart treffen, sagte die Ökonomin der Deutschen Presse-Agentur.",
+     "link": "https://www.deutschlandfunk.de/wirtschaftsweise-schnitzer-neuer-energiepreisschock-droht-100.html",
+     "image": "https://bilder.deutschlandfunk.de/80/4c/29/a2/804c29a2-7195-4e51-99cd-5409d6bbfef9/monika-schnitzer-wirtschaftsweise-100-1920x1920.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Steigende Gas- und Strompreise?: Ökonomin Schnitzer warnt nach Iran-Angriffen vor \"Energiepreisschock\"",
+     "summary": "Erneute Militärschläge gegen Teheran treiben die Preise für Öl und Gas nach oben. Die Wirtschaftsweise Monika Schnitzer spricht von einer \"schlechten Nachricht zum Jahresbeginn\". Die Ökonomin fürchtet massive Folgen für die angeschlagene deutsche Wirtschaft.",
+     "link": "https://www.n-tv.de/wirtschaft/Oekonomin-Schnitzer-warnt-nach-Iran-Angriffen-vor-Energiepreisschock-id31695453.html",
+     "image": "https://www.n-tv.de/img/31695476/1798900533/Img_4_3/250/640837957.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T14:14:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "score": 8.22,
+   "outlets": [
+    "ZDFheute",
+    "sportschau",
+    "n-tv"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T11:38:33+00:00",
+   "editorial": {
+    "primary": "SPORT",
+    "secondary": null,
+    "subcategory": "olympische_sportarten",
+    "content_type": "SPORTS_RESULT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 46,
+    "source_quality": 0.74,
+    "editorial_score": 54.8,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.83,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.7,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.85
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.24
+   },
+   "articles": [
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Tour de Ski: Carl stürmt im Massenstart aufs Podest",
+     "summary": "Victoria Carl hat den nächsten Erfolg im Langlauf eingefahren. Beim Massenstart über 20 Kilometer klassisch in Les Rousses wurde die 31-Jährige Dritte.",
+     "link": "https://www.zdfheute.de/sport/wintersport/langlauf-tour-de-ski-victoria-carl-massenstart-podest-ergebnis-100.html",
+     "image": "https://www.zdfheute.de/assets/victoria-carl-langlauf-108~384x216?cb=1798888404879",
+     "aggregator": false,
+     "published": "2027-01-02T10:45:00+00:00"
+    },
+    {
+     "source": "ZDFheute",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Coletta Rydzek steigt aus Tour de Ski aus",
+     "summary": "Bei der Tour de Ski ist Langläuferin Coletta Rydzek nach der ersten Etappe ausgestiegen. Am Samstag zum Massenstart trat sie nicht mehr an. Die Wintersport-News.",
+     "link": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-140.html",
+     "image": "https://www.zdfheute.de/assets/coletta-rydzek-fis-100~384x216?cb=1798895769686",
+     "aggregator": false,
+     "published": "2027-01-02T10:40:00+00:00"
+    },
+    {
+     "source": "sportschau",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Jetzt live - Langlauf-Massenstart der Männer",
+     "summary": "Massenstart bei der Tour de Ski der Langläufer. Kann Friedrich Moch in Les Rousses ein Ausrufezeichen setzen?",
+     "link": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co837/tour-de-ski/ma12540120/liveticker-list",
+     "image": "https://images.sportschau.de/image/08ca14a9-ac3b-4b94-9247-c04e80b3fb38/AAABom8yHCw/AAABnSSvrFg/16x9-big/moch-132.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-01T17:50:12+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "Ausrufezeichen im Schneetreiben: Carl sorgt bei der Tour de Ski für deutschen Podestjubel",
+     "summary": "Nächster starker Auftritt von Victoria Carl: Auf der zweiten Etappe der Tour de Ski sind nur die Schwedinnen schneller. Und auch in der Gesamtwertung durchbricht sie die Phalanx der Skandinavierinnen. Eine andere DSV-Athletin reist dagegen schon vor dem Rennen ab.",
+     "link": "https://www.n-tv.de/sport/Wintersport/Carl-sorgt-bei-der-Tour-de-Ski-fuer-deutschen-Podestjubel-id31695176.html",
+     "image": "https://www.n-tv.de/img/31695146/1798891416/Img_4_3/250/imago1087669433h.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:38:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "score": 8.17,
+   "outlets": [
+    "SPIEGEL",
+    "DER STANDARD"
+   ],
+   "regions": [
+    "AT",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:28:24+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": "POLITIK",
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "AT",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.7,
+    "editorial_score": 54.1,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.25,
+     "timeliness": 0.97,
+     "source_reliability": 0.7,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.21
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Israel im Krieg gegen Iran: Gadi Eisenkot erbt den Krieg seines Vorgängers Benjamin Netanyahu",
+     "summary": "Gadi Eisenkot erbt einen Krieg, den sein Vorgänger Benjamin Netanyahu mit angezettelt hat. Er muss damit rechnen, dass Netanyahu jeden Fehlschlag für sich nutzt.",
+     "link": "https://www.spiegel.de/ausland/israel-im-krieg-gegen-iran-gadi-eisenkot-erbt-den-krieg-seines-vorgaengers-benjamin-netanyahu-a-d1ab6778-47bf-48da-b729-3cfa9c1699c8#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/9a77c718-e8f2-4a6c-b5cc-3683467bcc46_w520_r2.08_fpx33.34_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:56:00+00:00"
+    },
+    {
+     "source": "DER STANDARD",
+     "region": "AT",
+     "weight": 0.85,
+     "title": "Israel: Experten rechnen mit \"maximal zwei Wochen\" Krieg",
+     "summary": "Erste außenpolitische Bewährungsprobe für den neuen israelischen Ministerpräsidenten Eisenkot. Israel will das iranische Atomprogramm weiter schwächen",
+     "link": "https://www.derstandard.at/story/3000000356599/israel-experten-rechnen-mit-maximal-zwei-wochen-krieg?ref=rss",
+     "image": "https://i.ds.at/MsQzsw/rs:fill:150:0/plain/lido-images/2027/01/02/1a430178-c958-4107-9d29-39485e72ba3e.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:28:24+00:00"
+    },
+    {
+     "source": "Spiegel",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Israel im Krieg gegen Iran: Gadi Eisenkot erbt den Krieg seines Vorgängers Benjamin Netanyahu",
+     "summary": "Israel im Krieg gegen Iran: Gadi Eisenkot erbt den Krieg seines Vorgängers Benjamin Netanyahu Spiegel „Operation True Alliance“: In seiner Ansprache an das israelische Volk zitiert Eisenkot aus dem fünften Buch Mose WELT Krieg zwischen USA, Iran und Israel: Ich habe für Veränderung gestimmt, nicht für Krieg taz.de Netanjahu ist weg, der Krieg geht weiter: Wie Trump Eisenkot in den Konflikt hineinzog Berliner Zeitung Warum es in Israel doch Hoffnung auf Frieden mit den Palästinensern gibt Berliner Morgenpost",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObEdfanVjdVlWVXIwN2Z2M1dqRXBNN2hGajRyUEJKSHdWX1ZZSlpuemJMMkpsa1NoVnBWUVNrSm9QMFpwV0lScUhnTXFoWV82ZEJfa1psMHZoMWNkTV90aHhyTXhCQ0F4bTJqa0dsOFJrLVlIV0ZsYk5na3JyRS1vUy1EbGUzaVdVUVhGZzkwODNHVTM2dHBWMkN6d0JNS2xCX19HTmY4YTB5S21xNFgtRVk5M1RFRG1HTVd0bFRZNC1VdGR0OWVxVEpOem1uTTdhSGppQTdCV2t0cmxORVVPUEJnTHM4NU9Lc2lGMFk4aExKWEVaa1E?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T11:56:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "score": 8.14,
+   "outlets": [
+    "Deutschlandfunk",
+    "SPIEGEL"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": null,
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "GENERAL_NEWS",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.74,
+    "editorial_score": 59.3,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 0.8,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 1.0,
+     "source_reliability": 0.74,
+     "audience_relevance": 0.55,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.46
+   },
+   "articles": [
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Anfrage - Mehr als 10.000 Bundesbedienstete haben Nebentätigkeit",
+     "summary": "Mehr als 10.000 Bundesbedienstete bei Ministerien und Polizeibehörden gehen neben ihrer eigentlichen Arbeit noch einer Nebentätigkeit nach.",
+     "link": "https://www.deutschlandfunk.de/mehr-als-10-000-bundesbedienstete-haben-nebentaetigkeit-102.html",
+     "image": "https://bilder.deutschlandfunk.de/FI/LE/_b/ec/FILE_bec56aaba9f7fe8555bc5896b005aa7a/86450395-jpg-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    },
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nebentätigkeiten von Bundesbediensteten: Mehr als 10.000 haben Zweitjobs",
+     "summary": "Zahlreiche Bedienstete von Bundesbehörden gehen neben ihrem Hauptjob noch einer weiteren Tätigkeit nach. Der Linkenpolitiker Dietmar Bartsch warnt vor Lobbyeinfluss und fordert »maximale Transparenz«.",
+     "link": "https://www.spiegel.de/wirtschaft/soziales/nebentaetigkeiten-von-bundesbediensteten-mehr-als-10-000-haben-zweitjobs-a-9b5e74e3-9e93-40d2-aa0a-b78b4b795184#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/53ec2de9-d88a-4397-8ef1-b1bfcc88a33d_w520_r2.08_fpx31.23_fpy50.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T10:52:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "score": 8.14,
+   "outlets": [
+    "tagesschau",
+    "Deutschlandfunk"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:49:58+00:00",
+   "editorial": {
+    "primary": "UMWELT",
+    "secondary": null,
+    "subcategory": null,
+    "content_type": "ENVIRONMENT_EVENT",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "niedrig",
+    "newsworthiness": 34,
+    "source_quality": 0.78,
+    "editorial_score": 55.2,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.25,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.0,
+     "educational_value": 0.6,
+     "timeliness": 1.0,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.26
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
+     "summary": "Heute im Nordosten windig und vor allem am Vormittag Schnee oder Regen. Sonst teils dichte Wolken, teils Sonne mit einigen Schauer- und Regenschauern. Am freundlichsten im Südwesten. -1 bis 7 Grad.",
+     "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
+     "image": "https://images.tagesschau.de/image/e7904a01-0786-494a-996d-b1dfd43b3049/AAABotWkAZ4/AAABnSSvrFg/16x9-big/teaserbild-124.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T10:06:12+00:00"
+    },
+    {
+     "source": "Deutschlandfunk",
+     "region": "DE",
+     "weight": 0.95,
+     "title": "Wetter - Nachts wechselhaft mit Schauern, +2 bis -4 Grad",
+     "summary": "Das Wetter: In der Nacht zum Sonntag unterschiedlich, meist wechselnd bewölkt mit Schnee-, Regen- und Graupelschauern. Tiefstwerte +2 bis -4 Grad, teils Gefahr von Glätte. Morgen weiterhin wechselhaft mit Regen- und Schneeschauern, an den Alpen häufiger Schneefall. 0 bis 6 Grad.",
+     "link": "https://www.deutschlandfunk.de/nachts-wechselhaft-mit-schauern-2-bis-4-grad-102.html",
+     "image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-768x768.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T15:49:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "score": 8.06,
+   "outlets": [
+    "tagesschau",
+    "Handelsblatt",
+    "BR"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T12:29:00+00:00",
+   "editorial": {
+    "primary": "POLITIK",
+    "secondary": null,
+    "subcategory": "politische_entwicklungen",
+    "content_type": "POLITICAL_DECISION",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [
+      "DE"
+     ],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "mittel",
+    "newsworthiness": 46,
+    "source_quality": 0.76,
+    "editorial_score": 65.9,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.4,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.52,
+     "educational_value": 0.4,
+     "timeliness": 0.76,
+     "source_reliability": 0.76,
+     "audience_relevance": 0.8,
+     "visual_potential": 1.0
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.8
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+     "summary": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+     "image": "https://images.tagesschau.de/image/c545acbf-c0a9-4046-a3dd-a183dbf2c3ba/AAABotZCBcU/AAABnSSvrFg/16x9-big/csu-logo-111.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T12:29:00+00:00"
+    },
+    {
+     "source": "tagesschau Inland",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
+     "summary": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
+     "link": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html",
+     "image": "https://images.tagesschau.de/image/c545acbf-c0a9-4046-a3dd-a183dbf2c3ba/AAABotZCBcU/AAABnSSvrFg/16x9-big/csu-logo-111.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T12:29:00+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Klausur der CSU im Bundestag: CSU will härtere Strafen für Plünderer und Kopftuchverbot",
+     "summary": "Die innere Sicherheit ist für die CSU traditionell eines der wichtigsten Themenfelder. Ins Jahr 2027 startet sie mit einer Fülle von Forderungen, die für Diskussionen sorgen dürften.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/klausur-der-csu-im-bundestag-csu-will-haertere-strafen-fuer-pluenderer-und-kopftuchverbot/100281424.html",
+     "image": "https://images.handelsblatt.com/2d33KELGp00h/cover/900/506/0/0/107/106/0.5/0.5/randalierer-schlagen-schaufenster-in-frankfurt-ein.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T23:01:05+00:00"
+    },
+    {
+     "source": "Handelsblatt",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Winterklausur in Kloster Seeon: CSU fordert automatischen Ausgleich der kalten Progression",
+     "summary": "Wie jedes Jahr startet die CSU im Bundestag mit einer Reihe von Forderungen in ihre Winterklausur. Zum Jahresauftakt gibt es einen Katalog zu Steuersenkungen, Energie, Verkehr und Handwerk.",
+     "link": "https://www.handelsblatt.com/politik/deutschland/winterklausur-in-kloster-seeon-csu-fordert-automatischen-ausgleich-der-kalten-progression/100281301.html",
+     "image": "https://images.handelsblatt.com/nvN3QXGy1YY-/cover/900/506/0/0/107/106/0.5/0.5/alexander-hoffmann-csu.jpg",
+     "aggregator": false,
+     "published": "2027-01-01T12:33:08+00:00"
+    },
+    {
+     "source": "BR",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "CSU fordert mehr Härte bei Innerer Sicherheit",
+     "summary": "CSU fordert mehr Härte bei Innerer Sicherheit BR Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot tagesschau.de Parteien - CSU-Landesgruppe fordert Kopftuchverbot an deutschen Schulen Deutschlandfunk Klausur der CSU im Bundestag - CSU will härtere Strafen für Plünderer und Kopftuchverbot - Bayern - SZ.de SZ.de CSU will Randale härter bestrafen WEB.DE",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWlHc0dwbGZBQWhfcVNjcjhTbm81dy1jZ1EwMmxDYng2akFoS1ZGWlNMOXpEd0pNSVg3QnpmZDFIaDRfMjRJeVUxWXVrVDJvOWhNTVQ1aW9CU0tQWDJhVGNvRk1IUUZjX0hZTlpEV0s2ci0zekpjWElfVWE5bXZoQlYzdGZEN291YV82ck8zMkdaMlBMaHc?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T09:19:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "score": 7.88,
+   "outlets": [
+    "SPIEGEL",
+    "n-tv",
+    "SZ.de"
+   ],
+   "regions": [
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T13:51:53+00:00",
+   "editorial": {
+    "primary": "GESELLSCHAFT",
+    "secondary": null,
+    "subcategory": "sicherheit_justiz",
+    "content_type": "CRIME_AND_JUSTICE",
+    "format": "NACHRICHT",
+    "geo": {
+     "scope": "DACH",
+     "countries": [],
+     "regions": [
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 46,
+    "source_quality": 0.68,
+    "editorial_score": 61.3,
+    "criteria": {
+     "public_interest": 0.23,
+     "importance": 0.45,
+     "relevance": 1.0,
+     "originality": 1.0,
+     "statistical_value": 0.7,
+     "educational_value": 0.4,
+     "timeliness": 0.85,
+     "source_reliability": 0.68,
+     "audience_relevance": 0.3,
+     "visual_potential": 0.62
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.56
+   },
+   "articles": [
+    {
+     "source": "SPIEGEL",
+     "region": "DE",
+     "weight": 0.9,
+     "title": "Nürnberg: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+     "summary": "Sie sollen einen 48-Jährigen totgeprügelt haben: Die Polizei hat vier Jugendliche festgenommen, zwei von ihnen müssen vor den Haftrichter.",
+     "link": "https://www.spiegel.de/panorama/justiz/nuernberg-jugendliche-nach-toedlichem-silvesterstreit-festgenommen-a-626c2a2f-d408-4403-b6c7-35e4381cda70#ref=rss",
+     "image": "https://cdn.prod.www.spiegel.de/images/835a5877-0001-0004-0000-000001223762_w520_r2.08_fpx51.3_fpy54.99.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T11:59:00+00:00"
+    },
+    {
+     "source": "n-tv",
+     "region": "DE",
+     "weight": 0.8,
+     "title": "48-Jähriger in Nürnberg getötet: Jugendliche nach tödlichem Silvesterstreit festgenommen",
+     "summary": "In Nürnberg greifen Jugendliche in der Silvesternacht einen 48-Jährigen an. Dieser stirbt trotz Wiederbelebungsversuchen wenig später im Krankenhaus. Zwei der vier Verdächtigen droht Untersuchungshaft.",
+     "link": "https://www.n-tv.de/panorama/Jugendliche-nach-toedlichem-Silvesterstreit-festgenommen-id31695226.html",
+     "image": "https://www.n-tv.de/img/31695240/1798893489/Img_4_3/250/617840635.jpg",
+     "aggregator": false,
+     "published": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "source": "SZ.de",
+     "region": "DE",
+     "weight": 0.6,
+     "title": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de",
+     "summary": "Nürnberg: Mann stirbt in Silvesternacht, Jugendliche unter Verdacht auf Totschlag - Bayern - SZ.de SZ.de Nürnberg: 48-Jähriger tot – vier Jugendliche gefasst WELT Nürnberg: Vier Jugendliche nach Angriff auf 48-Jährigen festgenommen BILD Mann nach Auseinandersetzung gestorben: Vier Festnahmen BR Tod in der Silvesternacht: Videos führen zu vier Jugendlichen STERN.de",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQmR2S1JEVFFvbnpxOHBRZjRuaG1jWmk0RjgwbFdBdS1TT29aOHpzZW5pLUxiUURwNlN2enZxc3k3UjVpWm94Q3RsZ3NDei1uOHVSR3dYUUxhbE84MkRadm1PODZ1MFNwVk9CaG5sUDlnc0NUVFd0QWJUZVpFeFZ5eXd0bDJacG5oQ09vWmFtNUd1TGp1UDBnbmNnS0ltbGxtMk9CdFRjUWVsMmJZdHBrbjBKXy16YlE?oc=5",
+     "image": null,
+     "aggregator": true,
+     "published": "2027-01-02T13:51:53+00:00"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "score": 7.82,
+   "outlets": [
+    "tagesschau",
+    "SRF News"
+   ],
+   "regions": [
+    "CH",
+    "DE"
+   ],
+   "trend": [],
+   "newest": "2027-01-02T15:20:04+00:00",
+   "editorial": {
+    "primary": "WELT",
+    "secondary": null,
+    "subcategory": "globale_konflikte",
+    "content_type": "INTERNATIONAL_DEVELOPMENT",
+    "format": "WELT_IM_UEBERBLICK",
+    "geo": {
+     "scope": "INT",
+     "countries": [
+      "US",
+      "IL",
+      "IR"
+     ],
+     "regions": [
+      "CH",
+      "DE"
+     ]
+    },
+    "evergreen": false,
+    "confidence": "hoch",
+    "newsworthiness": 34,
+    "source_quality": 0.78,
+    "editorial_score": 52.1,
+    "criteria": {
+     "public_interest": 0.12,
+     "importance": 0.65,
+     "relevance": 0.4,
+     "originality": 1.0,
+     "statistical_value": 0.35,
+     "educational_value": 0.4,
+     "timeliness": 0.96,
+     "source_reliability": 0.78,
+     "audience_relevance": 0.0,
+     "visual_potential": 0.77
+    },
+    "flags": [],
+    "diversity": "",
+    "score_adjustment": 0.11
+   },
+   "articles": [
+    {
+     "source": "tagesschau",
+     "region": "DE",
+     "weight": 1.0,
+     "title": "Historischer Rückblick: Feindschaft zwischen USA und Iran",
+     "summary": "Historischer Rückblick: Feindschaft zwischen USA und Iran",
+     "link": "https://www.tagesschau.de/video/video-1709572.html",
+     "image": "https://images.tagesschau.de/image/ebdbcada-4432-4c7b-afa3-c9d891413513/AAABotVdedU/AAABnSSvrFg/16x9-big/sendungsbild-1851054.jpg?width=1920",
+     "aggregator": false,
+     "published": "2027-01-02T07:46:45+00:00"
+    },
+    {
+     "source": "SRF News",
+     "region": "CH",
+     "weight": 0.95,
+     "title": "Neue Angriffe gegen den Iran – Angriffe, Blockaden, Waffenruhe – die Chronologie des Iran-Kriegs",
+     "summary": "Am 28. Februar 2026 griffen Israel und die USA den Iran an. Ein Rückblick auf die Ereignisse seit Beginn des Krieges.",
+     "link": "https://www.srf.ch/news/international/neue-angriffe-gegen-den-iran-angriffe-blockaden-waffenruhe-die-chronologie-des-iran-kriegs",
+     "image": "https://www.srf.ch/static/cms/images//320ws/d93cf97.webp",
+     "aggregator": false,
+     "published": "2027-01-02T15:20:04+00:00"
+    }
+   ]
+  }
+ ],
+ "editorial_balance": {
+  "note": "Letzte 72 h: 18 Videos – WELT 5, POLITIK 4, WIRTSCHAFT 3, GESELLSCHAFT 2, AUTOMOBIL 1.",
+  "window_hours": 72,
+  "videos": 18,
+  "categories": {
+   "WELT": 5,
+   "POLITIK": 4,
+   "WIRTSCHAFT": 3,
+   "GESELLSCHAFT": 2,
+   "AUTOMOBIL": 1,
+   "SPORT": 1,
+   "UMWELT": 1,
+   "TECHNOLOGIE": 1
+  },
+  "subcategories": {
+   "sicherheit_justiz": 2,
+   "globale_konflikte": 2,
+   "internationaler_handel": 1,
+   "inflation": 1,
+   "hersteller": 1,
+   "olympische_sportarten": 1,
+   "naturkatastrophen": 1,
+   "smartphones": 1
+  },
+  "formats": {
+   "NACHRICHT": 18
+  },
+  "subjects": {
+   "Donald Trump": 3,
+   "Polizei Berlin": 1,
+   "Niedersachsen": 1,
+   "Leipzig": 1,
+   "Niederlande": 1,
+   "Crans-Montana": 1,
+   "Le Constellation": 1,
+   "Grône": 1,
+   "Mark Carney": 1,
+   "Kanada": 1,
+   "China": 1,
+   "ADAC": 1,
+   "Tankstellen-Interessenverband": 1,
+   "Mineralölkonzerne": 1,
+   "BMW": 1,
+   "Mercedes-Benz": 1,
+   "chinesische Marktaufsichtsbehörde": 1,
+   "Gregor Deschwanden": 1,
+   "Andreas Wellinger": 1,
+   "Vierschanzentournee": 1,
+   "Modschtaba Chamenei": 1,
+   "Said Dschalili": 1,
+   "Iran": 1,
+   "Israel": 1,
+   "Ukraine": 1,
+   "Russland": 1,
+   "Wladimir Putin": 1,
+   "Sturmtief Eric": 1,
+   "Baden-Württemberg": 1,
+   "Tirol": 1,
+   "Schweiz": 1,
+   "d-you": 1,
+   "Karsten Wildberger": 1,
+   "Bundesregierung": 1
+  },
+  "countries": {
+   "DE": 4,
+   "CH": 3,
+   "US": 2,
+   "CA": 1,
+   "CN": 1,
+   "IL": 1,
+   "PS": 1,
+   "IR": 1,
+   "UA": 1,
+   "RU": 1,
+   "AT": 1,
+   "FR": 1,
+   "GB": 1
+  }
+ }
+}
